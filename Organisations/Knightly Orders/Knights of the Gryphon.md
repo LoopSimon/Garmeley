@@ -30,6 +30,10 @@
  <strong>Religion</strong>
  <span><a href="Turvik Paganism" class="internal-link">Turvik Paganism</a>,<br>later <a href="Gethricism" class="internal-link">Gethricism</a></span>
  </div>
+  <div class="wiki-row">
+ <strong>Motto</strong>
+ <span>Justice in Fury</span>
+  </div>
  <div class="wiki-row">
  <strong>Heraldic Symbol</strong>
  <span>Knight on Gryphonback</span>
