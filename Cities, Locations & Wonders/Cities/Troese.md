@@ -24,8 +24,8 @@
 <span>Jarl Anskr Redcloak</span>
 </div>
 <div class="wiki-row">
-<strong>Capital</strong>
-<span>Troese</span>
+<strong>Population</strong>
+<span>ca. 23000</span>
 </div>
 <div class="wiki-row">
 <strong>Heraldic Symbol</strong>
