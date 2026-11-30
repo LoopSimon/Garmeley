@@ -38,6 +38,8 @@
  <strong>Succeeded by</strong>
  <span><a href="Urbridge" class="internal-link">Order of Urbridge</a></span>
  </div>
+  <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Knights_Gryphon_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <small><i>Banner of the Knights of the Gryphon</i></small>
 </div>
 
 <p>The Knights of the Gryphon were the foremost chivalric order of the <a href="Urland" class="internal-link">Kingdom of Urland</a> and one of the oldest continuously existing military institutions in the region of <a href="Ur" class="internal-link">Ur</a>, predating the kingdom itself, the Gethric conversion and in their foundational mythology even the Rakhian conquest that had first subjugated the Urien peoples three centuries before Urlands founding. Their heraldic symbol was a knight mounted on the back of a <a href="Gryphon" class="internal-link">Gryphon</a>, the same crest sported by Urbridge today.</p>
