@@ -11,7 +11,10 @@
 [[Royal Judges of Vihr]]  
 [[Dazhek Winghelm]]  
 [[Beladoz the Black]]  
-[[Carguez di Mindano]]  
+[[Carguez di Mindano]]
+[[Lars Sigilson]]
+[[Gertrud the Blue]]
+[[Gethricism in Trykkerog]]
 %%  
 <div class="wiki-infobox">  
 <h4 class="wiki-header">Candle Oath</h4>  
@@ -60,4 +63,6 @@
 <h2>Famous Oaths</h2>  
 <p>The most famous champion of the oath in the old tales is the Wermian knight <a href="Dazhek Winghelm" class="internal-link">Dazhek Winghelm</a>, who is said to have won more than thirty duels in the 5th century and to have twice beaten Vinitia of Gardhill. Around the same time Ras Boris I "the Pious", in his later years, demanded that only chaste men fight Candle Oaths before the crown, in keeping with his Ideal of Virtue. The court mocked the demand as the "virgin candles", and it was quietly dropped after his death.</p>  
 <p>The oath remembered as the Long Candle was fought in the 8th century, when Moskomir zi Tryd accused the Gri of Ahmsk and stood as his own champion against Calina of Kisnau, the Pilvian champion of the Gri. The two fought until the candle went out, the Gri was cleared, and Moskomir died of his wounds the next day.</p>  
+<p>The oath remembered on Trykkerog as the Oath of Endsbrig was fought in 906PA before the besieged town of Endsbrig, when <a href="Lars Sigilson" class="internal-link">Lars Sigilson</a> stepped out of its gate and challenged the zealots of the March of Endsbrig to name a champion against him on behalf of the town's innocent and devout. They chose the knight <a href="Gertrud the Blue" class="internal-link">Gertrud the Blue</a>, whose blade shone with the colours of the rainbow, and Lars defeated her with plain steel, and the march broke up (see <a href="Gethricism in Trykkerog" class="internal-link">Gethricism in Trykkerog</a>). It is the best known oath ever sworn against men of the Church in the Church's own rite.</p>
+
 <p>The most notorious Candle Oath of the present age was fought in 922PA between the houses of Selbia and Opuzna. Yeliza zi Sribo, the sister of Var Provim of Selbia, accused Var Ilia of Opuzna of having raped her at the Poets Fest of Tienov earlier that year. Her younger brother <a href="Beladoz the Black" class="internal-link">Beladoz the Black</a> stood as her champion against <a href="Carguez di Mindano" class="internal-link">Carguez di Mindano</a>, the Flickersworn of Opuzna, and was cut down and bled to death before the candle was half burned. Few in Vihr believe the verdict, and the oath has left a bitter feud between the two houses.</p>  
