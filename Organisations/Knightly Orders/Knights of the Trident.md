@@ -37,6 +37,9 @@
 <strong>Allegiance</strong>
 <span>Archbishop of Trykkerog, <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a></span>
 </div>
+ <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Trident_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <small><i>Banner of the Knights of the Trident</i></small>
+
 </div>
 <p>The Knights of the Trident are a seagoing knightly order of <a href="Gethricism in Trykkerog" class="internal-link">Gethric Trykkerog</a>, sworn to Saint <a href="Melmer" class="internal-link">Melmer</a> and to the Archbishop of Trykkerog. Founded at <a href="Tversby" class="internal-link">Tversby</a> in 603PA to protect pilgrims in the lawless years after the fall of the Baeling Empire, they escort pilgrim ships across the Torn Sea, hunt the pirates of its eastern waters and guard the trident of Melmer in Wavewrought Cathedral. They hold no castles and few lands, and their strength lies in their ships, which has made them an order as Bykmåli as any in the Gethric world.</p>
 
