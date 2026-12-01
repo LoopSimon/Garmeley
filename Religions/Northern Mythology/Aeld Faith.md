@@ -27,6 +27,8 @@
 [[Asza]]
 [[Lotung]]
 [[Ingele]]
+[[Usdrott]]
+[[Lagsum]]
 %%
 <p>The Aeld Faith, long known as the Aeldcult and called the "Eldcult" by southerners, is the native faith of the <a href="Pehki" class="internal-link">Pehki</a> peoples of <a href="Nostroya" class="internal-link">Nostroya</a>. It grew out of the druidic practices of the Pehki and the traditions of the <a href="Giantsrul" class="internal-link">Giantsrul</a>, and it is a naturalistic faith that can be compared to other forms of spirit worship, such as the worship of the <a href="Kindly Lords" class="internal-link">Kindly Lords</a> or of the <a href="Terem-Zal" class="internal-link">Terem-Zal</a>. Where these traditions worship particular <a href="Greater Spirit" class="internal-link">Greater Spirits</a>, the Aeld Faith holds that the land itself has a single great consciousness, the Aeld, from which the gods themselves are said to have risen.</p>
 <p>The Aeld Faith shares most of its gods with <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of the Bykmåli across the Torn Sea on <a href="Trykkerog" class="internal-link">Trykkerog</a>, and the two are often confused by outsiders. What sets the Aeld Faith apart is the Aeld itself, the living land that stands above the gods and at the centre of all worship, and the druid circles that speak for it.</p>
@@ -86,4 +88,8 @@
 <h3><a href="Lotung" class="internal-link">Lotung</a></h3>
 <p>The god of the moon and of secrecy, Lotung is closely associated with magic and knowledge, and is rarely portrayed with a face, but is instead shown veiled in ethereal robes.</p>
 <h3><a href="Ingele" class="internal-link">Ingele</a></h3>
-<p>Sometimes called Brokebeak or Longsleep, Ingele is associated with winter and death, but is notably seen as a positive force. In some tales Ingele is the force that turns the seasons, stirring them around and around like a bowl of soup.</p>
+<p>Sometimes called Brokebeak or Longsleep, Ingele is associated with winter and death, but is notably seen as a positive force. In some tales Ingele is the force that turns the seasons,stirring them around and around like a bowl of soup.</p>
+<h3><a href="Usdrott" class="internal-link">Ussr</a></h3>
+<p>Known on Trykkerog as Usdrott, Ussr is the god of craftsmanship and wisdom, commonly portrayed as an old smith. His aspects of rule and law, so important on Trykkerog, are far less prominent in Nostroya.</p>
+<h3><a href="Lagsum" class="internal-link">Lagse</a></h3>
+<p>Known on Trykkerog as Lagsum, Lagse is the wife of Ussr and the goddess of music, war and summer, who brings the quick death that cuts a young life short.</p>
