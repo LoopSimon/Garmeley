@@ -477,6 +477,7 @@
             <div class="timeline-item" data-date="476PA">Elbae conquest of Southern Rean</div>
              <div class="timeline-item" data-date="479PA">King Morac of Zepria is assassinated at a feast, his daughter Suzana takes the throne</div>  
 			<div class="timeline-item" data-date="481PA">Brother Holmgeir of Rillberg founds the Brothers of the Candle Way at Skrivaholm Abbey</div>
+			<div class="timeline-item" data-date="485PA">The unrelenting Qahori of the Kamerzin sail east from the Qahori Archipelago and settle on Durennis</div>
             <div class="timeline-item" data-date="486PA">Death of Ras Viago V "the Merry", his son Martis III "the Unlucky" becomes Ras of Vihr</div>  
 			<div class="timeline-item" data-date="487PA">Usse of Roygviil breaks the Istrov Pact and war between Roygviil and Halgrach breaks out. Splintering of the Aeldcircle</div>
             <div class="timeline-item" data-date="488PA">Red Pestilence is first seen in Azuvke in southern Nirydia, killing thousands</div>
