@@ -53,6 +53,8 @@
  <strong>Allegiance</strong>
  <span><a href="Baeling" class="internal-link">Baeling</a></span>
  </div>
+ <hr class="wiki-hr">
+	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/HakanV.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>Håkan V was King of <a href="Baeling" class="internal-link">Baeling</a> from 887PA until his death in 913PA, in the middle of the 9th War of Baeling Succession. His reign is remembered as one of the most disastrous in the history of the kingdom. Håkan raised his favourite, Karl Gurrison, called the Fair, a man of no name or feat, above the old jarls of the realm and gave him offices and powers that no subject of the crown had held before. In doing so he set himself against the jarls, the cities and the new class of burghers on whose money the crown had come to depend, and the quarrels of his reign left his son and successor <a href="Varald I" class="internal-link">Varald I</a> a divided kingdom, an empty treasury and the secession movement of <a href="Jallbreg" class="internal-link">Jallbreg</a>.</p>
 
