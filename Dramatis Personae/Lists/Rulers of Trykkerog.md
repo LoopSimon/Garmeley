@@ -2,13 +2,12 @@
 [[Trykkerog]]
 [[Baeling]]
 [[Juelfluk]]
+[[Håkan V]]
 [[Vignasoya]]
 [[Baeling Empire]]
 [[Valund Baeling]]
 [[Varald I]]
 [[Madeley IV]]
-[[Wars of Baeling Succession]]
-[[Fjorisjom Saga]]
 %%
 
 <p>The rulers of <a href="Trykkerog" class="internal-link">Trykkerog</a> since the first crowns rose among the <a href="Bykmåli" class="internal-link">Bykmåli</a> in the 5th century. No single ruler has ever held the whole island. The Korres of <a href="Vignasoya" class="internal-link">Vignasoya</a> have ruled the Skori of the west since 404PA, the House of Baeling ruled Melmers Bay and for a time most of the island from 465PA until the fall of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> in 590PA, and after almost a century of division the Kingdoms of <a href="Juelfluk" class="internal-link">Juelfluk</a> and <a href="Baeling" class="internal-link">Baeling</a> were founded in 617PA and 684PA. The smaller powers of the island, the free cities, jarldoms, the Archbishop of Tversby, Hvirfill and the <a href="Zren" class="internal-link">Zren</a>, are not listed here.</p>
@@ -191,10 +190,9 @@
 
 <p>Erik IV, 838PA - 861PA</p>
 <p>Sivdil II, 861PA - 887PA</p>
-<p>Håkan V, 887PA - 913PA</p>
+<p><a href="Håkan V" class="internal-link">Håkan V</a>, 887PA - 913PA</p>
 
-*The 9th War of Baeling Succession broke out over Troese in 911PA. Håkan died in 913PA in the middle of the war.*
-
+*Raised his favourite Karl Gurrison over the old jarls and made him Master of the Bay. The Sea Tax of 899PA began the secession movement of Jallbreg. The 9th War of Baeling Succession broke out over Troese in 911PA. Håkan died in 913PA in the middle of the war.*
 <p><a href="Varald I" class="internal-link">Varald I</a>, 913PA - present</p>
 
 *Held Troese against the Jueli army of the crown princess Madeley, the later Queen Madeley IV, until the end of the 9th War in 916PA. His heir is his son, Crown Prince Håkan.*
