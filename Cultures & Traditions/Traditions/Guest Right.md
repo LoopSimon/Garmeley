@@ -29,7 +29,7 @@
 
 <h2>In the Sagas</h2>
 <p>That the breaking of Simlæt brings great misfortune is one of the most common themes of the myths and sagas of Trykkerog. Guest-breakers in the old tales lose their luck, their kin and their halls, and their downfall is seldom brought about by mortal hands alone.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Afski.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/AfskiSaga.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>The Afski Brothers and the Nákjögur, in the old Bykmåli style</i></small>
 </div>
 <h3>The Afski Brothers</h3>
