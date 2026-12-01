@@ -14,6 +14,7 @@
 [[Wars of Baeling Succession]]
 [[Trazlov Consortium]]
 [[Blijgrat]]
+[[Baeling]]
 %%
 <div class="wiki-infobox">
 <h4 class="wiki-header">Baeling Kingdom</h4>

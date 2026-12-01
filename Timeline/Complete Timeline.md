@@ -550,7 +550,7 @@
         <h3>Age of Steel</h3>
         <div class="timeline-list">
             <div class="timeline-item" data-date="580PA">Great Expedition</div>
-            <div class="timeline-item" data-date="581PA">Saint Luca resolves the Crisis of Parsa</div>
+            <div class="timeline-item" data-date="581PA">Saint Luca resolves the Crisis of Parsa;<br>The Baeling conquest of Halgrach fails</div>
             <div class="timeline-item" data-date="582PA">Bihra form Rha-Gis in the Limsul Peaks; <br>Precursors to the Kherovan Inquisition judge and kill the Witch Yezofia following her three decade establishment of a witches court in the Yellow Moor</div>
             <div class="timeline-item" data-date="584PA">A school of scholars emerges within Riarang, studying the remnants of the Alder civilisation</div>
             <div class="timeline-item" data-date="585PA">Founding of the Kherovan Inquisition;<br>The comets of the Tis return and are seen over the following years</div>
@@ -623,7 +623,7 @@
             <div class="timeline-item" data-date="671PA"> Battle of Verivale and End of the Luchun Khaganate;<br>Jink regains its independence</div>
             <div class="timeline-item" data-date="672PA">Battvia invades Jeledo to reunify the region of Cevolia</div>
             <div class="timeline-item" data-date="674PA">Coronation of Gildher I as first King of Meadrath;<br>The Rodor Tonzuen goes on a killing spree in Rezizer</div>
-            <div class="timeline-item" data-date="675PA">Pact of Hanley: Drow and Spurshey are permanently allied on the islands of Runsby and below;<br>Imperator Yoroy III founds the Penitent Ward</div>
+            <div class="timeline-item" data-date="675PA">Pact of Hanley: Drow and Spurshey are permanently allied on the islands of Runsby and below;<br>Imperator Yoroy III founds the Penitent Ward;<br>The Runeblade Mercenary Company under Sivdil the Tall takes Alsebyn and Sallesand</div>
             <div class="timeline-item" data-date="677PA">Avero of the Eightfolds finishes “De venenis eorumque remediis”</div>
             <div class="timeline-item" data-date="678PA">Shroomfever breaks out in the Kortopis</div>
             <div class="timeline-item" data-date="679PA">The Battle at Zavix leads to the end of the battivan Conquest of Cevolia & Treaty of Ciravelli</div>
@@ -677,7 +677,7 @@
             <div class="timeline-item" data-date="739PA">Queen Gisela II creates the Landgraviate of Weisch on the northern Coast of Meadland;<br>3rd War of Baeling Succession breaks out</div>
              <div class="timeline-item" data-date="740PA">The Treaty of 740 confirms the independence of Bassira</div>
             <div class="timeline-item" data-date="741PA">Radosław of Szievek completes the Speculum Regni, the codex of the laws of Vihr;<br>Jueli raiders burn the outer harbour of Jallbreg</div>
-			<div class="timeline-item" data-date="742PA">Ras Vormil I "Seaborn" is killed by an owlbear in the royal woods, Jerziv I becomes Ras of Vihr</div> 
+			<div class="timeline-item" data-date="742PA">Ras Vormil I "Seaborn" is killed by an owlbear in the royal woods, Jerziv I becomes Ras of Vihr;<br>Battle of the Egillsbay, the Baeling fleet of Erik III is destroyed by Madeley II of Juelfluk</div> 
 			<div class="timeline-item" data-date="743PA">Death of Gaden and End of Mogyri Golden Age</div>
             <div class="timeline-item" data-date="744PA">The 3rd War of Baeling Succession ends in a white peace</div>
             <div class="timeline-item" data-date="745PA">Collegiate Reforms under Gisela II; <br>Ichori Choir is created;<br>Siege of Borna, Ras Jerziv I of Vihr is killed fighting the Child of Winds, Jasper IV becomes Ras</div>
@@ -709,7 +709,7 @@
             <div class="timeline-item" data-date="775PA">Following their successful Revolution, the Trinvale Republics form after a rejection of old nobility in favour of a new Patrician class</div>
             <div class="timeline-item" data-date="776PA">Treeplague ravages Ur and southern Vihr</div>
             <div class="timeline-item" data-date="777PA">Fifth Zuhuri Holy War begins, <br>Great Fire of Tesegith, <br>Treeplague reaches Grevenna, Kherova and Garmeley and fades in the southern climates</div>
-            <div class="timeline-item" data-date="778PA">Ras Orian I of Vihr ends the Gethric Pogroms and grants Szulbod the Guest Charter;<br>Fostwen is the first city to join the Blijgrat League</div>
+            <div class="timeline-item" data-date="778PA">Ras Orian I of Vihr ends the Gethric Pogroms and grants Szulbod the Guest Charter;<br>Fostwen is the first city to join the Blijgrat League;<br>5th War of Baeling Succession breaks out over the grain of Seldrland</div>
             <div class="timeline-item" data-date="779PA">Halfling Supremacists secede from Nahr and form Revelle in western Sertova;<br>Signe I of Juelfluk takes Troese from the sea</div>
             <div class="timeline-item" data-date="780PA">Twins War begins in Meadrath</div>
             <div class="timeline-item" data-date="781PA">2nd War of Elbae Aggression;<br> The Royal Mint of Vihr moves from Zavlech to Szulbod</div>
