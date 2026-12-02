@@ -463,7 +463,7 @@
             <div class="timeline-item" data-date="454PA">Arester is defeated and conquered at the end of the Unification Wars, <br>Golden Age of Urland begins</div>
             <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr</div>
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
-            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova</div>
+            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova;<br>The Olbellinge sailor Essker Mård dies at Rensköldsvik of a wound from a Dylusan</div>
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
             <div class="timeline-item" data-date="465PA">Valund Baeling defeats King Sweyn of Grelm at the Battle of Assafurd, unites the Lords of Melmers Bay and declares himself King of the Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>
             <div class="timeline-item" data-date="466PA">The Seventeen Sons of Gav raise the Eye of Zuhur on Gavivag Isle, only the youngest, Miodas, survives the casting</div>
@@ -558,7 +558,7 @@
             <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik</div>
             <div class="timeline-item" data-date="588PA">A young Cearic begins his work under the Duke of Morelle;<br>Accession of Emperor Jožek, end of the Zeprian Golden Age</div>
             <div class="timeline-item" data-date="589PA">Diedrik of Medlan becomes King of Gisvale</div>
-            <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast</div>
+            <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong, who is slain in turn by the huscarl Arvid Svaryxa; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast</div>
             <div class="timeline-item" data-date="591PA">Ras Miskomir I grants the Silver Charter to the Silver Towns of Gleamig;<br> Free from baeling influence, the von Kran dynasty lays claim to greater Lesmere;<br> Following the Death of Oxiter, Eokil assumes control within the One Order of Tizin-Kol and promises reform;<br>The Nighmilk Plague breaks out in Gorat</div>
             <div class="timeline-item" data-date="592PA">First mention of the Kingdom of Cimfon;<br> Conclave of 592 canonises Luca Cadente of Cefran, Patron Saint of Cevolia</div>
             <div class="timeline-item" data-date="593PA">End of the Khari Dynasty in Kherova, Era of the Empty Seat begins.</div>
@@ -616,7 +616,7 @@
             <div class="timeline-item" data-date="661PA">The Great Spring Fever kills thousands in western Ilrakhan;<br>Era of the Empty Seat ends in Kherova as the Heriod Dynasty emerges;<br>Wulfrick the Elder dies of the Spring Fever; the Wulfrick Observatorium is raised at Korsfall College in his memory in the years after</div>
 			<div class="timeline-item" data-date="662PA">Post Rebellion Reforms at their height under Imperator Yoroy II;<br>Henmar of Juelrup is the first to cross Henmars Passage</div>
             <div class="timeline-item" data-date="664PA">Wars of Trout and Drake ends;<br>Liara I of Gisvale marries Gunther III of Korsfall, the Union of Meadrath is proclaimed;<br>Diago di Locci publishes "The Great Index"</div>
-            <div class="timeline-item" data-date="665PA">Dorians Travels; <br>Naigan conquers the Safiri cities of the western Antulun Bay</div>
+            <div class="timeline-item" data-date="665PA">Dorians Travels; <br>Naigan conquers the Safiri cities of the western Antulun Bay;<br>Death of the skald Olaf the Old, author of the Song of Leifr, at Levangr</div>
             <div class="timeline-item" data-date="666PA">The Necromancer Morfeld is captured by Lyandra of Fairriver, later tried and burned alive in Uhl</div>
              <div class="timeline-item" data-date="667PA">Cirinzel takes Trilom and the Eye of Zuhur from the Zeprian Empire;<br>Death of Haddr the Great, the Great Kingdom of Skorland breaks apart and Rensköldsvik regains its independence</div>
             <div class="timeline-item" data-date="668PA">Yellow War ends after the Peace at Kulum</div>

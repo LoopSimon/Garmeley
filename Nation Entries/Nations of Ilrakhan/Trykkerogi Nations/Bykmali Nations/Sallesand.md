@@ -8,6 +8,7 @@
 [[Orthel II]]
 [[Olaf the Old]]
 [[Arvid Svaryxa]]
+[[Essker Mård]]
 %%
 <div class="wiki-infobox">
 <h4 class="wiki-header">Keepership of Sallesand</h4>
@@ -59,7 +60,7 @@
 <p>The city still pays a tribute to the crown at Alsebyn, and it formally owes Baeling ships and men in war. In practice the tribute has shrunk with every generation, and the Keepers have avoided sending their ships into the Wars of Baeling Succession whenever they could.</p>
 
 <h2>People</h2>
-<p>Most of the people of Sallesand are Olbellinge, but it is the most varied city on the island. Jueli and Skori sailors, Weadi and Meadi merchants, Vihri traders of the Consortium, orcs and Qalmyr all live in its harbour quarters, and the city is said to have a tavern for every coast of the Torn Sea. Like the rest of the southern coast it is overwhelmingly Gethric, but it has a small <a href="Trinicism" class="internal-link">Trinicist</a> community of foreign merchants and their families. Erik of Sallesand, the present Archbishop of Trykkerog at <a href="Tversby" class="internal-link">Tversby</a> and a moderate spoken of as a possible successor to the High-Bisop <a href="Orthel II" class="internal-link">Orthel II</a>, was born in the city.</p>
+<p>Most of the people of Sallesand are Olbellinge, but it is the most varied city on the island. Jueli and Skori sailors, Weadi and Meadi merchants, Vihri traders of the Consortium, orcs and Qalmyr all live in its harbour quarters, and the city is said to have a tavern for every coast of the Torn Sea. Like the rest of the southern coast it is overwhelmingly Gethric, but it has a small <a href="Trinicism" class="internal-link">Trinicist</a> community of foreign merchants and their families. Erik of Sallesand, the present Archbishop of Trykkerog at <a href="Tversby" class="internal-link">Tversby</a> and a moderate spoken of as a possible successor to the High-Bisop <a href="Orthel II" class="internal-link">Orthel II</a>, was born in the city, as was the sailor <a href="Essker Mård" class="internal-link">Essker Mård</a>, whose voyages around the continent in the early 5th century are told in the Essker Saga.</p>
 <iframe src="https://editor.garmeley.com/v/inara/?region=sallesand&amp;view=globe&amp;label=0"
         width="100%" height="480" style="border:0;border-radius:8px;background:transparent"
         loading="lazy" allow="fullscreen" title="Sallesand (Inara)"></iframe>
