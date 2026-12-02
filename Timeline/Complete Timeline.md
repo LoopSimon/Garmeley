@@ -465,7 +465,7 @@
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
             <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova</div>
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
-            <div class="timeline-item" data-date="465PA">Valund Baeling unites the Lords of Melmers Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>  
+            <div class="timeline-item" data-date="465PA">Valund Baeling defeats King Sweyn of Grelm at the Battle of Assafurd, unites the Lords of Melmers Bay and declares himself King of the Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>
             <div class="timeline-item" data-date="466PA">The Seventeen Sons of Gav raise the Eye of Zuhur on Gavivag Isle, only the youngest, Miodas, survives the casting</div>
 			<div class="timeline-item" data-date="467PA">Jorvi Freedom War begins</div>  
 			<div class="timeline-item" data-date="469PA">Death of Siegmar V "the last Tree", the last of the House von Weide; <br>Gernot I von Kor takes the throne of Korsfall</div>
@@ -503,7 +503,7 @@
             <div class="timeline-item" data-date="513PA">The Duel of the Great Khans, <br>End of the Odovo & Genbela Khaganates</div>
             <div class="timeline-item" data-date="514PA">Yppori make contact with the drow of Tur Filash</div>
             <div class="timeline-item" data-date="516PA">Great Raalbrug Fire</div>
-            <div class="timeline-item" data-date="517PA">Baeling Empire is declared, <br>The conversion of Trykkerog outside Vignasoya is completed</div>
+            <div class="timeline-item" data-date="517PA">Baeling Empire is declared, Erik I is crowned Emperor by the Archbishop at Tversby;<br>The conversion of Trykkerog outside Vignasoya is completed</div>
             <div class="timeline-item" data-date="518PA">Siege of Sulbra-Kol ends</div>
             <div class="timeline-item" data-date="519PA">Antigor of Kisnau declares Grevennen Independence;<br>Kar II "the Seer King" becomes King of Korsfall</div>
             <div class="timeline-item" data-date="520PA">The Duke of Battvia declares himself Prince, formation of modern day Battvia as a Kingdom;<br>Death of Suzana "the Cruel", her daughter Morana succeeds her</div>
@@ -558,7 +558,7 @@
             <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik</div>
             <div class="timeline-item" data-date="588PA">A young Cearic begins his work under the Duke of Morelle;<br>Accession of Emperor Jožek, end of the Zeprian Golden Age</div>
             <div class="timeline-item" data-date="589PA">Diedrik of Medlan becomes King of Gisvale</div>
-            <div class="timeline-item" data-date="590PA">Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast</div>
+            <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast</div>
             <div class="timeline-item" data-date="591PA">Ras Miskomir I grants the Silver Charter to the Silver Towns of Gleamig;<br> Free from baeling influence, the von Kran dynasty lays claim to greater Lesmere;<br> Following the Death of Oxiter, Eokil assumes control within the One Order of Tizin-Kol and promises reform;<br>The Nighmilk Plague breaks out in Gorat</div>
             <div class="timeline-item" data-date="592PA">First mention of the Kingdom of Cimfon;<br> Conclave of 592 canonises Luca Cadente of Cefran, Patron Saint of Cevolia</div>
             <div class="timeline-item" data-date="593PA">End of the Khari Dynasty in Kherova, Era of the Empty Seat begins.</div>
@@ -605,7 +605,8 @@
             <div class="timeline-item" data-date="648PA">Battle of Greyfields, King Ahlef II of Garmeley dies and the line of Alfin ends</div>
             <div class="timeline-item" data-date="649PA">The former Lords of middle Aerlan form the Kingdom of Erlmondy</div>
             <div class="timeline-item" data-date="652PA">Theris I of Pikris unites the Princedom of Hainach; <br>The Eight Years War ends in a Garmish victory</div>
-			 <div class="timeline-item" data-date="653PA">Lyandra founds the Abbey of Fairriver</div>  
+			 <div class="timeline-item" data-date="653PA">Lyandra founds the Abbey of Fairriver</div>
+			 <div class="timeline-item" data-date="654PA">Ruination of Grelm: a duel between three arcanists destroys the town of Grelm</div>
 			 <div class="timeline-item" data-date="655PA">Battle of Wormill, the last two sons of Giselher of Gisvale fall, Count Heinrich von Lot takes the old seat of Medlan</div>
             <div class="timeline-item" data-date="656PA">The Path of the Old Gods forms within Riarang, creating deep ideological tensions within the Empire</div>
             <div class="timeline-item" data-date="657PA">Battle of Brina during the Pagri Campaigns, Zeprian defeat against the undead of Zologos</div>

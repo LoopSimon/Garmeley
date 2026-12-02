@@ -95,7 +95,7 @@
 
 <p>Erik I, 499PA - 524PA</p>
 
-*Eldest son of Valund. Proclaimed the Baeling Empire in 517PA, the year in which the conversion of Trykkerog outside Vignasoya was completed.*
+*Eldest son of Valund. Proclaimed the Baeling Empire in 517PA and was crowned Emperor by the Archbishop at Tversby, in the year in which the conversion of Trykkerog outside Vignasoya was completed.*
 
 <p>Håkan I, 524PA - 536PA</p>
 
@@ -115,7 +115,7 @@
 
 <p>Erik II "the Last", 583PA - 590PA</p>
 
-*Last of the direct line of Valund. The Skori had already thrown off Baeling rule on the Wolfsbay when he died without an heir in 590PA, and the Empire broke apart among its lords, warders and captains.*
+*Last of the direct line of Valund. The Skori had already thrown off Baeling rule on the Wolfsbay when he fell aboard his flagship, the Gyllehelm, in 590PA, slain by the band of the Skori skald Leifr the Sundersong. He died without an heir, and the Empire broke apart among its lords, warders and captains.*
 
 <h3>Interregnum of the Runeblades</h3>
 <small>590PA - 684PA</small>
