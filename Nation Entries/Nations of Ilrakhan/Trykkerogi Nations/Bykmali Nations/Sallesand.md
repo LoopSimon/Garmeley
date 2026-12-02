@@ -6,6 +6,8 @@
 [[Krindor]]
 [[Signa Nylldottr]]
 [[Orthel II]]
+[[Olaf the Old]]
+[[Arvid Svaryxa]]
 %%
 <div class="wiki-infobox">
 <h4 class="wiki-header">Keepership of Sallesand</h4>
@@ -62,5 +64,5 @@
         width="100%" height="480" style="border:0;border-radius:8px;background:transparent"
         loading="lazy" allow="fullscreen" title="Sallesand (Inara)"></iframe>
 <h2>History</h2>
-<p>Sallesand was already a town of note in the 5th century, when the Jueli warrior <a href="Signa Nylldottr" class="internal-link">Signa Nylldottr</a>, one of the Heroes of Sydrow, died there in 459PA. It grew rich under the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> as the gate between Melmers Bay and the western seas, and after the fall of the Empire in 590PA it was held by a succession of lords and mercenary captains during the Interregnum of the Runeblades. In 684PA Sivdil the Tall united Sallesand with Alsebyn under his new Kingdom of Baeling, and for the following century the city was one of the pillars of the Baeling crown.</p>
+<p>Sallesand was already a town of note in the 5th century, when the Jueli warrior <a href="Signa Nylldottr" class="internal-link">Signa Nylldottr</a>, one of the Heroes of Sydrow, died there in 459PA. It grew rich under the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> as the gate between Melmers Bay and the western seas, and after the fall of the Empire in 590PA it was held by a succession of lords and mercenary captains during the Interregnum of the Runeblades. In 684PA Sivdil the Tall united Sallesand with Alsebyn under his new Kingdom of Baeling, and for the following century the city was one of the pillars of the Baeling crown. In those years the skald <a href="Olaf the Old" class="internal-link">Olaf the Old</a> was a famous guest of its halls and once escaped an attack at Hornwell Hall, the greatest feast hall of the city, and the helmet of the huscarl <a href="Arvid Svaryxa" class="internal-link">Arvid Svaryxa</a>, which Olaf brought from the Gyllehelm, is still kept in the city.</p>
 <p>The merchants of the Trazlov Consortium spread along the coasts of the Torn Sea in the 8th and 9th centuries, and Sallesand became their greatest market in the north. Their loans financed the city's harbour, its fleets and its Keepers, and as the crown weakened after the 6th War of Baeling Succession and the loss of <a href="Levangr" class="internal-link">Levangr</a> in 829PA, the Keepers came to rely ever more on the Consortium and ever less on Alsebyn. In 821PA the High Weaver Modan Krindor was slain by the Gethric paladin Gimmael at an estate in the outskirts of the city, for reasons that were never made clear. Today the King of Baeling counts Sallesand among his possessions, but it is the Council and the Consortium that rule it.</p>

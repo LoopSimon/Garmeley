@@ -12,6 +12,8 @@
 [[Brothers of the Candle Way]]
 [[Lars Sigilson]]
 [[Merana]]
+[[Leifr the Sundersong]]
+[[Olaf the Old]]
 %%
 <p>A skald is a warrior-poet of the <a href="Bykmåli" class="internal-link">Bykmåli</a> of <a href="Trykkerog" class="internal-link">Trykkerog</a>, at once storyteller, performer and fighter. Skalds may be men or women. Skalds sing the deeds of the living and the dead in the halls of jarls and kings, keep the tales and lineages of the island in memory, and stand in the shield wall beside those whose deeds they sing. They enjoy no special protection under the law, and a skald is expected to defend his words with his own hands. Many of the great heroes of the sagas were skalds as well as warriors, and to the Bykmåli the gift of the word and the gift of the blade have always belonged together.</p>
 
@@ -30,4 +32,5 @@
 <p>Haraldr<br>A skald of legend, said to have been received at the court of Sea and Storms and to have sung until <a href="Nyllena" class="internal-link">Nyllena</a> herself shed tears.</p>
 <p>Úlfr Immerfire<br>A skald who learned the arts of mystery on <a href="Mørbrig" class="internal-link">Mørbrig</a>.</p>
 <p>Brynhildr of Kar<br>A great warrior and wandering skald of the western lands, whose services have been sought by great jarls and by the ruler of <a href="Vignasoya" class="internal-link">Vignasoya</a> himself.</p>
+<p><a href="Leifr the Sundersong" class="internal-link">Leifr the Sundersong</a><br>A Skori skald born on a shipwreck, who according to the tales ended the Baeling Empire with his song aboard the Gyllehelm in 590PA.</p>
 <p>Chorfun<br>An Aelf skald, the father of the Oracle Lari Anner by the demigod <a href="Merana" class="internal-link">Merana</a>.</p>

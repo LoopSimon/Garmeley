@@ -4,6 +4,7 @@
 [[Baeling]]
 [[Vignasoya]]
 [[Melmer]]
+[[Olaf the Old]]
 %%
 <div class="wiki-infobox">
 <h4 class="wiki-header">Free City of Levangr</h4>
@@ -54,7 +55,7 @@
 <p>Levangr is governed by the Thing of its burghers, an assembly of the householders, shipowners and guild masters of the city, which elects a Lawspeaker to preside over it and to recite and keep the law of the city. The Lawspeaker serves for three years and may be chosen again, and the present Lawspeaker is Ingrid Vallmo. As a member of the Blijgrat League the city sends a delegate to the Great Hall of Equals at Schipwig, and Weadi ships and companies of the League share in the defence of its harbour. The League's protection is the only real guarantee of Levangr's freedom, and Levangr is in turn one of the League's footholds on Trykkerog.</p>
 
 <h2>People</h2>
-<p>The people of Levangr are of mixed Skori and Olbellinge descent, and the city has long been a place where the two meet, trade and marry. Its speech is Lower Bykmål with a strong Skori colouring. Like the rest of the southern coast it is Gethric, but the Weadi merchants of the League keep a <a href="Trinicism" class="internal-link">Trinicist</a> church in the harbour, and many of the Skori who come down from the fjords to trade still keep the old faith.</p>
+<p>The people of Levangr are of mixed Skori and Olbellinge descent, and the city has long been a place where the two meet, trade and marry. Its speech is Lower Bykmål with a strong Skori colouring. Like the rest of the southern coast it is Gethric, but the Weadi merchants of the League keep a <a href="Trinicism" class="internal-link">Trinicist</a> church in the harbour, and many of the Skori who come down from the fjords to trade still keep the old faith. The skald <a href="Olaf the Old" class="internal-link">Olaf the Old</a>, a Skori by birth, spent most of his later days in the city, and the statue known as Olaf's Round on the Gubbersquare, which shows three versions of the bard, one young, one in middle age and one old, laughing, making music and dancing with one another in a round, is one of its best-loved sights.</p>
 <iframe src="https://editor.garmeley.com/v/inara/?region=levangr&amp;view=globe&amp;label=0"
         width="100%" height="480" style="border:0;border-radius:8px;background:transparent"
         loading="lazy" allow="fullscreen" title="Levangr (Inara)"></iframe>
