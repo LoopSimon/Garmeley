@@ -166,7 +166,7 @@
 
 *The Kings of Baeling claim descent from Valund and count their regnal numbers on from the Emperors of the old House of Baeling, although the present house descends from Sivdil the Tall. Historians call it the Second House of Baeling.*
 
-<p>Sivdil "the Tall", 684PA - 711PA</p>
+<p><a href="Sivdil the Tall" class="internal-link">Sivdil "the Tall"</a>, 684PA - 711PA</p>
 
 *Leader of the Runeblade Mercenary Company, claimed descent from Valund and the Baeling name in 684PA, united Alsebyn and Sallesand and laid claim to all the former lands of the Empire. The Wars of Baeling Succession with Juelfluk began in his reign.*
 

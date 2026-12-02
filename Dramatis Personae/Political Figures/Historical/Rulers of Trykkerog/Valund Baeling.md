@@ -1,6 +1,6 @@
 %%
-[[Baeling Empire]] [[Bykmåli]] [[Baeling]] [[Ylva]] [[Jallbreg]] [[Urland]]
-[[Brothers of the Candle Way]] [[Huscarl]] [[Gethricism in Trykkerog]] [[Interregnum of the Runeblades]] [[Rulers of Trykkerog]]
+[[Baeling Empire]] [[Bykmåli]] ]]
+[[Huscarl]] [[Gethricism in Trykkerog]] [[Interregnum of the Runeblades]] [[Rulers of Trykkerog]]
 %%
 <div class="wiki-infobox">
  <h4 class="wiki-header">Valund Baeling</h4>

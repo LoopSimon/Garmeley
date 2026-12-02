@@ -41,7 +41,7 @@
 </div>
 <div class="wiki-row">
 <strong>Commanders</strong>
-<span>Sivdil the Tall,<br>Munja I,<br>Håkan III,<br>Madeley II,<br>Signe I,<br>Ottar II,<br>Madeley III,<br>Sivdil II,<br>Rossgi III,<br>Bjark II,<br><a href="Varald I" class="internal-link">Varald I</a>,<br><a href="Madeley IV" class="internal-link">Madeley IV</a></span>
+<span><a href="Sivdil the Tall" class="internal-link">Sivdil the Tall</a>,<br>Munja I,<br>Håkan III,<br>Madeley II,<br>Signe I,<br>Ottar II,<br>Madeley III,<br>Sivdil II,<br>Rossgi III,<br>Bjark II,<br><a href="Varald I" class="internal-link">Varald I</a>,<br><a href="Madeley IV" class="internal-link">Madeley IV</a></span>
 </div>
 </div>
 <p>The Wars of Baeling Succession are a series of armed conflicts between the Kingdom of <a href="Baeling" class="internal-link">Baeling</a>, which claims the legacy of the fallen <a href="Baeling Empire" class="internal-link">Baeling Empire</a>, and the Kingdom of <a href="Juelfluk" class="internal-link">Juelfluk</a>. They began in 684PA, when Sivdil the Tall claimed the Baeling name and all the former lands of the Empire, and nine wars have been fought since across <a href="Trykkerog" class="internal-link">Trykkerog</a> and the Torn Sea. No war has settled the question at their heart, and neither crown has ever formally given up its claims, so the Bykmåli count the whole series as a single conflict interrupted by long truces. The truces have often changed the map as much as the wars, as lords, towns and villages passed from one crown to the other by oath, marriage or purchase.</p>
