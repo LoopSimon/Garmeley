@@ -8,6 +8,7 @@
 [[Jallbreg]]
 [[Weadland]]
 [[Wars of Baeling Succession]]
+[[Sivdil the Tall]]
 %%
 <p>The Interregnum of the Runeblades is the name given in <a href="Baeling" class="internal-link">Baeling</a> to the period between the fall of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> in 590PA and the founding of the Kingdom of Baeling by Sivdil the Tall in 684PA. For almost a century no single ruler held Melmers Bay, and its towns were ruled by petty lords, by the warders the Empire had left behind and by the captains of mercenary companies, the most famous of which, the Runeblade Mercenary Company, gave the period its name.</p>
 
