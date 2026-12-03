@@ -1,0 +1,14 @@
+%%  
+[[Gorat]]  
+[[Gorati]]  
+[[Zuhurism]]  
+[[Dišela]]  
+[[Merfolk]]
+%%  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Nyad.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<small><i>A Nyad of the Gorati Sea rising towards the sunlight, near Amlija</i></small>
+</div>
+<p>The Nyads are sea-dwelling beings of the Gorati Sea and the Gavivag Bay, found above all among the reefs and rocky shores of the coasts of <a href="Gorat" class="internal-link">Gorat</a> and the islands off them. They are rarely seen and even more rarely approached, and among the <a href="Gorati" class="internal-link">Gorati</a> they are held to be the daughters of the Sun Lord's dreams, beings to be honoured and never to be harmed.</p>  
+<p>A Nyad has the head and upper body of a woman and the lower body and fins of a great striped fish. Long, spined fins banded in russet, cream and black fan out from her back and sides like a mantle, the lower fins are marked with dark spots, and her body ends in a broad, pale tail fin. The stripes of the fish run up over the pale skin of her waist and arms, and her long hair, most often of a coppery red, drifts around her in the water. Nyads are often seen with strings of pearls, shells and small jewels woven into their hair, which the people of the coast believe to be gifts left in the sea by fishermen and sailors, and small reef fish are said to follow them wherever they swim.</p>  
+<p>Nyads live alone or in small groups and keep to warm, clear waters. They are most often seen at dawn, rising from the depths towards the first light on the surface, which the Gorati take as a sign of their bond with Pen Zuhur. The spines of their fins are said to carry a venom that brings fever and dark dreams to those who touch them, which may lie at the root of the many tales of their curse. They are capable of speech, though they seldom speak with mortals.</p>  
+<p>In <a href="Zuhurism" class="internal-link">Zuhuri</a> Gorat the Nyads are surrounded by strict custom. To converse with a Nyad is a great honour, and the content of such a conversation may never be shared, not even with a priest. Killing a Nyad or bringing misery upon one is among the gravest taboos of the region, and the curse of a Nyad appears in many folk tales as a moral punishment. In the best known of them a fisherman of Zelarvo, who caught a Nyad in his nets and sold her pearls in the market of Diprije, found every catch he ever landed afterwards rotten in his boat, until he starved in the midst of plenty. Fishermen along the coasts of Gorat and <a href="Dišela" class="internal-link">Dišela</a> still cut free any Nyad caught in their nets and leave a pearl or a coin in the sea when they pass a reef where one has been seen.</p>
