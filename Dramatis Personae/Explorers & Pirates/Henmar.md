@@ -44,7 +44,7 @@
  <span><a href="Juelfluk" class="internal-link">Juelfluk</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Henmar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Henmar.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Henmar of Juelrup was a <a href="Bykmåli" class="internal-link">Jueli</a> trader and explorer of the 7th century PA and the first known sailor to cross the sea road north of the Waelajokull that now bears his name, <a href="Henmars Passage" class="internal-link">Henmars Passage</a>. In 662PA his ship, the Havfruen, reached the northern shores of <a href="Nirydia" class="internal-link">Nirydia</a>, and the knowledge he brought home became the foundation of Jueli trade in the far north and, generations later, of the colony of <a href="Nilborg" class="internal-link">Nilborg</a>. He is one of the national heroes of <a href="Juelfluk" class="internal-link">Juelfluk</a>.</p>
 
