@@ -15,6 +15,7 @@
 [[Trazlov Consortium]]
 [[Blijgrat]]
 [[Sivdil the Tall]]
+[[Alsebyn]]
 %%
 <div class="wiki-infobox">
 <h4 class="wiki-header">Baeling Kingdom</h4>
@@ -28,7 +29,7 @@
 </div>
 <div class="wiki-row">
 <strong>Capital</strong>
-<span>Alsebyn</span>
+<span><a href="Alsebyn" class="internal-link">Alsebyn</a></span>
 </div>
 <div class="wiki-row">
 <strong>Heraldic Symbol</strong>
@@ -64,7 +65,7 @@
 
 <h2>Land</h2>
 <p>Baeling holds almost all of the shores of Melmers Bay, the largest bay of Trykkerog, which looks south across the Torn Sea towards the Hagshorn. In the west the kingdom takes in the long peninsula between the Wolfsbay and Melmers Bay, with the exception of Sallesand at its southern tip and the small city of <a href="Levangr" class="internal-link">Levangr</a> on the Wolfsbay. North of the bay lies Briland, the broadest stretch of farmland on the island, which rises towards Fagnirs Rest and ends at the passes of Hvirfill. In the east the kingdom reaches past Kastock to the large city of <a href="Troese" class="internal-link">Troese</a>, the easternmostof its strongholds, where its lands meet those of Juelfluk across the contested villages and farmsteads of Seldrland.</p>
-<p>Alsebyn, the old seat of the Seal Lords and of the House of Baeling, lies on the northern shore of the bay and has been the capital of every Baeling realm. Rillberg is the second city of the kingdom proper and the birthplace of the present king, Kastock is the seat of the Bishop of Kastock, and Troese is the anchor of the eastern lords and the kingdom's bulwark against Juelfluk. Across the Torn Sea the crown holds the City of Jallbreg and the territories of the Hagshorn, which it won back in 720PA, although the city now strains for its independence.</p>
+<p><a href="Alsebyn" class="internal-link">Alsebyn</a>, the old seat of the Seal Lords and of the House of Baeling, lies on the western shore of the bay and has been the capital of every Baeling realm. Rillberg is the second city of the kingdom proper and the birthplace of the present king, Kastock is the seat of the Bishop of Kastock, and Troese is the anchor of the eastern lords and the kingdom's bulwark against Juelfluk. Across the Torn Sea the crown holds the City of Jallbreg and the territories of the Hagshorn, which it won back in 720PA, although the city now strains for its independence.</p>
 
 <iframe src="https://editor.garmeley.com/v/inara/?region=baeling-sallesand-jallbreg&amp;view=globe&amp;label=0"
         width="100%" height="480" style="border:0;border-radius:8px;background:transparent"

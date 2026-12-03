@@ -15,8 +15,8 @@
 <h3>Ancestral Figures</h3>
 <small>Pre-Dynasty</small>
 
-<p>Juel, called the Eel of the West, a legendary hero of the 2nd century BA who is said to have built the tower that became Juelrup Keep, and after whom the castle and the Kingdom of Juelfluk are named.</p>
-<p><a href="Ylva" class="internal-link">Ylva</a> Feathercall, heroine of the <a href="Fjorisjom Saga" class="internal-link">Fjorisjom Saga</a> of 201PA, who sang the wyrm Fagnir to sleep. She is remembered as the Mother of the Seal Lords of Alsebyn, the forebears of the House of Baeling, and both the old and the new rulers of Baeling claim descent from her.</p>
+<p>Juel, called the Eel of the West, a legendary hero of the 2nd century BA who is said to have built the tower that became <a href="Juelrup" class="internal-link">Juelrup</a> Keep, and after whom the castle and the Kingdom of Juelfluk are named.</p>
+<p><a href="Ylva" class="internal-link">Ylva</a> Feathercall, heroine of the <a href="Fjorisjom Saga" class="internal-link">Fjorisjom Saga</a> of 201PA, who sang the wyrm Fagnir to sleep. She is remembered as the Mother of the Seal Lords of <a href="Alsebyn" class="internal-link">Alsebyn</a>, the forebears of the House of Baeling, and both the old and the new rulers of Baeling claim descent from her.</p>
 <p><a href="Toski" class="internal-link">Toski</a> Golleki, called Ironhair and Trollbinder, hero of the Saga and captain of the Rauttafein. House Udry of Juelfluk claims descent from him, and through him from Juel.</p>
 <p><a href="Egill" class="internal-link">Egill</a> Bylgjurek, called Foambeard, champion of Nyllena and the great hero of the Skori in the Saga. Both royal houses of Vignasoya have claimed him as an ancestor.</p>
 

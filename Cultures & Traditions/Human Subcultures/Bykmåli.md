@@ -2,10 +2,7 @@
 [[Trykkerog]]
 [[Pehki]]
 [[Gethricism]]
-[[Forrvegur]]
-[[Trinicism]]
-[[Fjorisjom Saga]]
-[[Great Kingdom of Skorland]]
+[[Forrvegur]]]]
 [[Unðimaðr]]
 %%
 <p>The Bykmåli are the native people of <a href="Trykkerog" class="internal-link">Trykkerog</a>, the large island north of the Torn Sea. They are commonly divided into four peoples, the Olbellinge of Melmers Bay, the Jueli of the Malksbay, the Skori of the western fjords and the Hevri of the northern wastes and mountains, who share one tongue in its many dialects and much of a common past, but who have grown far apart in their ways of life. A fifth people, the Nervei of the Giants Steps and the northern shores, live beside them and are often counted among the peoples of the island, although they are kin to the Sehvki of Nostroya rather than to the Bykmåli. The name Bykmåli literally means "inheritors of the land" in Bykmål.</p>
@@ -17,7 +14,7 @@
 
 <h2>Peoples</h2>
 <h3>Olbellinge</h3>
-<p>The Olbellinge are the largest of the Bykmåli peoples. They live around Melmers Bay and in the farmland of Briland, and most of them are united under the crown of Baeling, whose House claims descent from the Seal Lords of Alsebyn. They were among the first to take up the Gethric faith, and their lands are the most thoroughly Gethric on the island. Long trade with Urien merchants has made them the most southern in manner of the Bykmåli, and their towns, Alsebyn, Rillberg, Kastock and Troese, are imposing by the standards of the island. Their dialect, Lower Bykmål, is the speech of the Baeling court and of the island's trade.</p>
+<p>The Olbellinge are the largest of the Bykmåli peoples. They live around Melmers Bay and in the farmland of Briland, and most of them are united under the crown of Baeling, whose House claims descent from the Seal Lords of <a href="Alsebyn" class="internal-link">Alsebyn</a>. Theyy were among the first to take up the Gethric faith, and their lands are the most thoroughly Gethric on the island. Long trade with Urien merchants has made them the most southern in manner of the Bykmåli, and their towns, Alsebyn, Rillberg, Kastock and Troese, are imposing by the standards of the island. Their dialect, Lower Bykmål, is the speech of the Baeling court and of the island's trade.</p>
 <h3>Jueli</h3>
 <p>The Jueli are the seafaring people of the Malksbay, the Giants Steps and the colony of <a href="Nilborg" class="internal-link">Nilborg</a> in northern Nirydia, and most of them live under the crown of Juelfluk. Their culture rests less on tribe than on region, and it is divided among the peoples of the Egillsbay, the Malksbay and the Synbay, the folk of the Ansrocks, the mountains that run south between the Malksbay and the Synbay, the even more isolated people of the Furkenheights and the people of the so called Green Lands, the forests of Vunrumur and the country below them down to Seldrland. Each region keeps its own networks of kin, trade and marriage, and each can be told apart by its pottery and the way it builds its houses. The southern Jueli show the strong influence of the Vihri and the Pehki, and all Jueli carry the sea law of the Malksbay wherever they sail.</p>
 <h3>Skori</h3>
