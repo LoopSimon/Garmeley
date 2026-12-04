@@ -25,6 +25,5 @@
 
 <p>The Congress also appoints the royal <a href="Deacon" class="internal-link">deacon</a>, a minister of the law whose word carries the authority of the Crown, and who may be charged with finding the closest successor when a line of one of the great Houses ends.</p>
 
-<p>The Congress also appoints the royal <a href="Deacon" class="internal-link">deacon</a>, a minister of the law whose word carries the authority of the Crown, and who may be charged with finding the closest successor when a line of one of the great Houses ends.</p>
 
 <p>The Congress stood at the heart of the rivalry that dominated the last years of the reign of Gisela III, between the universalists around von Fulmer, who wished to concentrate power in Korsfall, and the old guard around the Archduke <a href="Jean du Jera" class="internal-link">Jean du Jera</a>. After the death of the queen in 910PA du Jera tried to disband it, but in 913PA the young Queen <a href="Gisela IV" class="internal-link">Gisela IV</a> took the government into her own hands and restored von Fulmer to his office, and the Congress has remained the heart of the Meadi court ever since.</p>

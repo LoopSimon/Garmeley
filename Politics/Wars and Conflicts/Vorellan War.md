@@ -6,7 +6,6 @@
 [[Gilded Men]]
 [[Cevolia]]
 [[Odrick von Fulmer]]
-[[Ar]]
 %%
 
 <div class="wiki-infobox">
@@ -28,7 +27,7 @@
   <strong>Belligerents</strong><br>
   <em>Battvia & Allies:</em><br>
   Serene Realm of Battvia<br>
-  Grand Duchy of Meadrath<br>
+  Kingdom of Meadrath<br>
   Copperheads<br>
   Grim Harpers<br>
   <br>
@@ -98,7 +97,7 @@
 <p>Pilozzi, reading the engagement with the strategic clarity that had defined his command throughout the war, feigned a routing retreat southward and then drove his remaining forces north at speed, linking up with Vorellan territory in an effort at turning a battlefield defeat into a repositioning that threatened to finally unite the two fronts that Battvia had spent nine years keeping separate.</p>
 
 <p>In the north, the Battle of Mina Rock went differently. The Sons of Kasimirs formations and tactical discipline proved decisive against Malengos reconstituted army. Zennic Arkadiusz Niezgoda "the Flagellant" killed Malengo di Levo in personal combat and the leader of Battvias northern armies fell, Vorella won the north.</p> 
-<p>It was then that Duke Felix von Praum, Marshall of Meadrath, led the Grand Duchy's armies south through the Pass of Ott with Sir Karl "the Dancer", his legendary <a href="Ar" class="internal-link">Sword of Stars</a>, and hundreds of Meadi Knights at his side. The official justification was the alliance brokered by Chancellor Odrick von Fulmer. The rumours, alive then and not quieter now, were that von Fulmer had engineered the intervention to arrive at precisely the moment that would leave Battvia dependent on Meadrath without being destroyed by the war. The Prince becoming a weakened and indebted ally ripe for the political reshaping that those who knew von Fulmers associations suspected had been planned from the beginning.</p>
+<p>It was then that Duke Felix von Praum, Marshall of Meadrath, led the Kingdom's armies south through the Pass of Ott with Sir Karl "the Dancer", his legendary <a href="Ar" class="internal-link">Sword of Stars</a>, and hundreds of Meadi Knights at his side. The official justification was the alliance brokered by Chancellor Odrick von Fulmer. The rumours, alive then and not quieter now, were that von Fulmer had engineered the intervention to arrive at precisely the moment that would leave Battvia dependent on Meadrath without being destroyed by the war. The Prince becoming a weakened and indebted ally ripe for the political reshaping that those who knew von Fulmers associations suspected had been planned from the beginning.</p>
 
 <h2>The Battle of Vorella and the Sons Final Stand </h2>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Karl.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  

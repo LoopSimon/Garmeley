@@ -53,7 +53,7 @@
 <p>Gernot I von Kor, 469PA - 480PA</p>
 <p>Karl I von Kor, 480PA - 499PA</p>
 <p>Tormas I von Kor, 499PA - 519PA</p>
-<p>Kar II "The Seer King" von Kor, 519PA - 531PA</p>
+<p>Karl II "The Seer King" von Kor, 519PA - 531PA</p>
 <p><a href="Ulrike I" class="internal-link">Ulrike I "The Hazel Queen" von Kor</a>, 531PA - 550PA</p>
 <p>Gunther I von Kor, 550PA - 578PA</p>
 <p>Karl III von Kor, 578PA - 602PA</p>
@@ -63,10 +63,11 @@
 
 <p><i>The von Weide ended with Siegmar V "the last Tree" in 469PA, and the von Kor line began with Gernot I.</i></p>
 
-<p><i>Thorsten I "the Sailor" opened the Trinmo to river trade and fleets. The name von Weide recalls Weidhill, the hill of willows from which the dynasty rose, and Torvald I was called the Tall for his height and the hill he ruled from. Thorvald II "the Small" was a strong ruler, and the name refers to the young age at which he took the throne and above all to Torvald the Tall. Siegmar V was given the name "the last Tree" after his death, as the last ruler of the Willows. The von Kor were castellans of the von Weide and one of the emerging houses of the realm, with records going back to the middle of the 4th century. When Siegmar V died, his sons having died before him, Gernot I claimed that Siegmar had chosen him on his deathbed, a claim that is heavily debated and largely unverifiable. Kar II "The Seer King" was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true. Ulrike I "The Hazel Queen" was said to be the most beautiful woman in the lands of Trinmo and Mead, with hazel locks flowing down her shoulders.</i></p>
+<p><i>Thorsten I "the Sailor" opened the Trinmo to river trade and fleets. The name von Weide recalls Weidhill, the hill of willows from which the dynasty rose, and Torvald I was called the Tall for his height and the hill he ruled from. Torvald II "the Small" was a strong ruler, and the name refers to the young age at which he took the throne and above all to Torvald the Tall. Siegmar V was given the name "the last Tree" after his death, as the last ruler of the Willows. The von Kor were castellans of the von Weide and one of the emerging houses of the realm, with records going back to the middle of the 4th century. When Siegmar V died, his sons having died before him, Gernot I claimed that Siegmar had chosen him on his deathbed, a claim that is heavily debated and largely unverifiable. Karl II "The Seer King" was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true. Ulrike I "The Hazel Queen" was said to be the most beautiful woman in the lands of Trinmo and Mead, with hazel locks flowing down her shoulders.</i></p>
 <h3>Monarchs following the Union of Meadrath in 664PA.</h3>
 <small>664PA - present</small>
-<p>Gildher I "Springbringer" von Kor, 664PA - 680PA </p>
+<p>Gunther III von Kor and Liara I von Gismar, jointly, 664PA - 674PA</p>
+<p>Gildher I "Springbringer" von Kor, 674PA - 680PA </p>
 <p>Gisela I von Kor, 680PA - 682PA </p>
 <p>Gildher II von Kor, 682PA - 704PA</p>
 <p><a href="Gisela II" class="internal-link">Gisela II "the Good" von Kor</a>, 704PA - 772PA</p>
@@ -80,5 +81,5 @@
 <p>Gisela III "the Kind" von Kor, 883PA - 910PA</p>
 <p><a href="Gisela IV" class="internal-link">Gisela IV von Kor</a>, 910PA - current</p>
 
-<p><i>The union of Korsfall and Gisvale was proclaimed in 664PA, and Gunther III and Liara I ruled the united realms together until their firstborn son Gildher I was crowned King of Meadrath in 674PA. The crown passes to the eldest child regardless of sex. Margaret II was followed in 829PA by her younger brother Giselher I, who had fought the Meadi Othiri War of 824PA to 827PA as Prince Giselher. The <a href="Royal Congress" class="internal-link">Royal Congress</a> was founded under Gisela III in 898PA.</i></p>
+<p><i>Liara I married Gunther III at Korsfall in 646PA. The union of Korsfall and Gisvale was proclaimed on the eve of Fall in 664PA, when the two were crowned together at Giselstatt, and they ruled the united realms together until Gunther died in 674PA and their firstborn son Gildher I, born in 647PA, was crowned King of Meadrath.The crown passes to the eldest child regardless of sex. Margaret II was followed in 829PA by her younger brother Giselher I, who had fought the Meadi Othiri War of 824PA to 827PA as Prince Giselher. The <a href="Royal Congress" class="internal-link">Royal Congress</a> was founded under Gisela III in 898PA.</i></p>
 <p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver.</i></p>

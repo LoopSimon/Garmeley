@@ -23,7 +23,7 @@
     </div>
     <div class="wiki-row">
         <strong>Age</strong>
-        <span>59</span>
+        <span>60</span>
     </div>
     <hr class="wiki-hr">
     <div class="wiki-row">
