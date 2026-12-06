@@ -358,7 +358,7 @@
             <div class="timeline-item" data-date="254PA">Council of 254, the Gethric Doctrine of human exceptionalism is first mentioned;<br> Death of Viago I "Firespear", his son Jakub I becomes Ras of Vihr</div>
             <div class="timeline-item" data-date="255PA">The Lower leveli form the Vocas a Levelix around the Lonely Peak</div>
             <div class="timeline-item" data-date="256PA">Demise of the Ekazadi in Drizan</div>
-            <div class="timeline-item" data-date="258PA">Official date of the Institutiones of Volboris, the oldest part of the White Book;<br> Death of Ras Jakub I, his son Viago II becomes Ras of Vihr</div>
+            <div class="timeline-item" data-date="258PA">Official date of the Institutiones of Volboris, the oldest part of the White Book;<br> Death of Ras Jakub I, his son Viago II becomes Ras of Vihr;<br>The Olbellinge sailor Essker Mård dies at Rensköldsvik of a wound from a Dylusan</div>
             <div class="timeline-item" data-date="259PA">First official mention of Sisters of Morning in church records as a group independent from clergy</div>
             <div class="timeline-item" data-date="260PA">Fall of the Auguri Dominion, the Breaking of the Circle</div>
             <div class="timeline-item" data-date="262PA">Daban-Kol and Kher unite during the Day of Brothers</div>
@@ -410,7 +410,7 @@
 			<div class="timeline-item" data-date="345PA">Ardol III "Ogre Hammer" becomes King of Gisvale; <br>his reign sees the ogres driven from the eastern foothills near the Bend of the Trinmo</div>
 			<div class="timeline-item" data-date="346PA">Shirin-Xungin Wars end with the defeat of the Xungin Khaganate south of the Mondi River</div>
             <div class="timeline-item" data-date="349PA">Niedrest grows around Pale Rock Castle</div>
-			 <div class="timeline-item" data-date="361PA">Morelle is raised to an Archduchy</div>
+			<div class="timeline-item" data-date="361PA">The Duke of Morelle takes the title of Archduke and is raised as such by Siegmar III at Korsfall</div>
             <div class="timeline-item" data-date="362PA">Neo-Kalbinist Rebells form the Nahri League, which would later become the Blessed Republic of Nahr and oppose the Aerlian Empire;<br> Tanya zi Syd, later known as Black Tanya, comes to rule Sydrow</div>
             <div class="timeline-item" data-date="372PA">Melmers first Voyage to Trykkerog</div>
             <div class="timeline-item" data-date="375PA">The Kingdom of Korsfall declares war on the King of Rulais</div>
@@ -419,7 +419,7 @@
 			<div class="timeline-item" data-date="379PA">The Laso, a fanatic tribe of western Peadyr related to the Senso, destroy the Aldergrounds of Imala and the Alderbridge within, believing them the work of evil spirits</div>
 			<div class="timeline-item" data-date="380PA">Miasas ascension & Harmony of the Hera</div>
             <div class="timeline-item" data-date="381PA">Feast of Dragons, Dagrin "Longhand" of Korsfall slays Lerran du Argon, King of Rulais; <br>Korsfall conquers Dirneux, Thierry du Jera is declared Duke of Dirneux</div>
-            <div class="timeline-item" data-date="382PA">Kallevo I unifies the Pehki Tribes under the rule of Ukiolla, <br>Crisis of the Golden Throne in Elbae;<br>Torvald II "the Small" takes the throne of Korsfall at a young age</div>
+            <div class="timeline-item" data-date="382PA">Kallevo I unifies the Pehki Tribes under the rule of Ukiolla, <br>Crisis of the Golden Throne in Elbae;<br>Torvald II "the Small" takes the throne of Korsfall at a young age;<br>Thierry du Jera follows the example of Morelle and is raised as Archduke of Dirneux at Korsfall</div>
             <div class="timeline-item" data-date="383PA">The Fellows of the Dancing Flame propagate Gethricism militarily in Cevolis</div>
             <div class="timeline-item" data-date="384PA">League of Lords becomes the Honoured Assembly</div>
             <div class="timeline-item" data-date="385PA">The Alliance of the Old Moon, now lead by Kamer of the New Fire, attack Timoq and reconquer it from elven rule,as the Sultanate is unable to effectively respond due to the Crisis of the Golden Throne.</div>
@@ -463,7 +463,7 @@
             <div class="timeline-item" data-date="454PA">Arester is defeated and conquered at the end of the Unification Wars, <br>Golden Age of Urland begins</div>
             <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr</div>
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
-            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova;<br>The Olbellinge sailor Essker Mård dies at Rensköldsvik of a wound from a Dylusan</div>
+            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova</div>
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
             <div class="timeline-item" data-date="465PA">Valund Baeling defeats King Sweyn of Grelm at the Battle of Assafurd, unites the Lords of Melmers Bay and declares himself King of the Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>
             <div class="timeline-item" data-date="466PA">The Seventeen Sons of Gav raise the Eye of Zuhur on Gavivag Isle, only the youngest, Miodas, survives the casting</div>
