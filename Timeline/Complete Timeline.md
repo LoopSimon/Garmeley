@@ -111,7 +111,7 @@
 	        <div class="timeline-item" data-date="1830BA">End of the Beheran humid period, growth in Hessefi settlements</div>
 	        <div class="timeline-item" data-date="1819BA">Heatrons Star Calendar</div>
 	        <div class="timeline-item" data-date="1805BA">High Vendili political consolidation emerges</div> 
-	        <div class="timeline-item" data-date="1800BA">Approximate arrival of the gnomish tribe of Xan Ott in the Kortopis,where it settles amongst the dwarves and goblins of the western Underlands;<br>The Red Years, hunger and curse storms in northern and central Nirydia, end the Timivani Civilization</div>
+	        <div class="timeline-item" data-date="1800BA">Approximate arrival of the gnomish tribe of Xan Ott in the Kortopis, where it settles amongst the dwarves and goblins of the western Underlands;<br>The Red Years, hunger and curse storms in northern and central Nirydia, end the Timivani Civilization</div>
 	        <div class="timeline-item" data-date="1790BA">Earliest Evidence for Vahri settlements along south-western Behera;<br>Rise of the ogre Howther Civilization in central and northern Ur</div>
             <div class="timeline-item" data-date="1760BA">Jir unites the Tomb Cities of Behera, beginning of the modern Elven Calendar;<br>Merenkhar of Farzirash fixes the return of the star Sarhen to the day, and with it the year of 400 days and the forty hidden days of the Elven Calendar</div>
             <div class="timeline-item" data-date="1680BA">Dilgrange is built in northern Urland</div>
@@ -637,7 +637,7 @@
             <div class="timeline-item" data-date="679PA">The Battle at Zavix leads to the end of the battivan Conquest of Cevolia & Treaty of Ciravelli</div>
             <div class="timeline-item" data-date="680PA">Death of Gildher I, Gisela I becomes Queen of Meadrath</div>
 			<div class="timeline-item" data-date="681PA">Death & Canonisation of Dorian the Kind;<br>Gyedo falls to the Empire of Naigan and is horrifically sacked, the Channeler Szuan dies during the storming of the city.</div>
-            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly creates Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>Queen Gisela I dies in childbirth, Gildher II becomes King of Meadrath;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network</div>
+            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly created Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>Queen Gisela I dies in childbirth, Gildher II becomes King of Meadrath;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network</div>
             <div class="timeline-item" data-date="683PA">End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights</div>
             <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling</div>
             <div class="timeline-item" data-date="685PA">Rise of Khan Jigallor in Nirydia</div>
@@ -718,7 +718,7 @@
             <div class="timeline-item" data-date="775PA">Following their successful Revolution, the Trinvale Republics form after a rejection of old nobility in favour of a new Patrician class</div>
             <div class="timeline-item" data-date="776PA">Treeplague ravages Ur and southern Vihr</div>
             <div class="timeline-item" data-date="777PA">Fifth Zuhuri Holy War begins, <br>Great Fire of Tesegith, <br>Treeplague reaches Grevenna, Kherova and Garmeley and fades in the southern climates</div>
-            <div class="timeline-item" data-date="778PA">Ras Orian I of Vihr ends the Gethric Pogroms and grants Szulbod the Guest Charter;<br>FFostwen is the first city to join the Blijgrat League, Sanbur refuses and is chartered as a free city by Margaret I;<br>5th War of Baeling Succession breaks out over the grain of Seldrland</div>
+            <div class="timeline-item" data-date="778PA">Ras Orian I of Vihr ends the Gethric Pogroms and grants Szulbod the Guest Charter;<br>Frostwen is the first city to join the Blijgrat League, Sanbur refuses and is chartered as a free city by Margaret I;<br>5th War of Baeling Succession breaks out over the grain of Seldrland</div>
             <div class="timeline-item" data-date="779PA">Halfling Supremacists secede from Nahr and form Revelle in western Sertova;<br>Signe I of Juelfluk takes Troese from the sea</div>
             <div class="timeline-item" data-date="780PA">Twins War begins in Meadrath</div>
             <div class="timeline-item" data-date="781PA">2nd War of Elbae Aggression;<br> The Royal Mint of Vihr moves from Zavlech to Szulbod</div>
