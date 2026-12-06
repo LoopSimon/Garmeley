@@ -38,6 +38,8 @@
 	        <div class="timeline-item" data-date="15000BA">Earliest known use of pottery in modern day Grevenna </div>
 	        <div class="timeline-item" data-date="14500BA">Zamiili Event, areas around the northern pole experience rapid cooling, while the southern hemisphere experiences warming</div>
 	        <div class="timeline-item" data-date="14450BA">Zamiili Event, The period of temperature change ends rapidly, with dramatic warming over five decades, the impact crater at Sirenna known as the Giolad is dated to this period</div>
+	        <div class="timeline-item" data-date="13400BA">Earliest temple and sacrifice grounds of the Krag Civilization, the ogres of Itharia and the Kragi Mountains</div>
+	        <div class="timeline-item" data-date="11230BA">End of the Krag Civilization, the Krag of Itharia begin to change into the Cyclopi</div>
 	        <div class="timeline-item" data-date="11000BA">Approximate Beginning of the Diastic Reversal in Hykmar</div>
 	        <div class="timeline-item" data-date="10600BA">Era of Drow Migrations ends, large settlements in the beheri and northern underlands</div>
 	        <div class="timeline-item" data-date="10500BA">Diastic Reversal and Hykmari Collapse</div>
@@ -54,9 +56,10 @@
 	        <div class="timeline-item" data-date="4900BA">Earliest supposed date for the domestication of the cat</div>
 	        <div class="timeline-item" data-date="4800BA">Likely beginnings of the Hessir civilisation in northern Behera</div>
 	        <div class="timeline-item" data-date="4720BA">Year 0 of the First Alder Calendar</div>
-	        <div class="timeline-item" data-date="4600BA">Corn is domesticated in eastern Sirenna, quickly becoming the dominant staple of the continent</div>
+	        <div class="timeline-item" data-date="4600BA">Corn is domesticated in eastern Sirenna, quickly becoming the dominant staple of the continent;<br>Rise of the ogre Timivani Civilization in central Nirydia</div>
 	        <div class="timeline-item" data-date="4550BA">End of the Hessir Civilization, Inisphing Civilization rises around the Hessefi Rivers, human and elven coexistence confirmed around the Za-Jira River</div>
 	        <div class="timeline-item" data-date="4500BA">The Alev Swamp in the Motherlands becomes a cradle of agriculture with large-scale canal systems</div>
+	        <div class="timeline-item" data-date="4220BA">Approximate origins of the Untann of Trykkerog and the Jatann of the Mistspires, realms of ogres and firbolgs descended from the Giantsrul</div>
 	        <div class="timeline-item" data-date="4200BA">First known large-scale fish fermentation in southern Trykkerog</div>
 	        <div class="timeline-item" data-date="4050BA">Collapse of the Inisphing, Beheran Dark Ages begin</div>
 	        <div class="timeline-item" data-date="4033BA">Rise of the Drow undercity of Anazirt in the beheri underlands </div>
@@ -73,6 +76,7 @@
 	        <div class="timeline-item" data-date="2800BA">Likely formation of Albis, modern day Rahzalbis, at the Delta of the Muhusni River in northern Behera</div>
 	        <div class="timeline-item" data-date="2750BA">The Alder begin their fight against the Great Enemy</div>
 	        <div class="timeline-item" data-date="2700BA">The Comet of Mir crashes in the Asef Desert</div>
+	        <div class="timeline-item" data-date="2690BA">Rise of the Gradakad, the great ogre dominion of central and eastern Ilrakhan</div>
 	        <div class="timeline-item" data-date="2650BA">The city of Erun forms on the coast of the Stormy Sea at the mouth of the Toumis River in northern Behera</div>
 	        <div class="timeline-item" data-date="2600BA">Bronze Smelting is developed, first records of Bronze tools and weapons</div>
 	        <div class="timeline-item" data-date="2580BA">The First Mitimgar is built near Timgar Lake in the northern Underlands by the Timgari Goblins</div>
@@ -96,7 +100,7 @@
 	        <div class="timeline-item" data-date="2150BA">Elves dominate the lands of the Az-Jir River</div>
 	        <div class="timeline-item" data-date="2140BA">Safiri cities around the northern Smaragd Sea unite under the teachings of Telecor in the Diacor Union</div>
 	        <div class="timeline-item" data-date="2130BA">Stonemasonry in ancient Cevolia around the Prioni Delta</div>
-	        <div class="timeline-item" data-date="2100BA">Toggling Harpoons are invented in the Ukiollan Aeld</div>
+	        <div class="timeline-item" data-date="2100BA">Toggling Harpoons are invented in the Ukiollan Aeld;<br>The ogre Pomobardes are driven from the Kortopis by the dwarves, settle the Pomor Valley in Cevolia and found the Reuton Kingdom in southern Meadland</div>
 	        <div class="timeline-item" data-date="2002BA">Proto-Gupter Civilization emerges</div> 
 	        <div class="timeline-item" data-date="2000BA">Approximate departure of the second gnomish tribe, the Xan Ott, from the island of Vokt, heading north</div>
 	        <div class="timeline-item" data-date="1990BA">Likely Foundation of Lorqis</div>
@@ -107,8 +111,8 @@
 	        <div class="timeline-item" data-date="1830BA">End of the Beheran humid period, growth in Hessefi settlements</div>
 	        <div class="timeline-item" data-date="1819BA">Heatrons Star Calendar</div>
 	        <div class="timeline-item" data-date="1805BA">High Vendili political consolidation emerges</div> 
-	        <div class="timeline-item" data-date="1800BA">Approximate arrival of the gnomish tribe of Xan Ott in the Kortopis, where it settles amongst the dwarves and goblins of the western Underlands</div>
-	        <div class="timeline-item" data-date="1790BA">Earliest Evidence for Vahri settlements along south-western Behera</div>
+	        <div class="timeline-item" data-date="1800BA">Approximate arrival of the gnomish tribe of Xan Ott in the Kortopis,where it settles amongst the dwarves and goblins of the western Underlands;<br>The Red Years, hunger and curse storms in northern and central Nirydia, end the Timivani Civilization</div>
+	        <div class="timeline-item" data-date="1790BA">Earliest Evidence for Vahri settlements along south-western Behera;<br>Rise of the ogre Howther Civilization in central and northern Ur</div>
             <div class="timeline-item" data-date="1760BA">Jir unites the Tomb Cities of Behera, beginning of the modern Elven Calendar;<br>Merenkhar of Farzirash fixes the return of the star Sarhen to the day, and with it the year of 400 days and the forty hidden days of the Elven Calendar</div>
             <div class="timeline-item" data-date="1680BA">Dilgrange is built in northern Urland</div>
             <div class="timeline-item" data-date="1655BA">High Vendili Golden Age</div>
@@ -125,7 +129,7 @@
             <div class="timeline-item" data-date="1266BA">Approximate Founding of the City of Samyr, modern day Mereskis</div>
             <div class="timeline-item" data-date="1250BA">Approximate Founding of the City of Kairos at lake Kher</div>
             <div class="timeline-item" data-date="1228BA">Vendili Collapse begins</div>
-            <div class="timeline-item" data-date="1210BA">Eruption of Al-Kortop</div>
+            <div class="timeline-item" data-date="1210BA">Eruption of Al-Kortop;<br>The Howther Civilization of Ur falls to a mysterious disease</div>
             <div class="timeline-item" data-date="1204BA">Coins are first made in Palmunis</div>
             <div class="timeline-item" data-date="1202BA">First records of the beheran dwarven hold of Avdan-Kol in the records of Tur Ajk</div>
             <div class="timeline-item" data-date="1201BA">The dwarves of Ogul-Vosko venture north and conquer the 2nd Mitimgar, enslaving its population for centuries, beginning of the Granite Rivalry</div>
@@ -159,6 +163,8 @@
             <div class="timeline-item" data-date="890BA">2nd Alparid Conquest of the Drow Empire of Tur Ajk, end of Tur Ajk</div>
             <div class="timeline-item" data-date="885BA">The Founding of Kher, Kherovan Age of Cities begins</div>
             <div class="timeline-item" data-date="881BA">The Founding of the Great City of Rakh</div>
+            <div class="timeline-item" data-date="870BA">Fall of the Gradakad</div>
+            <div class="timeline-item" data-date="869BA">The Dengrevi Dominion, the Realm of the Two Trees, rises in the Grevi Mountains as successor of the Gradakad and bearer of the Urn of Souls</div>
              <div class="timeline-item" data-date="862BA">The Pharang are now the most populous species on Aisligos, present in almost all of the continent</div>
             <div class="timeline-item" data-date="850BA">The Old Addacian Empire forms in modern day Hainach after Addac the Mighty conquers various cities on the Iza River</div>
             <div class="timeline-item" data-date="845BA">The Diacor Union is declared as the Empire of Diacor under Zenzetan VI</div>
