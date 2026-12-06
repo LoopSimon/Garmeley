@@ -34,3 +34,7 @@
         <span>Kortopian Dwarvish</span>
     </div>
 </div>
+<p>Sulbra-Kol once reached the sea. In 320PA the dwarves of the hold took Diralais, the Tintaroli settlement on the north-western coast of <a href="Meadland" class="internal-link">Meadland</a>, and held it until 341PA, when the Low Meadi warriors of <a href="Morelle" class="internal-link">Morelle</a> drove them out and the hold lost most of its access to the coast.</p>
+<iframe src="https://editor.garmeley.com/v/inara/?region=sulbra-kol&amp;view=globe&amp;label=0"
+        width="100%" height="480" style="border:0;border-radius:8px;background:transparent"
+        loading="lazy" allow="fullscreen" title="Sulbra-Kol (Inara)"></iframe>

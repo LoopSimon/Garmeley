@@ -4,6 +4,7 @@
 [[Wulfrick]]
 [[Galiatar Inkfingers]]
 [[Markur]]
+[[Medlan]]
 %%
 
 <div class="wiki-infobox">

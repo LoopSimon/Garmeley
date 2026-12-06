@@ -9,6 +9,9 @@
 [[Meadrath]]
 [[Gisela IV]]
 [[Gisela IV]] [[Gismar]] [[Royal Congress]]
+[[Thorsten I]]
+[[Siegmar III]]
+%%
 %%
 
 <h3>Rulers of the Gisvale, following the dissolution of the Augur.</h3>
@@ -35,17 +38,16 @@
 
 <p><i>The House von Gismar, descended from the hero <a href="Gismar" class="internal-link">Gismar</a>, held the throne until Diedrik of Medlan usurped it in 589PA. The von Medlan ruled until Liara I restored the line in 660PA. Ardol V "the Blessed" was the first Gethric born King of Gisvale.</i></p>
 
-<p><i>Gisling I "Silverwing" took his name from a flying banner or a winged helm, and there was no magic in it. Ardol III earned the name Ogre Hammer in the wars against the ogres of the eastern foothills of the Kortopis. Tibor I "Strongarm" was a warrior king. Gisdol II "Steelfinger" was known for an iron-fingered gauntlet or prosthetic. Marlina I "the White Lady" took no husband, was beloved for her devotion to her people and was known for her white garb, and her younger sister's son succeeded her as Ardol VI. Diedrik I and Ringil I were Lords of <a href="Medlan" class="internal-link">Medlan</a> who held the throne of Gisvale between 589PA and 660PA.</i></p>
+<p><i>Hildegunde I, the daughter of Ardol I, was the first queen of Gisvale. Gisling I "Silverwing" took his name from a flying banner or a winged helm, and there was no magic in it. Ardol III earned the name Ogre Hammer in the wars against the ogres of the eastern foothills of the Kortopis, where he broke the Ogrelord Odyrzek Ironbelly. Tibor I "Strongarm" was a warrior king. Gisdol II "Steelfinger" was known for an iron-fingered gauntlet or prosthetic. Marlina I "the White Lady" took no husband, was beloved for her devotion to her people and was known for her white garb, and her younger sister's son succeeded her as Ardol VI. Diedrik I and Ringil I were Lords of <a href="Medlan" class="internal-link">Medlan</a> who held the throne of Gisvale between 589PA and 660PA.</i></p>
 
 <h3>Rulers of Korsfall, following the dissolution of the Augur.</h3>
 <small>262PA - 664PA</small>
 <p><a href="Torvald I" class="internal-link">Torvald I "the Tall" von Weide</a>, 262PA - 288PA</p>
 <p>Siegmar I von Weide, 288PA - 301PA</p>
 <p>Siegmar II von Weide, 301PA - 309PA</p>
-<p>Thorsten I "the Sailor" von Weide, 309PA - 341PA</p>
-<p>Wilhelm I von Weide, 341PA - 354PA</p>
-<p>Siegmar III von Weide, 354PA - 382PA</p>
-<p>Thorvald II "the Small" von Weide, 382PA - 407PA</p>
+<p><a href="Thorsten I" class="internal-link">Thorsten I "the Sailor" von Weide</a>, 309PA - 341PA</p>
+<p>Wilhelm I von Weide, 341PA - 354PA</p><p><a href="Siegmar III" class="internal-link">Siegmar III von Weide</a>, 354PA - 382PA</p>
+<p>Torvald II "the Small" von Weide, 382PA - 407PA</p>
 <p>Siegmund I von Weide, 407PA - 412PA</p>
 <p>Thorsten II von Weide, 412PA - 432PA</p>
 <p>Siegmar IV von Weide, 432PA - 458PA</p>
@@ -63,7 +65,7 @@
 
 <p><i>The von Weide ended with Siegmar V "the last Tree" in 469PA, and the von Kor line began with Gernot I.</i></p>
 
-<p><i>Thorsten I "the Sailor" opened the Trinmo to river trade and fleets. The name von Weide recalls Weidhill, the hill of willows from which the dynasty rose, and Torvald I was called the Tall for his height and the hill he ruled from. Torvald II "the Small" was a strong ruler, and the name refers to the young age at which he took the throne and above all to Torvald the Tall. Siegmar V was given the name "the last Tree" after his death, as the last ruler of the Willows. The von Kor were castellans of the von Weide and one of the emerging houses of the realm, with records going back to the middle of the 4th century. When Siegmar V died, his sons having died before him, Gernot I claimed that Siegmar had chosen him on his deathbed, a claim that is heavily debated and largely unverifiable. Karl II "The Seer King" was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true. Ulrike I "The Hazel Queen" was said to be the most beautiful woman in the lands of Trinmo and Mead, with hazel locks flowing down her shoulders.</i></p>
+<p><i>Torvald I kept the Auguric title of Lord all his life, and his son Siegmar I was the first of the house to be crowned King, in 288PA. Siegmar II died without sons, and his younger brother Thorsten I "the Sailor" opened the Trinmo to river trade and fleets before he died of the Gilded Sickness.The name von Weide recalls Weidhill, the hill of willows from which the dynasty rose, and Torvald I was called the Tall for his height and the hill he ruled from. Torvald II "the Small" was a strong ruler, and the name refers to the young age at which he took the throne and above all to Torvald the Tall. Siegmar V was given the name "the last Tree" after his death, as the last ruler of the Willows. The von Kor were castellans of the von Weide and one of the emerging houses of the realm, with records going back to the middle of the 4th century. When Siegmar V died, his sons having died before him, Gernot I claimed that Siegmar had chosen him on his deathbed, a claim that is heavily debated and largely unverifiable. Karl II "The Seer King" was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true. Ulrike I "The Hazel Queen" was said to be the most beautiful woman in the lands of Trinmo and Mead, with hazel locks flowing down her shoulders.</i></p>
 <h3>Monarchs following the Union of Meadrath in 664PA.</h3>
 <small>664PA - present</small>
 <p>Gunther III von Kor and Liara I von Gismar, jointly, 664PA - 674PA</p>
