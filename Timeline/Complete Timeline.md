@@ -424,7 +424,7 @@
             <div class="timeline-item" data-date="378PA">The ancient Cult of Volok has fully merged with local Irati traditions, laying the foundations for modern Gaali Iratism on Ynkal</div>
 			<div class="timeline-item" data-date="379PA">The Laso, a fanatic tribe of western Peadyr related to the Senso, destroy the Aldergrounds of Imala and the Alderbridge within, believing them the work of evil spirits</div>
 			<div class="timeline-item" data-date="380PA">Miasas ascension & Harmony of the Hera</div>
-            <div class="timeline-item" data-date="381PA">Feast of Dragons, Dagrin "Longhand" of Korsfall slays Lerran du Argon, King of Rulais; <br>Korsfall conquers Dirneux, Thierry du Jera is declared Duke of Dirneux</div>
+            <div class="timeline-item" data-date="381PA">Feast of Dragons, Dagrin "Longhand" of Korsfall slays Lerran du Argon, King of Rulais; <br>Korsfall conquers Dirneux, Thierry du Jera is declared Duke of Dirneux;<br>The lords of Bahr, who opened the Lind road to Korsfall, are raised as Counts of Lenjolais</div>
             <div class="timeline-item" data-date="382PA">Kallevo I unifies the Pehki Tribes under the rule of Ukiolla, <br>Crisis of the Golden Throne in Elbae;<br>Torvald II "the Small" takes the throne of Korsfall at a young age;<br>Thierry du Jera follows the example of Morelle and is raised as Archduke of Dirneux at Korsfall</div>
             <div class="timeline-item" data-date="383PA">The Fellows of the Dancing Flame propagate Gethricism militarily in Cevolis</div>
             <div class="timeline-item" data-date="384PA">League of Lords becomes the Honoured Assembly</div>
@@ -618,7 +618,7 @@
             <div class="timeline-item" data-date="656PA">The Path of the Old Gods forms within Riarang, creating deep ideological tensions within the Empire</div>
             <div class="timeline-item" data-date="657PA">Battle of Brina during the Pagri Campaigns, Zeprian defeat against the undead of Zologos</div>
             <div class="timeline-item" data-date="658PA">Construction of the Vimgalab Monsis in Nessos is finished; <br> Bayratha of Naigan declares himself Emperor of the Purple Sea, the Kingdom of Naigan becomes the Empire of Naigan</div>
-            <div class="timeline-item" data-date="659PA">Dissolution of Levelix and Creation of Balerey and Sebera; <br>Battle of Summerlake, death of the Count of Mussling; decisive loyalist victory breaks the last Medlan field army.</div>
+            <div class="timeline-item" data-date="659PA">Dissolution of Levelix and Creation of Balerey and Sebera; <br>Battle of Summerlake, death of the Count of Mussling; decisive loyalist victory breaks the last Medlan field army;<br>The burghers of Ginz rise against their Medlan castellan and open the town to the loyalists</div>
             <div class="timeline-item" data-date="660PA">Yellow War begins;<br>Death of Ringil I of Medlan, Liara I von Gismar is restored as Queen of Gisvale</div>
             <div class="timeline-item" data-date="661PA">The Great Spring Fever kills thousands in western Ilrakhan;<br>Era of the Empty Seat ends in Kherova as the Heriod Dynasty emerges;<br>Wulfrick the Elder dies of the Spring Fever; the Wulfrick Observatorium is raised at Korsfall College in his memory in the years after</div>
 			<div class="timeline-item" data-date="662PA">Post Rebellion Reforms at their height under Imperator Yoroy II;<br>Henmar of Juelrup is the first to cross Henmars Passage</div>
@@ -637,7 +637,7 @@
             <div class="timeline-item" data-date="679PA">The Battle at Zavix leads to the end of the battivan Conquest of Cevolia & Treaty of Ciravelli</div>
             <div class="timeline-item" data-date="680PA">Death of Gildher I, Gisela I becomes Queen of Meadrath</div>
 			<div class="timeline-item" data-date="681PA">Death & Canonisation of Dorian the Kind;<br>Gyedo falls to the Empire of Naigan and is horrifically sacked, the Channeler Szuan dies during the storming of the city.</div>
-            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly creates Dukes of Risfalt & Wargel following the Unification of Meadrath; <br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network</div>
+            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly creates Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>Queen Gisela I dies in childbirth, Gildher II becomes King of Meadrath;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network</div>
             <div class="timeline-item" data-date="683PA">End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights</div>
             <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling</div>
             <div class="timeline-item" data-date="685PA">Rise of Khan Jigallor in Nirydia</div>
@@ -682,15 +682,15 @@
             <div class="timeline-item" data-date="735PA">Uhl accepts Vihr as her liege as Duke Kaspar I von Kran threatens to lay siege to its Walls, and Ras Vormil I leads the White Fleet into the Bay of Uhl</div>
             <div class="timeline-item" data-date="736PA">Knights of the Gryphon refound themselves at Urbridge Keep and create the Order of Urbridge in central Ur</div>
             <div class="timeline-item" data-date="737PA">Battle of Zeeport, <br>Canonization of Yahrwick</div>
-             <div class="timeline-item" data-date="738PA">Crisis of 738, <br>Kur Pharabal slays Vezan the Great Other</div>
-            <div class="timeline-item" data-date="739PA">Queen Gisela II creates the Landgraviate of Weisch on the northern Coast of Meadland;<br>3rd War of Baeling Succession breaks out</div>
+            <div class="timeline-item" data-date="738PA">Humbert of Altfeeld holds the bridge of Altfeeld against a Skori war band;<br>Crisis of 738, <br>Kur Pharabal slays Vezan the Great Other</div>
+            <div class="timeline-item" data-date="739PA">Queen Gisela II creates the Landgraviate of Weisch on the northern Coast of Meadland and charters Altfeeld as a free city;<br>3rd War of Baeling Succession breaks out</div>
              <div class="timeline-item" data-date="740PA">The Treaty of 740 confirms the independence of Bassira</div>
             <div class="timeline-item" data-date="741PA">Radosław of Szievek completes the Speculum Regni, the codex of the laws of Vihr;<br>Jueli raiders burn the outer harbour of Jallbreg</div>
 			<div class="timeline-item" data-date="742PA">Ras Vormil I "Seaborn" is killed by an owlbear in the royal woods, Jerziv I becomes Ras of Vihr;<br>Battle of the Egillsbay, the Baeling fleet of Erik III is destroyed by Madeley II of Juelfluk</div> 
 			<div class="timeline-item" data-date="743PA">Death of Gaden and End of Mogyri Golden Age</div>
             <div class="timeline-item" data-date="744PA">The 3rd War of Baeling Succession ends in a white peace</div>
             <div class="timeline-item" data-date="745PA">Collegiate Reforms under Gisela II; <br>Ichori Choir is created;<br>Siege of Borna, Ras Jerziv I of Vihr is killed fighting the Child of Winds, Jasper IV becomes Ras</div>
-             <div class="timeline-item" data-date="746PA">The Followers of Duria emerge victorious from the fall of Riarang, birth of the Path of Duria</div>
+             <div class="timeline-item" data-date="746PA">Gisela II makes the Trinwood a royal forest and creates the office of the Trinvogt;<br>In Aisligos, the Followers of Duria emerge victorious from the fall of Riarang, birth of the Path of Duria</div>
             <div class="timeline-item" data-date="747PA">Spursley Disaster; <br>Belen Yun takes the throne of the Empire of Naigan at the age of 18</div>
              <div class="timeline-item" data-date="748PA">Prince Anselmo I of Battvia grants the Great Privilege to the Cities of the Bay</div>
             <div class="timeline-item" data-date="750PA">1st War of Elbae Aggression begins</div>
@@ -718,7 +718,7 @@
             <div class="timeline-item" data-date="775PA">Following their successful Revolution, the Trinvale Republics form after a rejection of old nobility in favour of a new Patrician class</div>
             <div class="timeline-item" data-date="776PA">Treeplague ravages Ur and southern Vihr</div>
             <div class="timeline-item" data-date="777PA">Fifth Zuhuri Holy War begins, <br>Great Fire of Tesegith, <br>Treeplague reaches Grevenna, Kherova and Garmeley and fades in the southern climates</div>
-            <div class="timeline-item" data-date="778PA">Ras Orian I of Vihr ends the Gethric Pogroms and grants Szulbod the Guest Charter;<br>Fostwen is the first city to join the Blijgrat League;<br>5th War of Baeling Succession breaks out over the grain of Seldrland</div>
+            <div class="timeline-item" data-date="778PA">Ras Orian I of Vihr ends the Gethric Pogroms and grants Szulbod the Guest Charter;<br>FFostwen is the first city to join the Blijgrat League, Sanbur refuses and is chartered as a free city by Margaret I;<br>5th War of Baeling Succession breaks out over the grain of Seldrland</div>
             <div class="timeline-item" data-date="779PA">Halfling Supremacists secede from Nahr and form Revelle in western Sertova;<br>Signe I of Juelfluk takes Troese from the sea</div>
             <div class="timeline-item" data-date="780PA">Twins War begins in Meadrath</div>
             <div class="timeline-item" data-date="781PA">2nd War of Elbae Aggression;<br> The Royal Mint of Vihr moves from Zavlech to Szulbod</div>
@@ -769,7 +769,7 @@
             <div class="timeline-item" data-date="830PA">War of Kin breaks out in eastern Sertova;<br> Battle under the Red Cloud, Ras Vormil II of Vihr loses an eye</div>  
 			 <div class="timeline-item" data-date="831PA">Battle of Kanyak Keep, Idrov zi Sribo kills Gri Volodmir zi Bryansk</div>
             <div class="timeline-item" data-date="832PA">Giselher I of Meadrath is almost killed in an assassination attempt known as the Fiseux Uprising</div>
-            <div class="timeline-item" data-date="833PA">Morelle is stripped of its rights as Archduchy, creation of the Duchy of Mear</div>
+            <div class="timeline-item" data-date="833PA">Morelle is stripped of its rights as Archduchy, creation of the Duchy of Mear and the County of Roiberg</div>
             <div class="timeline-item" data-date="834PA">Battle of White Bear Crag;<br> Death of Oleksandr IV of Stir, last Monarch of Halgrach, at Gorling Vale, all but confirmed to be the work of the Vaergriff;<br> The Weadi seafarer Jurim Eykszoon charts much of Peadyr's shores and the isles to its north and lands on Jurland Island, but never sets foot on Peadyr itself, forbidden to do so by his sponsor, the Archmage Teriador, who fears a plague;<br>7th War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="835PA">End of the Brothers War and Grachy is reorganized as a Republic; <br>A wave of discoveries and tales from the new world of Aisligos begins to spread in Othridon, Sertova, Cevolia and Meadland</div>
             <div class="timeline-item" data-date="836PA">War of Kin ends;<br>Ingvald II of Baeling proclaims the Bishop of Kastock head of the Gethric church of Trykkerog</div>

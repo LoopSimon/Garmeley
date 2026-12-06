@@ -82,4 +82,4 @@
 <p><a href="Gisela IV" class="internal-link">Gisela IV von Kor</a>, 910PA - current</p>
 
 <p><i>Liara I married Gunther III at Korsfall in 646PA. The union of Korsfall and Gisvale was proclaimed on the eve of Fall in 664PA, when the two were crowned together at Giselstatt, and they ruled the united realms together until Gunther died in 674PA and their firstborn son Gildher I, born in 647PA, was crowned King of Meadrath.The crown passes to the eldest child regardless of sex. Margaret II was followed in 829PA by her younger brother Giselher I, who had fought the Meadi Othiri War of 824PA to 827PA as Prince Giselher. The <a href="Royal Congress" class="internal-link">Royal Congress</a> was founded under Gisela III in 898PA.</i></p>
-<p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver.</i></p>
+<p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver. Gisela I died in childbirth in 682PA, and her child with her, after only two years on the throne.</i></p>
