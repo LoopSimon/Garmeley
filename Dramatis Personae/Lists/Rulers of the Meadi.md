@@ -13,6 +13,8 @@
 [[Siegmar III]]
 %%
 
+<p>This article lists the Rulers of Gisvale, Medlan and Korsfall in chronological order, and following the Union of Meadrath in 664PA the Monarchs of Meadrath there after, scroll through to see Rulers of Gisvale, Rulers of Medlan, Rulers of Korsfall and Rulers of Meadrath.</p>
+
 <h3>Rulers of the Gisvale, following the dissolution of the Augur.</h3>
 <small>273PA - 664PA</small>
 <p>Ardol I von Gismar, 273PA - 292PA</p>
@@ -38,6 +40,27 @@
 <p><i>The House von Gismar, descended from the hero <a href="Gismar" class="internal-link">Gismar</a>, held the throne until Diedrik of Medlan usurped it in 589PA. The von Medlan ruled until Liara I restored the line in 660PA. Ardol V "the Blessed" was the first Gethric born King of Gisvale.</i></p>
 
 <p><i>Hildegunde I, the daughter of Ardol I, was the first queen of Gisvale. Gisling I "Silverwing" took his name from a flying banner or a winged helm, and there was no magic in it. Ardol III earned the name Ogre Hammer in the wars against the ogres of the eastern foothills of the Kortopis, where he broke the Ogrelord Odyrzek Ironbelly. He was the fifth of the Warrior Kings, the first six rulers of Gisvale, and all three of his sons rose against him. Tibor I "Strongarm" was a warrior king. Gisdol II "Steelfinger" was known for an iron-fingered gauntlet or prosthetic. Marlina I "the White Lady" took no husband, was beloved for her devotion to her people and was known for her white garb, and her younger sister's son succeeded her as Ardol VI. Diedrik I and Ringil I were Lords of <a href="Medlan" class="internal-link">Medlan</a> who held the throne of Gisvale between 589PA and 660PA.</i></p>
+
+<h3>Lords of Medlan, from the founding of the realm.</h3>
+<small>339PA - 660PA</small>
+<p><a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a>, 339PA - 366PA</p>
+<p>Hadmar I von Medlan, 366PA - 391PA</p>
+<p>Wartas I "the Builder" von Medlan, 391PA - 427PA</p>
+<p>Toskar II von Medlan, 427PA - 446PA</p>
+<p>Hadmar II von Medlan, 446PA - 470PA</p>
+<p>Ortwin I von Medlan, 470PA - 488PA</p>
+<p>Trebor I von Medlan, 488PA - 509PA</p>
+<p>Alberich I von Medlan, 509PA - 512PA</p>
+<p>Wartas II von Medlan, 512PA - 531PA</p>
+<p>Alberich II von Medlan, 531PA - 539PA</p>
+<p>Ortwin II von Medlan, 539PA - 556PA</p>
+<p>Adalmar I von Medlan, 556PA - 579PA</p>
+<p>Diedrik I "the Usurper" von Medlan, 579PA - 622PA</p>
+<p>Ringil I von Medlan, 622PA - 660PA</p>
+
+<p><i>Toskar, born Toskar Eisel, broke with Gisvale in 339PA and took the title Lord of the Highlands, which the throne of <a href="Korsfall" class="internal-link">Korsfall</a> held to be within his right since he did not call himself a king. His sons took the name of the realm as their own, and the house ruled the Highlands from Wormill Keep for over three centuries. Wartas I was named for his great uncle Wartas, who fell at the Battle of Unger Fields in 345PA, and earned the name "the Builder" for the work on Wormill Keep that the arcanist Fasimir the Great carried out in his service between 404PA and 425PA. Trebor I bore the name of Toskar's father, the Highland lord Trebor Eisel.</i></p>
+
+<p><i>Diedrik I, the Lord of Wormill, supplanted Tibor II of <a href="Gisvale" class="internal-link">Gisvale</a> in 589PA. He and his son Ringil I were the only Lords of Medlan to wear a crown, and they are remembered as the Trout Kings after the trout in the arms of their house. Ringil I died in 660PA without a credible successor, and the line of Toskar died with him. The lands of <a href="Medlan" class="internal-link">Medlan</a> passed to the Crown with the union of 664PA and were broken up into the Duchies of Risfalt and Wargel in 682PA.</i></p>
 
 <h3>Rulers of Korsfall, following the dissolution of the Augur.</h3>
 <small>262PA - 664PA</small>
