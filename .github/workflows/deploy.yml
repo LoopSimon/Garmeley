@@ -21,10 +21,27 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # full history, so pages show real created/modified dates
+      # The action builds from its own Quartz checkout, where a relative plugin path doesn't
+      # reach this repository: pin the in-repo plugin by absolute path (not committed).
+      - name: Pin in-repo Quartz plugins
+        run: |
+          node -e '
+            const fs = require("fs")
+            const dir = process.env.GITHUB_WORKSPACE + "/.quartz-plugins/ignore-html-links"
+            const lock = JSON.parse(fs.readFileSync("quartz.lock.json", "utf8"))
+            lock.plugins["ignore-html-links"] = { source: dir, resolved: dir, commit: "local" }
+            fs.writeFileSync("quartz.lock.json", JSON.stringify(lock, null, 2))
+          '
       - uses: quartz-community/action@v1
         with:
           directory: . # the vault is the repository root
           quartz-version: 5.5.0 # the version tested locally
+          configuration: |
+            plugins:
+              - source: ${{ github.workspace }}/.quartz-plugins/ignore-html-links
+                enabled: true
+                order: 65
+                after: links
 
   deploy:
     needs: build
