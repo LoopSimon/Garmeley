@@ -413,29 +413,34 @@
             <div class="timeline-item" data-date="327PA">The United Forces of Arester and Urland conquer Kerleas, Kerlan nobility and resistance flees into the southern  Wilderness</div>
             <div class="timeline-item" data-date="328PA">Ralzig, a Gethric Minister, writes the Ordered Heavens, the Globus-centred Cosmology that will hold the schools of the west for nearly six centuries</div>
             <div class="timeline-item" data-date="329PA">Sultan Lizun declares the Doctrine of Elbae Exceptionalism</div>
+            <div class="timeline-item" data-date="330PA">Berngrader Peace: Thorsten I of Korsfall ends the rising of the Ralfantites in the Drakeshills, and their leader, the wizard Kanman Goldbeard, becomes the first Court Magus of Korsfall;<br>The first All-Crowns horse race is held under Thorsten I</div>
             <div class="timeline-item" data-date="331PA">Karajal founds the School of Insight at Alparak</div>
             <div class="timeline-item" data-date="332PA">The Duchy of Nied is created by the Kings of Urland to oversee old Kerlaen</div>
-            <div class="timeline-item" data-date="338PA">Shirin-Xungin Wars begin under the crown prince of Natan VI, later Natan VII "the Red";<br>Death of Gisling I "Silverwing" of Gisvale, Toskar, warden of the Highland march at Wormill, refuses homage to Ardol II</div>
+            <div class="timeline-item" data-date="338PA">Shirin-Xungin Wars begin under the crown prince of Natan VI, later Natan VII "the Red";<br>Death of Gisling I "Silverwing" of Gisvale, Toskar, warden of the Highland march at Wormill, refuses homage to Ardol II, who is at war with the Kranmer over the claim of his brother Gisival</div>
             <div class="timeline-item" data-date="339PA">Toskar breaks with Gisvale, declares himself Lord of the Highlands and forms the Realm of Medlan, Korsfall holds him within his right to the title;<br>Death of Ras Jasper II "the Old" of Vihr after forty years of rule, Tragomir I becomes Ras</div>
             <div class="timeline-item" data-date="340PA">The Dovesplague breaks out in major ports of the Torn Sea;<br>Death of Natan VI "the Wise", Natan VII "the Red" becomes Imperator of the Twintail;<br>Joost van Raal, grandson of Pieter the Rich, is crowned King of the Weadi at Schipwig</div>
             <div class="timeline-item" data-date="341PA">Thorsten I of Korsfall dies of the Gilded Sickness, Wilhelm I becomes King;<br>Low Meadi warriors of Morelle retake Diralais from Sulbra-Kol</div>
             <div class="timeline-item" data-date="342PA">Jibey defeats the armies of Pravazik and loots Yokosch</div>
-			<div class="timeline-item" data-date="345PA">Ardol II of Gisvale falls fighting Toskar of Medlan, Ardol III "Ogre Hammer" becomes King of Gisvale; <br>his reign sees the ogres driven from the eastern foothills near the Bend of the Trinmo</div>
+			<div class="timeline-item" data-date="345PA">Battle of Unger Fields: Ardol II of Gisvale falls fighting Toskar of Medlan, whose brother Wartas is slain by the sorceress Ledana Ravenstorm, Ardol III"Ogre Hammer" becomes King of Gisvale; <br>his reign sees the ogres driven from the eastern foothills near the Bend of the Trinmo</div>
 			<div class="timeline-item" data-date="346PA">Shirin-Xungin Wars end with the defeat of the Xungin Khaganate south of the Mondi River</div>
+            <div class="timeline-item" data-date="348PA">Ardol III of Gisvale bests a host of Medlan at the Battle of Garingen and enters a truce with Toskar;<br>Ardol III marries Ulvina of Barland, lady of the lands of the Bend</div>
             <div class="timeline-item" data-date="349PA">Niedrest grows around Pale Rock Castle</div>
             <div class="timeline-item" data-date="352PA">Ardol III "Ogre Hammer" of Gisvale breaks the Ogrelord Odyrzek Ironbelly in the foothills near the Bend of the Trinmo</div>
+            <div class="timeline-item" data-date="355PA">Ardol III takes Gitrad, the last stronghold of the Ironbelly Overclan, and wins the Amulet of the Vale</div>
             <div class="timeline-item" data-date="357PA">The Maelzad of Tintarol lands on the north-western coast of Meadland and conquers the whole land of Dir, later known as Dirdale</div>
 			<div class="timeline-item" data-date="361PA">Bertrand du Bregelle, Duke of Morelle, takes the title of Archduke and is raised as such by Siegmar III at Korsfall</div>
             <div class="timeline-item" data-date="362PA">Neo-Kalbinist Rebells form the Nahri League, which would later become the Blessed Republic of Nahr and oppose the Aerlian Empire;<br> Tanya zi Syd, later known as Black Tanya, comes to rule Sydrow</div>
+            <div class="timeline-item" data-date="363PA">Redstone Hall, the first Gethric church of Korsfall, is raised in the Kor quarter on land granted by Siegmar III</div>
             <div class="timeline-item" data-date="366PA">Death of Toskar, Lord of the Highlands, his son Hadmar becomes Lord of Medlan</div>
             <div class="timeline-item" data-date="372PA">Melmers first Voyage to Trykkerog</div>
-            <div class="timeline-item" data-date="374PA">Death of the Count du Garam, his lands are claimed by his eldest daughter Ysabeau, wife of Karl von Ranver of Korsfall, and by his nephew Niclas du Garam</div>
+            <div class="timeline-item" data-date="374PA">Death of the Count du Garam, his lands are claimed by his eldest daughter Ysabeau, wife of Karl von Ranver of Korsfall, and by his nephew Niclas du Garam;<br>Gisdol "the Blue Prince" rebels against his father Ardol III of Gisvale and dies a captive of the Kranmen in the moors</div>
             <div class="timeline-item" data-date="375PA">The Kingdom of Korsfall declares war on the King of Rulais over the du Garam inheritance</div>
+            <div class="timeline-item" data-date="376PA">Gisling and Eorming, the Princes of Gisvale rise against their father Ardol III and are held at the Bald Tower in the Trinmo</div>
             <div class="timeline-item" data-date="377PA">Vihri League of Lords is formed</div>
             <div class="timeline-item" data-date="378PA">Prince Konrad von Weide, heir of Korsfall, falls before Garam;<br>The ancient Cult of Volok has fully merged with local Irati traditions, laying the foundations for modern Gaali Iratism on Ynkal</div>
 			<div class="timeline-item" data-date="379PA">The Laso, a fanatic tribe of western Peadyr related to the Senso, destroy the Aldergrounds of Imala and the Alderbridge within, believing them the work of evil spirits</div>
 			<div class="timeline-item" data-date="380PA">Miasas ascension & Harmony of the Hera</div>
-            <div class="timeline-item" data-date="381PA">Feast of Dragons, Dagrin "Longhand" of Korsfall slays Lerran du Argon, King of Rulais; <br>Korsfall conquers Dirneux, Thierry du Jera is declared Duke of Dirneux;<br>The lords of Bahr, who opened the Lind road to Korsfall, are raised as Counts of Lenjolais</div>
+	        <div class="timeline-item" data-date="381PA">Feast of Dragons in the Latwater Gorge, Dagrin "Longhand" of Korsfall, Master of the Brethren of the Sword, slays Lerran du Argon, King of Rulais;<br>Korsfall conquers Dirneux, Thierry du Jera is declared Duke of Dirneux;<br>The lords of Bahr, who opened the Lind road to Korsfall, are raised as Counts of Lenjolais</div>
             <div class="timeline-item" data-date="382PA">Kallevo I unifies the Pehki Tribes under the rule of Ukiolla, <br>Crisis of the Golden Throne in Elbae;<br>Torvald II "the Small" takes the throne of Korsfall at a young age, with Dagrin "Longhand" as his guardian;<br>Thierry du Jera follows the example of Morelle and is raised as Archduke of Dirneux at Korsfall</div>
             <div class="timeline-item" data-date="383PA">The Fellows of the Dancing Flame propagate Gethricism militarily in Cevolis</div>
             <div class="timeline-item" data-date="384PA">League of Lords becomes the Honoured Assembly</div>
@@ -449,7 +454,7 @@
             <div class="timeline-item" data-date="401PA">The Plague of Flesh breaks out in the Empire of Vanpur</div>
 			<div class="timeline-item" data-date="402PA">First Leveli-Shirin War ends in stalemate on the Mondi River;<br>Natan X "Irontail" begins the Natani military reforms</div>  
             <div class="timeline-item" data-date="403PA">Crisis of the Golden Throne ends</div>
-            <div class="timeline-item" data-date="404PA">First Korre of Vignasoya is declared</div>
+            <div class="timeline-item" data-date="404PA">First Korre of Vignasoya is declared;<br>The arcanist Fasimir the Great enters the service of the Lords of Medlan and raises the river bridge of Wormill Keep</div>
             <div class="timeline-item" data-date="407PA">Death of Ras Boris I "the Pious", his son Jasper III becomes Ras of Vihr</div>  
 			<div class="timeline-item" data-date="410PA">The Conclave of 410 canonises Melmer of Uhl & Tronos of the Veil</div>
             <div class="timeline-item" data-date="411PA">The Town of Jallbreg is founded at the Hagshorn by bykmali and vihri merchants and adventurers, among them Sir Espir of the Oathhills;<br>Karrod, the red Omen Star, flares in the night sky above Qa; the Qahori later remember it as the beginning of Zolra's whispering</div>
@@ -476,7 +481,7 @@
             <div class="timeline-item" data-date="445PA">The Church of Faigin is officially created from the Motherly Priesthood in Richelet</div>
             <div class="timeline-item" data-date="446PA">The Conclave of 446 canonises Ralond the Scaleslayer & Berengar Starknife</div>
             <div class="timeline-item" data-date="450PA">Death of Ras Martis I, his son Martis II becomes Ras of Vihr</div>  
-			<div class="timeline-item" data-date="451PA">The Kingdom of Tur Filash is almost destroyed in the Crisis of the 4th Period</div>
+			<div class="timeline-item" data-date="451PA">The Kingdom of Tur Filash is almost destroyed in the Crisis of the 4th Period;<br>Siegmar IV of Korsfall almost drowns in Lake Rog, and the Stagshelm of the von Weide is lost</div>
             <div class="timeline-item" data-date="454PA">Arester is defeated and conquered at the end of the Unification Wars, <br>Golden Age of Urland begins</div>
             <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr</div>
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
@@ -501,7 +506,7 @@
             <div class="timeline-item" data-date="489PA">Death of the Ogre Yagund, Father of the Zuzka, slain by Darmil of Perliav with the Holmace of Holbrind</div>
             <div class="timeline-item" data-date="491PA">Suzana "the Cruel" is crowned Sun Empress by the Oracle of the Organius in Aviv and forms the Zeprian Empire;<br>Queen Marlina I builds Castle Gis in Giselstatt</div>
             <div class="timeline-item" data-date="492PA">Drow make contact with geoli and spurshey sailors on the island of Runsby;<br>The Kingdom of Naigan is declared by Lord Aung Shant of Naigan, who no longer recognises the Golden Rule;<br>Ras Martis III raises the Statue of the Firespear on an island in Lake Zav in honour of Viago I;<br>Valund Baeling brings Jallbreg and the Hagshorn under the Kingdom of the Bay</div>
-            <div class="timeline-item" data-date="493PA">The Kingdom of Cimfon is formed following the Battle of Wightswound</div>
+            <div class="timeline-item" data-date="493PA">The Kingdom of Cimfon is formed following the Battle of Wightswound;<br>King Karl I von Kor disbands the Brethren of the Sword by force</div>
             <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends</div>
             <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos</div>
             <div class="timeline-item" data-date="496PA">Red Pestilence spreads throughout Ilrakhan;<br>Ras Martis III refuses to quarantine the cities of southern Vihr</div>
