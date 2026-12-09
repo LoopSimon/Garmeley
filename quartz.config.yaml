@@ -11,6 +11,7 @@ configuration:
     - templates
     - .obsidian
     - .docs
+    - .quartz-plugins
     - publish.css
     - publish.js
   theme:
