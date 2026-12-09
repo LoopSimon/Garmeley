@@ -1,3 +1,7 @@
+---
+title: Welcome to the Lands of Inara
+aliases: [Welcome]
+---
 <div class="grid-2x4">
 <div class="grid-item">
 <h2>Welcome to the Lands of Inara</h2>
