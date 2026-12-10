@@ -162,6 +162,19 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      # Matches the wiki's Obsidian graph settings (tags off, centre force 0.3,
+      # link distance 30). Quartz's repel force uses a different scale from
+      # Obsidian's: 0.5 gives about the spread of Obsidian's 14.
+      globalGraph:
+        # The radial layout packs every page into one ring, which turns ~1,250
+        # pages into a hairball; a plain force layout spreads them out.
+        enableRadial: false
+        showTags: false
+        centerForce: 0.3
+        repelForce: 0.5
+        linkDistance: 30
+        fontSize: 0.45
     layout:
       position: right
       priority: 10
