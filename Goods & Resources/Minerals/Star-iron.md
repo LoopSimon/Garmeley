@@ -5,10 +5,10 @@
 [[Arvid Svaryxa]]
 %%
 
-<p>Star-iron is iron that falls from the sky. It reaches the <a href="Globus" class="internal-link">Globus</a> in meteorites, lumps of metal that survive their fiery fall through the air, and it is nearly pure iron mixed with nickel. Since it needs no smelting and can be worked by hammering alone, it was the first iron that any people used. It is rare, and through all of history it has been prized above common iron and often above gold.</p>
+<p>Star-iron is iron that falls from the sky. It reaches <a href="Globus" class="internal-link">Inara</a> in meteorites, lumps of metal that survive their fiery fall through the air, and it is nearly pure iron mixed with nickel. Since it needs no smelting and can be worked by hammering alone, it was the first iron that any people used. It is rare, and through all of history it has been prized above common iron and often above gold.</p>
 
 <h2>Origin</h2>
-<p>Star-iron comes from the <a href="Cyric Belt" class="internal-link">Cyric Belt</a>, the ring of stony and metal bodies between the Globus and <a href="Palam" class="internal-link">Palam</a>. In the first ages of the <a href="Inaran System" class="internal-link">Inaran System</a> some bodies there grew large enough to melt, so that their iron sank to their hearts while stone gathered around it. Later collisions broke them apart and scattered their iron hearts as fragments, some of which, after ages of circling the Sun, fall to the Globus.</p>
+<p>Star-iron comes from the <a href="Cyric Belt" class="internal-link">Cyric Belt</a>, the ring of stony and metal bodies between Inara and <a href="Palam" class="internal-link">Palam</a>. In the first ages of the <a href="Inaran System" class="internal-link">Inaran System</a> some bodies there grew large enough to melt, so that their iron sank to their hearts while stone gathered around it. Later collisions broke them apart and scattered their iron hearts as fragments, some of which, after ages of circling the Sun, fall to Inara.</p>
 <p>Only a few in every hundred stones that fall from the sky are iron. Star-iron lasts far longer in the ground than stone meteorites, however, and it stands out darker and heavier than the rock around it, so it makes up a much larger share of what is found. Most finds come from deserts and fields of ice, where a dark lump of metal is easy to see.</p>
 
 <h2>Nature</h2>

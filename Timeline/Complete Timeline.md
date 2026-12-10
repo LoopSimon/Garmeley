@@ -6,12 +6,12 @@
         <h3>Deep Time</h3>
         <div class="timeline-list">
 	        <div class="timeline-item" data-date="4.6B BA">The Sun forms from a cloud of gas and dust, ringed by a disc whose inner part is tilted steeply and rich in carbon;<br>Dorcas and the giant that will become Thecla drift inward through the tilted inner disc, while Severil forms from the carbon dust nearest the Sun</div>
-	        <div class="timeline-item" data-date="4.55B BA">The Globus forms in the outer disc, and Palam beyond it</div>
-	        <div class="timeline-item" data-date="4.5B BA">Another young world strikes the Globus a glancing blow, and Luna Major gathers from the rock thrown out</div>
+	        <div class="timeline-item" data-date="4.55B BA">The Planet Inara forms in the outerdisc, and Palam beyond it</div>
+	        <div class="timeline-item" data-date="4.5B BA">Another young world strikes Inara a glancing blow, and Luna Major gathers from the rock thrown out</div>
 	        <div class="timeline-item" data-date="4.4B BA">The heat of the Sun strips Thecla of its air, leaving the bare core of a giant</div>
 	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it</div>
 	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons; the inner Abdiesi later gather from the debris</div>
-	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound the Globus and Luna Major for some hundred million years, leaving the dark plains on the face of the moon</div>
+	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound Inara and Luna Major for some hundred million years, leaving the dark plains on the face of the moon</div>
         </div>
     </div>
     <div class="grid-item span-col-2-single-block">

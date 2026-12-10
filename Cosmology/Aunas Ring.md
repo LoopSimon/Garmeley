@@ -36,12 +36,12 @@
  <span>Source of <a href="The Tis" class="internal-link">the Tis</a></span>
  </div>
  <div class="wiki-row">
- <strong>Seen from the Globus</strong>
+ <strong>Seen from Inara</strong>
  <span>Unknown in 927PA</span>
  </div>
 </div>
 
-<p>The Aunas Ring is a broad belt of icy bodies that circles <a href="The Sun" class="internal-link">the Sun</a> at the edge of the <a href="Inaran System" class="internal-link">Inaran System</a>, around and beyond <a href="Vodal" class="internal-link">Vodal</a>, between about 4.5 and 8 billion km from the Sun. It is far larger than the <a href="Cyric Belt" class="internal-link">Cyric Belt</a> and holds far more. Thousands of frozen bodies over 100 km across circle in it beside countless smaller ones, while the greatest of them all is <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. In 927PA no one on the <a href="Globus" class="internal-link">Globus</a> knows of it.</p>
+<p>The Aunas Ring is a broad belt of icy bodies that circles <a href="The Sun" class="internal-link">the Sun</a> at the edge of the <a href="Inaran System" class="internal-link">Inaran System</a>, around and beyond <a href="Vodal" class="internal-link">Vodal</a>, between about 4.5 and 8 billion km from the Sun. It is far larger than the <a href="Cyric Belt" class="internal-link">Cyric Belt</a> and holds far more. Thousands of frozen bodies over 100 km across circle in it beside countless smaller ones, while the greatest of them all is <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>
 
 <h2>Nature</h2>
 <p>The bodies of the ring are mixtures of rock and ice. Their water ice is as hard as stone in that cold. Frosts of nitrogen, methane and carbon monoxide cover their surfaces, darkened and reddened over the ages by the faint sunlight. Out here the Sun is no more than a very bright star, and its warmth is almost nothing.</p>
@@ -52,7 +52,7 @@
 <p>Several bodies now found elsewhere began in the ring. <a href="Baldan" class="internal-link">Baldan</a>, the greatest moon of Vodal, was once a small world of the ring until Vodal caught it, and the far moonlets among the Abdiesi, the lesser moons of Vodal, were taken from it in the same way. Agia's great companion <a href="Jolenta" class="internal-link">Jolenta</a> most likely formed from the debris of a collision between Agia and another body of the ring.</p>
 
 <h2>Comets</h2>
-<p>Now and then the pull of Vodal nudges a body of the ring onto a path that falls toward the Sun. As it nears the Sun its ices boil away into a tail, and it becomes a comet that returns every few centuries along the same path. <a href="The Tis" class="internal-link">The Tis</a>, whose orbit of some 260 years still carries its fragments out to about 13 billion km from the Sun, came from the ring in this way long before it broke apart over the Globus.</p>
+<p>Now and then the pull of Vodal nudges a body of the ring onto a path that falls toward the Sun. As it nears the Sun its ices boil away into a tail, and it becomes a comet that returns every few centuries along the same path. <a href="The Tis" class="internal-link">The Tis</a>, whose orbit of some 260 years still carries its fragments out to about 13 billion km from the Sun, came from the ring in this way long before it broke apart over Inara.</p>
 
 <h2>In the Sky</h2>
 <p>Apart from Agia, the bodies of the ring are far too faint for any telescope of the age, and the ring is known only through the comets it sends inward.</p>
