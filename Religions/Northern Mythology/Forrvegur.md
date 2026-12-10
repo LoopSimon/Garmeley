@@ -85,7 +85,7 @@
 <h3><a href="Vunru" class="internal-link">Villdy</a></h3>
 <p>Known in Nostroya as Vunru, Villdy is fury and vengeance, the animal left with no way out and the rage that overcomes a warrior in battle.</p>
 <h3><a href="Yaalwe" class="internal-link">Yaalwe</a></h3>
-<p>The lord of the winds and the great eagle, Yaalwe is fickle and proud and the father of all winged beasts. His followers are seldom organised and band together at most for the pilgrimages to his holy sites. He preaches individualism and a truthful ferocity, and his enemies are those who lie to others as much as to themselves.</p>
+<p>The lord of the winds and the great eagle, Yaalwe is fickle and proud and the father of all winged beasts. When the disc of <a href="Dorcas" class="internal-link">Dorcas</a> crosses the low Sun at the end of winter, the Bykmåli call it Yaalwe's Shadow, the eagle passing before the Sun with the storms of winter ending behind him. His followers are seldom organised and band together at most for the pilgrimages to his holy sites. He preaches individualism and a truthful ferocity, and his enemies are those who lie to others as much as to themselves.</p>
 <h3><a href="Nyllena" class="internal-link">Nyllena</a></h3>
 <p>The Saltmother, wife of Yaalwe and Queen of the Waves, Nyllena is the weaver of ebb and flow and the personification of patience. When she and her restless husband meet in love or in anger they summon storms, and the sailors of the island give her more offerings than any other god.</p>
 <h3><a href="Asza" class="internal-link">Aske</a></h3>

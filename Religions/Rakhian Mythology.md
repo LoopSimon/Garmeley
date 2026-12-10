@@ -1,16 +1,28 @@
-Though drawing on ancient [[Palmunia|Palmunian]] religion, the religion of the Rakhians retains noticeable elements of reconstructed [[Turvik Paganism]] as well, as theorised by Meynar of Jorrenstead (ca. 819PA) in his "Historiae Uriorum".
-For example, Kolohoz the Old Guide and his travels along the roads beyond in the Rakhian mythos resemble the tasks and the description of Heagur in Turvik mythology, although it is unclear which tradition may have influenced the other, if at all.
+%%
+[[Rakh]]
+[[Palmunia]]
+[[Turvik Paganism]]
+[[Dorcas]]
+%%
 
-The liminal figure mediating between the intimately connected worlds of gods and mankind within Rakhian belief was the Emperor and Priest, in a ritual described on Rakhian tables it is described that Izmarid, the Great Serpent of Change has entrusted to the Emperor the land and his household so that he may protect it in Izmarids stead.
-The Rakhians did not perform regularly scheduled ceremonies to appease the gods, but instead conducted rituals in answer to hard times or to mark occasions, myth and ritual were closely related, as many rituals were based on myth, and often involved performing the stories themselves in a religious performance.
+<p>Rakhian Mythology was the religion of the Empire of <a href="Rakh" class="internal-link">Rakh</a>. Though it drew on the ancient religion of <a href="Palmunia" class="internal-link">Palmunia</a>, it also kept noticeable elements of reconstructed <a href="Turvik Paganism" class="internal-link">Turvik Paganism</a>, as Meynar of Jorrenstead argued about 819PA in his <i>Historiae Uriorum</i>. Kolohoz the Old Guide and his travels along the roads beyond, for example, resemble the tasks and the description of Heagur in Turvik mythology, although it is unclear which tradition influenced the other, if either did.</p>
 
-The most important Gods within Rakhian Mythology were:
+<h2>The Emperor and Ritual</h2>
+<p>Within Rakhian belief the Emperor, who was also Priest, was the liminal figure who mediated between the closely joined worlds of the gods and of mankind. A ritual recorded on Rakhian tablets describes how Izmarid, the Great Serpent of Change, entrusted the land and his household to the Emperor, so that he might protect it in Izmarid's stead.</p>
 
-Izmarid the Great Serpent of Chaos, described as a red-scaled, winged Serpent with a wolfs head.
-He was closely associate with fire and catastrophe but also life and victory in war.
+<p>The Rakhians held no regularly scheduled ceremonies to appease the gods. Instead they performed rituals in answer to hard times or to mark occasions. Myth and ritual were closely bound together, since many rituals were based on myths and often consisted of performing the stories themselves.</p>
 
-The Wind god Kirnek, depicted as a Man with the upper body of an eagle, his worship seems to have been closely associated with seafaring traditions and the weather.
+<h2>Gods</h2>
+<p>Four gods stood above the rest in Rakhian Mythology.</p>
 
-Kolohoz the Old Guide, a Psychopomp figure as mentioned above, was described as a severely overweight and senile naked man that moved upon a flying platform of stone.
+<h3>Izmarid</h3>
+<p>Izmarid, the Great Serpent of Chaos, was described as a red-scaled, winged serpent with the head of a wolf. He was closely associated with fire and catastrophe, but also with life and with victory in war.</p>
 
-Chimar the Sun Hunter, is theorised to be a representation of the later Emperors of Rakh and is seen as an amalgamation of the rulers of the great Empire, depicted as an armoured warrior with burning eyes. 
+<h3>Kirnek</h3>
+<p>The wind god Kirnek was depicted as a man with the upper body of an eagle. His worship seems to have been closely tied to seafaring and the weather.</p>
+
+<h3>Kolohoz</h3>
+<p>Kolohoz the Old Guide, the psychopomp mentioned above, was described as a senile and greatly overweight naked man who moved upon a flying platform of stone.</p>
+
+<h3>Chimar</h3>
+<p>Chimar the Sun Hunter is thought to represent the later Emperors of Rakh, an amalgamation of the rulers of the great Empire, and was depicted as an armoured warrior with burning eyes. His falcon was Chimar's Bird, the dark disc of <a href="Dorcas" class="internal-link">Dorcas</a> that crosses the Sun in two seasons of every year, and its crossing signalled the rise of the hunter. A sighting of the Bird was of great importance to the Rakhi cult, as it was to the Starworshippers of <a href="Cyraclion" class="internal-link">Cyraclion</a>. Since Rakh held its rites in answer to events, the seasons of the Bird called for rites of their own.</p>
