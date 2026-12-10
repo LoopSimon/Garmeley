@@ -149,6 +149,13 @@ Link previews never open on touch.
   (19 px `on-surface-variant`), `aliases` as one line (*Also called* …), `tags` as chips (8 px radius,
   `outline-variant` hairline, `#` dropped). No properties table.
 - **The home page** (`index.md`) has no breadcrumbs or meta line.
+- **Page of the day** (the home page's *Page of the day:* line): a different page every day, the same for every
+  reader on the same date, changing at the reader's midnight. It looks like any other link in the text (the page's
+  title, a link preview on hover). The note marks the place with `class="page-of-the-day"`, on the paragraph or the
+  link, and keeps an ordinary link in it: Obsidian and readers without JavaScript see that one. Picked from pages of
+  at least 200 words (infobox included); never the home page, folder pages, protected or unlisted pages, or the
+  paths in the deploy's `exclude` list (Changelog, Glossary, the ruler lists, the Pathfinder statblocks). A page opts
+  out with the property `page-of-the-day: false`, or in, whatever its length, with `page-of-the-day: true`.
 
 ### In the article
 - **Tables**: `outline-variant` hairlines between rows only, header row `surface-container` weight 600, numbers right
@@ -252,6 +259,10 @@ embed's own job; the wiki adds nothing around it.
 - `.quartz-plugins/wiki-theme/`: the colour theme swatch and menu, the `<head>` script, the embed messages and Find
   on this page (`src/client.ts`, `src/find.ts`, `src/prescript.ts`, `src/shared.ts`, `src/hct.ts`, `src/style.css`;
   `node build.mjs` writes `dist/`, which is committed).
+- `.quartz-plugins/page-of-the-day/`: Page of the day, plain JavaScript with no build step (`dist/pick.js` which
+  pages qualify and which one each date gets, `dist/client.js` the browser side, `dist/components/index.js` the
+  component; tests with `node --test test/`). The deploy adds it in `afterBody` (it renders only on a page with a
+  `page-of-the-day` element) with its `minWords` and `exclude` options, and pins it as for `ignore-html-links`.
 - `.obsidian/snippets/grid.css` and `publish.css`: the layout blocks, kept the same as `custom.scss`.
 
 ## Checking a UI change

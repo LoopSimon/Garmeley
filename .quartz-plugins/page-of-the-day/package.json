@@ -1,0 +1,44 @@
+{
+  "name": "page-of-the-day",
+  "version": "1.0.0",
+  "description": "Page of the day: fills the home page's \"Page of the day\" link with a different page every day, picked from the wiki's longer pages.",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    },
+    "./components": {
+      "import": "./dist/components/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "peerDependencies": {
+    "preact": "^10.0.0"
+  },
+  "quartz": {
+    "name": "page-of-the-day",
+    "displayName": "Page of the day",
+    "category": "component",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "minWords": 200,
+      "exclude": [],
+      "days": 120
+    },
+    "components": {
+      "PageOfTheDay": {
+        "displayName": "Page of the day",
+        "defaultPosition": "afterBody",
+        "defaultPriority": 90
+      }
+    }
+  }
+}
