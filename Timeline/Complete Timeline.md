@@ -301,7 +301,7 @@
             <div class="timeline-item" data-date="10PA">The Fading, Rakh has become a Wasteland of Ash and Magical Residue</div>
             <div class="timeline-item" data-date="12PA">Harrusham declares himself the Lord of New Rakh in Gibaresh, the few surviving rakhi loyalists gather around him</div>
             <div class="timeline-item" data-date="22PA">Izzmu Alik defeats Abghazi during the Wars of Ash in eastern Behera</div>
-            <div class="timeline-item" data-date="27PA">Kerlaeni Bodyguards kill Harrusham and sacrifice over five thousand rakhi survivors to Mornal, crowning Arvald as the new Lord of Kerleas</div>
+            <div class="timeline-item" data-date="27PA">Kerlaeni Bodyguards kill Harrusham and sacrifice over five thousand rakhi survivors to Mornal, crowning Arvald as the new Lord of Kerlaes</div>
             <div class="timeline-item" data-date="28PA">Remaining rakhi officials and families in the urien provinces that had gathered in "New Rakh" are forced to venture into the Wastes</div>
             <div class="timeline-item" data-date="29PA">As rakhi administration in the urien provinces has ended, Kingdoms of Arester & Urland are declared</div>
             <div class="timeline-item" data-date="30PA">The Nurlight is seen for the first time from beyond the Wastes; <br>Burning Decades have ended</div>
@@ -405,12 +405,12 @@
             <div class="timeline-item" data-date="316PA">Nictor the Slayer defeats Zalo in Personal Combat and absorbs her powers, the Zalo Dominion collapses</div>
             <div class="timeline-item" data-date="317PA">Many of the Iragi dwarves have integrated within the goblin city of Pintrixaz, while others chose to roam the lands of Nirydia in the exclave Clancaravans that still persist to the modern day</div>
             <div class="timeline-item" data-date="319PA">The Drow Realm of Tur Filash is declared in the Cave of Fire in the southern beheran Underlands as drow warlords unite the cities of Fire</div>
-            <div class="timeline-item" data-date="320PA">Urien Conquest of Kerleas begins;<br>The dwarves of Sulbra-Kol take Diralais on the north-western coast of Meadland</div>
+            <div class="timeline-item" data-date="320PA">Urien Conquest of Kerlaes begins;<br>The dwarves of Sulbra-Kol take Diralais on the north-western coast of Meadland</div>
             <div class="timeline-item" data-date="321PA">Death and Awakening of the last Paragon, Irimaa Anhur</div>
             <div class="timeline-item" data-date="323PA">The Alliance of the Old Moon grows</div>
-            <div class="timeline-item" data-date="324PA">Arester betrays Kerleas and lays siege to Gullspire</div>
+            <div class="timeline-item" data-date="324PA">Arester betrays Kerlaes and lays siege to Gullspire</div>
             <div class="timeline-item" data-date="325PA">The comets of the Tis return and are seen over the following years, the years in which Ralzig writes the Ordered Heavens; <br>Tar-Rugin unites the Northern Opmani and begins the construction of Proske, first mention of the united Ruginë Principality</div>
-            <div class="timeline-item" data-date="327PA">The United Forces of Arester and Urland conquer Kerleas, Kerlan nobility and resistance flees into the southern  Wilderness</div>
+            <div class="timeline-item" data-date="327PA">The United Forces of Arester and Urland conquer Kerlaes, Kerlan nobility and resistance flees into the southern  Wilderness</div>
             <div class="timeline-item" data-date="328PA">Ralzig, a Gethric Minister, writes the Ordered Heavens, the Globus-centred Cosmology that will hold the schools of the west for nearly six centuries</div>
             <div class="timeline-item" data-date="329PA">Sultan Lizun declares the Doctrine of Elbae Exceptionalism</div>
             <div class="timeline-item" data-date="330PA">Berngrader Peace: Thorsten I of Korsfall ends the rising of the Ralfantites in the Drakeshills, and their leader, the wizard Kanman Goldbeard, becomes the first Court Magus of Korsfall;<br>The first All-Crowns horse race is held under Thorsten I near Lake Rog, east of Korsfall</div>
