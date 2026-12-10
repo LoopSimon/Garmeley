@@ -1,3 +1,4 @@
+<p>2026-12-10T1831 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-10T1826 · <a href="Rulers of the Beheran Elves" class="internal-link">Rulers of the Beheran Elves</a></p>
 <p>2026-12-10T1826 · <a href="Cyraclion" class="internal-link">Cyraclion</a></p>
 <p>2026-12-10T1826 · <a href="Immersong" class="internal-link">Immersong</a></p>
@@ -44,7 +45,6 @@
 <p>2026-12-10T1503 · <a href="Bassara" class="internal-link">Bassara</a></p>
 <p>2026-12-10T1502 · <a href="Palmunia" class="internal-link">Palmunia</a></p>
 <p>2026-12-10T1502 · <a href="Rakh" class="internal-link">Rakh</a></p>
-<p>2026-12-10T1333 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-10T1333 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2026-12-10T1333 · <a href="Kerlaes" class="internal-link">Kerlaes</a></p>
 <p>2026-12-10T1333 · <a href="Urien" class="internal-link">Urien</a></p>

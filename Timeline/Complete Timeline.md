@@ -5,7 +5,8 @@
 	  <div class="grid-item span-col-2-single-block">
         <h3>Age of Stone</h3>
         <div class="timeline-list">
-	        <div class="timeline-item" data-date="2.8M BA"> Earliest use of Stone Tools by the Idrim</div>
+	        <div class="timeline-item" data-date="4.6B BA">The Sun and the worlds of the Inaran System form; the Globus forms some fifty million years after the Sun</div>
+	        <div class="timeline-item" data-date="2.8M BA">Earliest use of Stone Tools by the Idrim</div>
 	        <div class="timeline-item" data-date="2.5M BA"> The Binding of the Gods; End of the Aldubyggja</div>
 	        <div class="timeline-item" data-date="700000BA">Likely evolution of the Purman in southern Behera</div>
 	        <div class="timeline-item" data-date="300000BA">The modern day human evolves in Behera replacing and interbreeding with its Purman ancestor</div>
@@ -112,7 +113,7 @@
 	        <div class="timeline-item" data-date="1805BA">High Vendili political consolidation emerges</div> 
 	        <div class="timeline-item" data-date="1800BA">Approximate arrival of the gnomish tribe of Xan Ott in the Kortopis, where it settles amongst the dwarves and goblins of the western Underlands;<br>The Red Years, hunger and curse storms in northern and central Nirydia, end the Timivani Civilization</div>
 	        <div class="timeline-item" data-date="1790BA">Earliest Evidence for Vahri settlements along south-western Behera;<br>Rise of the ogre Howther Civilization in central and northern Ur</div>
-            <div class="timeline-item" data-date="1760BA">Jir unites the Tomb Cities of Behera, beginning of the modern Elven Calendar;<br>Merenkhar of Farzirash fixes the return of the star Sarhen to the day, and with it the year of 400 days and the forty hidden days of the Elven Calendar</div>
+            <div class="timeline-item" data-date="1760BA">Jir unites the Tomb Cities of Behera, beginning of the modern Elven Calendar;<br>Merenkhar of Farzirash fixes the return of the star Sarhen to the day, and with it the year of 400 days and the forty hidden days of the Elven Calendar, in whose weeks the elves also record the spring crossings of Dorcas over the Sun</div>
             <div class="timeline-item" data-date="1680BA">Dilgrange is built in northern Urland</div>
             <div class="timeline-item" data-date="1655BA">High Vendili Golden Age</div>
             <div class="timeline-item" data-date="1550BA"> End of the early cyracli Period, Begin of the Age of Cities in Cyraclion</div>
@@ -181,7 +182,7 @@
 	        <div class="timeline-item" data-date="644BA">Earliest known record of Sunborn settlements in the Durenni Desert</div>
 	        <div class="timeline-item" data-date="643BA">Alparid dynasty enslaves the beheri drow population </div>
             <div class="timeline-item" data-date="640BA">Genevi finds the Keystar north of the Ronra</div>
-	        <div class="timeline-item" data-date="632BA">Tripparch creates his Diolagma</div>
+	        <div class="timeline-item" data-date="632BA">Tripparch creates his Diolagma, which sets Dorcas on a small circle about the Sun and lists the faint star Vodal</div>
             <div class="timeline-item" data-date="631BA">Alparaz binds Grahul</div>
             <div class="timeline-item" data-date="630BA">Dwarves of the Eastern Underlands in the Mistspires and the Trollbacks begin establishing communication and pilgrimages between the Godsfall sights</div>
             <div class="timeline-item" data-date="624BA">Zuhurism is first practiced by the Pagri nomads of Nirydia</div>
@@ -224,7 +225,7 @@
             <div class="timeline-item" data-date="345BA">The Lionlords defeat the forces of Orestis and unite under the first Kingdom of Cevolis.</div>
             <div class="timeline-item" data-date="339BA">Approximate founding of the City of Firocco</div>
             <div class="timeline-item" data-date="338BA">Later Addacian Empire conquers the great City of Tuhrl, later Thulmouth;<br> later Addacian Golden Age begins </div>
-            <div class="timeline-item" data-date="322BA">Shimun of Hantepe compiles the Night Tables, joining the rakhi diaries of the sky to the models of the cyracli schools</div>
+            <div class="timeline-item" data-date="322BA">Shimun of Hantepe compiles the Night Tables, joining the rakhi diaries of the sky to the models of the cyracli schools, but finds no trace of Tripparch's star Vodal and counts it a copyist's error</div>
             <div class="timeline-item" data-date="314BA">Garm and Ares become rakhi provinces</div>
             <div class="timeline-item" data-date="313BA">End of the Rahaz Dynasty</div>
             <div class="timeline-item" data-date="310BA">Subjugation of the Tribes of Garm & Ares;<br>Collapse of the Voktator Civilization in modern day Geol & Dandry</div>
@@ -845,7 +846,7 @@
             <div class="timeline-item" data-date="890PA">Thieves War between Grivil and Hainach;<br> Treaty of Fairriver between Vihr and Grevenna</div>
             <div class="timeline-item" data-date="891PA">Great Charter of 891 in Blijgrat;<br>Vaggerport is founded in the New World as a trading outpost of Nahr</div>
             <div class="timeline-item" data-date="892PA">Jallbreg Affair</div>
-            <div class="timeline-item" data-date="893PA">Golomid-Elbae War ends inconclusively after the Peace at Algolom;<br>Riots break out in Majir and the Mystic Ulissa Verzo is killed, by winter war breaks out between Jink and Majir in the Ganoa Valley;<br>Esbjorn Halvardsson of Malksham is elected High-Bisop of Iztaw as Eskomir I "the Kind"</div>
+            <div class="timeline-item" data-date="893PA">Golomid-Elbae War ends inconclusively after the Peace at Algolom;<br>Riots break out in Majir and the Mystic Ulissa Verzo is killed, by winter war breaks out between Jink and Majir in the Ganoa Valley;<br>Esbjorn Halvardsson of Malksham is elected High-Bisop of Iztaw as Eskomir I "the Kind";<br>Pasko Vitalić of Reanport University confirms Thecla, a second body crossing the Sun beside Dorcas</div>
             <div class="timeline-item" data-date="894PA">Perrin Diar addresses the public at the University of Jera, birth of Diarism</div>
 	        <div class="timeline-item" data-date="895PA">Grand Tourney of Uhl;<br> Almersport is founded in the New World on the south-eastern coast of Peadyr;<br>A truce between Jink and Majir ends the war in the Ganoa Valley;<br>Håkan V of Baeling makes his favourite Karl Gurrison Master of the Bay</div>
 	        <div class="timeline-item" data-date="896PA">War of 896, Turv passes from Gelmsburg to Gisvale after a coup in the city, backed by the Archduke, and the march of his knights;<br>The Yadu Khaganate is the last of the great Khaganates to refuse the Duol service</div>
@@ -882,8 +883,8 @@
             <div class="timeline-item" data-date="922PA">Mini Campaign 1: Death of Duchess Agnes of Garmeley;<br> Mini Campaign 2: Fairriver Incident;<br>Beladoz the Black is killed by Carguez di Mindano in the Candle Oath between Selbia and Opuzna;<br> Dwarven Invasion of Yokosch;<br>Yoroy XV "the Mad" of the Twintail openly succumbs to his madness as a Rodor</div>
              <div class="timeline-item" data-date="923PA">Campaign 1: The Chestbearers;<br> Mossbrook Affair;<br>Niedrest Incident;<br>Garmish Civil War breaks out;<br>Lady Regia of Forrington is taken hostage by the Green Banner League;<br>Siege of Dolm begins;<br>The Keyzal Workshop creates the Keyzal 21</div>
             <div class="timeline-item" data-date="924PA">The Voyage of the Cylla and discovery of Sirenna;<br> Sack of Sunminster; <br>Dwarven Invasion of Yokosch fails;<br>Battle of Segao, Admiral Tucao Chuwen defeats the Manyfingers;<br>Ida and Alma Laridottr slay the White Death, which had destroyed Norgud Point</div>
-            <div class="timeline-item" data-date="925PA">Rylla is captured by Lord Eric Zallon of Almersport and taken to the Old World, where she is burned alive in Karsord; the Odise take up arms as a whole against Almersport;<br>Battle of Jestrick Fields;<br>Kherova condemns the Trinvale Republic and backs the Green Banner League;<br> Entusul Uprising is put down by Emir Zazir Brahmis;<br>Korman van Schipwig, Rector of Reanport University, falls to his death from the Cloud Tower;<br>The Church of Iztaw issues the Bull of the Righteous Fire, proclaiming the use of firearms in the cause of the Candleflame just and right</div>
-            <div class="timeline-item" data-date="926PA">Di Pora Revolution in Academic Circles begins as Wermian accords are largely questioned by the Trinicist Establishment;<br> International Intervention in the Garmish Civil War;<br>Battle of Lanfield;<br>Siege of Dolm ends;<br>Siege of Redflow Keep begins;<br>The pirate Kylian Juz seizes a cevoli ship carrying Narzoi slaves half a day out of Alinanora;<br>Admiral Tucao Chuwen and the Ting Fleet arrive at Sredit;<br>Death of Yoroy XV "the Mad" at the age of 39, his son becomes Imperator Yoroy XVI;<br>The thief Nervil steals one of the Gersamr from the royal treasury of Alsebyn</div>
+            <div class="timeline-item" data-date="925PA">Rylla is captured by Lord Eric Zallon of Almersport and taken to the Old World, where she is burned alive in Karsord; the Odise take up arms as a whole against Almersport;<br>Battle of Jestrick Fields;<br>Kherova condemns the Trinvale Republic and backs the Green Banner League;<br> Entusul Uprising is put down by Emir Zazir Brahmis;<br>Korman van Schipwig, Rector of Reanport University, falls to his death from the Cloud Tower;<br>The Church of Iztaw issues the Bull of the Righteous Fire, proclaiming the use of firearms in the cause of the Candleflame just and right;<br>Kasper Vilatius at the Wulfrick Observatorium of Korsfall College claims to see a third body crossing the Sun, which he names Severil</div>
+            <div class="timeline-item" data-date="926PA">Di Pora Revolution in Academic Circles begins as Wermian accords are largely questioned by the Trinicist Establishment;<br> International Intervention in the Garmish Civil War;<br>Battle of Lanfield;<br>Siege of Dolm ends;<br>Siege of Redflow Keep begins;<br>The pirate Kylian Juz seizes a cevoli ship carrying Narzoi slaves half a day out of Alinanora;<br>Admiral Tucao Chuwen and the Ting Fleet arrive at Sredit;<br>Death of Yoroy XV "the Mad" at the age of 39, his son becomes Imperator Yoroy XVI;<br>The thief Nervil steals one of the Gersamr from the royal treasury of Alsebyn;<br>Dogrobost Wszemir discovers Palam, a faint wandering star, from the Eye of Kasimir in Szievek</div>
             <div class="timeline-item" data-date="927PA">Campaign 2;<br> Hynek of Forrington is assassinated;<br>Slaughter of Karolrest;<br>Standoff at Dimrods Shrine;<br>The 927 Falcons Flight tournament season;<br>Slaughter at Lenkov Estate</div>
         </div>
     </div>
