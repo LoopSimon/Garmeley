@@ -513,3 +513,9 @@ article::after {
 
 .page-listing .section-ul { display: flex; flex-direction: column; }
 .page-listing .section-li:has(h2 a[href$="/"]) { order: -1; }
+
+// Graph view: dim the links so nodes and labels stand out (the graph reads
+// colour and opacity from these probe classes). Hovered links stay full strength.
+.graph-view.color-line {
+  opacity: 0.35;
+}
