@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 <p>2026-12-10T2212 · <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a></p>
 <p>2026-12-10T2209 · <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a></p>
+=======
+>>>>>>> origin/main
 <p>2026-12-10T1940 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-10T1936 · <a href="Jolenta" class="internal-link">Jolenta</a></p>
 <p>2026-12-10T1936 · <a href="Star-iron" class="internal-link">Star-iron</a></p>
@@ -398,3 +401,7 @@
 <p>2026-11-18T1722 · <a href="Ajaran Mor" class="internal-link">Ajaran Mor</a></p>
 <p>2026-11-18T1722 · <a href="Japhal" class="internal-link">Japhal</a></p>
 <p>2026-11-18T1722 · <a href="Zilkand" class="internal-link">Zilkand</a></p>
+<<<<<<< HEAD
+=======
+<p>2026-11-18T1721 · <a href="Tilduren" class="internal-link">Tilduren</a></p>
+>>>>>>> origin/main
