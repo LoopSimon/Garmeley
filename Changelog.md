@@ -1,8 +1,8 @@
-<<<<<<< HEAD
+<p>2026-12-10T2218 · <a href="Ralzig" class="internal-link">Ralzig</a></p>
+<p>2026-12-10T2215 · <a href="Gethricism in Trykkerog" class="internal-link">Gethricism in Trykkerog</a></p>
+<p>2026-12-10T2215 · <a href="Gethricism" class="internal-link">Gethricism</a></p>
 <p>2026-12-10T2212 · <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a></p>
 <p>2026-12-10T2209 · <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a></p>
-=======
->>>>>>> origin/main
 <p>2026-12-10T1940 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-10T1936 · <a href="Jolenta" class="internal-link">Jolenta</a></p>
 <p>2026-12-10T1936 · <a href="Star-iron" class="internal-link">Star-iron</a></p>
@@ -35,8 +35,6 @@
 <p>2026-12-10T1808 · <a href="Dorcas" class="internal-link">Dorcas</a></p>
 <p>2026-12-10T1806 · <a href="Eye of Kasimir" class="internal-link">Eye of Kasimir</a></p>
 <p>2026-12-10T1806 · <a href="index" class="internal-link">index</a></p>
-<p>2026-12-10T1625 · <a href="Ralzig" class="internal-link">Ralzig</a></p>
-<p>2026-12-10T1549 · <a href="Gethricism" class="internal-link">Gethricism</a></p>
 <p>2026-12-10T1549 · <a href="Scions of Markur" class="internal-link">Scions of Markur</a></p>
 <p>2026-12-10T1548 · <a href="Markur" class="internal-link">Markur</a></p>
 <p>2026-12-10T1541 · <a href="Aeld Faith" class="internal-link">Aeld Faith</a></p>
@@ -138,7 +136,6 @@
 <p>2026-12-03T1726 · <a href="Bykmåli" class="internal-link">Bykmåli</a></p>
 <p>2026-12-03T1726 · <a href="Wars of Baeling Succession" class="internal-link">Wars of Baeling Succession</a></p>
 <p>2026-12-03T1725 · <a href="Sivdil the Tall" class="internal-link">Sivdil the Tall</a></p>
-<p>2026-12-03T1724 · <a href="Gethricism in Trykkerog" class="internal-link">Gethricism in Trykkerog</a></p>
 <p>2026-12-03T1724 · <a href="Troese" class="internal-link">Troese</a></p>
 <p>2026-12-03T1722 · <a href="Arsgeir Blinskud" class="internal-link">Arsgeir Blinskud</a></p>
 <p>2026-12-03T1721 · <a href="Gorm of Syttr" class="internal-link">Gorm of Syttr</a></p>
@@ -401,7 +398,3 @@
 <p>2026-11-18T1722 · <a href="Ajaran Mor" class="internal-link">Ajaran Mor</a></p>
 <p>2026-11-18T1722 · <a href="Japhal" class="internal-link">Japhal</a></p>
 <p>2026-11-18T1722 · <a href="Zilkand" class="internal-link">Zilkand</a></p>
-<<<<<<< HEAD
-=======
-<p>2026-11-18T1721 · <a href="Tilduren" class="internal-link">Tilduren</a></p>
->>>>>>> origin/main

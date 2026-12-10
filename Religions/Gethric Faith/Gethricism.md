@@ -17,6 +17,8 @@
 [[Wermian Accords]]
 [[Gethric Pogroms]]
 [[Gethricism in the New World]]
+[[High-Bisops of Iztaw]]
+[[Gethricism in Trykkerog]]
 [[The Great Schism]]
 [[White Book]]
 %%
