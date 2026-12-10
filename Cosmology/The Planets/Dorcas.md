@@ -114,6 +114,8 @@
 <h3>The West</h3>
 <p>The Church teaches Dorcas as Ralzig did, as part of the order of Creation, which leaves the Gethric peoples free to name it as they like. The Meadi call it the Warden's Shield, held up by Sonnwart inside the Sun during his hidden weeks. The Urien speak of the harvest season as the Reaper's Days, after Ernath, their Reaper's Lamp.</p>
 
+<p>The spring season falls in the Year's Vigil before the Silver Procession, and the harvest season in the weeks around the Day of the Prophet (see <a href="Gethricism" class="internal-link">Gethricism</a>). The Meadi and the Trinicists tie the spring season to Saint <a href="Markur" class="internal-link">Markur</a> of the Many Eyes, who watched the disc through the seventeen days of meditation before his death in 690PA. They know those weeks as Markur's Watch, and the Sunwardens of <a href="Urbridge" class="internal-link">Urbridge</a> record every crossing.</p>
+
 <h2>Sunmarked</h2>
 <p>A child born while Dorcas crosses the Sun is said to be sunmarked. The saying belongs above all to Nirydia, where the Zuhurists count it a good omen, a sign that the child was born under the Gaze of Pen Zuhur. The Safiri of Behera take the opposite view, above all those devoted to the Pantheon of Pravazik, for whom a sunmarked child is born removed from the grace of the Moon. The <a href="Malav" class="internal-link">Malav</a>, who destroyed the Yari Qezinas in 838PA, was said to be sunmarked, although it is unclear whether he was even a Safir himself.</p>
 
