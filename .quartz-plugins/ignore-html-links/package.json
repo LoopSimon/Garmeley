@@ -1,0 +1,22 @@
+{
+  "name": "ignore-html-links",
+  "version": "1.0.0",
+  "description": "Counts links as Obsidian's graph does: raw HTML links (<a href>) don't count, wikilinks inside %% comments do (the comments stay hidden).",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    }
+  },
+  "quartz": {
+    "name": "ignore-html-links",
+    "displayName": "Ignore HTML links",
+    "category": "transformer",
+    "quartzVersion": ">=5.1.0",
+    "defaultOrder": 65,
+    "defaultEnabled": true,
+    "defaultOptions": {}
+  }
+}
