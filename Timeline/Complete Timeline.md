@@ -3,9 +3,20 @@
         <h2>A Broad Timeline of Major Historical Events</h2>
     </div>
 	  <div class="grid-item span-col-2-single-block">
+        <h3>Deep Time</h3>
+        <div class="timeline-list">
+	        <div class="timeline-item" data-date="4.6B BA">The Sun forms from a cloud of gas and dust, ringed by a disc whose inner part is tilted steeply and rich in carbon;<br>Dorcas and the giant that will become Thecla drift inward through the tilted inner disc, while Severil forms from the carbon dust nearest the Sun</div>
+	        <div class="timeline-item" data-date="4.55B BA">The Globus forms in the outer disc, and Palam beyond it</div>
+	        <div class="timeline-item" data-date="4.5B BA">Another young world strikes the Globus a glancing blow, and Luna Major gathers from the rock thrown out</div>
+	        <div class="timeline-item" data-date="4.4B BA">The heat of the Sun strips Thecla of its air, leaving the bare core of a giant</div>
+	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it</div>
+	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons; the inner Abdiesi later gather from the debris</div>
+	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound the Globus and Luna Major for some hundred million years, leaving the dark plains on the face of the moon</div>
+        </div>
+    </div>
+    <div class="grid-item span-col-2-single-block">
         <h3>Age of Stone</h3>
         <div class="timeline-list">
-	        <div class="timeline-item" data-date="4.6B BA">The Sun and the worlds of the Inaran System form; the Globus forms some fifty million years after the Sun</div>
 	        <div class="timeline-item" data-date="2.8M BA">Earliest use of Stone Tools by the Idrim</div>
 	        <div class="timeline-item" data-date="2.5M BA"> The Binding of the Gods; End of the Aldubyggja</div>
 	        <div class="timeline-item" data-date="700000BA">Likely evolution of the Purman in southern Behera</div>
@@ -385,7 +396,7 @@
             <div class="timeline-item" data-date="284PA">Conversion of Kher;<br>Saint Volboris dies in his sleep at Iztaw</div>
              <div class="timeline-item" data-date="285PA">Morelle submits following the Battle of the Voiceless, <br>Korsfall dominates northern Meadland;<br>Kwarzimi of Corbaik, Keeper of Rahzalbis, is murdered;<br>Tronos of the Veils Thesis at Gelmsburg</div>
              <div class="timeline-item" data-date="286PA">Founding of the Omna of Ekkam</div>
-            <div class="timeline-item" data-date="287PA">Jateš is founded</div>
+            <div class="timeline-item" data-date="287PA">Jateš is founded beneath a great comet with a bell-shaped tail, the Bell-Comet of its arms</div>
             <div class="timeline-item" data-date="288PA">Death of Torvald I, his son Siegmar I is crowned the first King of Korsfall at Korsfall Keep;<br>King Gautier du Bregelle of Morelle lays down his crown at the coronation and rises as Duke of Morelle</div>
             <div class="timeline-item" data-date="291PA">Reani-Vihri War breaks out following King Salkon I du Reans declaration</div>
             <div class="timeline-item" data-date="293PA">Siegmar I of Korsfall and the levies of Morelle drive the Locni from the Arvale Pass and the larger vales of the Lowsteps</div>
@@ -721,7 +732,7 @@
 			 <div class="timeline-item" data-date="761PA">Plague and strife in the Empire of Naigan, the Imperial City of Kiamar seals itself away for a decade;<br>The 4th War of Baeling Succession ends in a white peace</div>
             <div class="timeline-item" data-date="762PA">2nd Battle of Danipol, <br>1st War of Elbae Aggression ends</div>
              <div class="timeline-item" data-date="763PA">Conclave of 763 under High-Bisop Manral I, Canonisation of Fredric and begin of the Gethric Pogroms;<br>Rivid Tepor publishes "Between Fang and Finger: My Journeys with the Ral"</div>
-            <div class="timeline-item" data-date="764PA">Conclave at Trinfurt and the Great Schism;<br>Feud between the houses of Rizev and Ohodrev breaks out again, Crown Prince Matjar of Zepria fails to restore the peace</div>
+            <div class="timeline-item" data-date="764PA">Conclave at Trinfurt and the Great Schism;<br>Feud between the houses of Rizev and Ohodrev breaks out again, Crown Prince Matjar of Zepria fails to restore the peace;<br>A great comet crosses the sky during the Conclave and both sides read it as a sign for their cause</div>
             <div class="timeline-item" data-date="766PA">Remillion usurps the Trifflands;<br>Signe I of Juelfluk wins back northern Seldrland by marrying her kin into its families</div>
             <div class="timeline-item" data-date="767PA">Radov the Silver turns himself and his court into silver in a failed invocation, dissolution of the Zeprian Empire;<br>Remillion slaughters the ducal Host and slays Duke Ingemar of Triff</div>
              <div class="timeline-item" data-date="768PA">Wealsworth Incident in Niedrest, Revolution against the Duke of Nied begins;<br>Rivid Tepor is killed by a werewolf in the Blodrise Dark</div>

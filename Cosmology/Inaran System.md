@@ -3,6 +3,9 @@
 [[Globus]]
 [[History of Astronomy]]
 [[The Tis]]
+[[Cyric Belt]]
+[[Aunas Ring]]
+[[Outer Womb]]
 %%
 
 <div class="wiki-infobox">
@@ -39,9 +42,17 @@
  <strong>Comets</strong>
  <span><a href="The Tis" class="internal-link">The Tis</a> and many lesser ones</span>
  </div>
+ <div class="wiki-row">
+ <strong>Belts</strong>
+ <span><a href="Cyric Belt" class="internal-link">Cyric Belt</a>, <a href="Aunas Ring" class="internal-link">Aunas Ring</a></span>
+ </div>
+ <div class="wiki-row">
+ <strong>Comet Cloud</strong>
+ <span><a href="Outer Womb" class="internal-link">Outer Womb</a></span>
+ </div>
 </div>
 
-<p>The Inaran System is <a href="The Sun" class="internal-link">the Sun</a> together with everything that circles it: seven worlds, their moons, and a great number of comets and smaller stones. The <a href="Globus" class="internal-link">Globus</a> is the fourth world from the Sun. Three scorched worlds circle far inside its path, hugging the Sun, while three cold worlds circle far outside it. Most of the system cannot be seen without a telescope, and in 927PA the peoples of the Globus know only part of it.</p>
+<p>The Inaran System is <a href="The Sun" class="internal-link">the Sun</a> together with everything that circles it: seven worlds, their moons, two belts of smaller bodies and a vast cloud of comets. The <a href="Globus" class="internal-link">Globus</a> is the fourth world from the Sun. Three scorched worlds circle far inside its path, hugging the Sun, while three cold worlds circle far outside it. Most of the system cannot be seen without a telescope, and in 927PA the peoples of the Globus know only part of it.</p>
 
 <p>The system is lopsided. The three inner worlds all crowd within about 7 million km of the Sun, while the Globus circles at about 159 million km. Beyond it the space grows vast: <a href="Palam" class="internal-link">Palam</a> lies about ten times as far out, <a href="Vodal" class="internal-link">Vodal</a> nearly thirty times, and <a href="Agia" class="internal-link">Agia</a> farther still. Light from the Sun takes about nine minutes to reach the Globus and more than four hours to reach Vodal.</p>
 
@@ -57,15 +68,17 @@
 
 <h2>The Outer Worlds</h2>
 <p>Beyond the Globus lie three cold worlds that never cross the Sun. <a href="Palam" class="internal-link">Palam</a>, about 1.5 billion km out, is a small world half the width of the Globus, wrapped in a thick, hazy air of nitrogen under which methane falls as rain. It takes about 29 years to go round the Sun, and it was the first of the outer worlds to be found, by Dogrobost Wszemir at the <a href="Eye of Kasimir" class="internal-link">Eye of Kasimir</a> in 926PA.</p>
-<p><a href="Vodal" class="internal-link">Vodal</a>, about 4.5 billion km out, is a pale giant nine times the width of the Globus that takes about 150 years to go round. It is the only outer world that can be seen with the bare eye, as a faint star, and it has been lost and found in the catalogues since antiquity without anyone knowing it for a world. Several moons circle it. The greatest of them, <a href="Baldan" class="internal-link">Baldan</a>, a frozen world of pink and blue-green ices, is the largest moon in the system and a third wider than Luna Major.</p>
-<p><a href="Agia" class="internal-link">Agia</a>, the farthest and smallest of the worlds, is a frozen ball of ice and rock about 5,000 km across. It goes round the Sun three times for every two rounds of Vodal, on a drawn-out path that swings between about 4.4 and 7.3 billion km from the Sun. No one on the Globus knows of it.</p>
+<p><a href="Vodal" class="internal-link">Vodal</a>, about 4.5 billion km out, is a pale giant nine times the width of the Globus that takes about 150 years to go round. It is the only outer world that can be seen with the bare eye, as a faint star, and it has been lost and found in the catalogues since antiquity without anyone knowing it for a world. Its moons are the most numerous in the system. The greatest of them, <a href="Baldan" class="internal-link">Baldan</a>, a frozen world of pink and blue-green ices, is the largest moon in the system and a third wider than Luna Major, while the lesser ones are called the Abdiesi. Faint, dark rings circle close to the planet.</p>
+<p><a href="Agia" class="internal-link">Agia</a>, the farthest and smallest of the worlds, is a frozen ball of ice and rock about 5,000 km across. It goes round the Sun three times for every two rounds of Vodal, on a drawn-out path that swings between about 4.4 and 7.3 billion km from the Sun. Its companion <a href="Jolenta" class="internal-link">Jolenta</a>, two fifths of its width, is so large that the two form a double world. No regular mortal on the Globus knows of either.</p>
 
 <h2>Comets and Smaller Bodies</h2>
-<p>Between the worlds travel countless smaller bodies. Stones and lumps of metal circle the Sun in the wide space between the Globus and Vodal, some of which now and then fall to the Globus as shooting stars. Far beyond Agia a vast, thin cloud of icy bodies surrounds the system. From it come the comets, which fall inward on long paths and grow tails as they near the Sun. The best known of them is <a href="The Tis" class="internal-link">the Tis</a>, a great comet that broke apart over the Globus about 75,000 years ago. The world crosses the dust of its pieces every year, and every few centuries its surviving comets return.</p>
+<p>Between the worlds travel countless smaller bodies, most of them gathered in two belts. The <a href="Cyric Belt" class="internal-link">Cyric Belt</a>, between the Globus and Palam, holds stones and lumps of metal, the largest about 350 km across. Pieces broken from them fall to the Globus as shooting stars and meteorites, among them the rare <a href="Star-iron" class="internal-link">star-iron</a>. The <a href="Aunas Ring" class="internal-link">Aunas Ring</a>, around and beyond Vodal, is a far larger belt of icy bodies, of which Agia is the greatest.</p>
+<p>Far beyond them a vast, thin cloud of icy bodies, the <a href="Outer Womb" class="internal-link">Outer Womb</a>, surrounds the whole system. Comets fall inward from the Aunas Ring and the Outer Womb on long paths and grow tails as they near the Sun. Those of the Aunas Ring return every few centuries, while those of the Outer Womb are seen once and never again. The best known is <a href="The Tis" class="internal-link">the Tis</a>, a comet of the Aunas Ring that broke apart over the Globus about 75,000 years ago. The world crosses the dust of its pieces every year, and every few centuries its surviving comets return.</p>
 
 <h2>Origins</h2>
 <p>The system formed about 4.6 billion years ago from a disc of gas and dust around the young Sun. The inner part of the disc was tilted steeply against the outer part, and it was rich in carbon, while the outer part was rich in oxygen. The inner worlds formed in or passed through that tilted inner disc and kept its plane, which is why they circle at right angles to the Globus. Dorcas and the giant that became Thecla formed farther out and drifted inward through the disc, until the Sun's heat stripped Thecla of its air. Severil was built from the carbon-rich dust nearest the Sun, which is why it is made of carbon rather than rock.</p>
-<p>The Globus and Palam formed in the outer disc, where oxygen was plentiful, which is how the Globus came by its water and air. Vodal drifted outward early in its life and swept many icy bodies ahead of it. Agia was caught in step with it in this way, and Baldan, once a small world of the same outer belt, was captured by Vodal when it passed too close.</p>
+<p>The Globus and Palam formed in the outer disc, where oxygen was plentiful, which is how the Globus came by its water and air. Soon afterwards another young world struck the Globus a glancing blow, and <a href="Luna Major" class="internal-link">Luna Major</a> gathered from the rock thrown out. Vodal drifted outward early in its life. On its way it stirred the stony bodies between the Globus and Palam so that they never formed a world, leaving the Cyric Belt, while it swept many icy bodies ahead of it into the Aunas Ring. Agia was caught in step with it in this way, while Baldan, once a small world of the same ring, was captured by Vodal when it passed too close.</p>
+<p>The drift of Vodal threw many bodies out of both belts. Some were cast out into the Outer Womb, while others fell inward. For about a hundred million years, some 3.9 billion years ago, they pounded the Globus, its moon and the inner worlds in what is known as the Great Bombardment. The dark plains on the face of Luna Major are the scars of that age.</p>
 
 <h2>Knowledge of the System</h2>
-<p>For most of history the system was known only through the Sun, the moons and the dark disc of Dorcas, which the elves and the Cyracli recorded thousands of years ago. Whether these bodies circle the Sun or the Globus is still argued in 927PA, though most astronomers accept that Dorcas at least turns about the Sun (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>). The telescope has added to the count only in recent generations. Thecla was confirmed at <a href="Reanport" class="internal-link">Reanport</a> in 893PA, Kasper Vilatius claims to have seen Severil since 925PA, and Palam was found in 926PA. Vodal waits in the old catalogues as a lost star, while Agia and Baldan remain entirely unknown.</p>
+<p>For most of history the system was known only through the Sun, the moons and the dark disc of Dorcas, which the elves and the Cyracli recorded thousands of years ago. Whether these bodies circle the Sun or the Globus is still argued in 927PA, though most astronomers accept that Dorcas at least turns about the Sun (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>). The telescope has added to the count only in recent generations. Thecla was confirmed at <a href="Reanport" class="internal-link">Reanport</a> in 893PA, Kasper Vilatius claims to have seen Severil since 925PA, and Palam was found in 926PA. Vodal waits in the old catalogues as a lost star, while Agia, Jolenta, Baldan and the Abdiesi remain entirely unknown. So do the belts and the cloud of comets, even though stones from the Cyric Belt fall to the Globus every night.</p>

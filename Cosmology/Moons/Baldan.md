@@ -2,6 +2,7 @@
 [[Vodal]]
 [[Agia]]
 [[Luna Major]]
+[[Aunas Ring]]
 %%
 
 <div class="wiki-infobox">
@@ -41,7 +42,7 @@
 
 <p>Baldan is the greatest moon of <a href="Vodal" class="internal-link">Vodal</a> and the largest moon of any of the Sun's worlds, larger even than <a href="Luna Major" class="internal-link">Luna Major</a>. It is a frozen world of pink and blue-green ices, and in 927PA no one on the <a href="Globus" class="internal-link">Globus</a> knows of it.</p>
 
-<p>Baldan circles Vodal at about 600,000 km, once in about three days, on a tilted path that runs backwards against the turning of the planet. No moon is born on such a path. Baldan was once a small world of its own in the cold belt beyond Vodal where <a href="Agia" class="internal-link">Agia</a> still circles, until it passed too close to Vodal and was caught. Its arrival scattered or destroyed the moons that Vodal had before, which is why the planet has only a few small ones besides it.</p>
+<p>Baldan circles Vodal at about 600,000 km, once in about three days, on a tilted path that runs backwards against the turning of the planet. No moon is born on such a path. Baldan was once a small world of its own in the <a href="Aunas Ring" class="internal-link">Aunas Ring</a>, the cold belt around and beyond Vodal where <a href="Agia" class="internal-link">Agia</a> still circles, until it passed too close to Vodal and was caught. Its arrival scattered or destroyed the moons that Vodal had before, which is why the planet has only small moons besides it, the Abdiesi, some of them gathered again from the wreckage (see <a href="Vodal" class="internal-link">Vodal</a>).</p>
 
 <p>Baldan is about 4,600 km across, a third wider than Luna Major, with about one and a half times its mass. Its surface is frozen nitrogen and methane, tinted pink, crossed by bands of fresher blue-green frost. The pull of Vodal still warms its depths, while the faint sunlight on its ices drives geysers that throw nitrogen and dark dust several kilometres high. The same pull is drawing it slowly inward. In a few billion years it will be torn apart close to Vodal and spread into a broad ring.</p>
 

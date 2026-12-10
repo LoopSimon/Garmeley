@@ -49,8 +49,7 @@
  </div>
 </div>
 
-<p>Luna Major is the great moon of the <a href="Globus" class="internal-link">Globus</a>, the larger and brighter of the two moons that the peoples of the world name. It is about 3,470 km across, a little over a fifth of the width of the Globus, and circles it at an average distance of about 592,000 km. One orbit takes about 36 days, but the Globus moves on around the Sun in the meantime, so the phases take longer, and the moon runs from new to new, or from full to full, in 40 days. That is the length of a month of the Common Calendar, ten to the year, and the Alder Calendar is built on the same cycle (see <a href="Calendars" class="internal-link">Calendars</a>). Luna Major is almost as old as the Globus itself, some 4.5 billion years.</p>
-
+<p>Luna Major is the great moon of the <a href="Globus" class="internal-link">Globus</a>, the larger and brighter of the two moons that the peoples of the world name. It is about 3,470 km across, a little over a fifth of the width of the Globus, and circles it at an average distance of about 592,000 km. One orbit takes about 36 days, but the Globus moves on around the Sun in the meantime, so the phases take longer, and the moon runs from new to new, or from full to full, in 40 days. That is the length of a month of the Common Calendar, ten to the year, and the Alder Calendar is built on the same cycle (see <a href="Calendars" class="internal-link">Calendars</a>). Luna Major is almost as old as the Globus itself, some 4.5 billion years, and was born from it in a great collision.</p>
 <h2>In the Sky</h2>
 <p>Seen from the Globus, Luna Major is a little over a third of a degree wide. Even at the full its light is pale, enough to find a road by, and the nights under it are darker than many peoples would wish. Against the stars it moves about ten degrees a day, a little more than its own width every hour, so that anyone who watches it through a night will see it leave a star behind. At its side it carries a bright point of light, <a href="Luna Minor" class="internal-link">Luna Minor</a>, which never strays more than a few of the moon's own widths from it.</p>
 
@@ -60,6 +59,10 @@
 
 <h2>The Far Face</h2>
 <p>The other side never turns toward the Globus, and no one on it has seen what lies there. A second scar marks it, smaller than the first: a crater 20 to 30 km across, made about 75,000 years ago by the main body of the Tis, the comet whose smaller pieces fell on the world (see <a href="The Tis" class="internal-link">The Tis</a>).</p>
+
+<h2>Origin</h2>
+<p>Luna Major was born from the Globus. Some fifty million years after the world formed, another young world about half its width struck it a glancing blow. The rock thrown out by the collision, most of it from the outer layers of the Globus, gathered in orbit and formed the moon within a short time. This is why Luna Major is made of much the same rock as the crust of the Globus but has only a small heart of iron.</p>
+<p>The near face records the next great age of its history. For about a hundred million years, some 3.9 billion years ago, bodies thrown loose from the belts of the <a href="Inaran System" class="internal-link">Inaran System</a> pounded the moon and the Globus alike in the Great Bombardment, and the largest of them broke vast basins into the face of the moon. Lava welled up from within and flooded them. These lava plains are the dark patches seen on the moon today, while the paler ground around them is the old crust, crowded with craters. On the Globus the same scars have long been worn away, but on the airless moon they remain.</p>
 
 <h2>Eclipses and Tides</h2>
 <p>Seen from the Globus, Luna Major is smaller than the Sun, about two thirds of its width. When it crosses the Sun's face it cannot cover it completely and leaves a bright ring, so the world knows annular eclipses only and no total eclipse of the Sun. When the moon itself passes into the shadow of the Globus the eclipse is total.</p>

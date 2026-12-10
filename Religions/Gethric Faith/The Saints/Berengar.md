@@ -6,6 +6,7 @@
 [[Urland]]
 [[Ralond]]
 [[Thiar]]
+[[Star-iron]]
 %%
 <div class="wiki-infobox">
  <h4 class="wiki-header">Berengar</h4>
@@ -56,6 +57,6 @@
 
 <p>Masova is the most controversial figure of the party. In some stories she is clearly a love interest of both Berengar and Thiar. In others she is a devout and motherly figure who exemplifies the holy virtues, and in others still she is a sinful woman who at first tried to bring ruin to the party and to seduce its members, until she was converted by Berengar's true heart.</p>
 <h2>Relics and Depiction</h2>
-<p>Berengar's own falchion is known as the Starknife, and the name has become his epithet. Among his other relics is the Helm of Ruin, a helmet that is said to have given him great powers while drawing on his own life energy. He wore a famous blue robe, which one of the stories says was given to him by the witch of Nailtrees. In art he is often depicted with the firmament of stars lit up behind him upon the night sky.</p>
+<p>Berengar's own falchion is known as the Starknife, and the name has become his epithet. Some tellings hold that it was forged of <a href="Star-iron" class="internal-link">star-iron</a>. Among his other relics is the Helm of Ruin, a helmet that is said to have given him great powers while drawing on his own life energy. He wore a famous blue robe, which one of the stories says was given to him by the witch of Nailtrees. In art he is often depicted with the firmament of stars lit up behind him upon the night sky.</p>
 <h2>Veneration</h2>
 <p>Berengar is a universally beloved figure and is venerated in all three major denominations. He is revered above all in eastern Cevolia and western Meadland, while in Ur, Trykkerog and Vihr he is favoured as a hero of children and celebrated more as a famous hero than as a figure of devotion. He is the patron Saint of the Fellows of the Dancing Flame, and the image of a knight riding a comet, or falling star, that the Fellows use is said to resemble him.</p>
