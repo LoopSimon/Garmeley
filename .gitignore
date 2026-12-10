@@ -10,3 +10,6 @@
 Thumbs.db
 desktop.ini
 .directory
+
+# Quartz links peer dependencies into local plugins
+.quartz-plugins/*/node_modules/
