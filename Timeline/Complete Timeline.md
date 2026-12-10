@@ -1,4 +1,3 @@
-
 <div class="grid-2x2">    
     <div class="grid-item span-col-2">
         <h2>A Broad Timeline of Major Historical Events</h2>
