@@ -15,39 +15,33 @@ configuration:
     - publish.css
     - publish.js
   theme:
-    # The system UI font, as on the globe editor and the timeline (.docs/design-guide.md).
-    fontOrigin: local
+    fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: system-ui
-      body: system-ui
-      code: ui-monospace
-    # Quartz's nine colour names carry the M3 roles at the top of quartz/styles/custom.scss (they paint
-    # before the stylesheet and colour the OG images): light = surface, lightgray =
-    # outline-variant, gray = on-surface-variant, darkgray and dark = on-surface, secondary =
-    # primary, tertiary = secondary, highlight = secondary-container, textHighlight =
-    # app-warn-container.
+      header: Schibsted Grotesk
+      body: Source Sans Pro
+      code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf4ed"
-        lightgray: "#cecacd"
-        gray: "#605c79"
-        darkgray: "#575279"
-        dark: "#575279"
-        secondary: "#9d4441"
-        tertiary: "#6c5884"
-        highlight: "#ebddf6"
-        textHighlight: "#ffdcb8"
+        light: "#faf8f8"
+        lightgray: "#e5e5e5"
+        gray: "#727272"
+        darkgray: "#4e4e4e"
+        dark: "#2b2b2b"
+        secondary: "#284b63"
+        tertiary: "#587971"
+        highlight: rgba(143, 159, 169, 0.15)
+        textHighlight: "#fff23688"
       darkMode:
-        light: "#191724"
-        lightgray: "#524f67"
-        gray: "#aca8c7"
-        darkgray: "#e0def4"
-        dark: "#e0def4"
-        secondary: "#e6aaa8"
-        tertiary: "#c4a7e7"
-        highlight: "#4c4357"
-        textHighlight: "#633f00"
+        light: "#161618"
+        lightgray: "#393639"
+        gray: "#7f7f7f"
+        darkgray: "#d4d4d4"
+        dark: "#ebebec"
+        secondary: "#7b97aa"
+        tertiary: "#84a59d"
+        highlight: rgba(143, 159, 169, 0.15)
+        textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
   contentIndex:

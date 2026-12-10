@@ -1,912 +1,490 @@
 @use "./variables.scss" as *;
 
 // ============================================================
-// Material You (M3) colour roles for the Garmeley wiki.
-// The values are the globe editor's DEFAULT_SCHEME (Flanz1/world-globe-embed,
-// src/shared/hct.ts): the Rosé Pine palette, light = Dawn, dark = main.
-// Every UI colour on the wiki uses one of these (.docs/design-guide.md).
-// html:root outranks the :root block Quartz writes from quartz.config.yaml.
-// They live in this file, not a partial: the deploy action copies only
-// quartz/styles/custom.scss into its Quartz checkout.
+// Garmeley theme for Quartz
+// Palette: Rosé Pine (MIT), as used by the Obsidian Publish site
+// (publish.css). Quartz marks the theme with [saved-theme] on <html>.
 // ============================================================
 
-@mixin light {
-  --md-sys-color-primary: #9d4441;
-  --md-sys-color-on-primary: #ffffff;
-  --md-sys-color-primary-container: #ffdad6;
-  --md-sys-color-on-primary-container: #3d0608;
-  --md-sys-color-secondary: #6c5884;
-  --md-sys-color-on-secondary: #ffffff;
-  --md-sys-color-secondary-container: #ebddf6;
-  --md-sys-color-on-secondary-container: #20182a;
-  --md-sys-color-surface: #faf4ed;
-  --md-sys-color-surface-container-lowest: #fffaf3;
-  --md-sys-color-surface-container-low: #f5eee9;
-  --md-sys-color-surface-container: #efe9e5;
-  --md-sys-color-surface-container-high: #eae3e1;
-  --md-sys-color-surface-container-highest: #dfdad9;
-  --md-sys-color-on-surface: #575279;
-  --md-sys-color-on-surface-variant: #605c79;
-  --md-sys-color-outline: #7d7a8a;
-  --md-sys-color-outline-variant: #cecacd;
-  --md-sys-color-inverse-surface: #1f1d2e;
-  --md-sys-color-inverse-on-surface: #e0def4;
-  --md-sys-color-error: #94485f;
-  --md-sys-color-on-error: #ffffff;
-  --md-sys-color-error-container: #ffd9e2;
-  --md-sys-color-on-error-container: #3f001a;
-  --app-warn: #895400;
-  --app-on-warn: #ffffff;
-  --app-warn-container: #ffdcb8;
-  --app-on-warn-container: #2c1700;
-  --app-ok: #256781;
-  --app-shadow: rgba(87, 82, 121, 0.16);
-  color-scheme: light;
+:root,
+:root[saved-theme="light"] {
+  --color-red: #b4637a;
+  --color-orange: #d7827e;
+  --color-yellow: #ea9d34;
+  --color-green: #286983;
+  --color-cyan: #56949f;
+  --color-blue: #56949f;
+  --color-purple: #907aa9;
+  --color-pink: #907aa9;
+
+  --ax1: hsl(3, 53%, 67%);
+  --ax2: hsl(3, 53%, 75%);
+  --ax3: hsl(3, 53%, 61%);
+  --bg1: #fffaf3;
+  --bg2: #faf4ed;
+  --bg3: rgba(233, 223, 218, 0.5);
+  --ui1: #eae3e1;
+  --ui2: #dfdad9;
+  --ui3: #cecacd;
+  --tx1: #575279;
+  --tx2: #797593;
+  --tx3: #9893a5;
+  --hl1: #eae3e1;
 }
 
-@mixin dark {
-  --md-sys-color-primary: #e6aaa8;
-  --md-sys-color-on-primary: #191724;
-  --md-sys-color-primary-container: #773031;
-  --md-sys-color-on-primary-container: #ffdad7;
-  --md-sys-color-secondary: #c4a7e7;
-  --md-sys-color-on-secondary: #191724;
-  --md-sys-color-secondary-container: #4c4357;
-  --md-sys-color-on-secondary-container: #ebddf6;
-  --md-sys-color-surface: #191724;
-  --md-sys-color-surface-container-lowest: #1f1d2e;
-  --md-sys-color-surface-container-low: #211f2e;
-  --md-sys-color-surface-container: #292737;
-  --md-sys-color-surface-container-high: #312f41;
-  --md-sys-color-surface-container-highest: #403d52;
-  --md-sys-color-on-surface: #e0def4;
-  --md-sys-color-on-surface-variant: #aca8c7;
-  --md-sys-color-outline: #8b87a0;
-  --md-sys-color-outline-variant: #524f67;
-  --md-sys-color-inverse-surface: #faf4ed;
-  --md-sys-color-inverse-on-surface: #575279;
-  --md-sys-color-error: #ff85a8;
-  --md-sys-color-on-error: #191724;
-  --md-sys-color-error-container: #861b44;
-  --md-sys-color-on-error-container: #ffd9e2;
-  --app-warn: #f6c177;
-  --app-on-warn: #191724;
-  --app-warn-container: #633f00;
-  --app-on-warn-container: #ffddaf;
-  --app-ok: #74b3d0;
-  --app-shadow: rgba(0, 0, 0, 0.45);
-  color-scheme: dark;
+:root[saved-theme="dark"] {
+  --color-red: #eb6f92;
+  --color-orange: #ea9a97;
+  --color-yellow: #f6c177;
+  --color-green: #31748f;
+  --color-cyan: #9ccfd8;
+  --color-blue: #9ccfd8;
+  --color-purple: #c4a7e7;
+  --color-pink: #c4a7e7;
+
+  --ax1: hsl(2, 55%, 83%);
+  --ax2: hsl(2, 55%, 91%);
+  --ax3: hsl(2, 55%, 78%);
+  --bg1: #1f1d2e;
+  --bg2: #191724;
+  --bg3: rgba(68, 66, 86, 0.5);
+  --ui1: #312f41;
+  --ui2: #403d52;
+  --ui3: #524f67;
+  --tx1: #e0def4;
+  --tx2: #908caa;
+  --tx3: #6e6a86;
+  --hl1: #403d52;
 }
 
-html:root,
-html:root[saved-theme="light"] {
-  @include light;
-  // Map and globe frames, both themes.
-  --app-map-bg: #14120f;
+// Map the palette onto Obsidian's variables (used by the quartz-themes
+// plugin) and Quartz's own colour variables, as Minimal Publish does.
+:root,
+:root[saved-theme="light"],
+:root[saved-theme="dark"],
+body,
+body.theme-light,
+body.theme-dark {
+  --background-primary: var(--bg1);
+  --background-primary-alt: var(--bg2);
+  --background-secondary: var(--bg2);
+  --background-secondary-alt: var(--bg1);
+  --background-modifier-border: var(--ui1);
+  --background-modifier-border-hover: var(--ui2);
+  --interactive-accent: var(--ax3);
+  --text-normal: var(--tx1);
+  --text-muted: var(--tx2);
+  --text-faint: var(--tx3);
+  --text-accent: var(--ax1);
+  --text-accent-hover: var(--ax2);
+  --text-selection: var(--hl1);
+  --h1-color: var(--tx1);
+  --h2-color: var(--tx1);
+  --h3-color: var(--tx1);
+  --h4-color: var(--tx1);
+  --h5-color: var(--tx1);
+  --h6-color: var(--tx2);
+  --link-color: var(--ax1);
+  --link-color-hover: var(--ax2);
+  --link-unresolved-color: var(--ax1);
+
+  --light: var(--bg1);
+  --lightgray: var(--ui1);
+  --gray: var(--tx3);
+  --darkgray: var(--tx1);
+  --dark: var(--tx1);
+  --secondary: var(--ax1);
+  --tertiary: var(--ax2);
+  --highlight: var(--bg3);
 }
 
-html:root[saved-theme="dark"] {
-  @include dark;
-}
-
-// Before the darkmode script has set saved-theme, follow the system.
-@media (prefers-color-scheme: dark) {
-  html:root:not([saved-theme]) {
-    @include dark;
-  }
-}
-
-// ============================================================
-// Garmeley wiki: Material You (M3) redesign. The rules are in
-// .docs/design-guide.md; every UI colour is a role from the top of this file.
-// Quartz's base and component styles sit in the quartz-base layer,
-// so these unlayered rules win without !important.
-// ============================================================
-
-$sys: "--md-sys-color-";
-@function role($name) {
-  @return var(#{$sys}#{$name});
-}
-
-// ------------------------------------------------------------
-// 1. Every other colour name, mapped onto the roles (the only
-//    place they may be set). [saved-theme] outranks Quartz's
-//    own :root[saved-theme="dark"] block; body outranks the
-//    Obsidian theme that quartz-themes sets there (its "obsidian"
-//    layer loses to these unlayered rules).
-// ------------------------------------------------------------
-html:root,
-html:root[saved-theme],
 body {
-  // Quartz
-  --light: #{role(surface)};
-  --lightgray: #{role(outline-variant)};
-  --gray: #{role(on-surface-variant)};
-  --darkgray: #{role(on-surface)};
-  --dark: #{role(on-surface)};
-  --secondary: #{role(primary)};
-  --tertiary: #{role(secondary)};
-  --highlight: #{role(secondary-container)};
-  --textHighlight: var(--app-warn-container);
-
-  // Obsidian (quartz-themes, embeds)
-  --background-primary: #{role(surface)};
-  --background-primary-alt: #{role(surface-container-low)};
-  --background-secondary: #{role(surface-container-low)};
-  --background-secondary-alt: #{role(surface-container)};
-  --background-modifier-border: #{role(outline-variant)};
-  --background-modifier-border-hover: #{role(outline)};
-  --background-modifier-border-focus: #{role(primary)};
-  --interactive-accent: #{role(primary)};
-  --interactive-accent-hover: #{role(primary)};
-  --text-normal: #{role(on-surface)};
-  --text-muted: #{role(on-surface-variant)};
-  --text-faint: #{role(on-surface-variant)};
-  --text-accent: #{role(primary)};
-  --text-accent-hover: #{role(primary)};
-  --text-on-accent: #{role(on-primary)};
-  --text-selection: #{role(secondary-container)};
-  --text-highlight-bg: var(--app-warn-container);
-  --link-color: #{role(primary)};
-  --link-color-hover: #{role(primary)};
-  --link-unresolved-color: #{role(on-surface-variant)};
-  --nav-item-color: #{role(on-surface-variant)};
-  --nav-item-color-hover: #{role(on-surface)};
-  --nav-item-color-active: #{role(on-secondary-container)};
-  --nav-item-background-hover: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
-  --nav-item-background-active: #{role(secondary-container)};
-  --tag-background: transparent;
-  --tag-color: #{role(on-surface-variant)};
-  --icon-color: #{role(on-surface-variant)};
-  --divider-color: #{role(outline-variant)};
-
-  // Old Rosé Pine names: aliases for one release, so notes and the
-  // layout blocks keep working. Don't use them in new rules.
-  --bg1: #{role(surface-container-low)};
-  --bg2: #{role(surface-container-high)};
-  --bg3: #{role(secondary-container)};
-  --ui1: #{role(outline-variant)};
-  --ui2: #{role(outline-variant)};
-  --ui3: #{role(outline)};
-  --tx1: #{role(on-surface)};
-  --tx2: #{role(on-surface-variant)};
-  --tx3: #{role(outline-variant)};
-  --ax1: #{role(primary)};
-  --ax2: #{role(primary)};
-  --ax3: #{role(primary)};
-  --hl1: #{role(secondary-container)};
-  --color-orange: #{role(primary)};
-
-  // Type: the system UI font, as on the editor and the timeline.
-  --titleFont: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --headerFont: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --bodyFont: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --codeFont: ui-monospace, "Cascadia Mono", SFMono-Regular, Menlo, Consolas, monospace;
-
-  // Shape and elevation
-  --r-card: 16px;
-  --r-box: 12px;
-  --r-field: 8px;
-  --r-dialog: 28px;
-  --elev-2: 0 2px 6px 2px var(--app-shadow), 0 1px 2px var(--app-shadow);
-  --measure: 680px; // about 72 characters at 17 px
-  // Motion (M3): things arriving decelerate, things leaving accelerate and are quicker.
-  --ease-enter: cubic-bezier(0.05, 0.7, 0.1, 1);
-  --ease-exit: cubic-bezier(0.3, 0, 0.8, 0.15);
-  --dur-enter: 240ms;
-  --dur-exit: 140ms;
-  --file-line-width: 100%;
-  --h1-size: 28px;
-
-  accent-color: #{role(primary)};
+  background-color: var(--bg1);
+  color: var(--tx1);
 }
 
-// ------------------------------------------------------------
-// 2. Page and type
-// ------------------------------------------------------------
-body {
-  background-color: role(surface);
-  color: role(on-surface);
-  font-family: var(--bodyFont);
+a.internal,
+a.internal-link {
+  color: var(--ax1);
 }
 
-::selection {
-  background: role(secondary-container);
-  color: role(on-secondary-container);
+img,
+iframe {
+  border-radius: 8px;
 }
 
-:focus-visible {
-  outline: 2px solid role(primary);
-  outline-offset: 2px;
-  border-radius: 4px;
+// ============================================================
+// Garmeley layout classes, copied unchanged from publish.css
+// (section "1. MAIN GRID SYSTEM" onward). Keep in sync.
+// ============================================================
+
+/* =========================================
+   1. MAIN GRID SYSTEM
+   ========================================= */
+.grid-2x2 {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 1rem 1rem !important;
+    grid-auto-rows: minmax(100px, auto) !important;
 }
 
-article {
-  font-size: 17px;
-  line-height: 1.6;
-}
-
-p,
-ul,
-ol,
-li,
-td,
-tr,
-text {
-  color: role(on-surface);
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--headerFont);
-  color: role(on-surface);
-  font-weight: 600;
-  border-bottom: none;
-  letter-spacing: 0;
-}
-article {
-  h1 { font-size: 28px; line-height: 1.25; margin: 2em 0 0.5em; }
-  h2 { font-size: 24px; line-height: 1.3; margin: 2em 0 0.5em; }
-  h3 { font-size: 20px; line-height: 1.35; margin: 1.5em 0 0.4em; }
-  h4 { font-size: 17px; margin: 1.25em 0 0.25em; }
-  h5,
-  h6 {
-    font-size: 14px;
-    font-variant: small-caps;
-    letter-spacing: 0.04em;
-    color: role(on-surface-variant);
-  }
-  p { margin: 0 0 1em; }
-}
-
-// Links: primary, underlined in prose. No pill behind internal links.
-a {
-  color: role(primary);
-  font-weight: 500;
-  &:hover { color: role(primary); }
-  &.internal {
-    background-color: transparent;
-    padding: 0;
-    border-radius: 0;
-    line-height: inherit;
-    &.broken {
-      color: role(on-surface-variant);
-      opacity: 1;
-      text-decoration: underline dotted;
-      text-underline-offset: 0.2em;
-    }
-  }
-}
-article a:not(.tag-link):not(:has(> img)) {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
-  &:hover {
-    text-decoration-color: currentColor;
-  }
-}
-a.external .external-icon > path {
-  fill: currentColor;
-}
-
-.text-highlight,
-mark {
-  background-color: var(--app-warn-container);
-  color: var(--app-on-warn-container);
-  border-radius: 4px;
-  padding: 0 0.15em;
-}
-
-hr {
-  border: none;
-  border-top: 1px solid role(outline-variant);
-  background: none;
-  height: 0;
-}
-
-// ------------------------------------------------------------
-// 3. Shell: drawer, article column, right rail
-// ------------------------------------------------------------
-.page > #quartz-body {
-  column-gap: 0;
-
-  .sidebar {
-    gap: 16px;
-    padding: 24px 20px;
-  }
-
-  @media all and ($desktop) {
-    grid-template-columns: 280px minmax(0, 1fr) 300px;
-  }
-  @media all and ($tablet) {
-    grid-template-columns: 280px minmax(0, 1fr);
-  }
-
-  .sidebar.left {
-    @media all and not ($mobile) {
-      background: role(surface-container-low);
-    }
-  }
-
-  .center {
-    @media all and not ($mobile) {
-      padding: 0 32px;
-      box-sizing: border-box;
-    }
-  }
-  .page-header {
-    margin-top: 40px;
-  }
-  .sidebar.right {
-    @media all and ($desktop) {
-      padding-top: 40px;
-    }
-  }
-}
-
-.page {
-  max-width: 1680px;
-}
-
-// Article column: a readable measure, centred in the space.
-.center > article,
-.center > .page-header,
-.center > .page-footer {
-  max-width: calc(var(--measure) + 300px + 24px);
-  margin-left: auto;
-  margin-right: auto;
-}
-
-// Wiki name at the top of the drawer, its left edge on the search bar's
-.page-title {
-  font-size: 22px;
-  font-weight: 600;
-  margin: 0;
-  a {
-    color: role(on-surface);
-    text-decoration: none;
-  }
-}
-
-// ------------------------------------------------------------
-// 4. Toolbar: search bar, sun/moon, colour theme, reader mode
-// ------------------------------------------------------------
-// One row the width of the drawer: the search bar takes what the 40 px icon buttons leave, 4 px apart, so the row
-// never runs past the drawer's edge (Quartz's own 8 px gaps and a fixed-width bar did: 261 px in 240).
-.sidebar.left .flex-component:has(.search) {
-  gap: 4px !important; // beats the inline `gap: 0.5rem` Quartz puts on the toolbar group
-  align-items: center;
-  & > div:has(> .search) {
-    flex: 1 1 auto;
-    min-width: 0;
-    margin-right: 4px; // a little more room between the bar and the icons than between icons
-  }
-}
-.search {
-  width: 100%;
-  min-width: 0; // Quartz's `fit-content` kept it at 117 px, over the icon next to it
-}
-.search > .search-button {
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
-  & > p {
-    min-width: 0;
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-  }
-}
-.search > .search-button {
-  height: 40px;
-  border-radius: 999px;
-  border: none;
-  background: role(surface-container-high);
-  color: role(on-surface-variant);
-  padding: 0 14px;
-  gap: 8px;
-  font-family: var(--bodyFont);
-  font-size: 14px;
-  & > p {
-    color: role(on-surface-variant);
-    font-weight: 400;
-  }
-  svg {
-    stroke: role(on-surface-variant);
-    min-width: 18px;
-    margin: 0; // Quartz adds 8 px either side; the gap above is the only space
-  }
-  &:hover {
-    background: color-mix(in srgb, #{role(on-surface)} 8%, #{role(surface-container-high)});
-  }
-}
-
-button.darkmode,
-button.readermode {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0;
-  padding: 0;
-  color: role(on-surface-variant);
-  & svg {
-    fill: role(on-surface-variant);
-    width: 20px;
-    height: 20px;
-    position: static;
-  }
-  &:hover {
-    background: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
-  }
-}
-// Reader mode on: a pressed toggle.
-:root[reader-mode="on"] button.readermode {
-  background: role(secondary-container);
-  & svg { fill: role(on-secondary-container); }
-}
-
-// Search dialog
-.search > .search-container {
-  background: color-mix(in srgb, #{role(inverse-surface)} 40%, transparent);
-  backdrop-filter: none;
-
-  & > .search-space {
-    background: role(surface-container-high);
-    border-radius: var(--r-dialog);
-    box-shadow: var(--elev-2);
-    padding: 12px;
-    border: none;
-    // Kept off the window's edges, so the dialog's rounded corners show.
-    box-sizing: border-box;
-    width: min(1100px, calc(100% - 32px));
-    margin-inline: auto;
-
-    // The field and its results are one 12 px box (the results panel). The field fills its top and takes the same
-    // corners (12 px less the 1 px frame), all four while there are no results, the top two once results show,
-    // with a hairline between them.
-    & > .search-prompt {
-      border-radius: var(--r-box);
-      overflow: hidden;
-    }
-    & > .search-prompt > input,
-    & input.search-bar {
-      background: role(surface-container-highest);
-      color: role(on-surface);
-      border: none;
-      border-radius: calc(var(--r-box) - 1px);
-      height: 48px;
-      padding: 0 20px;
-      font-size: 16px;
-      font-family: var(--bodyFont);
-      &:focus {
-        outline: 2px solid role(primary);
-        outline-offset: -2px;
-      }
-    }
-    & > .search-prompt:has(> .search-layout.display-results) > input {
-      border-bottom-left-radius: 0;
-      border-bottom-right-radius: 0;
-      box-shadow: inset 0 -1px 0 role(outline-variant);
-    }
-
-    .search-layout {
-      border: none;
-      background: transparent;
-      .results-container {
-        border-right: 1px solid role(outline-variant);
-      }
-      .result-card {
-        border-radius: 12px;
-        border: none;
-        margin: 2px 0;
-        background: transparent;
-        &:hover,
-        &:focus,
-        &.focus {
-          background: role(secondary-container);
-          h3,
-          p {
-            color: role(on-secondary-container);
-          }
-        }
-        h3 {
-          font-size: 15px;
-          margin: 0 0 2px;
-        }
-        p {
-          font-size: 13px;
-          color: role(on-surface-variant);
-        }
-        .highlight {
-          background: var(--app-warn-container);
-          color: var(--app-on-warn-container);
-          border-radius: 3px;
-        }
-      }
-    }
-    .search-preview {
-      background: role(surface-container-low);
-      border-radius: var(--r-card);
-    }
-  }
-}
-
-// Search dialog motion. Quartz shows it by adding `.active` (display none → inline-block); the scrim fades and the
-// dialog drops 12 px into place while growing from 97%. On close it fades out faster. `display` is transitioned as a
-// discrete property so the way out is seen too. Reduced motion turns all of it off (section 13).
-.search > .search-container {
-  opacity: 0;
-  transition:
-    opacity var(--dur-exit) var(--ease-exit),
-    display var(--dur-exit) allow-discrete;
-  & > .search-space {
-    translate: 0 -12px;
-    scale: 0.97;
-    transition:
-      translate var(--dur-exit) var(--ease-exit),
-      scale var(--dur-exit) var(--ease-exit);
-  }
-  &.active {
-    opacity: 1;
-    transition:
-      opacity var(--dur-enter) var(--ease-enter),
-      display var(--dur-enter) allow-discrete;
-    & > .search-space {
-      translate: 0 0;
-      scale: 1;
-      transition:
-        translate var(--dur-enter) var(--ease-enter),
-        scale var(--dur-enter) var(--ease-enter);
-    }
-  }
-  // Results and the preview fade in when they first appear (not on every keystroke).
-  .search-layout.display-results,
-  .search-preview {
-    transition: opacity 180ms var(--ease-enter);
-  }
-}
-@starting-style {
-  .search > .search-container.active {
-    opacity: 0;
-  }
-  .search > .search-container.active > .search-space {
-    translate: 0 -12px;
-    scale: 0.97;
-  }
-  .search > .search-container .search-layout.display-results,
-  .search > .search-container .search-preview {
-    opacity: 0;
-  }
-}
-
-// ------------------------------------------------------------
-// 5. Explorer
-// ------------------------------------------------------------
-.explorer {
-  .title-button h2,
-  & > .title-button {
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: role(on-surface-variant);
-  }
-  .explorer-toggle svg {
-    stroke: role(on-surface-variant);
-  }
-
-  ul.explorer-ul {
-    font-size: 14px;
-  }
-
-  li > a,
-  .folder-container {
-    border-radius: 999px;
-  }
-
-  // Page rows
-  li > a {
+.grid-item {
+    background-color: var(--bg1);
+    border: 1px solid var(--tx3);
+    border-radius: 8px;
+    padding: 1rem;
+    height: 100%;
+    
     display: flex;
-    align-items: center;
-    min-height: 34px;
-    padding: 0 12px;
-    color: role(on-surface-variant);
-    font-weight: 400;
-    opacity: 1;
-    &:hover {
-      background: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
-      color: role(on-surface);
-    }
-    &.active {
-      background: role(secondary-container);
-      color: role(on-secondary-container);
-      font-weight: 600;
-      opacity: 1;
-    }
-  }
-
-  // Folder rows
-  .folder-container {
-    min-height: 34px;
-    padding: 0 8px 0 6px;
-    // Centre the arrow on the name (Quartz lines them up by baseline,
-    // and the name is taller than the arrow).
-    align-items: center;
-    & > .folder-icon {
-      align-self: center;
-    }
-    & > div:last-child {
-      align-self: stretch;
-      display: flex;
-      align-items: center;
-      // The name's link is an inline block with a strut below the text.
-      & > .folder-button {
-        display: flex;
-        align-items: center;
-      }
-    }
-    &:hover {
-      background: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
-    }
-    svg {
-      stroke: role(on-surface-variant);
-      color: role(on-surface-variant);
-    }
-    .folder-button,
-    div > a {
-      color: role(on-surface);
-      font-weight: 500;
-      font-size: 14px;
-      font-family: var(--bodyFont);
-    }
-  }
-
-  // Indent guide
-  .folder-outer > ul {
-    margin-left: 18px;
-    padding-left: 6px;
-    border-left: 1px solid role(outline-variant);
-  }
+    flex-direction: column;
+    justify-content: center;
 }
 
-// ------------------------------------------------------------
-// 6. Above the article: breadcrumbs, title, meta, properties
-// ------------------------------------------------------------
-.breadcrumb-container {
-  font-size: 13px;
-  gap: 2px;
-  margin: 0 0 12px;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  scrollbar-width: none;
-  .breadcrumb-element {
-    white-space: nowrap;
-    flex-shrink: 0;
-    a {
-      color: role(on-surface-variant);
-      font-weight: 500;
-      &:hover { color: role(primary); }
-    }
-    p {
-      color: role(outline);
-      margin: 0 4px;
-      font-size: 0;
-      &::before {
-        content: "›";
-        font-size: 15px;
-      }
-    }
-    &:last-child a {
-      color: role(on-surface);
-      pointer-events: none;
-    }
-  }
+.grid-item-uncentered {
+    background-color: var(--bg1);
+    border: 1px solid var(--tx3);
+    border-radius: 8px;
+    padding: 1rem;
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
 }
 
-h1.article-title {
-  font-size: 34px;
-  line-height: 1.2;
-  font-weight: 600;
-  margin: 0 0 8px;
-  color: role(on-surface);
+/* --- Grid Spans --- */
+.span-col-2 {
+    grid-column: span 2;
+    display: grid !important;
+    align-content: center !important;
 }
 
-.content-meta {
-  font-size: 13px;
-  color: role(on-surface-variant);
-  margin: 0 0 20px;
+.span-col-2-single-block {
+    grid-column: span 2;
+    display: flex !important; 
+    flex-direction: column !important;
+    justify-content: start !important;
+    align-items: stretch !important;
+    margin-top: 0 !important;
+    padding: 1.5rem !important;
+    height: auto !important;
 }
 
-// Properties: a quiet card, tags as chips.
-.note-properties,
-.metadata-properties {
-  font-size: 14px;
-}
-.note-properties-header,
-.metadata-properties-heading {
-  color: role(on-surface-variant);
-}
-.note-properties-row {
-  border-color: role(outline-variant);
-}
-.note-properties-key,
-.metadata-property-key {
-  color: role(on-surface-variant);
-}
-.multi-select-pill {
-  background: transparent;
-  border: 1px solid role(outline-variant);
-  border-radius: var(--r-field);
-}
-a.tag-link,
-.note-properties-tag {
-  display: inline-flex;
-  align-items: center;
-  height: 28px;
-  padding: 0 10px;
-  border-radius: var(--r-field);
-  border: 1px solid role(outline-variant);
-  background: transparent;
-  color: role(on-surface-variant);
-  font-size: 13px;
-  font-weight: 500;
-  text-decoration: none;
-  &::before {
-    content: "" !important; // the # is dropped on chips
-  }
-  &:hover {
-    background: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
-    color: role(on-surface);
-  }
+.span-row-2 {
+    grid-row: span 2;
 }
 
-// ------------------------------------------------------------
-// 7. In the article
-// ------------------------------------------------------------
-article img,
-article video {
-  border-radius: var(--r-box);
-}
-
-article iframe {
-  border-radius: var(--r-box);
-  background: var(--app-map-bg);
-}
-
-article .table-container {
-  border: 1px solid role(outline-variant);
-  border-radius: var(--r-box);
-  margin: 1.5em 0;
-  overflow-x: auto;
-  & > table {
-    margin: 0;
+/* =========================================
+   2. DUAL COLUMN LAYOUT (INNER CONTENT)
+   ========================================= */
+.dual-column-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1rem 1rem !important;
+    position: relative;
+    align-items: stretch;
     width: 100%;
-  }
-}
-article table {
-  border-collapse: collapse;
-  font-size: 15px;
-  th {
-    background: role(surface-container);
-    color: role(on-surface);
-    font-weight: 600;
-    text-align: left;
-    border: none;
-    border-bottom: 1px solid role(outline-variant);
-    padding: 10px 14px;
-  }
-  td {
-    border: none;
-    border-top: 1px solid role(outline-variant);
-    padding: 10px 14px;
-    font-variant-numeric: tabular-nums;
-  }
-  tr:first-child td {
-    border-top: none;
-  }
 }
 
-blockquote {
-  border-left: 3px solid role(outline-variant);
-  margin: 1.5em 0;
-  padding: 0 0 0 16px;
-  color: role(on-surface-variant);
-  p {
-    color: role(on-surface-variant);
-  }
+.dual-column-grid::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: var(--tx3);
+    transform: translateX(-50%);
 }
 
-// Callouts: a tonal box with icon and title.
-.callout {
-  border: none;
-  border-radius: var(--r-box);
-  background: role(surface-container);
-  --color: #{role(on-surface)};
-  --border: transparent;
-  --bg: #{role(surface-container)};
-  .callout-title,
-  .callout-title-inner,
-  p {
-    color: inherit;
-  }
-  &[data-callout="tip"],
-  &[data-callout="hint"],
-  &[data-callout="important"],
-  &[data-callout="success"],
-  &[data-callout="check"],
-  &[data-callout="done"],
-  &[data-callout="example"] {
-    background: role(secondary-container);
-    color: role(on-secondary-container);
-    --color: #{role(on-secondary-container)};
-  }
-  &[data-callout="warning"],
-  &[data-callout="caution"],
-  &[data-callout="attention"],
-  &[data-callout="question"],
-  &[data-callout="help"],
-  &[data-callout="faq"] {
-    background: var(--app-warn-container);
-    color: var(--app-on-warn-container);
-    --color: var(--app-on-warn-container);
-  }
-  &[data-callout="danger"],
-  &[data-callout="error"],
-  &[data-callout="failure"],
-  &[data-callout="fail"],
-  &[data-callout="missing"],
-  &[data-callout="bug"] {
-    background: role(error-container);
-    color: role(on-error-container);
-    --color: #{role(on-error-container)};
-  }
+.dual-column-grid > div:first-child {
+    padding-right: 1rem;
+    margin-right: 1rem;
 }
 
-// Code
-pre {
-  background: role(surface-container);
-  border: none;
-  border-radius: var(--r-box);
-  font-size: 14px;
-}
-code {
-  font-family: var(--codeFont);
-}
-:not(pre) > code {
-  background: role(surface-container-high);
-  color: role(on-surface);
-  border-radius: 6px;
-  padding: 0.1em 0.35em;
-  font-size: 0.9em;
-}
-pre .clipboard-button {
-  border-radius: 999px;
-  border: none;
-  background: role(surface-container-high);
-  svg {
-    fill: role(on-surface-variant);
-  }
+.dual-column-grid > div:last-child {
+    padding-left: 1rem !important;
 }
 
-// Folding chevrons for headings and lists
-.fold-callout-icon,
-.fold-icon,
-.collapse-indicator,
-.heading-collapse-indicator {
-  color: role(on-surface-variant);
+/* Helper to remove top margin from first headers in columns */
+.dual-column-grid h3:first-child,
+.dual-column-grid h4:first-child,
+.grid-item h3:first-child,
+.grid-item h4:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
 }
 
-.footnotes {
-  font-size: 14px;
-  border-top: 1px solid role(outline-variant);
+.v-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+/* Prevent print/pdf breaks inside elements */
+.dual-column-grid p, 
+.dual-column-grid h2, 
+.dual-column-grid h3 {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* =========================================
+   3. WIKI INFOBOX & IMAGES
+   ========================================= */
+.wiki-infobox {
+    float: right;
+    clear: right; 
+    width: 300px;
+    margin: 0 0 1rem 1.5rem;
+    background-color: var(--bg1);
+    border: 1px solid var(--tx3);
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 0.9em;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.wiki-infobox h4 {
+    margin-top: 0 !important;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.wiki-header {
+    margin-top: 0 !important;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--tx3);
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.wiki-row {
+    display: flex;
+    justify-content: space-between;
+	align-items: flex-start;
+	gap: 1rem;
+    margin-bottom: 0.4rem;
+    border-bottom: none !important;
+    padding-bottom: 0.2rem;
+}
+
+.wiki-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.wiki-row strong {
+    flex: 0 0 auto;
+    white-space: nowrap; 
+}
+
+/* The Value (Right Side) */
+.wiki-row span, 
+.wiki-row a {
+    flex: 1;
+    text-align: right;
+    overflow-wrap: break-word;
+}
+
+.wiki-hr {
+    border: 0;
+    height: 1px;
+    background: var(--tx3);
+    margin: 0.5rem 0;
+    opacity: 0.5;
+}
+
+.grid-item img, 
+.wiki-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 !important;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+/* =========================================
+   4. GENERAL CONTENT & LISTS
+   ========================================= */
+/* Default list styling for non-timeline lists */
+.grid-item ul:not(.timeline-list) {
+    margin-left: -1rem;
+    padding-left: 0;
+    margin-top: 0.5rem;
+}
+
+.grid-item li {
+    margin-bottom: 0.25rem;
+    color: var(--text-normal);
+}
+
+/* Default marker color for normal lists */
+.grid-item li::marker {
+    color: var(--tx3);
+}
+
+/* =========================================
+   5. TIMELINE (The "Div" Method - Bulletproof)
+   ========================================= */
+
+/* The container (formerly <ul>) */
+.timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;      /* Space between rows */
+    margin-top: 1rem;
+}
+
+/* The row (formerly <li>) */
+.timeline-item {
+    display: grid;
+    grid-template-columns: 80px 1fr; /* 80px for date, rest for text */
+    gap: 1rem;        /* Gap between date and text */
+    align-items: baseline; /* Aligns text with the date properly */
+    
+    /* Text Styling */
+    color: var(--text-normal);
+    line-height: 1.4;
+}
+
+/* The Date (Generated from the attribute) */
+.timeline-item::before {
+    content: attr(data-date);
+    text-align: right;
+    font-weight: bold;
+    color: var(--color-orange, #d4af37);
+    white-space: nowrap;
+}
+
+/* =========================================
+   6. REMOVE DEFAULT OBSIDIAN HEADER UNDERLINES
+   ========================================= */
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-preview-view h1,
+.markdown-preview-view h2 {
+    border-bottom: none !important;
+}
+
+h1, h2 {
+    border-bottom: none !important;
+}
+
+/* =========================================
+   7. Battlebox
+   ========================================= */
+/* The main container for the battle stats */
+.battle-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Forces 2 equal columns */
+    width: 100%;
+    border-top: 1px solid var(--tx3);
+    margin-top: 0.5rem;
+}
+
+/* The headers (Belligerents, Commanders, etc.) */
+.battle-header {
+    grid-column: 1 / -1 !important; /* Spans ALL columns */
+    background-color: var(--bg2); /* Use a darker/lighter bg or a specific hex like #b0c4de for wiki-blue */
+    font-weight: bold;
+    text-align: center;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--tx3);
+    font-size: 0.9em;
+}
+
+/* The Left Side (e.g., Allies) */
+.battle-col-left {
+    border-right: 1px solid var(--tx3); /* Vertical divider line */
+    padding: 8px;
+    font-size: 0.85em;
+    vertical-align: top;
+}
+
+/* The Right Side (e.g., Enemies) */
+.battle-col-right {
+    padding: 8px;
+    font-size: 0.85em;
+    vertical-align: top;
+}
+
+/* Fix for lists/links inside the box */
+.battle-col-left ul, .battle-col-right ul {
+    margin: 0; 
+    padding-left: 0; 
+    list-style: none;
+}
+
+/* =========================================
+   8. RESPONSIVE / MOBILE
+   ========================================= */
+@media (max-width: 900px){
+    .grid-2x2 {
+        grid-template-columns: 1fr !important;
+        gap: 0.5rem !important;
+        grid-auto-rows: auto !important;
+    }
+
+    .grid-item {
+        height: auto !important;
+        padding: 0.5rem !important;
+    }
+
+    .dual-column-grid {
+        grid-template-columns: 1fr;
+        align-items: start;
+    }
+    
+    .dual-column-grid > div:first-child {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid var(--tx3);
+        padding-bottom: 1rem;
+    }
+
+    .span-col-2,
+    .span-row-2 {
+        grid-column: auto / auto !important;
+        grid-row: auto / auto !important;
+    }
+
+    .wiki-infobox {
+        float: none;
+        width: 100%;
+        margin: 1rem 0;
+    }
+}
+
+// ============================================================
+// Quartz-specific fixes for the layout classes
+// ============================================================
+
+// Quartz gives every <img> in an article vertical margins; keep the
+// grid and infobox images flush like on Publish.
+.wiki-infobox img {
+  max-width: 100%;
+  margin: 0.25rem 0 0.75rem 0;
+}
+
+// Quartz styles <hr> on its own; use the thin infobox divider.
+hr.wiki-hr {
+  border: 0;
+  height: 1px;
+  background: var(--tx3);
+}
+
+// Rows in the infobox: Quartz adds paragraph margins inside divs.
+.wiki-infobox p,
+.grid-item p,
+.grid-item-uncentered p {
+  margin: 0.25rem 0;
 }
 
 // Let articles start below a floated infobox correctly.
@@ -916,148 +494,11 @@ article::after {
   clear: both;
 }
 
-// ------------------------------------------------------------
-// 8. Right rail: Graph view, Table of contents, Backlinks
-//    as cards
-// ------------------------------------------------------------
-.sidebar.right > .graph,
-.sidebar.right > .toc,
-.sidebar.right > .backlinks {
-  background: role(surface-container-low);
-  border: 1px solid role(outline-variant);
-  border-radius: var(--r-card);
-  padding: 14px 16px;
-  box-sizing: border-box;
-}
-.sidebar.right {
-  h3,
-  .toc-header h3,
-  button.toc-header h3 {
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: role(on-surface-variant);
-    margin: 0 0 10px;
-  }
-}
+// ============================================================
+// Folder icons on folder listing pages
+// Folder links end in "/", article links don't.
+// ============================================================
 
-.graph {
-  & > .graph-outer {
-    border: none;
-    border-radius: var(--r-box);
-    background: role(surface);
-    height: 220px;
-  }
-  .global-graph-icon {
-    color: role(on-surface-variant);
-    border-radius: 50%;
-    &:hover {
-      background: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
-    }
-  }
-  & > .global-graph-outer {
-    background: color-mix(in srgb, #{role(inverse-surface)} 40%, transparent);
-    backdrop-filter: none;
-    & > .global-graph-container {
-      background: role(surface-container-high);
-      border: none;
-      border-radius: var(--r-dialog);
-      box-shadow: var(--elev-2);
-    }
-  }
-}
-// Graph colours: the graph reads them from these probe classes.
-.graph-view.color-line {
-  opacity: 0.35;
-}
-
-.toc {
-  .toc-header {
-    color: role(on-surface-variant);
-  }
-  ul.toc-content,
-  .toc-content {
-    font-size: 14px;
-    li > a {
-      color: role(on-surface-variant);
-      font-weight: 400;
-      opacity: 1;
-      display: block;
-      padding: 3px 0 3px 10px;
-      border-left: 2px solid transparent;
-      &.in-view {
-        color: role(on-surface);
-        font-weight: 600;
-        border-left-color: role(primary);
-      }
-    }
-  }
-}
-
-.backlinks {
-  ul {
-    font-size: 14px;
-    padding-left: 0;
-    list-style: none;
-  }
-  li {
-    margin: 4px 0;
-  }
-  li > a {
-    color: role(primary);
-    font-weight: 500;
-  }
-}
-
-// ------------------------------------------------------------
-// 9. Link previews (popovers)
-// ------------------------------------------------------------
-.popover > .popover-inner {
-  background: role(surface-container-high);
-  border: none;
-  border-radius: var(--r-card);
-  box-shadow: var(--elev-2);
-  font-size: 15px;
-  max-width: 480px;
-  max-height: 360px;
-}
-
-// ------------------------------------------------------------
-// 10. Folder and tag pages
-// ------------------------------------------------------------
-.page-listing {
-  .section-ul {
-    display: flex;
-    flex-direction: column;
-    padding: 0;
-  }
-  .section-li {
-    border-bottom: 1px solid role(outline-variant);
-    margin: 0;
-    padding: 10px 0;
-    &:has(h2 a[href$="/"]) {
-      order: -1;
-    }
-    .section {
-      align-items: baseline;
-    }
-    h3,
-    h2 {
-      font-size: 16px;
-      margin: 0;
-      a {
-        text-decoration: none;
-      }
-    }
-    .meta {
-      font-size: 13px;
-      color: role(on-surface-variant);
-      font-variant-numeric: tabular-nums;
-    }
-  }
-}
-// Folder icon on folder links (they end in "/").
 .page-listing .section h2 a[href$="/"]::before {
   content: "";
   display: inline-block;
@@ -1070,396 +511,11 @@ article::after {
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-// ------------------------------------------------------------
-// 11. Phones: a top bar and a modal explorer drawer
-// ------------------------------------------------------------
-@media all and ($mobile) {
-  .page > #quartz-body {
-    padding: 0 16px;
-    .sidebar.left {
-      position: sticky;
-      top: 0;
-      z-index: 5;
-      height: 56px;
-      padding: 0 4px;
-      margin: 0 -16px;
-      gap: 4px;
-      background: role(surface-container);
-      align-items: center;
-    }
-    .page-header {
-      margin-top: 20px;
-    }
-  }
-  // Top bar: menu, the search bar across the spare room, Find on this page, sun/moon, the colour swatch. The wiki's
-  // name is left out (Home is the first breadcrumb), and so is Reader mode (no use on a phone).
-  .sidebar.left .page-title,
-  .sidebar.left .spacer,
-  .sidebar.left .flex-component > div:has(> button.readermode) {
-    display: none;
-  }
-  .sidebar.left .flex-component {
-    flex: 1 1 auto;
-    min-width: 0;
-    align-items: center;
-    // The colour theme's wrapper steps aside so its Find button can sit next to the search bar.
-    & > div:has(> .wiki-theme),
-    .wiki-theme {
-      display: contents;
-    }
-    & > div:has(> .search) {
-      order: -2 !important; // beats the inline `order: 0` Quartz puts on every toolbar slot
-      flex: 1 1 auto;
-      min-width: 0;
-    }
-    .wiki-find-toggle {
-      display: inline-flex;
-      order: -1;
-    }
-  }
-  .search > .search-button {
-    justify-content: flex-start;
-  }
-  button.darkmode svg {
-    fill: role(on-surface);
-  }
-  .explorer .mobile-explorer svg {
-    stroke: role(on-surface);
-  }
-  .explorer .explorer-content {
-    background: role(surface-container-low);
-  }
-  h1.article-title {
-    font-size: 28px;
-  }
-  article {
-    font-size: 16px;
-  }
-}
+.page-listing .section-ul { display: flex; flex-direction: column; }
+.page-listing .section-li:has(h2 a[href$="/"]) { order: -1; }
 
-// ============================================================
-// 12. Layout blocks used in the notes. Class names never
-//     change; see .docs/grid-css.md. The same rules go into
-//     .obsidian/snippets/grid.css and publish.css.
-// ============================================================
-
-/* --- Card grid ---
-   grid-2x4 (the home page) is the same two-column grid; it was never
-   defined, so its cards had no gaps. */
-.grid-2x2,
-.grid-2x4 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  grid-auto-rows: minmax(100px, auto);
-  margin: 1.5em 0;
-}
-
-.grid-item,
-.grid-item-uncentered {
-  background-color: role(surface-container-low);
-  border: 1px solid role(outline-variant);
-  border-radius: var(--r-card);
-  padding: 16px;
-  height: 100%;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.grid-item-uncentered {
-  justify-content: flex-start;
-}
-
-.span-col-2 {
-  grid-column: span 2;
-  display: grid;
-  align-content: center;
-}
-.span-col-2-single-block {
-  grid-column: span 2;
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
-  align-items: stretch;
-  margin-top: 0;
-  padding: 20px 24px;
-  height: auto;
-}
-.span-row-2 {
-  grid-row: span 2;
-}
-
-/* --- Two columns --- */
-.dual-column-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  position: relative;
-  align-items: stretch;
-  width: 100%;
-}
-.dual-column-grid::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 0;
-  bottom: 0;
-  width: 1px;
-  background-color: role(outline-variant);
-  transform: translateX(-50%);
-}
-.dual-column-grid > div:first-child {
-  padding-right: 16px;
-  margin-right: 16px;
-}
-.dual-column-grid > div:last-child {
-  padding-left: 16px;
-}
-
-.dual-column-grid h3:first-child,
-.dual-column-grid h4:first-child,
-.grid-item h2:first-child,
-.grid-item-uncentered h2:first-child,
-.grid-item h3:first-child,
-.grid-item h4:first-child,
-.grid-item-uncentered h3:first-child,
-.grid-item-uncentered h4:first-child {
-  margin-top: 0;
-  padding-top: 0;
-}
-.grid-item h3,
-.grid-item-uncentered h3 {
-  font-size: 16px;
-}
-
-.v-center {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  height: 100%;
-}
-
-.dual-column-grid p,
-.dual-column-grid h2,
-.dual-column-grid h3 {
-  break-inside: avoid;
-}
-
-/* --- Infobox --- */
-.wiki-infobox {
-  float: right;
-  clear: right;
-  width: 300px;
-  box-sizing: border-box;
-  margin: 0 0 16px 24px;
-  background-color: role(surface-container-low);
-  border: 1px solid role(outline-variant);
-  border-radius: var(--r-card);
-  padding: 16px;
-  font-size: 14px;
-  line-height: 1.45;
-  box-shadow: none;
-
-  h4 {
-    margin-top: 0;
-    font-size: 16px;
-    text-align: center;
-  }
-  img {
-    max-width: 100%;
-    margin: 4px 0 12px;
-    border-radius: var(--r-box);
-  }
-  p {
-    margin: 4px 0;
-  }
-}
-
-.wiki-header {
-  margin: 0 0 12px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid role(outline-variant);
-  text-align: center;
-  font-size: 16px;
-  font-weight: 600;
-  color: role(on-surface);
-}
-
-.wiki-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 16px;
-  margin-bottom: 6px;
-  padding-bottom: 0;
-  border-bottom: none;
-
-  strong {
-    flex: 0 0 auto;
-    white-space: nowrap;
-    font-size: 13px;
-    font-weight: 500;
-    color: role(on-surface-variant);
-  }
-  span,
-  a {
-    flex: 1;
-    text-align: right;
-    overflow-wrap: break-word;
-  }
-  &:last-child {
-    margin-bottom: 0;
-  }
-}
-
-hr.wiki-hr,
-.wiki-hr {
-  border: 0;
-  height: 1px;
-  background: role(outline-variant);
-  margin: 10px 0;
-  opacity: 1;
-}
-
-.grid-item img,
-.grid-item-uncentered img,
-.wiki-image {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  display: block;
-  margin: 0 0 12px;
-  border-radius: var(--r-box);
-}
-
-.grid-item p,
-.grid-item-uncentered p {
-  margin: 4px 0;
-}
-
-/* --- Lists inside cards --- */
-.grid-item ul:not(.timeline-list) {
-  padding-left: 1.2em;
-  margin: 8px 0 0;
-}
-.grid-item li {
-  margin-bottom: 4px;
-}
-.grid-item li::marker {
-  color: role(outline);
-}
-
-/* --- Dated list --- */
-.timeline-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-top: 16px;
-}
-.timeline-item {
-  display: grid;
-  grid-template-columns: 80px 1fr;
-  gap: 16px;
-  align-items: baseline;
-  color: role(on-surface);
-  line-height: 1.45;
-}
-.timeline-item::before {
-  content: attr(data-date);
-  text-align: right;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: role(primary);
-  white-space: nowrap;
-}
-
-/* --- Battle box --- */
-.battle-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  width: 100%;
-  border: 1px solid role(outline-variant);
-  border-radius: var(--r-box);
-  overflow: hidden;
-  margin-top: 8px;
-}
-.battle-header {
-  grid-column: 1 / -1;
-  background-color: role(surface-container-high);
-  color: role(on-surface);
-  font-weight: 600;
-  text-align: center;
-  padding: 6px 0;
-  border-bottom: 1px solid role(outline-variant);
-  font-size: 13px;
-}
-.battle-col-left {
-  border-right: 1px solid role(outline-variant);
-  padding: 8px 10px;
-  font-size: 13px;
-}
-.battle-col-right {
-  padding: 8px 10px;
-  font-size: 13px;
-}
-.battle-col-left ul,
-.battle-col-right ul {
-  margin: 0;
-  padding-left: 0;
-  list-style: none;
-}
-
-/* --- Narrow screens --- */
-@media (max-width: 900px) {
-  .grid-2x2,
-  .grid-2x4 {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    grid-auto-rows: auto;
-  }
-  .grid-item,
-  .grid-item-uncentered {
-    height: auto;
-    padding: 12px;
-  }
-  .dual-column-grid {
-    grid-template-columns: 1fr;
-    align-items: start;
-  }
-  .dual-column-grid::after {
-    display: none;
-  }
-  .dual-column-grid > div:first-child {
-    padding-right: 0;
-    margin-right: 0;
-    border-bottom: 1px solid role(outline-variant);
-    padding-bottom: 16px;
-  }
-  .dual-column-grid > div:last-child {
-    padding-left: 0;
-  }
-  .span-col-2,
-  .span-col-2-single-block,
-  .span-row-2 {
-    grid-column: auto / auto;
-    grid-row: auto / auto;
-  }
-  .wiki-infobox {
-    float: none;
-    width: 100%;
-    margin: 16px 0;
-  }
-}
-
-// ------------------------------------------------------------
-// 13. Motion
-// ------------------------------------------------------------
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition: none !important; // the reader asked for no motion
-    animation: none !important;
-  }
+// Graph view: dim the links so nodes and labels stand out (the graph reads
+// colour and opacity from these probe classes). Hovered links stay full strength.
+.graph-view.color-line {
+  opacity: 0.35;
 }
