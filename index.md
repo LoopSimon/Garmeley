@@ -1,6 +1,8 @@
 ---
 title: Welcome to the Lands of Inara
 aliases: [Welcome]
+quartz-properties: false
+unlisted: true
 ---
 <div class="grid-2x4">
 <div class="grid-item">
