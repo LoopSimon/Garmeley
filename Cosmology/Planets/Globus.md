@@ -62,6 +62,8 @@
  <strong>Moons</strong>
  <span><a href="Luna Major" class="internal-link">Luna Major</a>, which is itself orbited by <a href="Luna Minor" class="internal-link">Luna Minor</a></span>
  </div>
+ <hr class="wiki-hr">
+	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Globus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>The Globus, sometimes called the Globe, is the world on which all the known peoples live: a large, heavy planet with a thick atmosphere, two moons in its sky, and a year of 400 days. It circles <a href="The Sun" class="internal-link">the Sun</a>, and to the planar theorists it is the seat of the Material Realm (see <a href="Material Realm" class="internal-link">Material Realm</a>).</p>

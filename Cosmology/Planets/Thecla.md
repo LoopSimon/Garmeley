@@ -40,6 +40,8 @@
  <strong>Cyracli</strong>
  <span>Thecla</span>
  </div>
+ <hr class="wiki-hr">
+	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Thecla.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Thecla is a world that circles <a href="The Sun" class="internal-link">the Sun</a> just outside the path of <a href="Dorcas" class="internal-link">Dorcas</a>. It is the second of the Sun's worlds that can be seen from the <a href="Globus" class="internal-link">Globus</a>, but only barely, and for most of history it was not certain that it could be seen at all. Its name is Cyracli, given to a smaller dot beside Dorcas that a few watchers of <a href="Cyraclion" class="internal-link">Cyraclion</a> claimed to see. The astronomers of <a href="Reanport" class="internal-link">Reanport</a> confirmed it as a body in 893PA.</p>
