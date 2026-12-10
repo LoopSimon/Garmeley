@@ -66,7 +66,7 @@
 	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Globus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
-<p>The Globus, sometimes called the Globe, is the world on which all the known peoples live: a large, heavy planet with a thick atmosphere, two moons in its sky, and a year of 400 days. It circles <a href="The Sun" class="internal-link">the Sun</a>, and to the planar theorists it is the seat of the Material Realm (see <a href="Material Realm" class="internal-link">Material Realm</a>).</p>
+<p>The Globus, sometimes called the Globe, is the world on which all the known peoples live: a large, heavy planet with a thick atmosphere, two moons in its sky, and a year of 400 days. It circles <a href="The Sun" class="internal-link">the Sun</a> as the fourth of the seven worlds of the <a href="Inaran System" class="internal-link">Inaran System</a>, and to the planar theorists it is the seat of the Material Realm (see <a href="Material Realm" class="internal-link">Material Realm</a>).</p>
 
 <p>The Globus is about 51,000 km around at the equator and about 16,200 km across, with a surface gravity of 1.27 g. It is somewhat less dense than a world of its weight would usually be, which suggests a smaller iron core. A stumble, a dropped blade or a breaking wave strikes harder than it would on a lighter world, although a stone falling from a great height lands more softly than might be expected, since the thick air slows it.</p>
 

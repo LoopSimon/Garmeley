@@ -36,7 +36,7 @@
 <p>Fisrael II, 353BA - 313BA</p>
 
 <h3>The Meter Dynasty</h3>
-<small>302BA - 1BA<small>
+<small>302BA - 1BA</small>
 <p>Meter I, 302BA - 279BA</p>
 <p>Meter II, 279BA - 210BA</p>
 <p>Jir-Meter I, 210BA - 121BA</p>
