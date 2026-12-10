@@ -22,14 +22,16 @@ jobs:
         with:
           fetch-depth: 0 # full history, so pages show real created/modified dates
       # The action builds from its own Quartz checkout, where a relative plugin path doesn't
-      # reach this repository: pin the in-repo plugin by absolute path (not committed).
+      # reach this repository: pin the in-repo plugins by absolute path (not committed).
       - name: Pin in-repo Quartz plugins
         run: |
           node -e '
             const fs = require("fs")
-            const dir = process.env.GITHUB_WORKSPACE + "/.quartz-plugins/ignore-html-links"
             const lock = JSON.parse(fs.readFileSync("quartz.lock.json", "utf8"))
-            lock.plugins["ignore-html-links"] = { source: dir, resolved: dir, commit: "local" }
+            for (const name of ["ignore-html-links", "wiki-theme"]) {
+              const dir = process.env.GITHUB_WORKSPACE + "/.quartz-plugins/" + name
+              lock.plugins[name] = { source: dir, resolved: dir, commit: "local" }
+            }
             fs.writeFileSync("quartz.lock.json", JSON.stringify(lock, null, 2))
           '
       - uses: quartz-community/action@v1
@@ -42,6 +44,14 @@ jobs:
                 enabled: true
                 order: 65
                 after: links
+              # The colour theme swatch and menu, Find on this page and the theme sent to embeds
+              # (.docs/design-guide.md): in the left toolbar after sun/moon, before Reader mode.
+              - source: ${{ github.workspace }}/.quartz-plugins/wiki-theme
+                enabled: true
+                layout:
+                  position: left
+                  priority: 32
+                  group: toolbar
 
   deploy:
     needs: build
