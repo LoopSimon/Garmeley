@@ -2,7 +2,6 @@
 [[Gethricism]]
 [[Church of Iztaw]]
 [[Urien]]
-[[Ur]]
 [[Iztaw]]
 [[Tripparch]]
 [[Starworship]]
