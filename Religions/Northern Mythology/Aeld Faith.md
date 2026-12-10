@@ -80,7 +80,7 @@
 <h3><a href="Vunru" class="internal-link">Vunru</a></h3>
 <p>The manifestation of fury and vengeance, Vunru is the animal left with no way out, the rage that overcomes a warrior in battle and the endless fall into vengeance and hatred.</p>
 <h3><a href="Yaalwe" class="internal-link">Yaalwe</a></h3>
-<p>Usually portrayed as a giant eagle, Yaalwe is the lord of the winds and in folklore the husband of Nyllena. He is fickle and proud and the father of all winged beasts.</p>
+<p>Usually portrayed as a giant eagle, Yaalwe is the lord of the winds and in folklore the husband of Nyllena. The disc of <a href="Dorcas" class="internal-link">Dorcas</a>, which crosses the low Sun at the end of winter, is called Yaalwe's Shadow in Nostroya as it is in Trykkerog.He is fickle and proud and the father of all winged beasts.</p>
 <h3><a href="Nyllena" class="internal-link">Nyllena</a></h3>
 <p>Known as the Saltmother, Nyllena is the weaver of ebb and flow, the Queen of the Waves and the personification of patience. She is the opposite of the restless Yaalwe, and when the two meet in love or in anger they summon storms.</p>
 <h3><a href="Asza" class="internal-link">Asza</a></h3>

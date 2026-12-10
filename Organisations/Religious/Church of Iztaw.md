@@ -6,6 +6,7 @@
 [[Deacon]]
 [[Trinicism]]
 [[Kethricism]]
+[[High-Bisops of Iztaw]]
 %%
 <div class="wiki-infobox">
  <h4 class="wiki-header">Church of Iztaw</h4>
@@ -45,7 +46,7 @@
 <p>The wealth of the Church and its hold on the faithful have often led observers to treat it as little less than a nation of its own, and for many decades of history the High-Bisop was a more powerful man in <a href="Vihr" class="internal-link">Vihr</a> than the King in Zavlech. Agents of the Church are said to take on every shape and guise, working from the light of the altar as much as from the shadows of an alleyway. Above all else the clergy values discretion, so its methods and its part in events are usually left to speculation.</p>
 <h2>Ranks of the Clergy</h2>
 <h3>High-Bisop of Iztaw</h3>
-<p>The High-Bisop of Iztaw is the head of the Gethric Church and the foremost authority on all matters of canonical law and theological judgement. He is elected for life by the Bishops upon the death of his predecessor, although not every Bishop's vote counts the same. The High-Bisop is usually also the ruler of the realm of <a href="Iztaw" class="internal-link">Iztaw</a>, and so formally a subject of the Ras of <a href="Vihr" class="internal-link">Vihr</a>.</p>
+<p>The High-Bisop of Iztaw is the head of the Gethric Church and the foremost authority on all matters of canonical law and theological judgement. Eighty-one men have held the office since Volboris (see <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a>). He is elected for life by the Bishops upon the death of his predecessor, although not every Bishop's vote counts the same. The High-Bisop is usually also the ruler of the realm of <a href="Iztaw" class="internal-link">Iztaw</a>, and so formally a subject of the Ras of <a href="Vihr" class="internal-link">Vihr</a>.</p>
 <h3>Archbishop, Primat and Patriarch</h3>
 <p>Certain Bishops are ordained as Archbishops and made responsible for an entire region. They are usually more important and influential than the Bishops beneath them, although exceptions have been made for especially important municipalities. Archbishops vote in the election of the High-Bisop, and their votes weigh significantly more than those of other Bishops.</p>
 <p>A Primat is a device by which the Church still formally considers itself the head of the territories it lost in the <a href="The Great Schism" class="internal-link">Great Schism</a> of 764PA, when the western churches broke away to form <a href="Trinicism" class="internal-link">Trinicism</a>. In the eyes of Iztaw a Primat is an Archbishop who has no vote in the election of the High-Bisop but is still acknowledged as a high-ranking servant of the Prophet. The Primati are named only for the sees that were lost in the Schism and have no counterpart among the Trinicists, whose church has no Archbishops, although some of its Bishops still carry the old titles of their sees as honours without any dominion. The Patriarchs of <a href="Kethricism" class="internal-link">Kherova and Azuvke</a> are given a similar honorific standing.</p>

@@ -13,7 +13,11 @@
  <h4 class="wiki-header">The Tis</h4>
  <div class="wiki-row">
  <strong>Type</strong>
- <span>Rocky, carbon-rich comet, broken apart</span>
+<span>Rocky, carbon-rich comet, broken apart</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Origin</strong>
+ <span><a href="Aunas Ring" class="internal-link">Aunas Ring</a></span>
  </div>
  <div class="wiki-row">
  <strong>Broke Apart</strong>
@@ -57,7 +61,7 @@
 <p>The Tis was a comet, and it no longer exists as one. About 75,000 years ago it came in toward the Sun, broke apart a few weeks before it reached the world, and fell on the moon and the planet in pieces. Its main body struck <a href="Luna Major" class="internal-link">Luna Major</a>, the largest piece to reach the world ruined a part of <a href="Aisligos" class="internal-link">Aisligos</a>, and the rest fell as fireballs and meteorites or missed the world altogether. What missed still circles the Sun, and the <a href="Globus" class="internal-link">Globus</a> meets its dust every year and its larger fragments every few centuries.</p>
 
 <h2>The Breaking</h2>
-<p>The Tis was a rocky comet, a mix of stone and ice rich in carbon, and not the loose snowball that burns away on the way in. The heat of the Sun cracked it a few weeks before it arrived and strung its pieces out along its path, and the Globus and Luna Major swept through that line within a few hours of each other. The main body, a block 1 to 2 km across, struck the far side of Luna Major and left a crater 20 to 30 km wide on the face that never turns toward the world. Smaller pieces, from a few metres to about ten metres across, fell on the Globus as bright fireballs, airbursts and meteorites. The rest of the comet missed and went on around the Sun.</p>
+<p>The Tis came from the <a href="Aunas Ring" class="internal-link">Aunas Ring</a>, the belt of icy bodies around and beyond <a href="Vodal" class="internal-link">Vodal</a>, until the pull of Vodal set it on a long path toward the Sun that takes some 260 years to complete. It was a rocky comet, a mix of stone and ice rich in carbon, and not the loose snowball that burns away on the way in. The heat of the Sun cracked it a few weeks before it arrived and strung its pieces out along its path, and the Globus and Luna Major swept through that line within a few hours of each other. The main body, a block 1 to 2 km across, struck the far side of Luna Major and left a crater 20 to 30 km wide on the face that never turns toward the world. Smaller pieces, from a few metres to about ten metres across, fell on the Globus as bright fireballs, airbursts and meteorites. The rest of the comet missed and went on around the Sun.</p>
 
 <h2>The Tisrock</h2>
 <p>The largest piece to reach the world was the Tisrock, between 30 and 100 metres across, and it fell in Aisligos. The blow was terrible but local, a crater a kilometre or two wide or a blast that flattened a whole region, and the rest of the world did not feel it. In Aisligos it ended an age. The Age of Roil, the long time of elemental rule and primordial chaos, ended with the Tisrock, for the primordial beings that ruled the land died in its fire, and the land rested afterwards. After so many ages the crater is worn down, but a layer of strange rock and a scatter of meteorites still mark where it fell.</p>

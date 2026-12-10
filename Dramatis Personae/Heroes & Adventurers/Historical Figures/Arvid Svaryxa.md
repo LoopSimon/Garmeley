@@ -3,15 +3,11 @@
 [[Huscarl]]
 [[Leifr the Sundersong]]
 [[Lotung]]
-[[Unðimaðr]]
-[[Troll]]
-[[Giant]]
-[[Halgrach]]
-[[Sallesand]]
+[[Unðimaðr
 [[Olaf the Old]]
 [[Jallbreg]]
-[[Wermia]]
 [[Bykmåli]]
+[[Star-iron]]
 %%
 <div class="wiki-infobox">
  <h4 class="wiki-header">Arvid Svaryxa</h4>
@@ -54,7 +50,7 @@
 
 <h2>Arms</h2>
 <h3>The Axe</h3>
-<p>To the eye the axe of Arvid Svaryxa looked like a well-forged but otherwise mundane weapon. It was neither a runeblade nor the enchanted work of a smith. The truly remarkable part of it was the head, its metal, or whatever else it may be, which holds a light within it. Rumour holds that it was forged by the <a href="Giant" class="internal-link">Giants</a> of old out of a star that had fallen from the sky. Its light attracts the shadows and the darkness around it, and Arvid learned to use them.</p>
+<p>To the eye the axe of Arvid Svaryxa looked like a well-forged but otherwise mundane weapon. It was neither a runeblade nor the enchanted work of a smith. The truly remarkable part of it was the head, its metal, or whatever else it may be, which holds a light within it. Rumour holds that it was forged by the <a href="Giant" class="internal-link">Giants</a> of old out of a star that had fallen from the sky, though if it is <a href="Star-iron" class="internal-link">star-iron</a>, it is like no other piece known. Its light attracts the shadows and the darkness around it, and Arvid learned to use them.</p>
 <p>Arvid was first and foremost a warrior, and he could hold his own against any foe without relying on the arts of <a href="Lotung" class="internal-link">Lölkyng</a>. But he was also touched by magic, and he used the axe to channel it. He wove spells into his strikes as he fought, and the darkness that gathered around the head of the axe became a weapon in his hands, blinding his enemies, cloaking his movements and lending his blows a reach and a weight that no ordinary warrior could match. How the axe came to him is not recorded.</p>
 <h3>The Ormfjäll</h3>
 <p>Arvid's tunic is known as the Ormfjäll. It is rumoured to have been made from the hide of the great lindwurms and to have granted its wearer great powers. Together with his helmet it is the only part of his war gear known to have survived him. The helmet is still kept in Sallesand, while the Ormfjäll was worn by later heroes, among them Sivdil the Tall and <a href="Gorm of Syttr" class="internal-link">Gorm of Syttr</a> in the <a href="Great Quarrel" class="internal-link">Great Quarrel</a>, and its present whereabouts are unknown.</p>
