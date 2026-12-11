@@ -10,7 +10,7 @@
 // building it.
 
 import { jsx } from "preact/jsx-runtime"
-import { defaults, eligiblePages, schedule, dateKey, addDays, pathToRoot } from "../pick.js"
+import { defaults, eligiblePages, pinnedPages, schedule, dateKey, addDays, pathToRoot } from "../pick.js"
 import { inlineScript, afterDOMLoaded } from "../client.js"
 
 // The picks every page carries: from yesterday to the day after tomorrow (UTC), which covers
@@ -27,7 +27,7 @@ const PageOfTheDay = (userOpts) => {
     let near = nearFor.get(allFiles)
     if (!near) {
       const pages = eligiblePages(allFiles, opts)
-      near = schedule(pages, addDays(dateKey(new Date()), -1), NEAR_DAYS)
+      near = schedule(pages, addDays(dateKey(new Date()), -1), NEAR_DAYS, pinnedPages(allFiles).byDate)
       nearFor.set(allFiles, near)
     }
     // The day of the build (UTC) is the second day of `near`.

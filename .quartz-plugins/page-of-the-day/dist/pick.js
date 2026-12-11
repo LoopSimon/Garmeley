@@ -5,8 +5,11 @@
 // the same date, and the choice stays put when the wiki changes: a new page takes over a day only
 // if it scores highest on it, and removing a page only moves the days it had. So a deploy in the
 // middle of the day (the vault backs up every few minutes) almost never changes today's page.
-// Pages can come back: with ~830 eligible pages, about 1 day in 28 shows a page that was also
+// Pages can come back: with ~820 eligible pages, about 1 day in 28 shows a page that was also
 // shown in the month before.
+//
+// A page can also be pinned to dates with the property `featured-on` (a date, or a list of them):
+// on those dates it is the page of the day, whatever the hashes say.
 //
 // Plain JavaScript without dependencies, so Quartz can load it without building it.
 
@@ -25,6 +28,8 @@ export const defaults = {
 
 // The frontmatter key a page can set to opt out (false) or in, whatever its length (true).
 export const FRONTMATTER_KEY = "page-of-the-day"
+// The frontmatter key that pins a page to dates: "2026-12-12", or a list of such dates.
+export const PIN_KEY = "featured-on"
 
 const WORD = /[\p{L}\p{N}]+/gu
 
@@ -67,6 +72,73 @@ export function ineligibleReason(file, opts = defaults) {
   if (fm[FRONTMATTER_KEY] === true) return null
   if (countWords(file.text) < minWords) return "too short"
   return null
+}
+
+// Why a page can't be pinned with `featured-on`, or null if it can. A pin is a deliberate choice,
+// so it overrides the word count, the exclude list and `page-of-the-day: false`; but the page
+// must still be a note readers can open.
+export function unpinnableReason(file) {
+  const slug = file?.slug
+  if (typeof slug !== "string" || slug === "") return "no slug"
+  if (typeof file.relativePath !== "string" || !file.relativePath.toLowerCase().endsWith(".md"))
+    return "not a note"
+  if (slug === "index" || slug.endsWith("/index")) return "folder or home page"
+  const fm = file.frontmatter ?? {}
+  if (file.encrypted === true || fm.password !== undefined) return "protected"
+  if (file.unlisted === true || fm.unlisted === true) return "unlisted"
+  return null
+}
+
+// The dates in a `featured-on` value, as "YYYY-MM-DD", and the values that aren't dates. Takes
+// a date ("2026-12-12", or a date and time, which counts as its date), a list of them, or a Date.
+export function parsePinDates(value) {
+  const dates = []
+  const invalid = []
+  const list = value === undefined || value === null || value === "" ? [] : Array.isArray(value) ? value : [value]
+  for (const v of list) {
+    let key
+    if (v instanceof Date && !Number.isNaN(v.getTime())) key = dateKey(v)
+    else if (typeof v === "string" && /^\d{4}-\d{2}-\d{2}(?:$|[T ])/.test(v.trim())) key = v.trim().slice(0, 10)
+    // 2026-02-30 is not a date: it must survive a round trip.
+    if (key && !Number.isNaN(Date.parse(key + "T00:00:00Z")) && addDays(key, 0) === key) {
+      if (!dates.includes(key)) dates.push(key)
+    } else if (v !== null && v !== "") invalid.push(String(v))
+  }
+  return { dates, invalid }
+}
+
+// The pinned pages by date (Map "YYYY-MM-DD" -> pages), and what was wrong with any pins, for the
+// build log: values that aren't dates, pins on pages readers can't open, and dates with more than
+// one page (the page with the highest score wins, as on any other day).
+export function pinnedPages(allFiles) {
+  const byDate = new Map()
+  const problems = []
+  const seen = new Set()
+  for (const file of allFiles ?? []) {
+    const value = file?.frontmatter?.[PIN_KEY]
+    if (value === undefined || value === null || seen.has(file.slug)) continue
+    seen.add(file.slug)
+    const where = file.relativePath ?? file.slug
+    const { dates, invalid } = parsePinDates(value)
+    for (const v of invalid) problems.push(`${where}: ${PIN_KEY} "${v}" is not a date (use YYYY-MM-DD)`)
+    if (dates.length === 0) continue
+    const reason = unpinnableReason(file)
+    if (reason) {
+      problems.push(`${where}: ${PIN_KEY} ignored, the page is ${reason}`)
+      continue
+    }
+    const page = { slug: file.slug, title: pageTitle(file), section: pageSection(file), description: pageDescription(file) }
+    for (const d of dates) {
+      if (!byDate.has(d)) byDate.set(d, [])
+      byDate.get(d).push(page)
+    }
+  }
+  for (const [d, pages] of byDate) {
+    pages.sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0))
+    if (pages.length > 1)
+      problems.push(`${d}: ${pages.length} pages are pinned (${pages.map((p) => p.title).join(", ")}); ${pickFor(d, pages).title} wins`)
+  }
+  return { byDate, problems }
 }
 
 export function pageTitle(file) {
@@ -167,8 +239,11 @@ export function score(key, slug) {
   return createHash("sha256").update(`page-of-the-day\n${key}\n${slug}`).digest("hex")
 }
 
-// The page of the day for the date `key` ("YYYY-MM-DD"), or undefined if there are no pages.
-export function pickFor(key, pages) {
+// The page of the day for the date `key` ("YYYY-MM-DD"), or undefined if there are no pages: a
+// page pinned to that date if there is one (`pinned`, from pinnedPages), else the best scoring.
+export function pickFor(key, pages, pinned) {
+  const candidates = pinned?.get(key)
+  if (candidates?.length) pages = candidates
   let best
   let bestScore = ""
   for (const page of pages) {
@@ -182,14 +257,19 @@ export function pickFor(key, pages) {
 }
 
 // The picks for `days` days from `start` ("YYYY-MM-DD"): the pages picked at least once, as
-// [slug, title, section, description], and for each day the index of its page in that list.
-export function schedule(pages, start, days) {
+// [slug, title, section, description], and for each day the index of its page in that list
+// (null on a day without one, which only happens when no page can be picked at all).
+export function schedule(pages, start, days, pinned) {
   const used = []
   const index = new Map()
   const picks = []
-  if (pages.length === 0) return { start, pages: used, picks }
+  if (pages.length === 0 && !pinned?.size) return { start, pages: used, picks }
   for (let i = 0; i < days; i++) {
-    const page = pickFor(addDays(start, i), pages)
+    const page = pickFor(addDays(start, i), pages, pinned)
+    if (!page) {
+      picks.push(null)
+      continue
+    }
     if (!index.has(page.slug)) {
       index.set(page.slug, used.length)
       used.push([page.slug, page.title, page.section ?? "", page.description ?? ""])

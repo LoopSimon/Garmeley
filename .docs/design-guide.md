@@ -199,6 +199,11 @@ Link previews never open on touch.
   the paths in the deploy's `exclude` list (Changelog, Glossary, the ruler lists, the Pathfinder statblocks, the two
   pages marked outdated). A page
   opts out with the property `page-of-the-day: false`, or in, whatever its length, with `page-of-the-day: true`.
+  To choose the page for a date, give that page the property `featured-on` with the date (`2026-12-12`, Obsidian's
+  Date type) or a list of dates: on those dates it is the page of the day, whatever its length, the exclude list or
+  `page-of-the-day: false` say; never on an unlisted or protected page. It shows once the vault backup has pushed and
+  the site has rebuilt (a few minutes). Two pages on one date: one of them wins, and the build log says so, with any
+  value that isn't a date.
 - **Backlinks**: a plain list of page titles with their folder in 12 px `on-surface-variant`; empty, it says *No other
   page links here.*
 - **Reader mode** hides the drawer and the rail and keeps the article where it was on the page.

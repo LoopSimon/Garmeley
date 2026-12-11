@@ -11,8 +11,10 @@ import {
   isExcluded,
   pageDescription,
   pageSection,
+  parsePinDates,
   pathToRoot,
   pickFor,
+  pinnedPages,
   schedule,
 } from "../dist/pick.js"
 
@@ -192,4 +194,58 @@ test("pathToRoot matches Quartz's", () => {
   assert.equal(pathToRoot("changelog"), ".")
   assert.equal(pathToRoot("bestiary/ogre"), "..")
   assert.equal(pathToRoot("a/b/c"), "../..")
+})
+
+test("parsePinDates takes a date, a date and time, a list or a Date, and reports the rest", () => {
+  assert.deepEqual(parsePinDates("2026-12-12"), { dates: ["2026-12-12"], invalid: [] })
+  assert.deepEqual(parsePinDates("2026-12-12T09:30"), { dates: ["2026-12-12"], invalid: [] })
+  assert.deepEqual(parsePinDates(["2026-12-12", "2026-12-13", "2026-12-12"]), { dates: ["2026-12-12", "2026-12-13"], invalid: [] })
+  assert.deepEqual(parsePinDates(new Date("2026-12-12T00:00:00Z")), { dates: ["2026-12-12"], invalid: [] })
+  assert.deepEqual(parsePinDates(["2026-02-30", "tomorrow", 20261212]), { dates: [], invalid: ["2026-02-30", "tomorrow", "20261212"] })
+  assert.deepEqual(parsePinDates(null), { dates: [], invalid: [] })
+  assert.deepEqual(parsePinDates(""), { dates: [], invalid: [] })
+})
+
+test("a page pinned with featured-on is the page of the day on its dates only", () => {
+  const files = [note("a/stub", { text: "short", frontmatter: { title: "Stub", "featured-on": ["2026-12-12", "2026-12-14"] } })]
+  const { byDate, problems } = pinnedPages(files)
+  assert.deepEqual(problems, [])
+  // A pin overrides the word count (and the exclude list and page-of-the-day: false).
+  assert.equal(pickFor("2026-12-12", pool, byDate).slug, "a/stub")
+  assert.equal(pickFor("2026-12-14", pool, byDate).slug, "a/stub")
+  assert.equal(pickFor("2026-12-13", pool, byDate).slug, pickFor("2026-12-13", pool).slug)
+  const s = schedule(pool, "2026-12-11", 5, byDate)
+  const titles = s.picks.map((i) => s.pages[i][1])
+  assert.equal(titles[1], "Stub")
+  assert.equal(titles[3], "Stub")
+  assert.notEqual(titles[2], "Stub")
+  const opted = pinnedPages([note("b/out", { frontmatter: { "page-of-the-day": false, "featured-on": "2026-12-12" } })])
+  assert.equal(pickFor("2026-12-12", pool, opted.byDate).slug, "b/out")
+})
+
+test("pins on pages readers can't open, bad dates and clashes are reported", () => {
+  const { byDate, problems } = pinnedPages([
+    note("secret", { frontmatter: { password: "x", "featured-on": "2026-12-12" } }),
+    note("hidden", { unlisted: true, frontmatter: { "featured-on": "2026-12-12" } }),
+    note("typo", { frontmatter: { "featured-on": "12/12/2026" } }),
+    note("x/one", { frontmatter: { title: "One", "featured-on": "2026-12-20" } }),
+    note("x/two", { frontmatter: { title: "Two", "featured-on": "2026-12-20" } }),
+  ])
+  assert.equal(byDate.has("2026-12-12"), false)
+  assert.equal(byDate.get("2026-12-20").length, 2)
+  const winner = pickFor("2026-12-20", pool, byDate).title
+  assert.ok(["One", "Two"].includes(winner))
+  assert.deepEqual(problems, [
+    "secret.md: featured-on ignored, the page is protected",
+    "hidden.md: featured-on ignored, the page is unlisted",
+    'typo.md: featured-on "12/12/2026" is not a date (use YYYY-MM-DD)',
+    `2026-12-20: 2 pages are pinned (One, Two); ${winner} wins`,
+  ])
+})
+
+test("schedule with pins but no other pages leaves the other days empty", () => {
+  const { byDate } = pinnedPages([note("a/only", { frontmatter: { "featured-on": "2026-12-12" } })])
+  const s = schedule([], "2026-12-11", 3, byDate)
+  assert.deepEqual(s.picks, [null, 0, null])
+  assert.equal(s.pages[0][0], "a/only")
 })
