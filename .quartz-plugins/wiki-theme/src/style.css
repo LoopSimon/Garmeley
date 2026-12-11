@@ -379,3 +379,115 @@
     min-height: 44px;
   }
 }
+
+/* Click to enlarge (lightbox.ts): images in an article that aren't links show a zoom cursor. */
+article img:not(a img):not(button img) {
+  cursor: zoom-in;
+}
+.popover img {
+  cursor: auto;
+}
+
+/* The enlarged image: a full-window dialog over a scrim, the picture centred and as large as fits (16 px off the
+   edges), never past its own size. It fades and grows from 97% in, and leaves faster, like the search dialog. */
+.wiki-lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 16px;
+  box-sizing: border-box;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-out;
+  outline: none;
+  opacity: 0;
+  transition:
+    opacity var(--dur-exit) var(--ease-exit),
+    overlay var(--dur-exit) allow-discrete,
+    display var(--dur-exit) allow-discrete;
+}
+.wiki-lightbox:not([open]) {
+  display: none;
+}
+.wiki-lightbox::backdrop {
+  background: color-mix(in srgb, #000 80%, transparent);
+  opacity: 0;
+  transition:
+    opacity var(--dur-exit) var(--ease-exit),
+    overlay var(--dur-exit) allow-discrete,
+    display var(--dur-exit) allow-discrete;
+}
+.wiki-lightbox-img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: var(--elev-2);
+  scale: 0.97;
+  transition: scale var(--dur-exit) var(--ease-exit);
+}
+.wiki-lightbox[open],
+.wiki-lightbox[open]::backdrop {
+  opacity: 1;
+  transition:
+    opacity var(--dur-enter) var(--ease-enter),
+    overlay var(--dur-enter) allow-discrete,
+    display var(--dur-enter) allow-discrete;
+}
+.wiki-lightbox[open] .wiki-lightbox-img {
+  scale: 1;
+  transition: scale var(--dur-enter) var(--ease-enter);
+}
+@starting-style {
+  .wiki-lightbox[open],
+  .wiki-lightbox[open]::backdrop {
+    opacity: 0;
+  }
+  .wiki-lightbox[open] .wiki-lightbox-img {
+    scale: 0.97;
+  }
+}
+.wiki-lightbox-close {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: color-mix(in srgb, #000 45%, transparent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.wiki-lightbox-close:hover {
+  background: color-mix(in srgb, #000 60%, transparent);
+}
+.wiki-lightbox-close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+/* The page behind keeps still while the picture is up. */
+html.wiki-lightbox-open {
+  overflow: hidden;
+}
+@media (pointer: coarse) {
+  .wiki-lightbox-close {
+    width: 44px;
+    height: 44px;
+  }
+}

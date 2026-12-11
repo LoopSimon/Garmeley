@@ -3,6 +3,7 @@
 import { DEFAULT_SEED, ROLES, schemeFromSeed } from "./hct";
 import { CACHE_KEY, MODE_KEY, applyVars, modeShowing, readCache, type Cache, type Vars } from "./shared";
 import "./find";
+import "./lightbox";
 
 /** The globe editor's presets (src/shared/theme-prefs.ts), in its order. */
 const PRESETS: { name: string; seed: string }[] = [
