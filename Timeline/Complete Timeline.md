@@ -12,7 +12,7 @@
 	        <div class="timeline-item" data-date="4.4B BA">The heat of the Sun strips Thecla of its air, leaving the bare core of a giant</div>
 	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it</div>
 	        <div class="timeline-item" data-date="4.2B BA">Luna Major, born close above Inara, draws slowly outward, while the day of Inara, only a few hours long at first, lengthens as the moon recedes</div>
-	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons; the inner Abdiesi later gather from the debris</div>
+	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons, of which only Piar survives; the inner Abdiesi later gather from the debris</div>
 	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound Inara and Luna Major for some hundred million years, leaving great basins on the face of the moon</div>
 	        <div class="timeline-item" data-date="3.8B BA">The young Sun shines about a quarter weaker than it does today, and only the thick early air, rich in carbon dioxide, keeps the seas from freezing</div>
 	        <div class="timeline-item" data-date="3.6B BA">Lava wells up from within Luna Major and floods the basins of the bombardment, setting into the dark plains that still mark its face</div>
