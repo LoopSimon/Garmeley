@@ -188,8 +188,9 @@ Link previews never open on touch.
 - **Link previews**: a card (`surface-container-high`, 16 px radius, at most 480 × 360 px) after 300 ms hover on an
   internal link, gone 150 ms after the pointer leaves both. Keyboard focus doesn't open them; touch never does.
 - **Enlarged images**: click an image in an article (not one that is a link) to see it over a black 80% scrim, as large
-  as the window allows 16 px off its edges but never past its own size, 12 px radius. A click anywhere, Esc or the
-  close button (top right) puts it away. It fades and grows from 97% like the search dialog.
+  as the window allows 16 px off its edges but never past its own size, 12 px radius. A click on the picture zooms in
+  on that spot (to its own size, 2× to 8×; drag or scroll to pan) and another click zooms back out. A click on the
+  scrim, Esc or the close button (top right) puts it away. It fades and grows from 97% like the search dialog.
 - **Graph view**: a card in the rail, local graph only. Nodes `outline`, the current page `primary`, visited pages
   `secondary`, links `outline-variant` at 35%, labels `on-surface-variant` 12 px. The expand button opens the global
   graph as a full-screen dialog (Esc closes). With `prefers-reduced-motion`, the layout settles without animating.
