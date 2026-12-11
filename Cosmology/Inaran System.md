@@ -55,7 +55,9 @@
 <p>The Inaran System is <a href="The Sun" class="internal-link">the Sun</a> together with everything that circles it: seven worlds, their moons, two belts of smaller bodies and a vast cloud of comets. The <a href="Globus" class="internal-link">Globus</a> is the fourth world from the Sun. Three scorched worlds circle far inside its path, hugging the Sun, while three cold worlds circle far outside it. Most of the system cannot be seen without a telescope, and in 927PA the peoples of the Globus know only part of it.</p>
 
 <p>The system is lopsided. The three inner worlds all crowd within about 7 million km of the Sun, while the Globus circles at about 159 million km. Beyond it the space grows vast: <a href="Palam" class="internal-link">Palam</a> lies about ten times as far out, <a href="Vodal" class="internal-link">Vodal</a> nearly thirty times, and <a href="Agia" class="internal-link">Agia</a> farther still. Light from the Sun takes about nine minutes to reach the Globus and more than four hours to reach Vodal.</p>
-
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/InaraSystem.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+</div>
+<small><i>The Inaran System</i></small>
 <h2>The Sun</h2>
 <p>The Sun is a yellow star about 4.6 billion years old, and it holds almost all of the mass of the system. Every world circles it in the same direction, though not all in the same plane. Its light and warmth decide what each world is like. The inner worlds are hot enough to melt rock, the outer worlds are colder than any winter the Globus has known, while the Globus between them is kept mild by its thick air (see <a href="The Sun" class="internal-link">The Sun</a>).</p>
 
