@@ -1242,6 +1242,12 @@ article::after {
   .explorer .mobile-explorer svg {
     stroke: role(on-surface);
   }
+  // Quartz reserves 34px even for the 44px menu button. Keep its hit area clear of Search.
+  @media (pointer: coarse) {
+    .sidebar.left .explorer {
+      flex: 0 0 44px;
+    }
+  }
   .explorer .explorer-content {
     background: role(surface-container-low);
   }
