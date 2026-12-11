@@ -60,7 +60,7 @@
 <span><a href="Church of Iztaw" class="internal-link">Church of Iztaw</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/OrthelII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="OrthelII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Orthel II, born Janek zi Wogrov, is the eighty-first High-Bisop of <a href="Iztaw" class="internal-link">Iztaw</a> and the head of the <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a>, the highest office of <a href="Gethricism" class="internal-link">High Gethricism</a>, which he has held since his election in 915PA. A younger son of House Wogrov of <a href="Rovgi" class="internal-link">Rovgi</a>, he rose through the Church as a lawyer of the clerical courts, a famed healer of curses in his youth, Vicar at Zavlech and Archbishop of Vihr, and he was chosen as a man of compromise in a divided conclave. His reign has seen the trial of <a href="Kabernos" class="internal-link">Vinfried Kabernos</a>, the Bull of the Righteous Fire and the <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a>. He is held to be a careful and even timid man who has never been caught on the wrong side of a question, and who dares not oppose <a href="Vormil III" class="internal-link">Vormil III</a> in the open. Some at court suspect that the timidity is a mask.</p>  
 <h2>Early Life</h2>  

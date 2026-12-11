@@ -48,7 +48,7 @@
  <strong>Formed</strong>
  <span>ca. 460PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Qahorifed_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Qahorifed_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>The Qahori Federation is the largest surviving community of the <a href="Orc" class="internal-link">Qari</a> who once called the island of Qa their home, a maritime federation on the Qahori Archipelago in the Niryd Sea, north of <a href="Il Haena" class="internal-link">Il-Haena</a>. The islands were divided among several individual chiefdoms, often in conflict in the past, until they were united by the House of Tihiok under one Sandimar, the king-title of old Qa. Excellent seafarers, many of the Qahori have given up the great dream of reconquering the Lost Lands of Qa and instead search for luck in the southern oceans of Behera.</p>

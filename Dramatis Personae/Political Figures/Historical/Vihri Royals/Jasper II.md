@@ -55,7 +55,7 @@
 <span>zi Zav</span>  
 </div>  
 <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/JasperII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="JasperII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>  
 <p>Jasper II zi Zav, called the Old, was Ras of <a href="Vihr" class="internal-link">Vihr</a> from 299PA until his death in 339PA. He came to the throne in the middle of the <a href="Vihri-Reani War" class="internal-link">Vihri-Reani War</a>, on the day his elder brother Viago III fell at the Battle of the Pilv, and he won the war that had killed his brother. His reign of forty years is the longest in the history of the House of Zav, and the peace that followed it is remembered as the most stable stretch of the dynasty. It was also the time in which the <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a> grew into the power that would hold his great-grandson Zervind II in 377PA.</p>  
 <h2>Early Life</h2>  

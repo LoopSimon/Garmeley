@@ -19,7 +19,7 @@
 <div class="battle-col-left">2,100</div>
 <div class="battle-col-right">5,400</div>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Penzuhur.jpeg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<img src="Penzuhur.jpeg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <div class="wiki-row">Lorem Ipsum</div>
 </div>
 

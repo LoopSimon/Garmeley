@@ -46,8 +46,7 @@
  <span>Hidja</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Luna
-	Minor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="LunaMinor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Luna Minor is the small moon of the world, a loose heap of rubble about 10 km across on average, roughly 12 by 10 by 8 km, that circles <a href="Luna Major" class="internal-link">Luna Major</a> rather than the <a href="Globus" class="internal-link">Globus</a> itself. It is a young moon, formed about 120,000 years ago from the wreckage of a great impact on Luna Major, and it is the only moon in the sky that can be seen moving around another.</p>

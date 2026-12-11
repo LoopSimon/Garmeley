@@ -38,7 +38,7 @@
         <span><a href="Ashcult" class="internal-link">Ashcult of Sochor</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Hien Ro.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Hien Ro.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Nophoy "Ngalas" Hien-Ro is the acting Osafar of Sochor, the highest office of the Church of <a href="Sochor" class="internal-link">Sochorism</a> and the Voice of Ash for all his worshippers. He resides within the <a href="Great Kiln" class="internal-link">Great Kiln</a> and is the spiritual leaderof most inhabitants of <a href="Kaito" class="internal-link">Kaito</a> and the Purple Sea. Unlike his predecessor Pyon Meley, Hien-Ro is decidedly political and has declared the New World of <a href="Sirenna" class="internal-link">Sirenna</a> the destined paradise of the children of Sochor and called for all devout worshippers to support any undertaking that would douse the southern continent in Sochors holy ashes.</p>

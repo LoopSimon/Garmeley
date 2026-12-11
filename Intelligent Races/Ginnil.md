@@ -2,7 +2,7 @@
 [[Durfall]]
 %%
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ginnil.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Ginnil.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>A Ginnil of the Durfall</i></small>
 </div>
 <p>The Ginnil are the grastropod inhabitants of the Durfall, their forms combining iconic hardshell they use as housing and protection as well as their iconic mucus covered bodies themselves that allow them to traverse the treacherous Durfall as no other species can. The Ginnil are isolationist and display middling care for other lifeforms, but engage in symbiotic  relationships with various Narzoi communities near the Durfall, acting as guides and caravaners through the Clouds.</p>

@@ -49,7 +49,7 @@
  <strong>Formed</strong>
  <span>788PA</span>
  </div>
-  <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Abaleq_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+  <img src="Abaleq_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Abaleq is the Orcish kingdom of the Fazaar Isles, in the sea east-south-east of <a href="Il Haena" class="internal-link">Il-Haena</a> and beyond the Federation city of Yaran on the isle of Eheribi. In the 8th century it entrenched itself as a sedentary, proper Orcish kingdom, set up in the ancient style of Qa under a Sandimar, like the <a href="Qarzi" class="internal-link">Qarzi</a>, after breaking away from the <a href="Qahori" class="internal-link">Qahori Federation</a> in a religious schism. It is the only state of the <a href="Path of the Second Moon" class="internal-link">Path of the Second Moon</a>, the faith of the Zolraii, which almost all other Orcs hold to be absolute heresy.</p>

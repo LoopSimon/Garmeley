@@ -40,7 +40,7 @@
         <strong>Formed</strong>
         <span>719PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Grynborg_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Grynborg_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>Grynborg is the oldest human settlement in the continental sphere of Aisligos, founded in 719PA by Skori and Olbellinge sailors on the Gerjodi Islands, a chain of mountainous outcroppings in the cold northern waters of the Tirean Ocean. The islands were claimed by the Kingdom of <a href="Baeling" class="internal-link">Baeling</a> in the early years, which helped fund and build up the fledgling colony, but following the great plague quarantine of 820PA that cut Grynborg off from its old world patrons, Baeling and the other founding powers gradually withdrew their interest and left the settlement to its own devices.</p> 

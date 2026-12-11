@@ -8,7 +8,7 @@
 [[Vihr]]
 [[Church of Iztaw]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Xerental_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Xerental_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Rune of the Xerental</i></small>
 </div>
 <p>The Xerental are the commercial arm of the Hold of <a href="Xer-Kol" class="internal-link">Xer-Kol</a>. Initially a private cartel within the hold that controlled a large portion of the export business with Vihr and Urland, the Xerental eventually grew so large and influential that it was subsumed by the official hold administration, and it now functions essentially as the hold's ministry for trade and finance. The symbol of the Xerental is the Basalt Sun of <a href="Terem-Zal" class="internal-link">Xer-Higrid</a>, a white sun with six flares emitting from it.</p>

@@ -33,7 +33,7 @@
         <span><a href="Kareli Hierarchy" class="internal-link">Kareli Hierachy</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kobmage.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Kobmage.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Anir Ghiraspir is the current Storogast of Aznyr and as such one of the leading scholars and voices in the realm of south-nirydian Artificery, even by his friends he is at best described as eccentric and strange, but the Bihra is by no means malicious or out to do harm. His fascination with the power of the Skies, the Lightning Storms that are so common in the Kareli lands between the Lim dul Peaks and the Nirydian Sea, have defined his life and career and led to him pleading with the leader of the Karaeli, Hierarch Lazai, to establish his own school of applied and experimental energies, an endeavour happily founded by the magnanimous and incredibly rich Hierarch.</p>

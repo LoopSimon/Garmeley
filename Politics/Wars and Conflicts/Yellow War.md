@@ -50,7 +50,7 @@
 <p>The Yellow Moor had been a source of friction between Grevenna and Kherova for decades before open war broke out. The moor's sparse but strategically positioned communities, the trade routes running through the Opuzna delta toward the Pilvian Gulf, and the competing claims had produced a steady accumulation of border skirmishes, disputed levies and unresolved grievances that no diplomatic settlement had managed to permanently resolve. When a border skirmish in 660PA escalated beyond what either court could contain, the war that had been building for a generation arrived. What transformed a manageable escalation into a full commitment of forces was Khat Tiblin VII, newly consolidated on a throne he had claimed through clerical endorsement and careful politicking rather than military demonstration, and acutely aware that the splintered Kherovan noble houses needed a common cause before they found a reason to question his rule. He committed Kherova's full strength immediately, before any diplomatic channel could cool the situation. The war was his choice as much as its cause.</p>
 
 <h2>Tark Fields and the Siege of Kulum</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Thawblade.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Thawblade.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Hannah "Thawblade" of Krav</i></small>  
 </div>
 
@@ -59,7 +59,7 @@
 
 <h2>The Yevan Line and the Unbroken City</h2>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Moorfight.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Moorfight.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>War in the Moor</i></small>  
 </div>
 <p>The middle years of the Yellow War were defined by two things Grevenna could not break: a river and a city. Along the Yevan River, the same waterway whose banks had seen the foundational Kheri coalition victory against Rean five centuries earlier, the Kherovan defensive line held against repeated Grevenni attempts to cross into the heartland. Lord Elahd of Kairos and Castellan Galgin of Effez, whose castle at the lower Yevan anchored the southern defensive position, coordinated the rivers defence with the kind of methodical competence that terrain advantage and motivated defenders reliably produce. Tiblin VII fought alongside his commanders at multiple engagements along the line rather than directing from a distance, a visible statement of personal commitment from a ruler who had launched this war partly to demonstrate exactly that quality. Grevenna won the Yellow Moor but it could not cross the Yevan and the swamps was not the prize.</p>
@@ -67,7 +67,7 @@
 <p>Nor was <a href="Kulum" class="internal-link">Kulum</a> falling. Faraz Davuts defence of the city across six years became the wars defining narrative, a commander whose name had been unremarkable before the siege and whose nickname "the Unbroken" was earned by keeping a city alive through circumstances that steadily worsened. In approximately 666PA the Grevenni navy defeated the majority of the Kheri oared galleys and sailing cogs in the Bay of Kulum, completing the encirclement that Stefans land forces had maintained for years. Kulum was now cut off by sea as well as land. No supply reached it. The city held anyway, for two more years, on whatever reserves Davut had accumulated and whatever his garrison could endure. It did not fall.</p>
 
 <h2>The Slaughter of Yazbridge</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Sera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Sera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Ahrim of Sera at Yazbridge</i></small>  
 </div>
 

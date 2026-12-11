@@ -42,7 +42,7 @@
  <span>Agia</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Agia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Agia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Agia is a small, frozen world and the farthest of the Sun's worlds, circling <a href="The Sun" class="internal-link">the Sun</a> beyond <a href="Vodal" class="internal-link">Vodal</a> as the largest body of the <a href="Aunas Ring" class="internal-link">Aunas Ring</a>. With its great companion <a href="Jolenta" class="internal-link">Jolenta</a> it forms a double world. It is far too faint for any telescope of the age, and in 927PA no one of conventional perception on the <a href="Globus" class="internal-link">Globus</a> knows of it.</p>

@@ -54,7 +54,7 @@
  <strong>Formed</strong>  
  <span>895PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Majir_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Majir_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Majir is a free city on the southern shore of Lake Ganoa, across the water from <a href="Jink" class="internal-link">Jink</a>, in the <a href="Ganoa Valley" class="internal-link">Ganoa Valley</a> of southern Nirydia. It grew out of a fishing and trading post connected to Jink by ferries and was for most of its history run by the families of Jink. In the early 820s Majir grew to considerable size around the <a href="Parabol Domes" class="internal-link">Parabol Domes</a> for which it is known today, where the precious <a href="Ganoan Dye" class="internal-link">Ganoan Dye</a> is made from the flowers of the lake and which release great amounts of toxic smoke as well as the hallucinogenic residue known as <a href="Para" class="internal-link">Para</a>, while much of the wealth they produced flowed to the elites of Jink. Class conflict and other tensions between the two cities turned into open war in 893PA, which ended in 895PA with a careful truce that has bound Majir and Jink together ever since, and left Majir in control of the southern side of the valley. With around 60,000 inhabitants it is as large as Jink today. Like Jink, the city is home to both Ganoan humans and Ganoan Bihra, with humans making up the larger share of its people.</p>  
 <h2>History</h2>  

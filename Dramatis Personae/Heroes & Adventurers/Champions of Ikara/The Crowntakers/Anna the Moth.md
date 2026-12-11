@@ -31,7 +31,7 @@
         <span>Crowntakers </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Mothknight.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Mothknight.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Anna of Harsy, better known by her moniker "Anna the Moth", is an infamous warrior turned brigand who gained notoriety during the <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a>, during the early years of 927PA she founded the Crowntaker Band and began taking more or less reputable jobs in the vale of Rean and northern Hainach, before leaving for the cities of the Asef desert in the northern Sultanate.</p>

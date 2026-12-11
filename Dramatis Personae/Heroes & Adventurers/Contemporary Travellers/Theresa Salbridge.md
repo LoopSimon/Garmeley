@@ -34,7 +34,7 @@
         <span>none</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Theresa.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Theresa.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Theresa Salbridge is the young and moderately successful owner and sole employee of Salbridge Investigations, an independent detective Agency founded in 822 in Grevec, Garmeley. Following the outbreak of the Garmish Civil War in 923, she aptly relocated further south to protect her business, clients would surely come either way. Theresas trusty pony and companion is named Hakon.</p>

@@ -43,7 +43,7 @@
         <strong>Formed</strong>
         <span>early 5th century PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Teggio_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Teggio_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Teggio is not a city-state in any commercial sense. Situated in eastern Cevolia against the foothills of the <a href="Kortopis" class="internal-link">Kortopi Mountains</a>, it grew around the Fortress Complex of Teggio, the headquarters of the <a href="Fellows of the Dancing Flame" class="internal-link">Fellows of the Dancing Flame</a>, and has been effectively governed by the Order since the early 5th century. What began as a hardline Gethric knightly order during the late Kingdom of Cevolis, purging clerical corruption and the old nobility's lingering attachment to the Cevolian Pantheon, became over the following centuries one of the most powerful institutional landholders in the region. Its vast estates, commercial businesses and military capacity making it a political power whose cooperation the Princes of Battvia, the Greater Merchants of the coast, and the Ducs of Jeledo have always found it prudent to cultivate.</p> 
 

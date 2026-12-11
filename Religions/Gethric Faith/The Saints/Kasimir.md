@@ -51,7 +51,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kasimir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Kasimir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Kasimir</i></small>
 </div>
 <p>Saint Kasimir the Martyr represents Weather and Community within the Gethric Canon, his favoured weapon is the Flail. Kasimir was born a <a href="Vihr" class="internal-link">Vihri</a> human in 553PA and died at the age of 49 in 602PA on the infamous Itharian Expedition. He was canonised at the Conclave of 606PA.</p>

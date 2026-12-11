@@ -30,7 +30,7 @@
         <span><a href="Loomman" class="internal-link">The Loomman</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/direnna.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="direnna.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Direnna, sometimes referred as Direnna the Witch of Eelers Inn, was a treacherous servant of the Feylord commonly known as <a href="Loomman" class="internal-link">the Loomman</a> that preyed on her victims in the abandoned Eelers Inn, north-east of <a href="Kharnov" class="internal-link">Kharnov</a>. She used her fey-given boons to entrance innocent travellers into eternal nightmare, sapping on their fears, doubts and regrets and cooking these negative emotions up as a stewborn offering to her patron.</p>

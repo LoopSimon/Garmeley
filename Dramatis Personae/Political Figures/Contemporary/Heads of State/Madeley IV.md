@@ -43,7 +43,7 @@
         <span><a href="Juelfluk" class="internal-link">Juelfluk</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Madeley.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Madeley.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Madeley of House Udry, fourth of her Name, is the current Queen of <a href="Juelfluk" class="internal-link">Juelfluk</a> and <a href="Nilborg" class="internal-link">Nilborg</a> ever since her accession in 921PA following the death of her father, King Bjark II. She stands in a long line of Jueli Queens and has proven apt at navigating the complicated political landscape she has inherited, facing never ending Baeling rivalry to the west, the heated Nostroyan conflicts in the south and a steadily growing presence on the Nirydian Continent in the far east. While she grew up in Juelrup Castle, she was send by the late King Bjark on diplomatic missions to both Uhl and even Nilborg in preparation for her eventual reign as Queen. She is married and has given birth to two children, Prince Emil and Princess Signe of Udry.</p>

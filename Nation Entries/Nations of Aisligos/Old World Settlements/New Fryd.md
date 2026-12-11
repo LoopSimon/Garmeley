@@ -42,7 +42,7 @@
         <strong>Allegiance</strong>
         <span><a href="Ravland" class="internal-link">Ravland</a></span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Fryd_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Fryd_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>New Fryd is a Ravlander Sertovi settlement on the northern-easter coast of <a href="Peadyr" class="internal-link">Peadyr</a> in the Balansbay, founded in 880PA on the same ground where the ill-fated colony of New Rav once stood. New Rav had been established around 842PA by an earlier wave of Sertovi settlers and was destroyed in hostile encounters with the local Narzoi population, a catastrophe that long discouraged Ravland from further colonial investment in the new world.</p> 

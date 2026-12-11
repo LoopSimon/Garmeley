@@ -44,7 +44,7 @@
         <strong>Formed</strong>
         <span>590PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Mindano_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Mindano_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Mindano is the oldest self-governing city-state in eastern Cevolia, its independence predating the <a href="Battvia" class="internal-link">Kingdom of Battvia</a> entirely and rooted in a period when the eastern civilized communities of the Terragna organized their own commercial and defensive affairs without reference to the disintegrating <a href="Cevolis" class="internal-link">Kingdom of Cevolis</a>. Unlike the <a href="Paper Cities" class="internal-link">Paper Cities</a>, whose independence was won through revolt against an existing authority, Mindano's autonomy was never seriously challenged and it simply filled the vacuum left by Cevolis' collapse around 590PA, having governed itself through its Council of Contesti ever since.</p> 
 

@@ -32,7 +32,7 @@
  <span>Wound from a Dylusan</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Essker.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Essker.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Essker Mård was an Olbellinge sailor and explorer of the early 3rd century, remembered as one of the greatest seafarers the Bykmåli have produced. Born in <a href="Sallesand" class="internal-link">Sallesand</a> in the late 2nd century, he sailed west and around the continent of Ilrakhan as far south as <a href="Cevolia" class="internal-link">Cevolia</a>, and brought back to Trykkerog the first accounts of many lands its people had only heard of. His voyages are known above all from the Essker Saga, which the skald <a href="Olaf the Old" class="internal-link">Olaf the Old</a> gathered from the old songs and the memories of the halls of Melmers Bay some two centuries later.</p>
 

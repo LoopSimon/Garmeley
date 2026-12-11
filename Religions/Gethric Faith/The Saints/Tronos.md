@@ -42,7 +42,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Tronos.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Tronos.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Tronos</i></small>
 </div>
 <p>Saint Tronos of the Veil represents Darkness and Chaos within the Gethric Canon, his favoured Weapon is the Staff. Tronos was born an Urien human in 240PA, the year the Incursion ended, and died at the age of 83 in 323PA,, he was canonised at the Conclave of 410 alongside <a href="Melmer" class="internal-link">Saint Melmer</a>.</p>

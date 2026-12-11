@@ -31,7 +31,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Batbayar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Batbayar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Batbayar of the Udan is an Aznyar born <a href="Bihra" class="internal-link">Bihra</a> and martial artist of considerable renown born in the year 880PA. He travelled the dangerous path through the Steppe at a young age and became a fervent adherent to the jorvi practice of <a href="Bigronism" class="internal-link">Bigronism</a>, taking well to their ideals of introspective development and changing ones environment by changing ones mind first. After over a decade of pilgrimage in the central Niryd lands of the Idols, Batbayar returned to the <a href="Kareli Hierarchy" class="internal-link">Hierarchy of the Kareli</a> in southern Nirydia, now spending his life as a wandering martial artist and philosopher. </p>

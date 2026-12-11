@@ -38,7 +38,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a>,<br><a href="Razmyrism" class="internal-link">Razmyrism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Razmyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Razmyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Razmyr</i></small>
 </div>
 <p>Saint Razmyr the Soul Shepherd represents Death and Knowledge within the Gethric Canon, his favoured weapon is the Scythe. Razmyr is the sole prophet and "true saviour" of the often viewed as heretical <a href="Razmyrism" class="internal-link">Razmyrists</a>.</p>

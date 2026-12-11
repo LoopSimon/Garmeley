@@ -49,7 +49,7 @@
         <strong>Allegiance</strong>
         <span>nominally: <a href="Meadrath" class="internal-link">Meadrath</a></span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Ulbreek_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Ulbreek_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>The Lordship of Ulbreek is a free port on the island of the same name, off the southern coast of <a href="Peadyr" class="internal-link">Peadyr</a>, founded in 913PA by the Meadi nobleman <a href="Marrin Andil" class="internal-link">Marrin Andil</a>. The island had been named decades before by a Weadi explorer of the same name, who found it unclaimed. Unlike the other Weadi and Meadi ventures in the new world, Ulbreek is not an endeavour of one of the two great companies, the <a href="Geldfield Unie van Vrijhandel" class="internal-link">G.U.V.</a> or the <a href="Gesellschaft für Westmeadischen Handel" class="internal-link">K.G.W.</a>, or of the rich nations behind them, but the idea of a single rich Meadi noble.</p>

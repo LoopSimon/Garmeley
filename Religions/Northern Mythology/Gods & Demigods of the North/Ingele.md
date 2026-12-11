@@ -6,7 +6,7 @@
 [[Nostroya]]
 [[Trykkerog]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ingele.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Ingele.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Old Man Ingele</i></small>
 </div>
 <p>Ingele, called Brokebeak, Longsleep and Old Man Ingele, is the god of winter and death in the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a> and in <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of <a href="Trykkerog" class="internal-link">Trykkerog</a>. Despite this Ingele is notably seen as a positive force. In some tales he is the force that turns the seasons, stirring them around and around like a bowl of soup.</p>

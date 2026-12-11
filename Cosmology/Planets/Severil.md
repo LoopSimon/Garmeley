@@ -41,7 +41,7 @@
  <span>Severil</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Severil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Severil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Severil is the innermost of the worlds that circle <a href="The Sun" class="internal-link">the Sun</a>, a small, dense world made largely of carbon. It cannot be seen with the bare eye. In 927PA it is known only from the claim of Kasper Vilatius of <a href="Korsfall College" class="internal-link">Korsfall College</a>, a student of <a href="Ulrike Metzen" class="internal-link">Ulrike Metzen</a>, who reports a third dark speck crossing the Sun faster than <a href="Dorcas" class="internal-link">Dorcas</a>. He has named it Severil, in Cyracli, as astronomers name the bodies of the sky.</p>

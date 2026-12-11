@@ -42,7 +42,7 @@
         <span><a href="Kara Gos" class="internal-link">Kara Gos</a>,<br> Gianna Vulma</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rigoran.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Rigoran.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Boris Rigoran, better known as just "Rigoran" or "One-Eye", is the current Archmage of Edessa Tower in the sarloni hinterlands north of the Grevi Mountains. He took the position following his masters, the legendary Planar Theorist  <a href="Vilkin" class="internal-link">Roizar Vilkin</a>, Departure to Reanport in 921PA.</p>

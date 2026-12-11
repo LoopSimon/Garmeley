@@ -1,7 +1,7 @@
 %%
 [[Hubert of Tanverley]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Chimera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Chimera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>The classical Chimera as described in legends</i></small>
 </div>
 <p>The Chimera is a mythical creature and the result of various experiments stitching various animals together in unholy rituals, infusing them with great amounts of planar energies and resurrecting them in a terrible work of art. While a Manticore usually describes specifically a creature made up of the body of a lion, the wings of a drake, wyvern or dire-bat and the legs of a goat, while possessing the heads of all three, it is more of a general term for the successful result of the occult process of stitching and reanimating various beasts together.</p>

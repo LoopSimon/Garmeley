@@ -47,7 +47,7 @@
  <strong>Formed</strong>
  <span>ca. 485PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Qahorifed_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Qahorifed_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Kamerzin, formally the Kamerzin Sandimok, is the Orcish kingdom of the island of Durennis in the far east of Nirydia, the "land of Dawn" of Qari tradition. It was founded by those among the diaspora who could not accept the <a href="Qahori" class="internal-link">Qahori Federation's</a> accommodation with survival and who swore to return to Qa one day in conquest. It takes its name from Kamer of the New Fire, the great military leader of the Alliance of the Old Moon, whose war the Kamerzin claim to continue.</p>

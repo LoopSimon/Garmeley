@@ -46,7 +46,7 @@
  <span><a href="Baeling Empire" class="internal-link">Baeling Empire</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Valund.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Valund.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Valund "the Whale" Baeling was the legendary ancestor of the House of Baeling and the founder of the dynasty behind the eponymous <a href="Baeling Empire" class="internal-link">Baeling Empire</a>, which his successors proclaimed in 517PA and which counts him as its first Emperor. He ruled Melmers Bay as King of the Bay from 465PA until his death in 499PA, and the Empire built on his conquests ruled over vast stretches of land around the Torn Sea during the 5th and 6th centuries. His status as a near-mythical conqueror and ruler has been cemented in history, and he has left a massive cultural footprint lasting well into the modern day.</p>
 

@@ -43,7 +43,7 @@
 <span>Provim, Var of Selbia,<br>Yeliza zi Sribo</span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Beladoz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Beladoz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Paul Beladoz zi Sribo, known as Beladoz the Black, was a noble of House Sribo of <a href="Selbia" class="internal-link">Selbia</a>, the younger brother of Var Provim and of Yeliza zi Sribo. In 922PA he stood as his sister's champion in the <a href="Candle Oath" class="internal-link">Candle Oath</a> against Var Ilia of <a href="Opuzna" class="internal-link">Opuzna</a>, whom she accused of rape, and he was killed by <a href="Carguez di Mindano" class="internal-link">Carguez di Mindano</a>, the champion of Opuzna, at the age of twenty-three. His death began the feud between Selbia and Opuzna that divides the south of the realm today.</p>  
 <h2>Early Life</h2>  

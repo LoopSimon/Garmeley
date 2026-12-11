@@ -36,7 +36,7 @@
         <span>Religious Dogma, Secular Ideals</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Cadarello.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Cadarello.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Anito Cadarello is a turpadori Poet, infamous for his outspoken rejection of Trinicist and Gethricist Ideals, romantic view on old othiri and cevoli cults and tentative friend to many Luminists, although his extremely radical views on the Faith as a Whole have made him a pariah even within their ciricles. His works are very controversial but nonetheless popular in Cevolia, southern Sertova, Ur and Meadland.</p>

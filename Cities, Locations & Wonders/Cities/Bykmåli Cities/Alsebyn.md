@@ -61,7 +61,7 @@
 <strong>Capital of Baeling since</strong>
 <span>465PA, again from 684PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Alsebyn_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Alsebyn_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Alsebyn is the capital of the <a href="Baeling" class="internal-link">Kingdom of Baeling</a> and the royal city of its kings, standing on the western shore of Melmers Bay in <a href="Trykkerog" class="internal-link">Trykkerog</a> where a short river carries the waters of a lake inland into the bay. It was the seat of the Seal Lords of old, the capital of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> and of every Baeling realm since, and it is one of the oldest towns of the bays of Trykkerog that have been lived in without break. Only the Port of <a href="Sallesand" class="internal-link">Sallesand</a> is larger, it far outweighs <a href="Troese" class="internal-link">Troese</a> across the bay, and no city of the island carries more weight in the affairs of the crown. Alsebyn is known for the Sealhall of its kings, for the stone of the troll Gizurrm on which its Thing has met since the age of legends, and for the Gersamr, the three golden chalices of its founding tale. No enemy army has ever reached it.</p>
 

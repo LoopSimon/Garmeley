@@ -33,11 +33,11 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Goldenrose1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Goldenrose1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Goldenrose2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Goldenrose2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Goldenrose in the woods of the Wytlands</i></small>  
 </div>
 <p>Goldenrose is the greatest of the Wytlords, the bandit lords and robber barons of the eastern <a href="Wytlands" class="internal-link">Wytlands</a>, and the master of Dag Valley, the lands around Lake Dag in the far east. He takes his name from his armour of gold and his helmet shaped like a rose. Since he emerged as the head of a band of brigands in the late 910s he has become the most feared figure in the Wytlands, and even the Ogres of the <a href="Ravenleaf Forest" class="internal-link">Ravenleaf</a> fear him. Some of the Wyt, however, call him their hope.</p>  

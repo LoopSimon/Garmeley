@@ -36,7 +36,7 @@
         <span>Love</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Cearic.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Cearic.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Reyner Cearic was a Stonemason and Artificer of great renown during 6th and 7th century, that worked primarily under the patronage of Pippin du Bregelle, the Archduke of Morelle. While his artistry in the base studies of marble is without a doubt impressive, he is most famous for his famous "Silent Wardens", <a href="Golem" class="internal-link">Golems</a> he created for his patron the Duke, that lined the palace of Morelle and can still be found within the Duchy to this day, motionless but pristine. His work was particular in the sense that all his Wardens were lovers, made in pairs and immortalised in their bond.</p>

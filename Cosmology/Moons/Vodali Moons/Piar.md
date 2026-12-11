@@ -31,7 +31,7 @@
  <span>Unknown in 927PA</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Piar.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+	<img src="Piar.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Piar is the second largest moon of <a href="Vodal" class="internal-link">Vodal</a> and the last survivor of the moons that the planet had before it caught <a href="Baldan" class="internal-link">Baldan</a>. It is a world of ice about 3,300 km across, a little smaller than <a href="Luna Major" class="internal-link">Luna Major</a>, and beneath its frozen crust lies a hidden ocean of salt water. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>

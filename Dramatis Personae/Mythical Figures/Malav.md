@@ -27,7 +27,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Malvaron.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Malvaron.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Almost nothing is known about the mysterious figure, known as Malav or sometimes "The Malav", who destroyed and absorbed the <a href="Yari" class="internal-link">Yari</a> <a href="Qezinas" class="internal-link">Qezinas</a> in the year 838PA, becoming Yarimanji.</p> 

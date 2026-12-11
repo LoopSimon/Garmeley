@@ -41,7 +41,7 @@
  <span>The Song of Leifr,<br>the Essker Saga</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Olaftheold.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Olaftheold.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Olaf the Old was a Skori <a href="Skald" class="internal-link">skald</a> and the only survivor of the band of <a href="Leifr the Sundersong" class="internal-link">Leifr the Sundersong</a>, which boarded the Gyllehelm in 590PA and brought about the end of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a>. Spared by the huscarl <a href="Arvid Svaryxa" class="internal-link">Arvid Svaryxa</a> as a boy, he lived to almost ninety and became the most celebrated skald of Melmers Bay. His Song of Leifr is the source of almost everything known about the fall of the Empire, and his Essker Saga preserves the voyages of one of the great Olbellinge sailors of old. He spent most of his later days in <a href="Levangr" class="internal-link">Levangr</a>, where the statue known as Olaf's Round still stands in his memory.</p>
 

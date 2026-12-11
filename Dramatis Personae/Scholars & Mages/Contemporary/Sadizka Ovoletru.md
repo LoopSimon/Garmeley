@@ -36,7 +36,7 @@
  <span>The Afterimage of the Beast, 912PA</span>  
  </div>  
  <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Sadizka.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Sadizka.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>  
 <p>Sadizka Ovoletru, called Sadizka of Rivno, is a Gorati arcanist and a Vezi of the Five Towers of Rivno in the Kingdom of <a href="Plašato" class="internal-link">Plašato</a>. She is best known for her part in spreading <a href="The Anak" class="internal-link">the Anak</a> through southern Nirydia, and for bringing the old shamanistic and shifter traditions of the region into its framework, giving the arts that the academies had long dismissed as folk practice a place in its cosmology.</p>  
 <h2>The Afterimage of the Beast</h2>  

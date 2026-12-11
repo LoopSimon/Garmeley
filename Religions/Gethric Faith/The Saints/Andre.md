@@ -46,7 +46,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Andre.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Andre.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Andre</i></small>
 </div>
 <p>Saint Andre of Trydlew represents Nobility and Animals within the Gethric Canon, his favoured weapon is the Lance. Andre was born a Vihri nobleman in 820PA and died at the age of 54 in 874PA, he was canonised at the Conclave of 876 that was widely protested by trinic Bishops, as of the current day he is the last Saint of the Gethric Canon to be canonised.</p>

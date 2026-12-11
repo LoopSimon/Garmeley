@@ -46,7 +46,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Tytus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Tytus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Tytus</i></small>
 </div>
 <p>Saint Tytus the Unbound represents Fate and Time within the Gethric Canon, his favoured weapon is the Gladius. Tytus was born a vihri human in 514PA in the town of Pinopki, near Trydlew, and died at the age of 35 in 549PA, slain by his own sister. He was canonised at the Conclave of 555PA. He is venerated by soldiers, seers and those who mourn lost things, and his image is among the most common in Vihri roadside shrines. His primary place of worship is the Cathedral of Will in Tlokyemy, built on the site where he assembled his forces before marching on Xurugam.</p>

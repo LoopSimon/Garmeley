@@ -50,7 +50,7 @@
  <strong>Formed</strong>
  <span>as Kingdom: 262PA<br>as Archduchy: 361PA<br>as Duchy: 833PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Morelle_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Morelle_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Duchy of Morelle is a vassal of the Kingdom of <a href="Meadrath" class="internal-link">Meadrath</a>, located between the Westerlands and the Whisperhills along the Mead River and ruled by the Dukes du Bregelle from its ancient capital of Morelle. It is the successor of the ancient petty Kingdom of Morelle, which claimed dominance over north-western <a href="Meadland" class="internal-link">Meadland</a> and which, alongside Rulais and Korsfall, rose from the fallen <a href="Auguri Dominion" class="internal-link">Auguri Dominion</a> at the so called Breaking of the Circle around 260PA. Its people are the Low Meadmer, and for centuries its lords were counted closer to the royal house than to the rest of the nobility.</p>
 <h2>Land</h2>

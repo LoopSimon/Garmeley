@@ -35,7 +35,7 @@
         <span>Skaks Rhal</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Anak.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Anak.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Anak Montener was a Pagri arcanist and philosopher as well as a researcher into the fundamental building blocks of the cosmos, he is most well known for writing and compiling the <a href="The Anak" class="internal-link">Anak Codex</a>, and as such essentially the Founder of modern niryd Cosmology and Arcane Theory. His life and writings were defined by his religious convictions as a devout Zuhurist contrasted by an extremely progressive understanding and utilitarian view of the supernatural, that was elemental in his fundamental Thesis. </p>

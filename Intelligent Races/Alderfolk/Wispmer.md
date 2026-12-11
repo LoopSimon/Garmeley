@@ -4,7 +4,7 @@
 [[Behera]]
 [[The Tis]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Wispmer.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Wispmer.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Nirydian Wispmer</i></small>
 </div>
 <small><i> This race as a unique rule set for play in Pathfinder 1e, see <a href="Wispmer Rules" class="internal-link">Wispmer Rules</a></i></small>

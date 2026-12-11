@@ -55,7 +55,7 @@
  <span>zi Szinmo</span>  
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/KasimirI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+ <img src="KasimirI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>  
 <p>Kasimir I zi Szinmo, called the Elder, was Ras of <a href="Vihr" class="internal-link">Vihr</a> from 501 to 508PA and the first king of the House of Szinmo. He was Var of <a href="Szievek" class="internal-link">Szievek</a>, then the richest and greatest of the Vadcy, when the senior line of the House of Zav died out, and he was the first lord of a Vadcy ever to take the throne. His reign was short and troubled. He is remembered for the Sapphire Band, the crown that was made for him, and for the rebellion of his own eldest son, the Boris Uprising of 503PA.</p>  
 <h2>The Szinmo Claim</h2>  

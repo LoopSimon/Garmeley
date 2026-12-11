@@ -40,7 +40,7 @@
         <span>Consort Cult of Azagon</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Azag.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Azag.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p> The drow Azag, a young girl born in the great undercity of <a href="Tur Vuron" class="internal-link">Tur Vuron</a>, was chosen by the Sect of Azag as the chosen Consort for their great god, history does not even remember her real name before her ascension and eventual demise. </p> 

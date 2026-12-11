@@ -38,7 +38,7 @@
         <span><a href="Tloky" class="internal-link">Vadcy zi Tloky</a>,<br><a href="Vihr" class="internal-link">Rascy zi Vihr</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Darmil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Darmil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Darmil zi Perliav, later on in his life the Gri of Perliav, was a Tlok noble and hero of his people that lived during the 5th century, he is perhaps most famous for leading the expedition of heroes to bring an end to the <a href="Zuzka" class="internal-link">Zuzka</a> menace and was the figure that would end up slaying their Creator, the devious Ogre Mage <a href="Yagund" class="internal-link">Yagund</a> in 489PA. He fought with the Holmace, a mace forged for him by the Kar-Zavr <a href="Holbrind" class="internal-link">Holbrind</a>, which made any foe it struck sluggish, slow and heavy and gave him a great advantage over the great ogres and their Zuzka. Darmil was an outspoken supporter of the ruling house of Zav and is sometimes seen as an early national hero of Vihr. His later representations depict him as a devout Gethric who achieved his victories by the grace of divine providence, although personal accounts and histories paint a less religious picture of the man.</p>

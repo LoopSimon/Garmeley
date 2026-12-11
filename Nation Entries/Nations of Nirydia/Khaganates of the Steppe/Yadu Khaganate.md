@@ -42,7 +42,7 @@
  <strong>Formed</strong>  
  <span>ca. 798PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Yadu_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Yadu_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Yadu Khaganate is one of the four great Khaganates of the Steppe <a href="Bihra" class="internal-link">Bihra</a> and holds the central and northern <a href="Niryd Steppe" class="internal-link">Niryd Steppe</a> facing the <a href="Red Iron Towers" class="internal-link">Red Iron Towers</a>. The Yadu are the most warlike and the most shamanic of the Khaganates, famed for their witches and for the strength of their casters, and they are the eternal enemies of the <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a>. Their current ruler is Khan Ulzana the Thrice-Headed, a witch who bears three heads.</p>  
 <h2>Geography</h2>  

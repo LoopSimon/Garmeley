@@ -34,7 +34,7 @@
  <strong>Patrons</strong>
  <span>Monks of the Abbey<br>of the Even Touch</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Iron_tower_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Iron_tower_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Banner of the Iron Tower</i></small>
 </div>
 <p>The Order of the Iron Tower is an organisation, often counted among the Gethric knightly orders, that was founded at Trinfurt in 764PA in the aftermath of the <a href="The Great Schism" class="internal-link">Conclave at Trinfurt</a> and seeks to uphold Trinicist values. It is named after the Iron Tower, a castle in the centre of Trinfurt where the militia and heroes of the city held out against the knights of the <a href="Order of the Silver Wheel" class="internal-link">Silver Wheel</a>. The order is decidedly apolitical and advocates for peace in times of war, actively seeking out regions inflamed by wartime suffering to ease the lives of innocent civilians and common folk. It is strongest in the Archduchy of <a href="Gisvale" class="internal-link">Gisvale</a>, to which Trinfurt belongs today.</p>

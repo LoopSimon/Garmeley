@@ -44,7 +44,7 @@
         <strong>Allegiance</strong>
         <span><a href="Geldfield Unie van Vrijhandel" class="internal-link">Geldfield Unie van Vrijhandel</a></span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Faarhovn_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Faarhovn_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>Faarhovn is the principal settlement and commercial headquarters of the <a href="Geldfield Unie van Vrijhandel" class="internal-link">Geldfield Unie van Vrijhandel</a> in Aisligos, founded in 878PA on the island of Jurland, across the Eyks Channel from the northern coast of Peadyr. Of all the colonial settlements established by the powers of the old world, Faarhovn stands apart as the only one to have secured formal relations and official trading rights with the indigenous Narzoi, specifically the <a href="Kavi" class="internal-link">Kavi</a>, whose lands lie across the channel and whose cooperation has made Faarhovn the only colonial port permitted to conduct trade on mainland Peadyr itself. This unique arrangement, negotiated through sustained diplomacy rather than force, reflects both the commercial pragmatism of the G.U.V. and the calculated judgement of the Kavi, who have found in Faarhovn a more manageable partner than the more aggressive colonial ventures to their south and east.</p>

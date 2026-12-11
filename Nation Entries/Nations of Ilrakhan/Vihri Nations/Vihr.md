@@ -53,7 +53,7 @@
         <strong>Formed</strong>
         <span>241PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/vihr_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="vihr_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Geographically the largest realm in all <a href="Ilrakhan" class="internal-link">Ilrakhan</a>, Vihr lays claim to the lands between <a href="Mistspires" class="internal-link">Mistspires</a> and Grachhyll in the East and the <a href="Trollbacks" class="internal-link">Trollback Mountains</a> in the west while considering the former Lands of <a href="Wermia" class="internal-link">Wermia</a>, although largely uninhabitable, in the North, as well as southern end of the Vihri Expanse up until the Pilv River part of their domain. The capital of Vihr, <a href="Zavlech" class="internal-link">Zavlech</a>, is a great river city on the Tryd with a population of ca 56.000 citizens.</p>

@@ -37,7 +37,7 @@
         <span>Perfumes</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Arfaal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Arfaal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Eremir Arfaal al Kiar is the Head of the al Kiar Family and the leader of their Caravans, that travel the Asef, Hessef and parts of <a href="Hainach" class="internal-link">Hainach</a> selling precious perfumes, he has been in charge of the Caravan for almost two decades now and survived in the tough and dangerous business while remaining a kind and open hearted man. A devout <a href="Ilonism" class="internal-link">Ilonist</a>, Eremir observes the many rites and days of worships of the Faith while respecting foreign sects and religions when he encounters them. His travels have brought him as far as <a href="Fogorix" class="internal-link">Fogorix</a>, New Kulum and Almadin and he speaks many tongues and has taken many lovers.</p>

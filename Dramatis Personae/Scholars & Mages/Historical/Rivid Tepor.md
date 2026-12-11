@@ -39,7 +39,7 @@
  <span>Between Fang and Finger: My Journeys with the Ral, 763PA</span>  
  </div>  
  <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rivid.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Rivid.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>  
 <p>Rivid Tepor was a Kheri traveller and chronicler from <a href="Azuvke" class="internal-link">Azuvke</a>, who spent nearly twenty years among the <a href="Ral" class="internal-link">Ral</a> shifters of southern Nirydia and wrote the first close account of their ways, Between Fang and Finger: My Journeys with the Ral. He is remembered as much for his death as for his book, for he was killed by one of the werewolves of the Blodrise Dark while trying to prove that they were not Ral at all.</p>  
 <h2>Life and Journeys</h2>  

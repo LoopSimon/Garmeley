@@ -47,7 +47,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/vazena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="vazena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Vazena</i></small>
 </div>
 <p>Saint Vazena of Kairos represents Earth and Artificery within the <a href="Gethricism" class="internal-link">Gethric Canon</a>, her favoured weapon is the Greataxe. Vazena was born a Mistspire dwarf in Kairos in 421PA and died at the age of 68 in 489PA. She was canonised at the Conclave of 495PA amid great controversy among the <a href="Church of Iztaw" class="internal-link">Iztaw clergy</a> as the first non-human Saint of the faith, and she is the patron Saint of <a href="Kherova" class="internal-link">Kherova</a>.</p>

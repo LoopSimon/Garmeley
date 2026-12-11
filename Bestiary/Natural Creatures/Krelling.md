@@ -1,6 +1,6 @@
 %% [[Il Haena]] [[The Stagnant Plane]] %%
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Krelling.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Krelling.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>A female pet Krelling</i></small>
 </div>
 

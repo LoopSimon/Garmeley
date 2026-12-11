@@ -33,7 +33,7 @@
         <span>Boyar Ulyanov, <a href="Rodomyr" class="internal-link">Grigory Rodomyr</a> </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ormir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Ormir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ormir Pizak was a grachi Kennelmaster and men at arms who, alongside his brother <a href="Odric Pizak" class="internal-link">Odric Pizak</a>, led a band of hardened and cutthroat  mercenaries in northern Grachy. For the past year the brothers were hired on by <a href="Rodomyr" class="internal-link">Grigory Rodomyr</a> in the name of the Ulyanov family of Soludha and eventually moved alongside their main operation further east to the Lenkov Estate. Ormir wielded a pair of expertly crafted <a href="Keyzal 21" class="internal-link">Keyzal Mk. 21 Osmiumthrowers</a> that he had acquired under mysterious circumstances and was never seen without his two loyal wolfhounds: Claw & Fang.</p>

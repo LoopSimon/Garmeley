@@ -3,7 +3,7 @@
 [[Heire]]
 [[The New World]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pharang1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Pharang1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Viktorai Guard of the Pharang species found in Aisligos</i></small>
 </div>
 <p>The Pharang are a large and diverse family of sentient creatures containing over a thousand species of Hymenoptera Insectoids, primarily home to the continent of <a href="Aisligos" class="internal-link">Aisligos</a>. They are mainly found within the eastern parts of the continent and have organized within high cultures and prospering societies for over a thousand years. The Pharang particularly are the dominant culture of southern Aisligos and the most populous group of species ahead of the <a href="Narzoi" class="internal-link">Narzoi</a>. The Pharang are the old creations of the <a href="Heire" class="internal-link">Heire</a>, who once controlled their every will and decisions. Following the Catarmon, the devastating event that caused the fall of the <a href="Alder" class="internal-link">Alder</a>, the Heire were significantly weakened as well and, wether in an act of revolution or something merely similar, the Pharang servants of these beasts broke free and have been, for the most part, ever since.</p>

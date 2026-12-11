@@ -33,7 +33,7 @@
  <strong>Emblem</strong>
  <span>The All-Seeing Eye of Truth</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/EyeofInquisition.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="EyeofInquisition.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Kherovan Inquisition is the enforcement arm of <a href="Kethricism" class="internal-link">Kethricism</a>, founded in 585PA in response to the findings of the Great Expedition in Rakh. It stands under the direct control of the Patriarch of Kherova as head of the Kethric denomination, and is officially tasked with enforcing magical law within <a href="Kherova" class="internal-link">Kherova</a>. Its symbol is the All-Seeing Eye of Truth engulfed in the flames of Kethric. Outside Kherova its agents are commonly known as Witchfinders.</p>
 <h2>Doctrine and Mandate</h2>

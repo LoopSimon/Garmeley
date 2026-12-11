@@ -53,7 +53,7 @@
 <strong>Formed</strong>
 <span>404PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Vignasoya_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Vignasoya_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>The oldest of the three great crowns of <a href="Trykkerog" class="internal-link">Trykkerog</a>, Vignasoya is by far the least populous and the least wealthy of the three, a realm of the harsh western lands and fjords of the island. Having resisted the great Gethric conversion that followed the voyages of Saint <a href="Melmer" class="internal-link">Melmer</a>, the Skori of Vignasoya have remained firm in their old traditions. They are proud warriors and seafarers, and their warbands often fight in foreign wars in the lands of <a href="Othirdon" class="internal-link">Othirdon</a>. Once a feared power whose ships ruled coasts far beyond the island, Vignasoya is today more of an idea than a state, and its jarls largely go their own way.</p>

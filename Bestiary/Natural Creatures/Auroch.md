@@ -9,7 +9,7 @@
 [[Ilonism]]
 [[Hubert of Tanverley]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Auroch.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Auroch.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>An adult Beheran Auroch</i></small>
 </div>
 <p>The Auroch is a large bovine herbivore found primarily in the northern deserts of <a href="Behera" class="internal-link">Behera</a>, on the island of <a href="Il Haena" class="internal-link">Il-Haena</a>, in Pilvia (modern day <a href="Grevenna" class="internal-link">Grevenna</a>), in <a href="Kherova" class="internal-link">Kherova</a> and on the grassy steppes of southern <a href="Nirydia" class="internal-link">Nirydia</a>, with smaller populations also present in <a href="Hainach" class="internal-link">Hainach</a>. It is among the largest beasts of burden kept on the Inaran continent and has been closely bound to the human cultures of these lands for as long as records of them exist.</p>

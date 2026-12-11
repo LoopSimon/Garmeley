@@ -32,7 +32,7 @@
         <span><a href="Jink" class="internal-link">City of Jink</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Mab.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Mab.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Goash Mab, called Shining Mab, is a <a href="Ganoan" class="internal-link">Ganoan</a> <a href="Bihra" class="internal-link">Bihra</a> of <a href="Jink" class="internal-link">Jink</a>, one of the Lords of the Council of the city and the richest man in the <a href="Ganoa Valley" class="internal-link">Ganoa Valley</a>. His epithet refers both to his wealth and to the gold scales for which he is known throughout the valley. Among his many holdings are the largest slave plantations of the valley, and his credit reaches into nearly every trade of the lake, including much of the debt of <a href="Majir" class="internal-link">Majir</a>. He is the most powerful Bihra in the patrician circles of Jink, and is widely held to be one of the true powers behind the Archon's chair.</p>

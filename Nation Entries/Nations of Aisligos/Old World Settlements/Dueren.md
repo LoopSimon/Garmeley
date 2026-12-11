@@ -44,7 +44,7 @@
         <strong>Allegiance</strong>
         <span><a href="Gesellschaft für Westmeadischen Handel" class="internal-link">Gesellschaft für Westmeadischen Handel</a></span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Dueren_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Dueren_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>Dueren, or Düren in the Meadi tongue, is the colonial holding of the <a href="Gesellschaft für Westmeadischen Handel" class="internal-link">Königliche Gesellschaft für Westmeadischen Handel</a> and the primary arm of the Meadi Empire in the new world, founded in 921PA on the island the Meadi explorers named Giselland in honour of Queen Gisela III of Meadrath. Unlike the settlements of Peadyr, Dueren has claimed an island largely untouched by prior colonial competition, positioning the K.G.W. as the dominant power in the northern reaches of the Aisligos sphere rather than as one contestant among many on a crowded shore. In its early years the colony had to fight off a swarm of <a href="Triarog" class="internal-link">Triarog</a> from the western part of the island.</p>

@@ -46,14 +46,14 @@
         <strong>Formed</strong>
         <span>652PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Hainach_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Hainach_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p> Nestled against the slopes of the <a href="Cloudscratchers" class="internal-link">Cloudscratchers</a> lies the Princedom of Hainach, one of the last remnants of what was once the old Kingdom of <a href="Rean" class="internal-link">Rean</a>. Now an Eyalet of the Sultanate and forced to open its gates to elven influences, the border realm is currently one of the only settled nation actively attempting to reclaim parts of the <a href="Wasteland of Rakh" class="internal-link">Wasteland of Rakh</a>. </p>
 <p>Hainach borders the Sultanate at the Mesovo River in east and the Duchy of Garmeley within the Vale of Rean, roughly along the height of Nea Reanis. It is an Elayat of the <a href="Elbae" class="internal-link">Elbae Sultanate</a> and the ancestral home of the Reani, usually referred to as west Reani, surviving in one of the most historic and culturally rich regions across all time periods, stretching back thousands of years into the past.</p>
 
 <h2>Geography</h2>
 <p>Smaller in size than its neighbours, Hainachs most notable topographical features are the Sakra Plains, the Adaccian Plateau, the Cloudscratcher Mountains and the Iza River. Hainach has a varied and changeable climate, which results from being positioned at the meeting point of the Stormy Sea, oceanic and continental air masses combined with the barrier effect of its mountains. The Continental influence, stronger during fall and winter, produces abundant snowfall, while the Oceanic influence increases during summer and produces hot and dry weather.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Maps/Hainach.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Hainach.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <h2>Demographics</h2>
 <p>Hainach boasts the highest population of half-elves after the Sultanate itself, with them making up around 6% of the population. The Majority of its citizens are Reani Human at around 85% of the population, larger minorities other than half elves include beheran elves as well as garmish humans. </p>
@@ -71,7 +71,7 @@
 <p>Modern day Hainach is ruled by the Prince, a gender neutral title, of House Pikris who is still a direct descendant of Theris I. The title is notably a remnant of the Reani Kingdom and the circumstances of the countries foundation, see below.</p>
 <p>The Princedom is a Eyalet of the Elbae Sultan, owing to its defeat at the end of the 2nd War of Elbae Aggression in 790 PA, but enjoys a largely independent status. It is exempt from paying any financial tribute and as mentioned above enjoys major economic and mercantile benefits from being within the Sultanates customs sphere. Instead it operates as a military border state between the Sultanate and Garmeley while also acting as the elven diplomatic representative in almost all of Ilrakhan. Elven military presence is small but somewhat noticeable and high ranking military officers of the Sultanate were granted overseer positions and minor noble titles and strongholds within Hainach following the war, although their consistent support of the ruling Dynasty rather at expense of the native nobility has made the often more trustworthy than the entrenched aristocracy.</p>
 <p>Following the death of her father, the late Prince Lantimor I, the Princedom is now in the Hands of his oldest daughter of fourteen years, Prince Miriam II, with her younger brother Lantimor as current heir-apparent. Most affairs of Governance are being handled by a Regent Council until the coming of Age of Miriam, which is under the leadership of Prince Torgos of Diniv, the Princes uncle by marriage.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Miriam.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Miriam.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>Portrait of Prince Miriam II, at the day of her ascension in 921 PA</i></small>
 

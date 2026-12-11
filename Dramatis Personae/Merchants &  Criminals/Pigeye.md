@@ -36,7 +36,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pigeye.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Pigeye.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The undisputed Boss of the Blind Kings Gang of <a href="Niedrest" class="internal-link">Niedrest</a>, and the ruler of the Lowsteps District, Pigeye controls the majority of organized crime within the urien Metropolis as well as connections to Ligoggia in the <a href="Paper Cities" class="internal-link">Paper Cities</a> and the rest of Urland, owing to Niedrests mercantile status. He rules the Lowsteps without essentially no interference from the Guards from his seat at the Three Wishes Inn and keeps contacts with the Alchemists of the Opal Tower.</p>

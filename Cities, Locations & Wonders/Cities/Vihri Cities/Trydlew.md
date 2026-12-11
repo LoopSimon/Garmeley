@@ -42,7 +42,7 @@
  <strong>Known since:</strong>
  <span>before 130PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Trydlew_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+ <img src="Trydlew_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>Trydlew is the capital of the Vadcy of Breza, a river city on the Tryd, and the oldest seat of the Vihri. It is called the Old Capital, or simply old Tryd, because it was the sacred and political heart of the Vihrmen long before Zavlech was a capital at all. Today it is a quieter city than its younger rival, but it is proud of its past, and it is famous across Vihr for the Knights of the Unicorn and for the great horse tournaments held beneath its walls.</p>
 <h2>Geography</h2>

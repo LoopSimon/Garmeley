@@ -28,7 +28,7 @@
  <span>Unknown in 927PA</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Typol.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Typol.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Typol is a small, rust-red body about 1,000 km across that circles <a href="The Sun" class="internal-link">the Sun</a> on the loneliest path of any known body of the <a href="Inaran System" class="internal-link">Inaran System</a>. It is round like a world, though far too small to be counted among the seven worlds, and its path carries it farther out than any of them. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>

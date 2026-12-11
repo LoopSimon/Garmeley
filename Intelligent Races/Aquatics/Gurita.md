@@ -2,7 +2,7 @@
 [[Dinguul]]
 [[Minruism]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gurita.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gurita.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Gurita Lord of the Dinguul</i></small>
 </div>
 <p>The Gurita are a race of sentient mollusks, closely resembling Octopoda.

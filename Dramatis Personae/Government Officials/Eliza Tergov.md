@@ -36,7 +36,7 @@
         <span>Alexey Tergov</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Eliza.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Eliza.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Eliza Tergov is one of the two Guard-Captains of Izhevk, responsible for matters of Daylight, her office is at the Kilosky Guardhouse. She is a Izhevk born warrior that joined the City Guard at the age of 18, a tough reputation and a tough personality preceding her. Her command of various difficult situations in the dangerous city of Izhevk have earned her unilateral respect from Boyars, Burghers, Commoners and even Gram <a href="Eril Ruda" class="internal-link">Ruda</a> himself, she has a distrusting attitude towards the local clergy and the mages of Borni Tower however and choses to rely on independent contractors such as <a href="Sergey Hirl" class="internal-link">Sergey Hirl</a> when in need to arcane expertise.</p>

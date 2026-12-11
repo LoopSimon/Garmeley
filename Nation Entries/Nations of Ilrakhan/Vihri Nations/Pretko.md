@@ -40,7 +40,7 @@
  <div class="wiki-row">  
  <strong>Free City since:</strong>  
  <span>562PA</span>  
- </div> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Pretko_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ </div> <img src="Pretko_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 </div>  
 <p>Pretko is a free city of Vihr in the northern Vihri Expanse, a walled market town of some 15,000 people that answers to the Ras alone and belongs neither to the royal domain nor to any Vadcy. It has held that status since 562PA, when <a href="Zawis I" class="internal-link">Zawis I</a> rewarded its burghers for holding out against the Szinmo in the Vihri War of Succession. Pretko is the home of the Pretko Fair, the greatest market for unicorns and horses in the realm, and of a burgher class that governs itself through its own mayor and council.</p>  
 <h2>Geography</h2>  

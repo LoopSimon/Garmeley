@@ -41,7 +41,7 @@
  <span><a href="Juelfluk" class="internal-link">Juelfluk</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gorm.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Gorm.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Gorm of Syttr was a Jueli warrior of the 9th century PA and one of the heroes of the <a href="Great Quarrel" class="internal-link">Great Quarrel</a>. A fisherman's son who had fought as a sellsword in the south, he won the Ormfjäll, the tunic of the huscarl <a href="Arvid Svaryxa" class="internal-link">Arvid Svaryxa</a>, in the contest known as the War for the Scales, and wore it through the war against the ogres of Mor Gundarod. He lost his love, the Maid Astrid, at the fall of <a href="Rokborg" class="internal-link">Rokborg</a>, and the tales say his joy died with her. He lived on for decades as a grim and silent living legend, and one day vanished from Rokborg, taking the Ormfjäll with him.</p>
 

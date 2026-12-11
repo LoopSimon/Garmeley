@@ -43,7 +43,7 @@
         <span><a href="Rigoran" class="internal-link">Boris Rigoran</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Vilkin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Vilkin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Roizar Vilkin of Edessa Tower is one of the most published  Academics alive today and the Father of the so thusly named Vilkins Model, that describes the relationship of all theoretical Planes with each other and our own world, it builds upon thousands of years of academic research into Planar Theory and is the widely accepted most accurate model of pure Planar Cosmology we have available to date. </p>

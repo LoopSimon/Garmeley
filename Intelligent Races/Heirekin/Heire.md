@@ -2,7 +2,7 @@
 [[Pharang]]
 [[The New World]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Heire1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Heire1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Heire of Aisligos, pre Catarmon</i></small>
 </div>
 <p>There are many names for the Heire, the <a href="Pharang" class="internal-link">Pharang</a> of the <a href="Viktorai" class="internal-link">Viktorai</a> call them "the Old Devourers", the <a href="Alder" class="internal-link">Alder</a> named them as "the Great Enemy" and to those fanatical pharang still loyal to them to this day, they are simply the "Masters". The Heire are a race of horrifying beasts, many of them large and few of them uniform, boasting an incredibly intelligence and the ability to manipulate the world around them like clay, as well as to affect the emotional spectrum of other, lesser, creatures in a horrifying way as a tool used in war and dominion.</p>

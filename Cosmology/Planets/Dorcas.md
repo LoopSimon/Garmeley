@@ -59,7 +59,7 @@
  <span>"the Gaze"</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Dorcas.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Dorcas.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Dorcas is a giant world that circles <a href="The Sun" class="internal-link">the Sun</a> far inside the path of the <a href="Globus" class="internal-link">Globus</a>, and the only one of the Sun's other worlds that every people of the Globus has seen. It never shows as a light in the night sky. Instead, twice a year for about three weeks, it passes in front of the Sun as a small black disc that anyone can see whenever the Sun is dim enough to look at. The name Dorcas is Cyracli. Like the names of the great stars it passed from the Cyclopi of <a href="Cyraclion" class="internal-link">Cyraclion</a> to the scholars of <a href="Rakh" class="internal-link">Rakh</a>, who carried it across their empire. It has lasted chiefly in the writings of astronomers, since most peoples gave the disc names of their own.</p>

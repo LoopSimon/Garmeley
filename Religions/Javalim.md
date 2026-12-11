@@ -3,7 +3,7 @@
 [[Roxeria]]
 [[Karaluk]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Javal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Javal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>The Pillar of the One</i></small>
 </div>
 <p>The Javalim, sometimes referred as the Scriptures of Javal, is a system of religious beliefs almost entirely concentrated around the areas around the eponymous Mount Javal in the <a href="Roxeria" class="internal-link">Chosen Realm of Roxeria</a>. In the Vale of the One mind, at the top of Mount Javal, one can lay their eyes upon the "Pillar of the One" a shining spire in the centre of a lake from which life itself seems to burst, taking the shape of various animals. The Pillar of the One is protected by the Guardians of the Pillar and seen as the remnants of the central deific figure within the Javalim, the One. </p>

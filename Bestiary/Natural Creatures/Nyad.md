@@ -5,7 +5,7 @@
 [[Dišela]]  
 [[Merfolk]]
 %%  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Nyad.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Nyad.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Nyad of the Gorati Sea rising towards the sunlight, near Amlija</i></small>
 </div>
 <p>The Nyads are sea-dwelling beings of the Gorati Sea and the Gavivag Bay, found above all among the reefs and rocky shores of the coasts of <a href="Gorat" class="internal-link">Gorat</a> and the islands off them. They are rarely seen and even more rarely approached, and among the <a href="Gorati" class="internal-link">Gorati</a> they are held to be the daughters of the Sun Lord's dreams, beings to be honoured and never to be harmed.</p>  

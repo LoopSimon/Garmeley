@@ -43,7 +43,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/epios.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="epios.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Professor Shymon Epios is a meadi Daemonologist and Arcanist that has taken extensive interest into the <a href="The Abyss" class="internal-link">Abyss</a> and its Inhabitants, following in the footsteps of disgraced Mages like Renhard and elven scholars like Ulmator. He studied at <a href="Korsfall College" class="internal-link">Korsfall College</a> and Hevn University and even became a Professor and then a Seat at the College which he held for a record low amount of time of 3 months before being unanimously expelled after an Incident in 916PA. Epios most controversial work is the Grimoire Paralis that was never published by any printing House following the recommendation of various institutions, leading to only a handful of handmade copies circulating. The Grimoire Paralis is banned in a majority of Countries and its creation has lead to various agents of the <a href="Kherovan Inquisition" class="internal-link">Inquisition</a> taking an increased interest in Epios and his whereabouts.</p>

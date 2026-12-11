@@ -34,7 +34,7 @@
  <span><a href="Kethricism" class="internal-link">Kethric Church of Ganoa</a>,<br><a href="Kherova" class="internal-link">Khatrym of Kherova</a></span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/WhiteSister.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="WhiteSister.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The White Sister is a <a href="Kethricism" class="internal-link">kethric</a> missionary who has preached across the <a href="Ganoa Valley" class="internal-link">Ganoa Valley</a> of southern Nirydia for almost a decade. A Kheri woman of advanced age whose true name and birthplace are unknown, she is the most prominent voice of the Kethric Church of Ganoa and the sternest opponent of the <a href="Mystics Guild" class="internal-link">Mystics Guild</a> in the valley. An enigmatic figure of remarkable charisma, she is revered by her followers for her care of the poor, the sick and the dying, while her strong message against magic has made her feared by many and has been condemned by others as unwarranted meddling in the affairs of the valley. Her following has grown rapidly in recent years, and her base lies in the village of Cheriv, south-west of Lake Ganoa.</p>  
 <h2>Appearance</h2>  

@@ -41,7 +41,7 @@
  <span>Palam</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Palam.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Palam.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Palam is a small world that circles <a href="The Sun" class="internal-link">the Sun</a> between the <a href="Globus" class="internal-link">Globus</a> and <a href="Vodal" class="internal-link">Vodal</a>, about ten times as far out as the Globus. It is too faint to be seen with the bare eye, and it is the first of the Sun's worlds to be found that never crosses its face. The Vihri astronomer Dogrobost Wszemir found it in 926PA from the platform of the <a href="Eye of Kasimir" class="internal-link">Eye of Kasimir</a> in <a href="Szievek" class="internal-link">Szievek</a>, and gave it a Cyracli name, as astronomers still do for new bodies of the sky.</p>

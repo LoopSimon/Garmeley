@@ -53,7 +53,7 @@
         <span>609PA</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Aerlan_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Aerlan_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>The Aerlian Empire, often simply referred to as Aerlan was a massive Empire originating in eastern Sertovis, at its height it ruled large parts of southern <a href="Othirdon" class="internal-link">Othirdon</a> and the entire Sertovi Peninsula. During the so called "Age of disgrace", 388PA until 605PA, the sheer enormity of the empire, combined with increasing civil unrest, movements of diverging religion and cultures led to its eventual collapse. Almost all of the modern Sertovi tribes are formed from the descendants of the Aerli Tribes, and the Empire is remembered fondly in some while cursed defiantly in others. </p>
 <p>The 4th century PA, saw large movements of Neo-Kalbinists and Halfling supremacists organize and grow strong in western Sertovis causing multiple break aways of autonomous territories and cities. The Empire was unable to effectively contain this civil unrest due to the massive natural disaster that struck northern Sertovis and central Othirdon in 388PA, known as the Wrath of Isara and often rumoured to have been more than just an earthquake if various conspiratorial theories.</p>

@@ -44,7 +44,7 @@
         <strong>Formed</strong>
         <span>740PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Bassira_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Bassira_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Bassira occupies the northern shore of the Bay of Fideux, wedged between the territories of <a href="Jeledo" class="internal-link">Jeledo</a> to the north east and <a href="Turpador" class="internal-link">Turpador</a> to the west, a position that has historically made it a source of friction between the two powerful cevoli duchies and simultaneously the reason for its unusual political status. Mindano is a powerful city-state made up of a majority culturally turpadori humans with a strong niardi minority as well, the City is known for its Great Hall of Silk, one of if not the most famed Pleasure Houses in all of Ilrakhan.</p> 
 

@@ -54,7 +54,7 @@
         <span><a href="Meadrath" class="internal-link">Meadrath</a> </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gisela.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Gisela.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Gisela II was a Queen of <a href="Meadrath" class="internal-link">Meadrath</a> and <a href="Gisvale" class="internal-link">Gisvale</a> from 704PA until her death in 772PA. She is to this date the longest reigning monarch in ilrakhi human history at over 68 years of rule, her eventful reign, and its effects on modern day <a href="Meadland" class="internal-link">Meadland</a> and Ilrakhan often put her in contention as the "ideal Queen". She is famously remembered for the Giselan Reforms, her strong stance against Gethric Pogroms and support of the <a href="Trinicism" class="internal-link">Trinicism</a> cause, the expansion of the <a href="Korsfall College" class="internal-link">Korsfall College</a> as perhaps the single most important human institution for arcane research and the unification and centralization of the Realm itself.</p>

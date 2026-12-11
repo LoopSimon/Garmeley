@@ -54,7 +54,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Markur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Markur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Markur</i></small>
 </div>
 <p>Saint Markur of the Many Eyes represents Magic and the Sun within the Gethric Canon, his favoured weapon is the Rapier. Markur was born a Meadi nobleman in 610PA and died at the age of 80 in 690PA, he was canonised at the Conclave of 691PA alongside <a href="Lyandra" class="internal-link">Saint Lyandra</a> by High-Bisop Taromir III. He is the patron Saint of <a href="Meadrath" class="internal-link">Meadrath</a> and the founder of the <a href="Scions of Markur" class="internal-link">Scions of Markur</a>.</p>

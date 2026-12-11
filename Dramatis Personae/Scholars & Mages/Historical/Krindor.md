@@ -41,7 +41,7 @@
         <span>Lari Anner</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Krindor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Krindor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Modan Krindor, birth name unknown, was am <a href="Bykmåli" class="internal-link">Olbellinge</a> Arcanist and high ranking member of the <a href="Mørbrig" class="internal-link">Mørbrig Chapter of the Gifted & the Learned</a>, that practiced his arts in his birth place, the great city of Sallesand, in the late 8th and early 9th century PA. He was the mentor to the <a href="Half-Elf" class="internal-link">Half</a>-<a href="Aelf" class="internal-link">Aelfen</a> Oracle Lari Anner</p>

@@ -29,7 +29,7 @@
         <span><a href="Gethricism" class="internal-link">Church of Grachy</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/judgement.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="judgement.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>A unique Artefact of powerful magicks, the Mace known as the "Scepter of Judgement" is a weapon of renown created during the times of the Heroes of Narav for their Leader, the Paladin Garlav in the early days of the 9th century. Garlav wielded the weapon to great effect when he slew the Beast known as the Selator that had been rampaging through smaller villages and the hillside of the Grachhyll communities, before descending the mountains and making a home within the Sewers of the city of Narav in the south of Halgrach.</p>

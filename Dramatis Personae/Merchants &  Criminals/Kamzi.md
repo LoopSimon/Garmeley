@@ -33,7 +33,7 @@
         <span>The Falcons Pit of Ikara</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kamzi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Kamzi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Kamzi Mardil is the acting master of ceremonies of Ikara and the voice of the Falcons Pit, one of the most beloved celebrities of the city of Fate. He has been upholding this position for nearly four decades ever since he arrived from the southern lands of Iz-Almadus, a born entertainer Kamzi employs a mystical hookah that allows his voice to be projected in houndreds of voices to anyone who hears it, in their native tongues.</p>

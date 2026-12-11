@@ -44,7 +44,7 @@
         <span>Garmish Alliance</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Hynek.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Hynek.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The Count of Forrington, Hynek of Forr, was one of the most powerful and rich nobles during the reign of Duchess Agnes of <a href="Garmeley" class="internal-link">Garmeley</a> his late cousin. After her death at the Midsummer Festival of 922PA he was left as the heir-appearent to the Riverthrone and became the leader of the Southern Garmish Alliance opposed by the Green Banner League declared by <a href="Coster of Melmbirth" class="internal-link">Coster</a> the Count of Melmbirth. War later broke out between the southern and northern factions when Hyneks younger Sister Regia was captured by agents of the Green Banner.</p>

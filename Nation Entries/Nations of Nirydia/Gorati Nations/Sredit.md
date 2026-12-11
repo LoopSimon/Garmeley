@@ -49,7 +49,7 @@
  <strong>Formed</strong>  
  <span>880PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Sredit_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Sredit_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Free City of Sredit is a patrician republic at the mouth of the Mustar River on the Gavivag Bay, in the north of <a href="Gorat" class="internal-link">Gorat</a>. Once known as the pearl of <a href="Jateš" class="internal-link">Jateš</a>, it renounced the overlordship of the duchy in 880PA with the backing of the <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a>, and it has remained independent under Shirin protection ever since. The city is famed for its great harbour and its lighthouse, the Dinaji Pillar, and is home to the Muri Banking Institute, the largest house of moneylenders in Gorat. Jateš has never accepted the loss of Sredit, and its desire to regain the city is the greatest source of conflict in the region.</p>  
 <h2>Geography</h2>  

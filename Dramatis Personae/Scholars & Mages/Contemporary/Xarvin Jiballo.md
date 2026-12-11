@@ -44,7 +44,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Xarvin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Xarvin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>Professor Xarvin Jiballo is an alumni of the <a href="Institute for Practical Energies" class="internal-link">Institute for Practical Energies of Almadus</a>  and is known as one of the leading voices for modern automative Aritficery of our time. His work is largely based on that of his teacher, the legendary Gnome <a href="Charatov Podlim" class="internal-link">Charatov Podlim</a> and concerns mostly minor more efficient single-core Automata, such as his famous invention the Thopter. Jiballo is an avid enjoyer of recreational archeology and has been accused of stealing religious and cultural relics by critics, a notion he vehemently rejects. </p>
 <p>Xarvin Jiballo was born to a elven mother and human father in the port city of Almadin, within the southern <a href="Iz-Almadus" class="internal-link">Emirate</a>. His father is a high-ranking member of the local government and his family one of the richest within the city, sponsoring Xarvins scientific career.</p>

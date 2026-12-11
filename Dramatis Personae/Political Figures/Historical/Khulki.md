@@ -37,7 +37,7 @@
  <span>None (the Great Rebellion)</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Shirin14.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Shirin14.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Khulki was a Shirin philosopher and revolutionary whose public rejection of <a href="Lakalism" class="internal-link">Lakalism</a> and embrace of <a href="Zuhurism" class="internal-link">Zuhurism</a> in approximately 612PA ignited the Great Rebellion against the <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a> and the Lisil Dynasty, the consequences of which permanently reshaped the Shirin political world. He is among the most contested figures in the shared history of the Twintail and <a href="Vigzil" class="internal-link">Vigzil</a> and as such revered in the north as the Liberator and a spiritual forefather of the Zuhuri Shirin but condemned in the south as the Heretic whose rebellion necessitated decades of devastating conflict. The circumstances of his death remain unresolved and are themselves a subject of ongoing dispute between the two traditions. He is depicted in surviving portraits wearing the dark hooded robes of a temple scholar and holding the geometric notation cards he developed as a personal philosophical tool. A detail that has attracted considerable interpretive attention given his relationship to the mathematical traditions of the faith he rejected.</p>

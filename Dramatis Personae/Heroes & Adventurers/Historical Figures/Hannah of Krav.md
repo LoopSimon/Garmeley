@@ -39,7 +39,7 @@
         <span>Mirako of Krav</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Thawblade.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Thawblade.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div> 
 <p>Lady Hannah of Krav, better known as "Thawblade" was the ruler of Krav by birth and a famed pilvian warrior and duellist during the 7th century. She is known for her deeds during the <a href="Yellow War" class="internal-link">Yellow War</a>, the conflict between the <a href="Kherova" class="internal-link">Khatrym of Kherova</a> and <a href="Grevenna" class="internal-link">Grevenna</a> in the 660s, as well has her string if remarkable victories in the duelling championships of Pilvia in the following decades. Her epitaph stems from her glowing, ice cold Sword that is said to have either possessed remarkable magical properties itself or been enhanced by Hannahs own supernatural capabilities. </p>

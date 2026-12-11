@@ -37,7 +37,7 @@
  <strong>Allegiance</strong>
  <span>Throne of <a href="Vihr" class="internal-link">Vihr</a></span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/unicornknights_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="unicornknights_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Banner of the Knights of the Unicorn</i></small>
 </div>
 <p>The Knights of the Unicorn are a prestigious and influential knightly order of <a href="Vihr" class="internal-link">Vihr</a>, founded in 869PA by Saint <a href="Andre" class="internal-link">Andre of Trydlew</a>, the eponymous "Unicorn Knight", who is also its patron Saint. The order is deeply entrenched within the Vihri aristocracy, and few of its members hail from anywhere else. Its headquarters is the Fortress of Madzar on the outskirts of <a href="Trydlew" class="internal-link">Trydlew</a>.</p>

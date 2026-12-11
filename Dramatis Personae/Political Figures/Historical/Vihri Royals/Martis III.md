@@ -57,7 +57,7 @@
  <span>zi Zav</span>  
 </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/MartisIII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="MartisIII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>  
 <p>Martis III zi Zav, called the Unlucky, was Ras of <a href="Vihr" class="internal-link">Vihr</a> from 486 to 501PA and the last king of the senior line of the House of Zav. His reign saw the end of the Zuzka, but it is remembered for the Red Pestilence, which took his queen and all four of his heirs, left the Ras himself crippled and mute for the last eleven months of his life, and ended the line of <a href="Viago I" class="internal-link">Viago I</a> after two hundred and sixty years. His refusal to quarantine the south has been held against him ever since, and also, by some, in his favour.</p>  
 <h2>Early Life</h2>  

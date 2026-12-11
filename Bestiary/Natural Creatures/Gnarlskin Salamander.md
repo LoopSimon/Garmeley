@@ -6,7 +6,7 @@
 [[Dragon]]  
 [[Auroch]]  
 %%  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gnarlskin_Salamander.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gnarlskin_Salamander.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>A young Gnarlskin Salamander breathing fire</i></small>  
 </div>  
 <p>The Gnarlskin Salamander is a great reptile native to the <a href="Niryd Steppe" class="internal-link">Niryd Steppe</a> and the mount of the <a href="Steppe Bihra" class="internal-link">Steppe Bihra</a>. It has a long, serpentine body, powerful clawed forelegs and a rough, plated hide, and the young among them are able to breathe fire. A salamander can live for up to 220 years and keeps growing throughout its life, and the oldest and largest of them carry entire communities across the steppe on their backs. Scholars believe that the common tales of fire-breathing <a href="Dragon" class="internal-link">dragons</a> stem from sightings of these creatures, although true dragons, to which they are unrelated, are so rare that they are barely documented.</p>  

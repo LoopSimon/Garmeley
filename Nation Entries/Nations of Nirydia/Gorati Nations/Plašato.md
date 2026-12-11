@@ -52,7 +52,7 @@
  <strong>Formed</strong>  
  <span>767PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Plasato_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Plasato_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Kingdom of Plašato is the largest and most populous of the nations of <a href="Gorat" class="internal-link">Gorat</a> and dominates the centre of the region. The homeland of the Zepri people and the heartland of the old <a href="Zepria" class="internal-link">Zeprian Empire</a>, it is ruled from Rivno by the Ubrut, the Gorati title for a king, of the House Nadrej, who style themselves the Marble Lords. Plašato regards itself as the rightful heir of the Empire and the true ruler of all Gorat, and it fields the largest armies of the region, but it is economically outshone by its neighbours to the south, the <a href="Amlija" class="internal-link">Kingdom of Amlija</a> and the <a href="Dišela" class="internal-link">Republic of Dišela</a>. Since the Gavivag War it has also held <a href="Gavivag Isle" class="internal-link">Gavivag Isle</a> and the <a href="Eye of Zuhur" class="internal-link">Eye of Zuhur</a> on the doorstep of <a href="Cirinzel" class="internal-link">Cirinzel</a>.</p>  
 <h2>Geography</h2>  

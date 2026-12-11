@@ -44,7 +44,7 @@
  <strong>Preceded by</strong>
  <span><a href="Naigan" class="internal-link">Kingdom of Naigan</a> </span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Hanshi_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Hanshi_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Divine Queendom of Hanshi is the leading power of the Purple Sea, a divine monarchy of the Rytoku on the great island of Ryto and the islands around it. Its capital is Gyedo, on the east coast of Ryto, its throne is the Pearl Throne, and its ruler is the Divine Queen Teruna.</p>
 

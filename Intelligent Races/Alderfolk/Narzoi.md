@@ -2,7 +2,7 @@
 [[Alder]]
 [[The New World]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Narzoi1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Narzoi1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Narzoi Sailor of the Kavi peoples</i></small>
 </div>
 <p>The Narzoi of are a race of blue-skinned, tall and slender humanoids native to the lands of <a href="Aisligos" class="internal-link">Aisligos</a>, they embody many human features but lack external ears while their noses are broad and flat. The Narzoi of <a href="Bulug" class="internal-link">Bulug</a>, often simply called the Nuguli, are usually considered distinct from the "free" Narzoi of Peadyr, Verzi and Aisligos as they have lived for hundreds of years under the rule of the <a href="Hiqae" class="internal-link">Hiqae</a> of <a href="Lazatec" class="internal-link">Lazatec</a>, being genetically altered through their breeding and biomancy programs. </p>

@@ -3,7 +3,7 @@
 [[Karajal School of Insight]]
 [[Shuyat]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Magisterstalisman.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Magisterstalisman.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Talisman of the Beheri Magisters</i></small>
 </div>
 <p>The Magisters of Behera are a broad generalisation for those individuals capable of enchanting objects, creating potions and channeling magic that walk amongst Beheras human and elven populace in accordance to the Sultans Law. Many of them have studied under the various institutions or acknowledged individuals part of this "Ring", and it stands under the greater authority of the Eyes of the  <a href="Karajal School of Insight" class="internal-link">Karajal School of Insight at Alparaz</a>. </p>

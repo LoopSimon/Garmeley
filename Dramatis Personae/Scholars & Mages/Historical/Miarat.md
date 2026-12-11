@@ -42,7 +42,7 @@
  <span><a href="Liandar" class="internal-link">Liandar</a></span>
  </div>
   <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Shirin16.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Shirin16.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Miarat, known within the <a href="Liandar" class="internal-link">Liandar</a>'s internal tradition by the honorific the First Mind, was the senior Taidan master who served as co Zuanzaz of the Liandar alongside its founder Grand Vizier Chiangal, from the institutions formal establishment in 755PA. She is the highest ranking Shirin alchemist in the historical record and, by the account of the Liandar's own institutional histories, the individual most directly responsible for translating Chiangals political vision for the institution into a functional scholarly and operational reality. Beyond her role in the Liandar's founding, almost nothing about Miarat is known with certainty.</p>

@@ -32,7 +32,7 @@
         <span><a href="Rigoran" class="internal-link">Boris Rigoran</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kara.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Kara.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The Sorceress Kara Gos is a grachi woman that acts as the guardian and associate of the southern Border of the <a href="Grachy" class="internal-link">Holy Ushkyn Republic of Grachy</a> at the Garrison of Tuskwatch, watching over the Hyllpass to Vihr and the dangers of the wild mountains, and lending aid to the Guard-Captain of Tuskwatch in practice and arcane expertise.</p>

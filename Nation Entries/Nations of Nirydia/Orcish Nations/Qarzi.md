@@ -50,7 +50,7 @@
  <strong>Formed</strong>
  <span>457PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Qarzi_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Qarzi_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>During the Elbae Sultanate's Conquests of Qa, the ancestors of the Qarzi tribe of today collaborated with the elven invaders and were thus granted autonomous rule after the end of the conquests. Hated and cursed by their Qahori cousins, they nevertheless enjoy a prosperous and safe existence as an Elayat of the mighty Sultanate and as its trade partners, being the world's largest producer of coffee, a good much desired in the western lands of Ilrakhan. The Qarzi Elayat is located in south-eastern <a href="Il Haena" class="internal-link">Il-Haena</a>.</p>

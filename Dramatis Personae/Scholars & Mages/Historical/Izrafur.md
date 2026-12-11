@@ -41,7 +41,7 @@
         <span><a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Izrafur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Izrafur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Izrafur Missiam ar Kurum, sometimes referred to as Izrafur of Mereskis was a 7th and 8th century elven Scholar and Arcanist that practiced in the Elbae Sultanate and rose to the position of Sapphire Eye within the <a href="Karajal School of Insight" class="internal-link">Karajal School of Insight</a>.</p>

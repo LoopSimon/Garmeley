@@ -35,7 +35,7 @@
  <strong>Allegiance</strong>
  <span><a href="Church of Iztaw" class="internal-link">Church of Iztaw</a></span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Silver_Wheel_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Silver_Wheel_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Order of the Silver Wheel is a paramilitary order founded by <a href="Gethricism" class="internal-link">Gethric</a> monks in 398PA to protect the pilgrimage to <a href="Iztaw" class="internal-link">Iztaw</a> through lost <a href="Wermia" class="internal-link">Wermia</a>. The knights are led by a Grand Master, who usually resides at the High Castle in Nurk, and by four Paladins, the highest-ranking knights of the order.</p>
 <h2>History</h2>

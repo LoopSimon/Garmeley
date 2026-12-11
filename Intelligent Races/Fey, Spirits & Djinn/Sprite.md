@@ -3,7 +3,7 @@
 [[Spiritual Realm]]  
 %%  
 <p>Sprites are the smallest of the <a href="Fey" class="internal-link">Fey</a>, creatures seldom larger than a child's palm, winged, faintly glowing and each unlike the next. Every sprite is said to belong to some small thing, a spring, a hedge, a mossy stone or the moon's reflection in a still pool, and tales of them are told wherever there are quiet woods, in ilrakhan nowhere more than in <a href="Nostroya" class="internal-link">Nostroya</a> and <a href="Trykkerog" class="internal-link">Trykkerog</a> but their tales are also told in the hills, dells and lost regions of the world at large, where mortal culture and society has kept away from. Where the greater Fey are feared as tricksters and takers, sprites are remembered as curious, vain and playful, quick to take offence and as quick to forget it. Most tales agree that a sprite means little harm. It wants little, lives for the moment it is in, and is more likely to steal a ribbon or tangle a horse's mane than to lead anyone to ruin.</p>  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Sprite.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Sprite.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 <small><i>The Sprite of the Moon</i></small>  
 </div>  
 <h2>Faerie Rings</h2>  

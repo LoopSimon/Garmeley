@@ -39,7 +39,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ptamon.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Ptamon.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ptamon Akbil was an elven scientist, historian and philosopher of the 3rd, 2nd and 1st century BA during the rule of the Meter <a href="Elven Dynasties" class="internal-link">Dynasty</a> in ancient Behera. He taught and worked at the Great Library of Razhalbis for over 170 years and was personal tutor to Jir-Meter II and Gir-Meter I who would both ascend to power during the later years of the Meter. His various contributions are largely preserved and his musings in the poem "Tears of Alma-Nexis" is considered one of the primary sources for the <a href="Rakhi-Meter Wars" class="internal-link">great war</a> between ancient <a href="Rakh" class="internal-link">Rakh</a> and the Meter during the 3rd century BA. </p>

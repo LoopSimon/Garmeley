@@ -40,7 +40,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br>follower of <a href="Melmer" class="internal-link">Melmer</a></span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Signa Nylldottr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Signa Nylldottr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Signa Nylldottr was a Jueli warrior from <a href="Trykkerog" class="internal-link">Trykkerog</a> and one of the three Heroes of Sydrow who killed the witch <a href="Black Tanya" class="internal-link">Black Tanya</a> around 400PA. She came south across the Torn Sea to free her brother, who had fallen captive to Tanya, and she is remembered as a hero among the Jueli peoples to this day.</p>  
 <h2>Origins</h2>  

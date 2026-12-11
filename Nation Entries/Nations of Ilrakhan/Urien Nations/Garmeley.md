@@ -40,7 +40,7 @@
         <strong>Formed</strong>
         <span>51PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Garmeley_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Garmeley_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Duchy of Garmeley is the rich heartland of southern Ur, a country of rivers, silver mines and old spirit worship that lies between the Trollback Mountains and the Stormy Sea. For almost six centuries it was a kingdom of the Riverkings of Garm, and since 648PA it has been a duchy of great and half-independent lords, ruled from the Riverthrone at <a href="Redflow" class="internal-link">Redflow</a>. The Garmish are the most distinct people of the Urien lands, and their country has always been thought of as the jewel of Ur. In 927PA it has no undisputed ruler. Duchess Agnes I died childless in 922PA, and her death has split the Duchy between the Gethric north and the spirit-worshipping south in the war known as the <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a>.</p> 
 

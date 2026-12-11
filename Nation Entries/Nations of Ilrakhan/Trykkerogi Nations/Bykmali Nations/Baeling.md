@@ -57,7 +57,7 @@
 <strong>Formed</strong>
 <span>684PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Baeling_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Baeling_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>The Baeling Kingdom derives its name from the near mythical House of Baeling that ruled the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> in the 5th and 6th centuries. Although in constant dispute and conflict with the neighbouring powers of <a href="Trykkerog" class="internal-link">Trykkerog</a>, above all in the <a href="Wars of Baeling Succession" class="internal-link">Wars of Baeling Succession</a> with the Kings and Queens of <a href="Juelfluk" class="internal-link">Juelfluk</a>, it is nevertheless the strongest power on the island, and its rule stretches across the Torn Sea to the City of <a href="Jallbreg" class="internal-link">Jallbreg</a>.</p>

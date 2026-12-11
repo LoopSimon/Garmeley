@@ -46,7 +46,7 @@
         <span><a href="Grevenna" class="internal-link">Grevenna</a>, <br> <a href="Rean" class="internal-link">Rean</a>(formerly) </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Antigor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Antigor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Born as the Prince of Kisnau during the days of the Molina Kings of <a href="Rean" class="internal-link">Rean</a>, Antigor would lead the people of Pilvia, later known as the realm of Grevenna, into a bloody but successful war of independence during the early-mid 6th century. His legendary prowess on the battlefield, near invincibility in personal combat and political dominance earned him the nickname "the Bronzefist". Recalling the days before Reani rule, he would shed the title of Prince and declare himself the Grand Lord of Grevenna, referencing the legendary pilvian folk hero Grimus Grevenna who was said to have tricked the old gods into blessing the Pilvian mountains with gold and bronze. </p>

@@ -31,7 +31,7 @@
         <span><a href="Alchemy" class="internal-link">Kynosis</a><br>Perpetual Brew</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/valenty.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="valenty.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Grandmaster Valenty Tytus Sykes is the Head of <a href="The Alchemists Guild" class="internal-link">the Alchemists Guild of Ilrakhan</a>, also known as the Men of Glass and the Gri of Treuka, a Castle in southern <a href="Opuzna" class="internal-link">Opuzna</a>. As the leader of one of the most important and successful commercial operations on the continent, one of the few that operates internationally, he is arguably one of the most powerful and influential people in <a href="Vihr" class="internal-link">Vihr</a>, seen through his repeated influence on policy making and council given at the royal Court.</p>

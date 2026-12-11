@@ -46,7 +46,7 @@
 <strong>Formed</strong>
 <span>after 590PA,<br>restored 667PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Rensköldsvik_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Rensköldsvik_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Rensköldsvik is a great jarldom of the Skori in the far south-west of <a href="Trykkerog" class="internal-link">Trykkerog</a>, on the shores of the Rensvik Bay, which opens onto the Bloody Strait between Trykkerog and Meadland. It holds the town of Rensköldsvik and the harbour of Akshal and the hills behind them, and it is independent of the Korringe of <a href="Vignasoya" class="internal-link">Vignasoya</a>, whose pull it has long resisted. Its people are known around the western seas as traders and above all as mercenaries, and the reindeer of its Jarls can be found on the banners of companies fighting far from the island.</p>

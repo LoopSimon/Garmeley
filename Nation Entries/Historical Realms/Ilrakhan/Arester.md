@@ -51,7 +51,7 @@
         <strong>Disbanded</strong>
         <span>454PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Arestes_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Arestes_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Kingdom of Arester was a urien nation located in central Ur during the Age of Silver that later was subsumed by Garmeley and Urland, modern day Eldmar and Urbridge have kept many of the Arester traditions alive since the Fall of Urland following the Hobgoblin Invasion. </p>
 <p>The Kingdom goes back to the Province of Ares, named after the Ares Tribe of eastern Urland that was subjugated by the rakhi wars of conquest in 310BA, alongside the tribes of Garm. Almost nothing is known about the pre-rakhian history of the Ares Tribe and their sub cultures, who made up the population of the lands of Ur, as many records of their likely druidic and shamanistic societies were destroyed following the rakhi conquests.</p>

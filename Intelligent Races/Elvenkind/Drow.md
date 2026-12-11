@@ -11,7 +11,7 @@
 [[Biadarkyr]]
 [[Nua]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/maledrow.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="maledrow.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A male drow of Tur Filash</i></small>
 </div>
 
@@ -27,7 +27,7 @@
 <p>The exception to the standard Drow appearance is the Ithri: Drow of albino complexion, their skin dramatically paler than any typical Drow, and some of them bearing deep jet black hair rather than the characteristic whites and yellows of their kin. The Ithri are unusual enough in Drow communities to attract particular attention, and their significance varies between cultures.</p>
 
 <p>In ornamentation, Drow culture has long favored jewelry incorporating Glintstone, a material native to the Underlands whose distinctive property is a yellow greenish luminescence produced when the stone is stationary, fading when it is moved. The practical and aesthetic applications have made Glintstone culturally significant across essentially all Drow communities regardless of their other differences.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/drowlady.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="drowlady.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A female drow of the beheran underlands</i></small>
 </div>
 <h2>The Nua and the Cave Emergence</h2>

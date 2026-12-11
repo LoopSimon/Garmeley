@@ -39,7 +39,7 @@
         <span><a href="Cinderstone Temple" class="internal-link">Cinderstone Temple</a></span>
         </div>
         <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/RedMonk.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="RedMonk.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
     </div>
 
 <p>The Red Monk, as he is known in Ikara, also going by Cinderstone Mikor or just Mikor, is an elder member of the <a href="Cinderstone Temple" class="internal-link">Cinderstone Temple</a> of Tazil that has spend the last few weeks holed up in the Ebony Grin, an establishment in the Riverside of <a href="Ikara" class="internal-link">Ikara</a> after reportedly escaping captivity of the mysterious <a href="Manymirror" class="internal-link">Manymirror</a>. Not much is known of the monks past or heritage, but he seems to be from lands far away, as far as the local population is concerned, in truth Mikor was born among the <a href="Inive" class="internal-link">Inive</a> of the Forbidden Lands on the southern edge of the <a href="Niryd Steppe" class="internal-link">Niryd Steppe</a>, whose red skin he shares.</p>

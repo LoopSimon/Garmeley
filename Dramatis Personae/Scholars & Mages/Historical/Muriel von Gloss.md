@@ -44,7 +44,7 @@
         <span>Abelard von Fulmer, <br>Hannah Verick</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gloss.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Gloss.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Muriel von Gloss was Countess of Gloss and a member of the meadi magical establishment during the 9th century, famously breaking with the <a href="Orenburg Pact" class="internal-link">Orenburg Pact</a> and fighting alongside the united meadi Army during the <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a>. She was the acting Rector of Korsfall College from 843 until 859PA when she became subject of one of the most famous cases of the Arcane Judiciary and international magical law following her open disregard of the Orenburg Pact. She defeated the Mage <a href="Viagoris" class="internal-link">Viagoris</a> in a magical duel in 861PA during the War and would later die herself during the Battle of Gadly Bridge a few years later at the hands of the Gri, a vihri rank of nobility,  of Trydlew, later canonized as <a href="Andre" class="internal-link">Saint Andre</a>.</p>

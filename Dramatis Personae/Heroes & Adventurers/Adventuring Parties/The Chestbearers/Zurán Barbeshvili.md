@@ -39,7 +39,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zuran.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Zuran.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Zurán Barbeshivili, also known under the epithet of “The Hound of Kulum”, was an Inquisitor for the <a href="Kherovan Inquisition" class="internal-link">Kherovan Inquisition</a>, specifically the newly founded Tribunal of The Onyx Cult. After his rebellious upbringing in New Kulum, Zurán had the honour of being tutored under the highly regarded High Inquisitor Khatia Gvazava and became a promising acolyte and quickly adapted to the Tribunal's needs. His parents, of half-orcish descent, had fled <a href="Kulum" class="internal-link">Old Kulum</a> for a new life, but they did not make it out before some of the <a href="Ahrmiz Saceren" class="internal-link">Conjurer's</a> magic had taken hold of them. Zurán, due to the nature of his birth, was someone known locally as “A Child of Kulum”. These individuals were named so due to birth defects, both physical and mental, that were common amongst them. These defects could vary greatly, but in a lot of cases these so-called “Children” had qualities often seen as beneficial to the Inquisition if the corruption could be uprooted. No one really knows exactly why this was such a common phenomenon. Still, there are speculations within the more radical branches of the Inquisition that Ahrmiz was intentionally building a foundation for some sort of magically enhanced population.</p>

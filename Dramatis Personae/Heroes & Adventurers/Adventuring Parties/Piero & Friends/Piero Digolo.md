@@ -30,7 +30,7 @@
         <span><a href="Piero & Friends" class="internal-link">Piero & Friends</a> (formerly)</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Piero.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Piero.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 	
 	</div>
 <small><i>this article concerns a Player Character played by David during Mini Games 1 & 2</i></small>

@@ -50,7 +50,7 @@
 <strong>Formed</strong>
 <span>684PA, as part of Baeling</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Sallesand_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Sallesand_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Sallesand is the largest city of <a href="Trykkerog" class="internal-link">Trykkerog</a> and one of the three great ports of the Torn Sea. It lies at the southern tip of the long peninsula between the Wolfsbay and Melmers Bay, where the waters of the Gullsong Sea meet those of the Torn Sea, and almost every ship that passes between the two seas along the Bykmåli coast calls at its harbour. The city is nominally a possession of the Kingdom of <a href="Baeling" class="internal-link">Baeling</a>, but it is so powerful and so closely tied to the <a href="Trazlov Consortium" class="internal-link">Trazlov Consortium</a> that it is independent in all but name, and visitors from the south often describe it as more a Consortium company town than the city of its Jarl.</p>

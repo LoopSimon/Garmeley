@@ -34,7 +34,7 @@
         <span><a href="Aeld Faith" class="internal-link">Druids of Nostroya</a><br><a href="Otso" class="internal-link">Otso, King of Bear & Giant</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Havu.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Havu.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <small><i>this article concerns a Player Character played by Olle during Campaign 2</i></small>

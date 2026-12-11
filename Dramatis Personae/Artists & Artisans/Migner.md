@@ -26,7 +26,7 @@
         <span>Portraits, Religion</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Migner.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Migner.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Andreas Migner is one of the most famous painters of the modern Age, active at the courts of Meadland, in the cities of the weadi, travelling through northern Ur and even in the capital of Vihr. He has created numerous portraits, but also produced religious art and satire, and his portraits are renowned in these days for their likeness.It is through his eyes that many famous figures of his day are pictured today and will likely be remembered for generations to come.</p>

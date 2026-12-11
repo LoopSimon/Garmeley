@@ -48,7 +48,7 @@
         <span>509PA</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Cevolis_Flag_3.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Cevolis_Flag_3.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>The Kingdom of Cevolis was first declared as one of the earliest ilrakhani realms by the Lionkings of old who would go on to become the dominant force within the region we know as Cevolia in the modern day, following their rivalry with the ancient Realm of Orestis, but ended up being conquered and subjugated themselves by the Empire of <a href="Rakh" class="internal-link">Rakh</a> in the year 258BA. Following the demise of Rakh, the legendary Warlord Lingolio declared himself once again King of the green lands and re-unified Cevolis in 180PA.</p>
 <p> During the Age of Silver Cevolis reached uncontested dominance over the Smoky Sea and invaded and settled large party of Sertova beyond the Forest of Rogyn, the Lions Legacy in the western peninsular is still felt today as cevoli influence remains strong in nations such as <a href="Martella" class="internal-link">Martella</a>. </p>

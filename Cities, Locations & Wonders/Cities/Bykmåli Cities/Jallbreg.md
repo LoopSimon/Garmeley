@@ -40,7 +40,7 @@
         <span>411PA</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Jallbreg_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Jallbreg_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>The City of Jallbreg lies on the Hagshorn Peninsula, south of the Blind Heights mountains on the shores of the Torn Sea and is officially a part of the Kingdom of Baeling, although has become increasingly more autonomous in recent years. Jallbreg was founded in 411PA as a free trading settlement by a company of Bykmåli and Vihri merchants, adventurers and travellers, among them the Vihri knight <a href="Espir" class="internal-link">Sir Espir of the Oathhills</a>, after whom the Great Gate of the city is still called Espir's Gate. It became part of the great <a href="Baeling Empire" class="internal-link">Baeling Empire</a> of <a href="Valund Baeling" class="internal-link">Valund Baeling</a> in the late 5th century. It is one of more important trading hubs in the Torn Sea and many vessels dock on its harbour crossing between Trykkerog, Nostroya and Urland.</p>
 <p>Jallbreg is traditionally ruled by a Warder appointed by the Baeling King, currently the olbellinge noble Ingmar av Dalgån, and the position has been increasingly likened to a foreign oppressor and tax collector rather than a local lord who bleeds and fights for the City and her people.</p>

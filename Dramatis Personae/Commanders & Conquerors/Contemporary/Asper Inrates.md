@@ -40,7 +40,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Asper.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Asper.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Born after the end of the <a href="White Wars " class="internal-link">White wars </a>and the subjugation of <a href="Old Tusul" class="internal-link">old Tusul</a> and its transformation into the Emirate of <a href="Tusul" class="internal-link">Tusul</a>, Asper Inrates became a successful officer in the  Dusk Battalion of the Southern Army, one of the largest standing armies within the <a href="Elbae" class="internal-link">Sultante</a>. Following the Incident of 902 and the Azarli Decree of the newly appointed and tyrannical Emir, <a href="Zazir Brahmis" class="internal-link">Zazir Brahmis</a>, he deserted the army and declared himself and any willing Zipivi free of elven yoke, beginning his own personal war against elven oppression for a free Tusul. </p>

@@ -33,7 +33,7 @@
         <span><a href="Martella" class="internal-link">Grand Duchy of Martella</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Viamaldi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+	<img src="Viamaldi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>

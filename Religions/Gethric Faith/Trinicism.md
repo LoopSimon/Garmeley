@@ -10,7 +10,7 @@
 [[The Great Schism]]
 [[White Book]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/conclave_1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="conclave_1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>The Conclave at Trinfurt</i></small>
 </div>
 <p>Trinicism is the newest and least centralised of the three major denominations of the <a href="Gethricism" class="internal-link">Gethric</a> faith. It was founded at the Conclave at Trinfurt in 764PA, which brought about the <a href="The Great Schism" class="internal-link">Great Schism</a>. The denomination was largely a response of the western bishops of Cevolia and Meadland to the extreme authority and control of the <a href="Church of Iztaw" class="internal-link">Iztaw</a> clergy and to the beginning of its anti-elven <a href="Gethric Pogroms" class="internal-link">Pogroms</a>. It served as a valve through which the emerging western realms took control away from what they perceived as a Vihri state church, and allowed their own people to seek the afterlife in their own way.</p>

@@ -53,7 +53,7 @@
  <span>Zeprian Empire</span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Suzana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ <img src="Suzana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
   
 </div>  
 <p>Suzana Dragović, known as Suzana the Cruel, was Queen of Zepria and the first Empress of the <a href="Zepria" class="internal-link">United Lands of Gorat</a>. Through a long series of conquests she united most of the Gorati peoples under a single throne and saw Bihra Khans and Shirin generals bow before her, finally in 491PA she was crowned Sun Empress by the zuhuri Oracle of the Organius in Aviv. A ruthless conqueror and a devout patron of the faith, she is remembered as the founder of the Gorati imperial tradition, and to this day she is a symbol of Gorati stubbornness and strength.</p>  

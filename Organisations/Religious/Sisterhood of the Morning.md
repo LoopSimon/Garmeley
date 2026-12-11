@@ -47,6 +47,6 @@
 <p>The Sisterhood is present in the regions of Trykkerog, Vihr, Meadrath, Urland, Garmeley and Nostroya, and it is almost entirely absent from Cevolis, largely due to longstanding conflicts with the <a href="Fellows of the Dancing Flame" class="internal-link">Fellows of the Dancing Flame</a>.</p>
 <h2>Reputation</h2>
 <p>Sisters are often consulted by communities, authorities and even great leaders, owing to their sworn political independence, their good reputation and their known expertise in matters of magic. The Sisterhood has also come under criticism for its reluctance to share information, and rumours of occult practices that are less than "by the book" have long surrounded it.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/SistersofMorning.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="SistersofMorning.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>Painting of the Sisters of Morning during a cleansing in southern Grachy</i></small>

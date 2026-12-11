@@ -50,7 +50,7 @@
  <span>zi Szinmo</span>  
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/BorisTraitor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="BorisTraitor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>  
 <p>Boris zi Szinmo, sometimes called the Traitor Prince, was the eldest son of Ras <a href="Kasimir I" class="internal-link">Kasimir I</a> of <a href="Vihr" class="internal-link">Vihr</a> and the heir to the throne, who rose in arms against his own father in 503PA. The rebellion, now usually remembered as the Boris Uprising, failed within the year and although he was pardoned, the shamed and much hated heir was stabbed to death in a tavern brawl two years later. His fall cost the old sarloni zi Breva House of <a href="Breza" class="internal-link">Breza</a> their Vadcy as they supported the uprising, leading to the loyalists of House Milva in control of Breza who hold it to this day.</p>  
 <h2>Heir of Szievek</h2>  

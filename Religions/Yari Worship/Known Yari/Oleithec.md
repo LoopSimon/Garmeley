@@ -3,7 +3,7 @@
 [[Yar-Oleia]]
 [[Tasch]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Oleithec.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Oleithec.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Oleithec, the Hallowed One</i></small>
 </div>
 <p>Oleithec is a <a href="Yari" class="internal-link">Yari</a> worshipped within the Cult of the Hallowed and the patron of <a href="Yar-Oleia" class="internal-link">Yar-Oleia</a> where his hicui lies. His domain is usually associated with perfection, evolution and enlightenment and he is one of the "Great Enemies" of the <a href="Pravazik Pantheon" class="internal-link">Imperial Cult</a> of  the <a href="Pravazik" class="internal-link">Pravazik Empire</a>.</p>

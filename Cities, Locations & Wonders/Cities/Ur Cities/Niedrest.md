@@ -42,10 +42,10 @@
         <span>3rd century PA</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Niedrest_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Niedrest_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/map_niedrest.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="map_niedrest.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>Map of Niedrest dated 923 PA</i></small>
 <p>The Heart of the Trinvale Republics, the city of Niedrest is a major hub of commerce alongside the southern Trinmo river, acting as an important destination for trade and travel between Garmeley and the Urien successor states and the lands of Cevolis past Ogul-Vosko. Niedrest has a temperate climate, influenced by its inland position with cool winters and warm summers and its surrounded by an impressive and well maintained set of city walls.</p>
@@ -66,7 +66,7 @@ Just south of that lies Hangman’s Row, a noticeable gap in the housing densit
 <h2>Demographics</h2>
 <p>The majority of the city at ca. 80% is human, with the largest part at around 60% of them being south urien natives, the rest being made up of Garmish, Cevolian and North-Urien culture.
 Niedrest has a sizable population of Gnomish residents who almost exclusively reside within their own ghetto, as well as minor Halfling and elvish communities.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/map_trinvale.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="map_trinvale.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>Niedrest and the sorrounding lands of Urland, as depicted by the dwarf Kuan Ibarru of Ogul-Vosko, ca 922 PA.</i></small>
 <h2>Government and Politics</h2>
@@ -93,7 +93,7 @@ Niedrest has a sizable population of Gnomish residents who almost exclusively re
 
 <h4>Eastcorners</h4>
 <p>South of Highriver, but within the cities walls, Eastcorners is a mostly residential district for middle class residents and foreign visitors, its home to the largest entrance into the city walls, the Sungate and contains a great multitude of houses, inns and locals alongside the High Road, leading up towards the Dunsbridge. The large bathhouses to the south of Eastcorners are the main attraction to the busy district and often receive rich visitors from all over the city, including Highbridge.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Eastbridge.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Eastbridge.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>A view on Eastcorners and the Glass Palace from Millwalk</i></small>
 

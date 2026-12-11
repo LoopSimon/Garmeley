@@ -23,7 +23,7 @@
 [[White Book]]
 %%
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/GethricBurialRite.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GethricBurialRite.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A traditional Gethric Wake, performed by a Father of the Church</i></small>
 </div>
 <p>For the Church, its hierarchy and organisation, see the <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a>. For the worldly realm of Iztaw, governed by the Church under the Ras of Vihr, see <a href="Iztaw" class="internal-link">Iztaw</a>. For the events that led to the founding of the faith, see <a href="The Incursion" class="internal-link">The Incursion</a>.</p>

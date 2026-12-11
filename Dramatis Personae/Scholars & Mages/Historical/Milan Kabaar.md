@@ -34,7 +34,7 @@
  <span>On the Three Curses</span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/elfkaabar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="elfkaabar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>  
 <p>Milan Kabaar was an elven arcanist and summoner of the 6th century PA, best known for her study of the <a href="Masakh" class="internal-link">Masakh</a>, the curse that befalls casters who overreach while calling upon entities beyond themselves. A summoner herself, she approached the curse not as a physician or a priest but as one of those it threatened, and her work remains the foundation of everything written on it since.</p>  
 <h2>On the Three Curses</h2>  

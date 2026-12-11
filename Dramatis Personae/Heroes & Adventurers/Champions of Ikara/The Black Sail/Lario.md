@@ -32,7 +32,7 @@
         <span>Black Sails Company, <br><a href="Ilman Gorak" class="internal-link">Ilman Gorak</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Lario.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Lario.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Lario of Tah, better known as "The Final Chapter", is a <a href="Wispmer" class="internal-link">Wispmer</a> from the city of <a href="Tah" class="internal-link">Tah</a> that is the current reigning Duelling Champion in the Falcons Pit, the infamous Hippodrome of <a href="Ikara" class="internal-link">Ikara</a>. He is sponsored by <a href="Ilman Gorak" class="internal-link">Ilman Gorak</a>, the ruling Sanjak of Ikara, and is as such part of his Black Sails Group of Athletes. Aside from the individual Duelling Tournaments and events, Lario also leads the Black Sails in the City Championships where groups of fighters square off against each other.</p> 

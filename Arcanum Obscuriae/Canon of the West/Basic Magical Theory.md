@@ -21,7 +21,7 @@
 <p>Named after its discoverer <a href="Zovac Harlini" class="internal-link">Zovac Harlini</a>, a vihri Mage of the 8th century, Harlinic Space describes the semi-permeable space between the Spiritual and Material Realm and how the two forces of Consciousness and Harmony Push against each other within it. This Realmatic Model was mainly developed as a Result of Planar-Force-Theory becoming more publicly accepted as will be discussed further below. Harlini describes the constant ebb and flow in both directions of observable energy as "Realmatic Exchange" and posits that it is the driving activation force of the Dulmic Gates that allow traversal between the Realms.</p>
 
 </div>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/harlinic.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="harlinic.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <h4>The Astral Realm</h4> 
@@ -35,7 +35,7 @@
 <p>The elf Ptamon developed the so called "Elemental Model" which divides the world into 10 fundamental states of energy that are individually linked to each other, with four existing on the arcane axis , four on the divine and two within constant synallagma.
 While now largely seen as archaic this model and view of Planar relativism was used for almost a millenia by arcanists and scholars and many theories and discoveries thereafter were developed upon its basis that are still regarded as accurate tot his date.
 Linear Power and flow of energy is an important theme within elven culture and astronomy, and the symbolism of the connected "snake like" fixpoints seen here can also be found within elven religious images.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/ptamon.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="ptamon.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <h4>The Two-Axis-Model</h4>
 <p> The 4 Major Planes as described in the Theorem Arcanum are:  </p>
@@ -47,7 +47,7 @@ Linear Power and flow of energy is an important theme within elven culture and a
 
 <p>Wulfrick broadly categories the Manipulation of the Positive and Negative Planes as “Divine” Magic, and opposes this with the Manipulation of the Chaotic and Stagnant Planes as “Arcane” Magic.</p>
 </div>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/harlin.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="harlin.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <h4>Four Axis Theory</h4>
 <p> <a href="Larkomas" class="internal-link">Larkomas of Ott</a>Ltheorized the existence of a third, "formative" Axis, and a fourth "continual" Axis flowing between 4 additional Major Planes:</p>
@@ -71,21 +71,21 @@ Linear Power and flow of energy is an important theme within elven culture and a
 
 <p>Izrafur noticed how many of the stronger Forces had attractions to two of the major Planes on the four Magical Axis and, combining this with the classification of major and lesser influence of different Forces on either the Spiritual or the Material Realm, he came up with the Four-Axis-Model. </p>
 </div>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/fouraxis.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="fouraxis.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <h4>Fundamentalism and the Hierarchical Model</h4>
 <p>Fundamentalist Theory describes the differentiation of  the Formative and Continual Axis from the Arcane and Divine Axis respectively. Describing the former two as "fundamental" and ever permeating the Spiritual, Material and Arcane realms while the Arcane and Divine were semi-permeating and stood also under the influence of the Fundamental.
 This Theory views Planar relationships in a hierarchy and is therefore named the "Hierarchical Model". It is still accepted as the best approximation we have for Planar relativism and used to this day.</p>
 </div>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/hierarchy.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="hierarchy.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <h4>Vilkins Universal Model</h4>
 <p>The grevennan Sorcerer <a href="Vilkin" class="internal-link">Vilkin</a> sought to combine the Hierarchical Model of Planar Relativism with our astronomical understanding of the observable universe. In this so called "universal Model" he posits the entire cosmos exists within the Space-Time Grid of the Continual Axis on the Material Realm and on the Harmonic-Consciousness Grid of the Formative Axis on the Spiritual Realm at the Same Time. While the Major Planes of Chaos, Stagnancy(also often referred to as "Order"), Positive and Negative are exist upon both Grids in Material and Spiritual Space as well. This is based upon the existence of planar creatures such as Daemons or Celestials that hail from an individual Plane but exist there and here within the Material Realm. </p>
 <p>Within this Model, the Fundamental Planes act more like axis of their own that are linked together, described just as the Continual and Formative Grids. Furthermore this leads Vilkin to believe that the Material Realm exists entirely on the Continual Grid while the Spiritual Realm exists entirely on the Formative Grid.</p>
 <p>Vilkin further theorizes that our own Plane of exitance is not necessarily different than the known Major Planes, with the exception that as far as known to us, we do not project native planar energy into another Plane on an Axis of our own. </p>
 </div>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/vilkin.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="vilkin.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 
@@ -122,7 +122,7 @@ The Akkalian Theory on the other side hypothesizes the creation of an absolute f
 <p>Developed by <a href="Jevana" class="internal-link">Jevana of Leston</a>, the Leyprism Model, similarly to the Harlinic Mode in regards to Realmatic Theory, applies the distinction between Plane and Planar Force to the standing Leygrid Model.
 She posits that rather than a grid, it is much more apt to consider a Fluxbridge as a prism, that sits between two compressing forces.
 As an axis can only be consciously accessed on its entire spectrum, rather than exclusively from a single planar endpoint, this so called "Leyprism" can be seen as the adjustable key that directs planar energy into the material and spiritual realm.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/prism.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="prism.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>In her work "Empathetic Power", she further posits that certain forces are more or less volatile in control, as well as rich in converted planar energy, depending on wether or not they are channeled into the spiritual or material realm. Due to her extremely limited experimentation within the spiritual, this remains largely theoretical within her works and can be seen  as an acknowledgement of Harlinis contemporary discoveries.</p>
 <h4>Magical Conflux</h4>

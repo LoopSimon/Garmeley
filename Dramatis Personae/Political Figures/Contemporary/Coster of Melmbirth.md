@@ -46,7 +46,7 @@
         <span>Green Banner League</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Coster.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Coster.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The Leader of the northern Green Banner League and Count of Melmbirth, Coster Zrizk o Melm has found himself as the leading figure of a rapidly expanding <a href="Garmish Succession Crisis" class="internal-link">conflict</a> in the Duchy of <a href="Garmeley" class="internal-link">Garmeley</a>. What started as a play for power and to undermine and break southern dominance within the Duchy, has developed into a large scale international conflict with more and more deaths and participants. Costers kidnapping of Regia of Forrington inarguably caused war to break out between the Green Banner and the Garmish Alliance, combined with the ruthless pillaging and destruction of eastern Garmeley and the rumoured Assassination of <a href="Hynek of Forrington" class="internal-link">Hynek of Forrington</a>, Coster has been dubbed "Black Coster" in reference to his character.</p>

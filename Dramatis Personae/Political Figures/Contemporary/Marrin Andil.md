@@ -36,7 +36,7 @@
         <span><a href="Ulbreek" class="internal-link">City of Ulbreek</a>,<br><a href="Meadrath" class="internal-link">Kingdom of Meadrath</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Andil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Andil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small> <p>Marrin Andil is the Lord of <a href="Ulbreek" class="internal-link">Ulbreek</a>, the free port on the island of the same name off the southern coast of <a href="Peadyr" class="internal-link">Peadyr</a>, and the Count of Andil in title if no longer in fact. Born in 880PA at Andil in the Duchy of <a href="Morelle" class="internal-link">Morelle</a>, close to the borders of <a href="Dirneux" class="internal-link">Dirneux</a>, he was a man of the circle of Archduke <a href="Jean du Jera" class="internal-link">Jean du Jera</a>, and the fall of that circle in 913PA sent him across the Tirean Ocean with his fortune and a fleet of fourteen ships to found a lordship of his own. He is a cunning and opportunistic man, known rather more for his wits than for his courage, and in the new world he has made himself the one Meadi lord who answers to neither of the two great companies.</p>

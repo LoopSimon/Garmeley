@@ -37,7 +37,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Hector.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Hector.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Razzan is a seasoned beheran warrior and the current Captain of the Laughing Cloud Mercenary Band, he stands at an unnaturally tall height of almost seven feat and wields both a Scimitar and a gnomish prototype rifle, a rare sight in these parts. He and his band of over a dozen warriors are employed by the Vasser Cartel to safe its interests in northern Behera.</p>

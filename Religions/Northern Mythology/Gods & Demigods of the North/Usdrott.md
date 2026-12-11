@@ -10,7 +10,7 @@
 [[Trykkerog]]
 [[Bykmåli]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Usdrott.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Usdrott.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Usdrott on his high seat</i></small>
 </div>
 <p>Usdrott, often also called Usdrottin and known in Nostroya as Ussr, is the god of craftsmanship and wisdom in <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of the <a href="Bykmåli" class="internal-link">Bykmåli</a>, and in the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a>. On Trykkerog he became in later ages also the god of rule and law. He is the husband of <a href="Lagsum" class="internal-link">Lagsum</a>, the goddess of music, war and summer. The <a href="Guest Right" class="internal-link">guest right</a> of <a href="Trykkerog" class="internal-link">Trykkerog</a>, older than any Gethric custom on the island, was once his rite. In the present age Usdrott is the most obscure of the old gods. Much of his worship has been absorbed into the images of <a href="Gethric" class="internal-link">Gethric</a> and Saint <a href="Volboris" class="internal-link">Volboris</a>, and many Bykmåli who still keep his customs no longer know that they were ever his.</p>

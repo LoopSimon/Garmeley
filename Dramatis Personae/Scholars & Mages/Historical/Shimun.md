@@ -51,7 +51,7 @@
  <strong>Known Students</strong>
  <span>N/A</span>
  </div>
-  <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Shimun.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+  <img src="Shimun.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Shimun of Hantepe was a Rakhi astronomer who joined the old night records of <a href="Rakh" class="internal-link">Rakh</a> to the models of the Cyracli schools, and so made the first tables of the sky that could be used to look forward as well as back. His Night Tables, compiled about 322BA, were copied in Rakh for three centuries and outlived the Empire (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>).</p>

@@ -43,7 +43,7 @@
  <span><a href="Juelfluk" class="internal-link">Juelfluk</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Arsgeir.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Arsgeir.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Arsgeir Blinskud was a Jueli hunter and archer, remembered as the greatest hero of the <a href="Great Quarrel" class="internal-link">Great Quarrel</a> and one of the great heroes of <a href="Juelfluk" class="internal-link">Juelfluk</a>. In 857PA,before the walls of <a href="Rokborg" class="internal-link">Rokborg</a>, he loosed the arrow that brought down the ogre warlord Mor Gundarod, whom no weapon had been able to harm, and so ended the war. To the Jueli he is the man who saved the kingdom. He himself found little peace in it, and he spent his last years drinking and wandering the coasts.</p>
 

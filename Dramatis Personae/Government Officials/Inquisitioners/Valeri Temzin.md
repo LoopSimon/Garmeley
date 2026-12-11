@@ -38,7 +38,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Temzin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Temzin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Valeri Temzin was a dwarven member of the Kherovan Inquisition that acted as the Ambassador for the Khatrym and representative of the Open Face Tribunal for southern Urland during the late 9th and early 10th century. He fell victim to an unknown assailant during the events of the <a href="Niedrest Incident" class="internal-link">Incident</a> of 923PA. As a young Inquisitor he had followed <a href="Teron Maz" class="internal-link">Teron Maz</a> into Vihr in 855PA, during the Grain Rising of 854 and the Judgements at Atej.</p>

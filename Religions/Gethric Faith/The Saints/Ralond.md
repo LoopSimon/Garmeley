@@ -43,7 +43,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ralondart.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Ralondart.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Ralond</i></small>
 </div>
 <p>Saint Ralond Scaleslayer, also known as Ralond of Erbil, represents Madness and Truth within the Gethric Canon, his favoured weapon is the Rhoka. Ralond was born a <a href="Kheri" class="internal-link">Kheri</a> nobleman in 391PA and died at the age of 45 in 436PA. He was canonised at the Conclave of 446PA alongside <a href="Berengar" class="internal-link">Saint Berengar</a>, and he is among the most beloved Saints of <a href="Kherova" class="internal-link">Kherova</a>.</p>

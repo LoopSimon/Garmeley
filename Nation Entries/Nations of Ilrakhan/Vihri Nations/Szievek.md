@@ -43,7 +43,7 @@
         <strong>Formed</strong>
         <span>377PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Szievek_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Szievek_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p> Szievek is one of the major Vadcy within Vihr, controlling lands in the northern Expanse, it sits between Zavlech itself and the central Grachhyll. Its capital, the city of Szievek itself, is home to the largest University in all Vihr as well as the <a href="Eye of Kasimir" class="internal-link">Eye of Kasimir</a>, a massive astrolabe in the centre of the city.</p>

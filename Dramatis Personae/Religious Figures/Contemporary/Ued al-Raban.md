@@ -33,7 +33,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rabad.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Rabad.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ued al-Raban is the current Grand Hierophant of the <a href="Golden Dusk" class="internal-link">Golden Dusk</a> and the de-facto spiritual leader of the greater Elven Paragon Cult of eastern Behera. She is a drow elf and was born in the undercity of Siskaral in 701PA, having held the office of Grand Hierophant since 891PA for over three decades. She famously rejected the appointment has High Priest of Jiravid, the most government facing role within the Golden Dusk that has a permanent seat on the Diran, the Sultans highest council and has spend overall extremly limited time in the public.</p>

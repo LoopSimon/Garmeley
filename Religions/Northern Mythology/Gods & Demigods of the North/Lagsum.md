@@ -11,7 +11,7 @@
 [[Bykmåli]]
 [[Guest Right]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Lagsum.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lagsum.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Lagsum in the summer fields</i></small>
 </div>
 <p>Lagsum, known in Nostroya as Lagse, is the goddess of music, war and summer in <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of the <a href="Bykmåli" class="internal-link">Bykmåli</a>, and in the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a>. She is the wife of <a href="Usdrott" class="internal-link">Usdrott</a>, called Ussr in Nostroya. For all the brightness of her domains she is one of the most feared gods of the Old Road, for she brings war and the quick death that cuts a young life short. Dying warriors are said to see her walking over the field of battle with her scythe, cutting down the lives of men as a reaper cuts the grain.</p>

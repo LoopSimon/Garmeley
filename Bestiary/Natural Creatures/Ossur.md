@@ -7,7 +7,7 @@
 [[Igulan]]
 %%
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ossur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Ossur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>An Ossur in flight</i></small>
 </div>
 <p>The Ossur is a winged predator of the high mountains of <a href="Il Haena" class="internal-link">Il-Haena</a>, found nowhere else in the world. It is a lean, long-tailed animal, wider across the wings than a ship's longboat is long, with dark spined scales along its back, a banded tawny underside, talons on its hind legs, and wings of thin violet membrane that the storms of the heights often leave torn at the edges. Its head is its most striking feature: the skull is armoured in a casque of pale gold bone that forms a hooked beak and sweeps back into a pair of ringed horns, above a mouth set with teeth and eyes of bright red.</p>

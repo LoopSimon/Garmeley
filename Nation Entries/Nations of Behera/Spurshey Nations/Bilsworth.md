@@ -45,7 +45,7 @@
         <strong>Formed</strong>
         <span>749PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Bilsworth_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Bilsworth_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The indubitable astounding and unprecedent notion of a realm of the undead has been realized for better or worse within the Bilsworth Ministry. Following the Disaster of 747PA almost the entire population of the <a href="Spursley" class="internal-link">Kingdom of Spursley</a> was afflicted with a self-replicating planar curse, exact origins unknown that led to them obtaining a unique state of undeath. In current time this realm that is in so many ways unlike any other is managed and ruled by the Ministry from the City of Rigsbridge.</p>
 <p>The Unliving of Bilsworth are almost all unable to leave the restraints of their country, the Node-Towers constructed by the Mages of Spursley act as a sphere of magic that both grants the citizens of Bilsworth eternal live but also spans the Region as an invisible barrier, a near force field that will not let anyone under the effect of the Curse leave its bounds. Nevertheless, certain members of the Ministry have managed to develop magical processes to supress the curse temporarily, effectively allowing someone to die for the duration of the suppression, only to be re-animated later. This is the only Peace the people of Bilsworth know and access to this "little death" has become the only relevant currency within the country.</p>

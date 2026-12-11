@@ -33,7 +33,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/gislif.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="gislif.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>A Meadi Patrician and the co-owner of the Eastcorner Bathhouse. He is in constant contact with the surrounding areas and cities and has deals with the dwarfs of the mountains and even the Paper Cities. He prefers a soft touch as well and is supported by a variety of the richer Patricians in the city. Known for his easy smile, voluptuous shape and soft touch, Gislif has become one of the richest citizens of Niedrest, being in bed both with local and foreign criminals and merchants as well as the ruling Patrician elite and city guards.</p>

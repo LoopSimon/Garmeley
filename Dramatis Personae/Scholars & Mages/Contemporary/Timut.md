@@ -30,7 +30,7 @@
         <span><a href="Kessim Miximur" class="internal-link">Kessim Miximur</a>, <br><a href="Children of Dust" class="internal-link">Children of Dust</a><span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Timut.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Timut.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Timut Zolor was a hessefi Occultist and expert on all things arcane currently in the services of <a href="Kessim Miximur" class="internal-link">Kessim Miximur</a>, the Dye Magnate of <a href="Ikara" class="internal-link">Ikara</a>. Unbeknownst to many, he is also part of the mysterious group calling themselves the <a href="Children of Dust" class="internal-link">"Children of Dust"</a> and a researcher and historian into the lost times, and has himself undertaken a venture into the eastern Wasteland of <a href="Rakh" class="internal-link">Rakh</a>.</p>

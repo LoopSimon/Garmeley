@@ -60,7 +60,7 @@
 </div>
 
 <p>The Second War of the <a href="Wars of Elbae Aggression" class="internal-link">Three Conflicts</a> between Elbae and the Reani Coalition, fought between 781PA and 790PA, was the conflict the Sultanate had spent nineteen years preparing for following its defeat during the <a href="First War of Elbae Aggression" class="internal-link">First</a>. Where the Initial War had been largely fought on terms the coalition chose the Second was fought on a battlefields the Sultanate decided. It opened on two fronts simultaneously, exploited the collapse of Kherovas ability to participate, and ended with the <a href="Hainach" class="internal-link">Princedom of Hainach</a> subjugated as an Eyalet of the Sultanate and the coalition that had defeated the First War permanently fractured. The question of whether the circumstances that made this possible were lucky or engineered has never been definitively answered.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ulsun.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Ulsun.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Ulsun Parak, Masir of the Sultanate</i></small>  
 </div>
 
@@ -74,14 +74,14 @@
 <p>The Sultanates plans for the Second War reflected a fundamental lesson drawn from the First, to not fight the coalition on a single front where powerful singular forces can be concentrated at the decisive point. Masir Ulsun Parak, commanding the Sultanates primary force, would drive into <a href="Hainach" class="internal-link">Hainach</a> through the Mesovo River crossing at Dor Beher, the staging ground the Sultanate had maintained on the rivers eastern bank since before the First War. Simultaneously Ferik Mosul Horvan a human officer, rare at the Ferik rank but nevertheless Paraks trusted right hand, would hold the Horad Isthmus against whatever the coalitions main northern force could bring to bear at Dor Horad. Admiral Gazia ab-Erer would command the Sultanate's navy on the Stormy Sea, deny the coalition maritime supply lines, and ensure that the Invasion of Hainach happened without interruption from the water. The two theatres would prevent the coalition from concentrating its strength at any single point. If either held, the other could advance.</p>
 
 <h2>The Opening at Mesovo and Horad</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/MesovoHold2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="MesovoHold2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Ulsuns Army crosses the Mesovo</i></small>  
 </div>
 
 <p>The Battle of Mesovo opened the Hainach campaign in 781PA as Paraks forces crossed the river from Dor Beher into Hainachi territory. The coalitions response was hampered from the outset by a critical timing failure: Count Heyrim of Thulmouth, commanding the powerful Knights who represented Garmeleys contribution to the coalitions southern defence, arrived late. How late and why have been debated in Garmish military history since, but the effect was immediate, Hainachs forces were forced to fight without the Garmish reinforcement that had been expected, and the crossing succeeded. Ser Esper "Whiteshield" Theral, a Hainachi knight of considerable personal reputation, fought with distinction in Hainachs defence at Mesovo and would continue to appear at every subsequent major engagement of the campaign.</p>
 
 <p>At the Horad Isthmus, Gri Waskor zi Treblin of Vihr, who had survived the First War as coalition commander and retained both his command and his fierce racial convictions about elves, led the coalitions attempt to break through at Dor Horad and relieve the pressure on Hainach. He did not succeed. Mosul Horvan held the fortification against sustained pressure, and Waskor zi Treblin died in the fighting at the Battle of Horads insurmountable fortifications, the Vihri Gri whose ideological hatred of elves had been a defining force in the coalitions character across both wars, killed at the bottleneck he could not breach. Lord Arjak of Bilin, commanding Grevennas forces at Horad, assumed what coordination remained possible for the northern theatre.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Horadhold.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Horadhold.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Ferik Mosul Horvan holds Horad</i></small>  
 </div>
 
@@ -92,7 +92,7 @@
 <p>With Kherovas withdrawal confirmed and the Horad held, Parak advanced deeper into Hainach. The coalitions rearguard tried to slow him at Rithea, where Count Heyrim of Thulmouth, belatedly present after his late arrival at Mesovo, mounted an impressive defensive action to cover the Reani retreat. It cost him his life. Count Deydrik of Forrington, the other senior Garmish commander, took over after Heyrims death and fought at Rithea and subsequently at Ankros. Ser Esper Theral was present at both engagements, still fighting with honour and excellence on the losing side.</p>
 
 <p>The years between Rithea and Ankros were years of slow and grinding Sultanate advance through a country whose population had not asked for this war, whose coalition allies were increasingly unable to support it, and whose commander, Prince Agia I of Pikris, was watching the options available to her narrow with each passing season. Kherovas separate peace removed any remaining hope of the spellbreakers intervention that had saved Grevenna in the First War. The coalition's northern forces were pinned at the Horad. Garmeley's most effective field commander was dead at Rithea and Parak was advancing slowly but certainly into Hainachs heartland.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Esper.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Esper.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Ser Esper "Whiteshield" Theral</i></small>  
 </div>
 
@@ -107,7 +107,7 @@
 <p>The coalitions northern forces meanwhile, attempted to exploit Parak' deep commitment in Hainach by assembling a fresh army at the Horad near Danipol, a final effort to punch through Horvans position and relieve the pressure on the fallen Princedom. Horvan did not wait for them to assemble. He left his fortification, struck the gathering army before it could organize itself into a coherent fighting force, and dispersed it decisively at the Battle of the Rains. The Second War of Elbae Aggression was effectively over as Peace was signed, it would not be the last one.</p>
 
 <h2>Aftermath</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gazia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gazia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Admiral Gazia ab-Erer</i></small>  
 </div>
 

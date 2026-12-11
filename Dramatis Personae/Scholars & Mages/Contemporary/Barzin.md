@@ -34,7 +34,7 @@
         <span>himself</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Barzin.jpeg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Barzin.jpeg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Drogo Barzin, better known as the Lord of Marrow, is a Sorcerer turned skeletal Revenant that resides in the labyrinthine halls of Laram, an ancient burial complex the southern highlands of modern day <a href="Erlmondy" class="internal-link">Erlmondy</a>. Various attempts to dislodge him from his hold and destroy him for good have been undertaken, all failing to overcome his ceaselessly resurrecting court of animated servants and warriors, skeletal and relentless, as such he has "ruled" from Laram for over one hundred years. </p>

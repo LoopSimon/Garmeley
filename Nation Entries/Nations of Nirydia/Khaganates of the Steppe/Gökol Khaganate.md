@@ -42,7 +42,7 @@
  <strong>Formed</strong>  
  <span>ca. 802PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Gökol_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Gökol_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Gökol Khaganate is one of the four great Khaganates of the Steppe <a href="Bihra" class="internal-link">Bihra</a> and holds the north-western <a href="Niryd Steppe" class="internal-link">Niryd Steppe</a> between Mount Ithel and the foothills of the Mistspires. The Gökol are the most mercantile of the Khaganates, though no less warlike than the others, and have long been allied with the goblin caravans of <a href="Pintrixaz" class="internal-link">Pintrixaz</a> and the hobgoblins of the northern mountain slopes. They are at war with the dwarves of <a href="Tizin-Kol" class="internal-link">Tizin-Kol</a>. Their current ruler is Khan Tasgal Gökol.</p>  
 <h2>Geography</h2>  

@@ -3,7 +3,7 @@
 [[Forrvegur]]
 [[Roygviil]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rynbrekke.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Rynbrekke.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Rynbrekka</i></small>
 </div>
 <p>Rynbrekka, the Old Mother and Swarmkeeper, is the goddess of fertility and war and one of the most important deities of the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a> and of <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of <a href="Trykkerog" class="internal-link">Trykkerog</a>. She is commonly depicted with bees and flowers.</p>

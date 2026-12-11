@@ -34,7 +34,7 @@
         <span>Skyrider Company, <br><a href="Meana Telamon" class="internal-link">Meana Telamon</a>, <br><a href="Sochor" class="internal-link">Faith of Sochor</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Duc.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Duc.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Cường Đức Lý is the leader of the Skyriders, Champions of the Falcon Flight in <a href="Ikara" class="internal-link">Ikara</a> and a winner of the Archery contest in said spectacle.</p> 

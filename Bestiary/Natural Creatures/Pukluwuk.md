@@ -3,7 +3,7 @@
 [[The Alchemists Guild]]
 
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pukluwuk.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Pukluwuk.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Kortopi Pukluwuk</i></small>
 </div>
 <p>The Pukluwuk is a hunchbacked creature, vaguely resembling the statue of a goblinoid with characteristically large and venomous quills upon its back, similar to a hedgehog. They dwell in caves and mountainous, elevated areas and possess naturally manifesting magical abilities often classified as necromantic, being able to infuse the bodies of recently passed away creatures with purpose and semi autonomous life, often by the help of the quills. Many Pukluwuk have been spotted in Ilrakhan, but reports of similar creatures in Behera are substantiated as well.</p>

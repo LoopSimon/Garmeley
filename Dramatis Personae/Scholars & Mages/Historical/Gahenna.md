@@ -52,7 +52,7 @@
  <strong>Known Students</strong>
  <span>A small circle in Jiravid, never above a dozen</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gahenna.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+ <img src="Gahenna.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Gahenna of Jiravid was a Beheran astronomer and the first known to set down that the Globus is not at rest but travels around the Sun. Her book, On the Wheeling of the Globus, was written about 497PA and was ignored in her lifetime and for almost four centuries afterwards. It is now counted among the great books of the sky, and she among the great astronomers, with time having passed she is remembered chiefly for being right before anyone could show it (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>).</p>

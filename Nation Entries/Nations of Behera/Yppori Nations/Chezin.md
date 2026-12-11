@@ -44,7 +44,7 @@
  <strong>Preceded by</strong>
  <span><a href="Naigan" class="internal-link">Empire of Naigan</a> </span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Chezin_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Chezin_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Chezin is a merchant republic of the Anpon on the north eastern coast of <a href="Tal" class="internal-link">Tal</a>, centred on the port city of the same name on Chezin Island. A council of the great trading houses governs it under the First Merchant, Datu Mallari, and its arms show the Boneshell. The Boneshell is a unique shellfish of the Purple Sea whose white shell gives the city its emblem. It yields a purple dye that is prized in Tal and far beyond it, the dye from which the sea takes its name, and the trade in it is the oldest source of the wealth of Chezin. The great palaces of the city are often called the Shell Towers of Chezin, in the honour of the humble thing that brought the city its wealth.</p>
 

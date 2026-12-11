@@ -4,7 +4,7 @@
 [[Treaty of Lotsprings]]
 [[Meadhavn]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/KGW_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="KGW_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Company Flag</i></small>
 </div>
 <p>In full the Königliche Gesellschaft für Westmeadischen Handel, usually shortened as K.G.W. meadi for "royal society of west-meadi trade" is a government chartered company unifying the old Guild Offices of <a href="Zeeport" class="internal-link">Zeeport</a>, Meadhavn and Dirdale as well as the Département du Col as a single individual Company in the year 900PA, as a consequence of the <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a>. The Gesellschaft was formed in the image of the successful and dominant <a href="Geldfield Unie van Vrijhandel" class="internal-link">Geldfield Unie van Vrijhandel</a> although is over 85% state owned. The crown has granted it, in accordance with the Treaty of Lotsprings, exclusive rights for trading in the western Sea and the colonization of islands found West of Sertova. Its headquarters stand in <a href="Meadhavn" class="internal-link">Meadhavn</a>, in the Duchy of <a href="Mear" class="internal-link">Mear</a>. The Gesellschaft also keeps a fleet of its own, arguably larger than the royal fleet, which is currently stationed mainly at <a href="Dueren" class="internal-link">Dueren</a>.</p>

@@ -39,7 +39,7 @@
  <strong>Heraldic Symbol</strong>
  <span>Gethric Candleflame</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Iztaw.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Iztaw.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Church of Iztaw is the clergy of the <a href="Gethricism" class="internal-link">Gethric</a> faith and the institution of its oldest denomination, High Gethricism. It has canonised almost every Saint in the history of the faith. Its head is the High-Bisop of Iztaw, "Bisop" being the Vihri form of the title, and the present High-Bisop is the blessed <a href="Orthel II" class="internal-link">Orthel II</a>.For the political entity, see <a href="Iztaw" class="internal-link">Iztaw</a>.</p>
 <p>The clerics and priests of Iztaw keep chapels and churches across the known world. What sets them apart from the clergy of <a href="Trinicism" class="internal-link">Trinicism</a>, beyond their teachings, is their organisation: the clergy of Iztaw follows a strict hierarchy of priests, clerics and bishops, all of whom answer to the office of the High-Bisop.</p>

@@ -41,7 +41,7 @@
         <strong>Formed</strong>
         <span>470PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Pravazik_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Pravazik_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>The Arishi Empire of Pravazik is the largest realm of the serpent like safir, the triumvirate of Yari that are held as its patrons within the <a href="Pravazik Pantheon" class="internal-link">Pravazik Pantheon</a> seek to dominate all others, and the authority of its chosen rulers is absolute under the holy moon, although in modern days its international influence is largely restricted to West of the Smaragd Sea.

@@ -58,7 +58,7 @@
 <span>zi Szinmo</span>   
 </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/KaterinaI.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ <img src="KaterinaI.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 </div>   
 <p>Katerina I zi Szinmo, called the Owl, was Gras of <a href="Vihr" class="internal-link">Vihr</a> from 532 to 553PA and the last ruler of the House of Szinmo. The daughter of Kasimir II "the Younger", she governed the realm first as regent for her nephew, the Boy King Viago VI, and then in her own right, the first woman ever to do so. Her reign saw the signing of the <a href="Wermian Accords" class="internal-link">Wermian Accords</a> on Vihri soil, the undead occupation of the Tlok Valley by the lich Mendizaba, and the Culling of 549, in which she lost both of her children. When she died in 553PA without living children and without a clear heir, the Vihri War of Succession followed, and the crown passed in the end to the House of Worocek.</p>   
 <h2>Early Life</h2>   

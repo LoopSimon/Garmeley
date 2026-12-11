@@ -41,7 +41,7 @@
         <span>Hynek Morgil,<br> Yolana zi Druzk</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rugior.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Rugior.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Meyzar Rugior was the Archmage of Patwin tower between 811 and 835PA and a planar Theoriest who is largely credited with the creation of Fundamentalist Theory. His most well known contribution to the western Canon is likely the Hierarchical Model, building upon the work of the elven Arcanist <a href="Izrafur" class="internal-link">Izrafurs</a> Four-Axis Model. in 828PA, eight years after the Fall of Kulum, Rugior equipped and advised the heroic group of adventures that would  venture into the cursed city and slay the Necromancer <a href="Ahrmiz Saceren" class="internal-link">Ahrmiz the Conjurer</a>.</p>

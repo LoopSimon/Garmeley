@@ -39,7 +39,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ulesha.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Ulesha.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ulesha Ez Garyal is the current Sapphire Eye of <a href="Karajal School of Insight" class="internal-link">Karajal</a>, a gifted protege of the Arcane and more importantly a savy political operator. As the Sapphire Eye she sits on the Dirhan of the Sultanate and fulfils the role of the Asafi of Suhur, making her one of the most influential voices in the entire Sultante. Her relative youth has earned her much doubt and ill will from her peers with many accusing Garyal to be a product of nepotism and a tool for various powerful figures to influence the School and the Dirhan.</p>

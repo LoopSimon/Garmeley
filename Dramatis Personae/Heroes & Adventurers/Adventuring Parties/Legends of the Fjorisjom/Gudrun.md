@@ -29,7 +29,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gudrun.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Gudrun.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Princess Gudrun, often called Gudrun Darnoda, is one of the main characters within the Fjorisjom Saga and the focal point of the stories narrative. Her capture and theft at the banquet of her father the rich Jarl Millgi, sets off the oath of the four heroes the chase after her.</p>

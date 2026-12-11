@@ -47,7 +47,7 @@
         <span><a href="Grachy" class="internal-link">Republic of Grachy</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zemov.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Zemov.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ilya Zemov, the Current Bagram of the Holy Ushkyn Republic of Grachy has held the highest office within the country for fourteen years. He was elected by the Grand Ushkyn in 913PA and re-elected after his first term in 922PA as the head of the Federalist Faction. Among his most loyal supporters is the Lord-General of the Republic, <a href="Vasily Surovsky" class="internal-link">Vasily Surovsky</a> and the two are said to be childhood friends. Aside from the Capital region his powerbase lies in Run, where he ruled as Gram before his ascension and which is now ruled by his younger brother, Gram Oleg Zemov.</p>

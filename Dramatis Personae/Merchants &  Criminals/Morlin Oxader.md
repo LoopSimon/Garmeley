@@ -34,7 +34,7 @@
         <span>Nostroyan Trade Relations</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Morlin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Morlin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Certainly old even for a dwarf, Morlin Oxader is the regional Headmaster of the <a href="Xerental" class="internal-link">Xerental</a> in far <a href="Nostroya" class="internal-link">Nostroya</a>, responsible for the Guilds business with private enterprises in Grachy as well as national contracts for Grachy and Ukiolla. His active role within the organization even in contrast to his elderly stature is owed to a long history of successful business acumen and a willingness to endure eccentric clients and sign a deal no matter what.</p>

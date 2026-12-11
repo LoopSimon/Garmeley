@@ -39,7 +39,7 @@
         <span><a href="Runsby" class="internal-link">Republic of Runsby</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Grig.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+	<img src="Grig.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small> <p>Eleanor Grig, Lady of Grig, was a Spurshey noblewoman and explorer of the <a href="Runsby" class="internal-link">Republic of Runsby</a>, and the leader of the expedition of 882PA that found the Loreli Islands, where the colony of <a href="Dalesire" class="internal-link">Dalesire</a> was later chartered. Born in 842PA at the Grig Estate in the west of Runsby, she was the eldest child of the last Lord Grig, and as in Runsby the eldest child inherits everything, without any bias towards sons or daughters, she inherited both the estate and the title of her father. Runsby is a republic, but its noble houses still hold great power in the two chambers of Parliament in Hark, and she married a man of the upper class, with whom she had a son, Archibald, who was to be the next of the house.</p> 

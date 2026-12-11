@@ -265,6 +265,11 @@ embed's own job; the wiki adds nothing around it.
 - `quartz.config.yaml`: `theme.colors` and `typography` match the roles; locale strings carry the names above.
 - `.github/workflows/deploy.yml`: adds the `wiki-theme` plugin to the left toolbar (priority 32, after sun/moon,
   before Reader mode) and pins it by absolute path, as for `ignore-html-links`.
+- Images: a note names the file only, `<img src="Chimera.jpg" style="…">` or `![[Chimera.jpg]]`, which both Obsidian
+  and Quartz find anywhere in the vault; never a raw.githubusercontent.com link, which skips the compression. Before
+  building, the deploy runs `.github/scripts/compress-images.mjs`: JPEG and WebP at quality 80, PNG to an optimised
+  palette, same names and pixel sizes, in the runner's copy only (the repository keeps the originals), cached by
+  each original's hash. Bump `SETTINGS` in the script to recompress everything.
 - `.quartz-plugins/wiki-theme/`: the colour theme swatch and menu, the `<head>` script, the embed messages and Find
   on this page (`src/client.ts`, `src/find.ts`, `src/prescript.ts`, `src/shared.ts`, `src/hct.ts`, `src/style.css`;
   `node build.mjs` writes `dist/`, which is committed).

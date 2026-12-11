@@ -53,7 +53,7 @@
 <strong>Part of Baeling since</strong>
 <span>718PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Troese_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Troese_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Troese is a large port city on the eastern shore of Melmers Bay in <a href="Trykkerog" class="internal-link">Trykkerog</a>, standing on the northern bank of the Asmund River where it meets the bay, on the edge of Seldrland. It is the easternmost stronghold of the <a href="Baeling" class="internal-link">Kingdom of Baeling</a>, the anchor of its eastern lords and the bulwark of the kingdom against <a href="Juelfluk" class="internal-link">Juelfluk</a>, whose Castle Jedir faces it across the fields of Seldrland. The city has changed hands between the two crowns more often than any other place on the island and has been the prize of several <a href="Wars of Baeling Succession" class="internal-link">Wars of Baeling Succession</a>. It is also one of the richest and most cosmopolitan towns of Trykkerog, famous for its red iron bell Maidencall, for the steel of the Giantsfire Kiln and for the Birsgard Huscarls who guard it. For its merchants, crafts and foreign quarters it is often called "Little <a href="Uhl" class="internal-link">Uhl</a>".</p>
 

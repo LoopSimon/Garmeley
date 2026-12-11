@@ -67,7 +67,7 @@
  <span>260PA</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Augur_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Augur_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Auguri Dominion was a union of tribes and settlements under the control of a shamanistic and magical elite of arcane scholars and warlords. It rose in 295BA, controlled vast stretches of <a href="Meadland" class="internal-link">Meadland</a> and parts of <a href="Othirdon" class="internal-link">Othirdon</a> and <a href="Urland" class="internal-link">Urland</a>, and fell in 260PA. It is the direct predecessor of the old Meadi kingdoms and so the ancient root of modern <a href="Meadrath" class="internal-link">Meadrath</a>.</p>
 <h2>The Rule of the Sages</h2>

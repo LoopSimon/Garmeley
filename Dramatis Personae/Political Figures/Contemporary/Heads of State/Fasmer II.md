@@ -47,7 +47,7 @@
         <span><a href="Elbae" class="internal-link">Elbae Sultante</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/elf_one.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="elf_one.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Fasmer Elbae, the 2nd of his name also known as Siansen or "Gaze of Patience" is the current Ruler of the Elbae Sultanate and the 14th consecutive monarch of the Elbae Dynasty. Born in the year 2558EC , or 798PA, he ascended to power in 2659EC, 897PA at the age of 99 following the year of mourning for his father, Sultan Irater III Elbae. </p>

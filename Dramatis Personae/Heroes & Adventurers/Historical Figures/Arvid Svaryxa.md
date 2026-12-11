@@ -41,7 +41,7 @@
  <span><a href="Baeling Empire" class="internal-link">Baeling Empire</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Arvid.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Arvid.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Arvid Svaryxa was a huscarl of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> and the oathsworn guard of its last Emperor, Erik II "the Last". He is remembered as the greatest warrior of his time, a man who fought with the shadows themselves as his weapon and cut through monster and man alike with his axe. He slew the troll Tannbryter in the Windbones and a tribe of the Unðimaðr in the ruins of Ukkerog, and on the night the Empire ended aboard the Gyllehelm he cut down eight of the companions of <a href="Leifr the Sundersong" class="internal-link">Leifr the Sundersong</a> alone before his Emperor fell. He slew Leifr in return and then vanished, and his fate has never been known. For the huscarls of Trykkerog he remains the model of what an oath can mean.</p>
 

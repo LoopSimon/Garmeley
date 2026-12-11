@@ -37,7 +37,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Karlaz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Karlaz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Karlaz "the Razor" is the Captain of the Seaworm, a massive Galleon crewed by a mix of <a href="Shirin" class="internal-link">Shirin</a>, Human, <a href="Orc" class="internal-link">Orc</a>, <a href="Bihra" class="internal-link">bihra</a> and <a href="Mogyr" class="internal-link">mogyri</a> Pirates and one of the most infamous vessels haunting the Niryd Sea, he famously has a rivalry with fellow Pirate turned Pirate Hunter, <a href="Sirmon Rezan" class="internal-link">Sirmon "the Weasel" Rezan</a> the Captain of the Albatross.</p>
