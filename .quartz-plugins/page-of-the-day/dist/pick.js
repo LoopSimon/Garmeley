@@ -5,7 +5,7 @@
 // the same date, and the choice stays put when the wiki changes: a new page takes over a day only
 // if it scores highest on it, and removing a page only moves the days it had. So a deploy in the
 // middle of the day (the vault backs up every few minutes) almost never changes today's page.
-// Pages can come back: with ~650 eligible pages, about 1 day in 20 shows a page that was also
+// Pages can come back: with ~830 eligible pages, about 1 day in 28 shows a page that was also
 // shown in the month before.
 //
 // Plain JavaScript without dependencies, so Quartz can load it without building it.
@@ -18,8 +18,8 @@ export const defaults = {
   // Paths in the vault, as Obsidian shows them, that are never picked: a file ("Changelog.md") or
   // a folder and everything in it ("Statblocks for Pathfinder/"). Not case-sensitive.
   exclude: [],
-  // How many days, from the day before the build, the page carries a pick for. After that the
-  // link written in the note shows, until the next build.
+  // How many days of picks, from the day before the build, go into static/page-of-the-day.json.
+  // After that the box keeps the page picked for the day of the build, until the next build.
   days: 120,
 }
 
@@ -76,6 +76,65 @@ export function pageTitle(file) {
   return last.replaceAll("-", " ")
 }
 
+// The top folder the page is in ("Nation Entries"), or "" for a page at the top.
+export function pageSection(file) {
+  const parts = String(file.relativePath ?? "").replaceAll("\\", "/").split("/")
+  return parts.length > 1 ? parts[0] : ""
+}
+
+// Where a page's prose starts is not in an infobox, a card grid's dated list, a table, a battle
+// box or a hidden block (the wikilinks ignore-html-links copies out of %% comments).
+const SKIP_CLASSES = ["wiki-infobox", "timeline-list", "battle-grid"]
+const SKIP_TAGS = new Set(["table", "figure", "blockquote", "nav", "aside", "script", "style", "h1", "h2", "h3", "h4", "h5", "h6"])
+// A paragraph shorter than this is a caption or a label ("The Rasi of Vihr and Wermia").
+const MIN_EXCERPT_WORDS = 12
+
+function classesOf(node) {
+  const cls = node.properties?.className
+  return Array.isArray(cls) ? cls : typeof cls === "string" ? cls.split(/\s+/) : []
+}
+
+function textOf(node) {
+  if (node.type === "text") return node.value
+  if (node.type === "element" && node.tagName === "br") return " "
+  return Array.isArray(node.children) ? node.children.map(textOf).join("") : ""
+}
+
+// The page's first paragraph of prose, as plain text, from its HTML tree (hast), or "".
+export function excerptFromTree(tree) {
+  let found = ""
+  const walk = (node) => {
+    if (found || !node || typeof node !== "object") return
+    if (node.type === "element") {
+      const props = node.properties ?? {}
+      if (SKIP_TAGS.has(node.tagName) || props.hidden || props.dataCommentLinks !== undefined) return
+      if (classesOf(node).some((c) => SKIP_CLASSES.includes(c))) return
+      if (node.tagName === "p") {
+        const text = textOf(node).replace(/\s+/g, " ").trim()
+        if (countWords(text) >= MIN_EXCERPT_WORDS) found = text
+        return
+      }
+    }
+    if (Array.isArray(node.children)) node.children.forEach(walk)
+  }
+  walk(tree)
+  return found
+}
+
+// The text under the page's title in the card: the frontmatter's description if it has one, else
+// its first paragraph of prose (set by the transformer as `pageOfTheDayExcerpt`), cut to about
+// `max` characters at a word. Quartz's own description isn't used: on a page with an infobox it
+// starts with the infobox's rows.
+export function pageDescription(file, max = 220) {
+  const fm = file.frontmatter?.description
+  const raw = typeof fm === "string" && fm.trim() !== "" ? fm : file.pageOfTheDayExcerpt
+  const text = (typeof raw === "string" ? raw : "").replace(/\s+/g, " ").trim()
+  if (text.length <= max) return text
+  const cut = text.slice(0, max)
+  const space = cut.lastIndexOf(" ")
+  return cut.slice(0, space > max * 0.6 ? space : max).replace(/[\s,;:.]+$/, "") + "…"
+}
+
 // The pages that can be picked, sorted by slug (so the result doesn't depend on file order).
 export function eligiblePages(allFiles, opts = defaults) {
   const seen = new Set()
@@ -83,7 +142,12 @@ export function eligiblePages(allFiles, opts = defaults) {
   for (const file of allFiles ?? []) {
     if (ineligibleReason(file, opts) !== null || seen.has(file.slug)) continue
     seen.add(file.slug)
-    pages.push({ slug: file.slug, title: pageTitle(file) })
+    pages.push({
+      slug: file.slug,
+      title: pageTitle(file),
+      section: pageSection(file),
+      description: pageDescription(file),
+    })
   }
   return pages.sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0))
 }
@@ -117,9 +181,9 @@ export function pickFor(key, pages) {
   return best
 }
 
-// The picks for `days` days from `start` ("YYYY-MM-DD"): the pages picked at least once, and for
-// each day the index of its page in that list. `href(slug)` makes the link for a page.
-export function schedule(pages, start, days, href = (slug) => slug) {
+// The picks for `days` days from `start` ("YYYY-MM-DD"): the pages picked at least once, as
+// [slug, title, section, description], and for each day the index of its page in that list.
+export function schedule(pages, start, days) {
   const used = []
   const index = new Map()
   const picks = []
@@ -128,21 +192,21 @@ export function schedule(pages, start, days, href = (slug) => slug) {
     const page = pickFor(addDays(start, i), pages)
     if (!index.has(page.slug)) {
       index.set(page.slug, used.length)
-      used.push([href(page.slug), page.slug, page.title])
+      used.push([page.slug, page.title, page.section ?? "", page.description ?? ""])
     }
     picks.push(index.get(page.slug))
   }
   return { start, pages: used, picks }
 }
 
-// Quartz's resolveRelative (@quartz-community/utils) for a note's slug: the link from page
-// `current` to note `target`, e.g. "./cosmology/history-of-astronomy" from the home page.
-export function resolveRelative(current, target) {
-  const up = current
+// Quartz's pathToRoot (@quartz-community/utils): the relative path from page `slug` to the site's
+// root, "." for a page at the top and "../.." two folders down.
+export function pathToRoot(slug) {
+  const up = String(slug)
     .split("/")
     .filter((x) => x !== "")
     .slice(0, -1)
     .map(() => "..")
     .join("/")
-  return `${up || "."}/${target.replace(/^\/+/, "")}`
+  return up || "."
 }

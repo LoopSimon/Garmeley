@@ -52,8 +52,9 @@ jobs:
                   position: left
                   priority: 32
                   group: toolbar
-              # Today's page in the home page's "Page of the day" line (.docs/design-guide.md). Pages
-              # under `minWords` words, or in `exclude` (vault paths; a folder ends in /), are never picked.
+              # The Page of the day card in the right rail, after Graph view and Table of contents, before
+              # Backlinks (.docs/design-guide.md). Pages under `minWords` words, or in `exclude` (vault
+              # paths; a folder ends in /), are never picked.
               - source: ${{ github.workspace }}/.quartz-plugins/page-of-the-day
                 enabled: true
                 options:
@@ -63,9 +64,11 @@ jobs:
                     - Glossary.md
                     - Dramatis Personae/Lists/
                     - Statblocks for Pathfinder/
+                    - Cultures & Traditions/Languages (outdated + retired).md
+                    - Weather, Trade & Economy/Tradegood Hotspots (outdated).md
                 layout:
-                  position: afterBody
-                  priority: 90
+                  position: right
+                  priority: 40
 
   deploy:
     needs: build

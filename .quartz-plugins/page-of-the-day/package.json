@@ -1,7 +1,7 @@
 {
   "name": "page-of-the-day",
   "version": "1.0.0",
-  "description": "Page of the day: fills the home page's \"Page of the day\" link with a different page every day, picked from the wiki's longer pages.",
+  "description": "Page of the day: a card in the right rail with a different page every day, picked from the wiki's longer pages.",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -22,7 +22,11 @@
   "quartz": {
     "name": "page-of-the-day",
     "displayName": "Page of the day",
-    "category": "component",
+    "category": [
+      "transformer",
+      "emitter",
+      "component"
+    ],
     "version": "1.0.0",
     "quartzVersion": ">=5.0.0",
     "dependencies": [],
@@ -36,8 +40,8 @@
     "components": {
       "PageOfTheDay": {
         "displayName": "Page of the day",
-        "defaultPosition": "afterBody",
-        "defaultPriority": 90
+        "defaultPosition": "right",
+        "defaultPriority": 40
       }
     }
   }

@@ -5,133 +5,162 @@ import assert from "node:assert/strict"
 import { afterDOMLoaded, inlineScript, showPageOfTheDay } from "../dist/client.js"
 
 class El {
-  constructor(tag, attrs = {}) {
-    this.tag = tag
-    this.attrs = { ...attrs }
+  constructor(cls) {
+    this.cls = cls
+    this.attrs = {}
     this.dataset = {}
-    this.children = []
     this.textContent = ""
-    this.className = attrs.class ?? ""
-  }
-  matches(sel) {
-    return sel === this.tag
+    this.children = []
   }
   querySelector(sel) {
-    return this.children.find((c) => c.matches(sel)) ?? null
-  }
-  append(child) {
-    this.children.push(child)
+    return this.children.find((c) => "." + c.cls === sel) ?? null
   }
   setAttribute(name, value) {
     this.attrs[name] = String(value)
   }
 }
 
-let data
-let slots
+// The card as the component renders it, showing the build's pick.
+const card = (schedule, root = "..") => {
+  const box = new El("page-of-the-day")
+  box.dataset.root = root
+  if (schedule !== undefined) box.dataset.schedule = typeof schedule === "string" ? schedule : JSON.stringify(schedule)
+  const link = new El("page-of-the-day-title")
+  link.attrs.href = `${root}/built/pick`
+  link.dataset.slug = "built/pick"
+  link.textContent = "Built pick"
+  const section = new El("page-of-the-day-section")
+  section.textContent = "Built"
+  const description = new El("page-of-the-day-description")
+  description.textContent = "The page picked on the day of the build."
+  box.children.push(link, section, description)
+  return { box, link, section, description }
+}
+
+let box
+let fetched
+let jsonResponse
 beforeEach(() => {
-  data = null
-  slots = []
-  globalThis.document = {
-    getElementById: (id) => (id === "page-of-the-day-data" ? data : null),
-    querySelectorAll: (sel) => (sel === ".page-of-the-day" ? slots : []),
-    createElement: (tag) => new El(tag),
+  box = null
+  fetched = []
+  jsonResponse = null
+  globalThis.document = { querySelector: (sel) => (sel === ".page-of-the-day" ? box : null) }
+  globalThis.window = globalThis
+  delete globalThis.pageOfTheDayFull
+  globalThis.fetch = async (url) => {
+    fetched.push(url)
+    if (jsonResponse === "fail") throw new Error("offline")
+    return { ok: jsonResponse !== null, json: async () => jsonResponse }
   }
 })
 
-const schedule = {
+const near = {
   start: "2026-12-09",
   pages: [
-    ["./a/alpha", "a/alpha", "Alpha"],
-    ["./b/beta", "b/beta", "Beta"],
+    ["a/alpha", "Alpha", "Bestiary", "Alpha is a creature."],
+    ["b/beta", "Beta", "", ""],
   ],
-  picks: [0, 1, 0],
+  picks: [0, 1, 0, 1],
 }
-const withData = (s = schedule) => {
-  data = new El("div")
-  data.dataset.schedule = typeof s === "string" ? s : JSON.stringify(s)
-}
-const paragraph = () => {
-  const p = new El("p", { class: "page-of-the-day" })
-  const a = new El("a", { href: "./cosmology/history-of-astronomy" })
-  a.dataset.slug = "cosmology/history-of-astronomy"
-  a.textContent = "The History of Astronomy"
-  p.append(a)
-  slots.push(p)
-  return a
+const full = {
+  start: "2026-12-09",
+  pages: [["z/zeta", "Zeta", "Religions", "Zeta is a faith."]],
+  picks: Array(120).fill(0),
 }
 
 // `new Date(y, m, d, ...)` is a local time, so these hold in every time zone.
-test("puts the reader's local day's page into the link", () => {
-  withData()
-  const a = paragraph()
-  showPageOfTheDay(new Date(2026, 11, 10, 0, 5)) // second day of the schedule, just after midnight
-  assert.equal(a.attrs.href, "./b/beta")
-  assert.equal(a.dataset.slug, "b/beta")
-  assert.equal(a.textContent, "Beta")
-  showPageOfTheDay(new Date(2026, 11, 10, 23, 55)) // still the same day, just before midnight
-  assert.equal(a.textContent, "Beta")
+test("fills the card with the reader's local day's page", () => {
+  const c = card(near)
+  box = c.box
+  showPageOfTheDay(new Date(2026, 11, 9, 0, 5)) // first day, just after midnight
+  assert.equal(c.link.attrs.href, "../a/alpha")
+  assert.equal(c.link.dataset.slug, "a/alpha")
+  assert.equal(c.link.textContent, "Alpha")
+  assert.equal(c.section.textContent, "Bestiary")
+  assert.equal(c.description.textContent, "Alpha is a creature.")
+  showPageOfTheDay(new Date(2026, 11, 10, 23, 55)) // second day, just before midnight
+  assert.equal(c.link.textContent, "Beta")
+  assert.equal(c.section.textContent, "") // empty: hidden by the CSS
+  assert.equal(c.description.textContent, "")
   showPageOfTheDay(new Date(2026, 11, 11, 0, 0))
-  assert.equal(a.textContent, "Alpha")
-  showPageOfTheDay(new Date(2026, 11, 9, 12, 0))
-  assert.equal(a.textContent, "Alpha")
+  assert.equal(c.link.textContent, "Alpha")
+  assert.deepEqual(fetched, [], "no fetch while the card's own picks cover today")
 })
 
-test("works on a link marked directly, and on more than one place", () => {
-  withData()
-  const p = paragraph()
-  const direct = new El("a", { class: "page-of-the-day" })
-  slots.push(direct)
-  showPageOfTheDay(new Date(2026, 11, 10, 12))
-  assert.equal(p.textContent, "Beta")
-  assert.equal(direct.textContent, "Beta")
-  assert.equal(direct.attrs.href, "./b/beta")
+test("links from the page's own folder", () => {
+  const c = card(near, ".")
+  box = c.box
+  showPageOfTheDay(new Date(2026, 11, 9, 12))
+  assert.equal(c.link.attrs.href, "./a/alpha")
 })
 
-test("adds a link when the marked element has none", () => {
-  withData()
-  const span = new El("span", { class: "page-of-the-day" })
-  slots.push(span)
-  showPageOfTheDay(new Date(2026, 11, 10, 12))
-  assert.equal(span.children.length, 1)
-  assert.equal(span.children[0].tag, "a")
-  assert.equal(span.children[0].className, "internal alias")
-  assert.equal(span.children[0].textContent, "Beta")
+test("past the card's own picks, uses static/page-of-the-day.json, fetched once", async () => {
+  const c = card(near, "../..")
+  box = c.box
+  jsonResponse = full
+  await showPageOfTheDay(new Date(2026, 11, 20, 12))
+  assert.equal(c.link.textContent, "Zeta")
+  assert.equal(c.link.attrs.href, "../../z/zeta")
+  assert.equal(c.section.textContent, "Religions")
+  await showPageOfTheDay(new Date(2026, 11, 21, 12))
+  assert.deepEqual(fetched, ["../../static/page-of-the-day.json"])
 })
 
-test("leaves the note's own link outside the schedule, with bad data or with no data", () => {
-  const untouched = (now) => {
-    const a = paragraph()
-    showPageOfTheDay(now)
-    assert.equal(a.textContent, "The History of Astronomy")
-    assert.equal(a.attrs.href, "./cosmology/history-of-astronomy")
+test("keeps the build's pick when nothing covers today", async () => {
+  const untouched = (c) => {
+    assert.equal(c.link.textContent, "Built pick")
+    assert.equal(c.link.attrs.href, "../built/pick")
+    assert.equal(c.section.textContent, "Built")
   }
-  untouched(new Date(2026, 11, 10)) // no data element (any other page)
-  withData()
-  untouched(new Date(2026, 11, 8)) // before the start
-  untouched(new Date(2026, 11, 12)) // after the last day
-  withData("{not json")
-  untouched(new Date(2026, 11, 10))
-  withData({ start: "2026-12-09", pages: [], picks: [] })
-  untouched(new Date(2026, 11, 10))
+  let c = card(near)
+  box = c.box
+  jsonResponse = full
+  await showPageOfTheDay(new Date(2027, 6, 1)) // beyond the json too
+  untouched(c)
+
+  delete globalThis.pageOfTheDayFull
+  c = card(near)
+  box = c.box
+  jsonResponse = null // 404
+  await showPageOfTheDay(new Date(2027, 0, 1))
+  untouched(c)
+
+  delete globalThis.pageOfTheDayFull
+  c = card("{not json")
+  box = c.box
+  jsonResponse = "fail" // offline
+  await showPageOfTheDay(new Date(2026, 11, 10))
+  untouched(c)
+
+  delete globalThis.pageOfTheDayFull
+  c = card(undefined)
+  box = c.box
+  jsonResponse = { start: "2026-12-09", pages: [], picks: [] }
+  await showPageOfTheDay(new Date(2026, 11, 10))
+  untouched(c)
+})
+
+test("does nothing on a page without the card", () => {
+  box = null
+  assert.equal(showPageOfTheDay(new Date(2026, 11, 10)), undefined)
+  assert.deepEqual(fetched, [])
 })
 
 test("the shipped scripts run on their own", () => {
-  withData()
-  const a = paragraph()
-  // The inline script uses the real clock: give it a schedule that covers today.
+  // The inline script uses the real clock: give the card picks that cover today.
   const now = new Date()
   const start = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate() - 1)).toISOString().slice(0, 10)
-  withData({ ...schedule, start })
+  const c = card({ ...near, start })
+  box = c.box
   new Function(inlineScript)()
-  assert.equal(a.textContent, "Beta")
+  assert.equal(c.link.textContent, "Beta")
 
   // afterDOMLoaded listens for Quartz's nav (and render) events.
   const listeners = {}
   document.addEventListener = (type, fn) => (listeners[type] = fn)
   new Function(afterDOMLoaded)()
   assert.deepEqual(Object.keys(listeners).sort(), ["nav", "render"])
-  a.textContent = "reset"
+  c.link.textContent = "reset"
   listeners.nav({ detail: { url: "/" } })
-  assert.equal(a.textContent, "Beta")
+  assert.equal(c.link.textContent, "Beta")
 })

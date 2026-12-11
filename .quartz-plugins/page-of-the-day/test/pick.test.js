@@ -5,11 +5,14 @@ import {
   addDays,
   countWords,
   dateKey,
+  excerptFromTree,
   eligiblePages,
   ineligibleReason,
   isExcluded,
+  pageDescription,
+  pageSection,
+  pathToRoot,
   pickFor,
-  resolveRelative,
   schedule,
 } from "../dist/pick.js"
 
@@ -72,12 +75,60 @@ test("eligiblePages is sorted, deduplicated and titled", () => {
     [note("z/zeta"), note("a/alpha"), note("a/alpha"), note("stub", { text: "x" }), { ...note("m/no-title"), frontmatter: {} }],
     opts,
   )
-  assert.deepEqual(pages, [
-    { slug: "a/alpha", title: "alpha" },
-    { slug: "m/no-title", title: "no title" },
-    { slug: "z/zeta", title: "zeta" },
-  ])
+  assert.deepEqual(
+    pages.map((p) => [p.slug, p.title]),
+    [
+      ["a/alpha", "alpha"],
+      ["m/no-title", "no title"],
+      ["z/zeta", "zeta"],
+    ],
+  )
+  assert.equal(pages[0].section, "a")
   assert.deepEqual(eligiblePages(undefined, opts), [])
+})
+
+test("pageSection is the top folder", () => {
+  assert.equal(pageSection({ relativePath: "Nation Entries/Historical Realms/Nirydia/Levelix.md" }), "Nation Entries")
+  assert.equal(pageSection({ relativePath: "Bestiary\\Ogre.md" }), "Bestiary")
+  assert.equal(pageSection({ relativePath: "Changelog.md" }), "")
+  assert.equal(pageSection({}), "")
+})
+
+test("excerptFromTree finds the first paragraph of prose", () => {
+  const el = (tagName, properties, ...children) => ({ type: "element", tagName, properties, children })
+  const t = (value) => ({ type: "text", value })
+  const prose = "Ardol III, called the Ogre Hammer, was King of Gisvale from 345PA until his death in 378PA."
+  const tree = {
+    type: "root",
+    children: [
+      el("div", { dataCommentLinks: "", hidden: true }, el("p", {}, t("Gisvale Gismar Rulers of the Meadi Medlan Lesmere Ogre Urland Kortopi Ironbelly Overclan Warrior Kings"))),
+      el(
+        "div",
+        { className: ["wiki-infobox"] },
+        el("p", {}, t("Epithet Ogre Hammer Occupation King of Gisvale Predecessor Ardol II Successor Gisling II Culture Gismer")),
+      ),
+      el("h2", {}, t("A heading with plenty of words in it, more than twelve of them for sure, really")),
+      el("p", {}, t("The Rasi of Vihr and Wermia")),
+      el("p", {}, t("Ardol III, called the "), el("a", { href: "x" }, t("Ogre")), t(" Hammer, was King of"), el("br", {}), t("Gisvale from 345PA until his death in   378PA.")),
+      el("p", {}, t("A later paragraph that is also long enough to count as prose, but comes second.")),
+    ],
+  }
+  assert.equal(excerptFromTree(tree), prose)
+  assert.equal(excerptFromTree({ type: "root", children: [] }), "")
+  assert.equal(excerptFromTree(undefined), "")
+})
+
+test("pageDescription prefers the frontmatter's, else the excerpt, cut at a word", () => {
+  assert.equal(pageDescription({ frontmatter: { description: " Written  by hand. " }, pageOfTheDayExcerpt: "x" }), "Written by hand.")
+  assert.equal(pageDescription({ frontmatter: {}, pageOfTheDayExcerpt: "From the page." }), "From the page.")
+  // Quartz's own description (infobox rows first) is never used.
+  assert.equal(pageDescription({ description: "Government Feudal Kingdom Head of State N/A" }), "")
+  const long = "The Kingdom of Rean held control over the lands surrounding the Stormy Sea, notably with the exception of the Gladewoods."
+  const cut = pageDescription({ pageOfTheDayExcerpt: long }, 60)
+  assert.ok(cut.length <= 61, cut)
+  assert.ok(cut.endsWith("…"), cut)
+  assert.ok(long.startsWith(cut.slice(0, -1)), cut)
+  assert.ok(!/[\s,]…$/.test(cut), cut)
 })
 
 test("dateKey and addDays work on UTC calendar dates, across months and leap days", () => {
@@ -124,20 +175,21 @@ test("adding or removing other pages doesn't move the other days' picks", () => 
   })
 })
 
-test("schedule lists each picked page once with its link, and an index per day", () => {
-  const s = schedule(pool, "2026-12-09", 30, (slug) => `./${slug}`)
+test("schedule lists each picked page once, and an index per day", () => {
+  const s = schedule(pool, "2026-12-09", 30)
   assert.equal(s.start, "2026-12-09")
   assert.equal(s.picks.length, 30)
-  assert.equal(new Set(s.pages.map((p) => p[1])).size, s.pages.length)
+  assert.equal(new Set(s.pages.map((p) => p[0])).size, s.pages.length)
   s.picks.forEach((idx, i) => {
     const expected = pickFor(addDays("2026-12-09", i), pool)
-    assert.deepEqual(s.pages[idx], [`./${expected.slug}`, expected.slug, expected.title])
+    assert.deepEqual(s.pages[idx], [expected.slug, expected.title, "", ""])
   })
   assert.deepEqual(schedule([], "2026-12-09", 30), { start: "2026-12-09", pages: [], picks: [] })
 })
 
-test("resolveRelative matches Quartz's links", () => {
-  assert.equal(resolveRelative("index", "cosmology/history-of-astronomy"), "./cosmology/history-of-astronomy")
-  assert.equal(resolveRelative("bestiary/ogre", "cosmology/globus"), "../cosmology/globus")
-  assert.equal(resolveRelative("a/b/c", "changelog"), "../../changelog")
+test("pathToRoot matches Quartz's", () => {
+  assert.equal(pathToRoot("index"), ".")
+  assert.equal(pathToRoot("changelog"), ".")
+  assert.equal(pathToRoot("bestiary/ogre"), "..")
+  assert.equal(pathToRoot("a/b/c"), "../..")
 })
