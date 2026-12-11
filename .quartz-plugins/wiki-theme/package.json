@@ -15,7 +15,7 @@
   },
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test test/"
+    "test": "node --test \"test/*.test.mjs\""
   },
   "peerDependencies": {
     "preact": "^10.0.0"
