@@ -66,9 +66,9 @@ Just south of that lies Hangman’s Row, a noticeable gap in the housing densit
 <h2>Demographics</h2>
 <p>The majority of the city at ca. 80% is human, with the largest part at around 60% of them being south urien natives, the rest being made up of Garmish, Cevolian and North-Urien culture.
 Niedrest has a sizable population of Gnomish residents who almost exclusively reside within their own ghetto, as well as minor Halfling and elvish communities.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="map_trinvale.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
-</div>
-<small><i>Niedrest and the sorrounding lands of Urland, as depicted by the dwarf Kuan Ibarru of Ogul-Vosko, ca 922 PA.</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lock.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The Trinvale and Urbridge, 927PA</i></small>
+</div> 
 <h2>Government and Politics</h2>
 <p>Its long tradition of a free and dominant city, even considered largely autonomous during the days of the Kingdom of Urland, and the age-old conflict between a powerful Bishopric and the bourgeoisie, itself divided between patricians and craftsmen, have created a unique political environment within Niedrest.</p>
 <p>The most powerful office within the city in the modern times of the Trinvale Republics is undoubtebly that of the City Keeper, sometimes referred to as High Mayor, of the City and currently held by Rimond of von Junkel Patricians, a rich and old merchant dynasty. The City Keeper of Niedrest is traditionally also the Lord-Mayor of the Trinvale Republics and one of the most influential and important international figures in all of Ilrakhan, owing to the region`s central location. The City Keeper has always resided within the halls of the Glass Palace on the eastern bank of the Trinmo River.</p>

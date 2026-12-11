@@ -26,6 +26,6 @@
         <span><a href="Leonyd Krunliv" class="internal-link">Father Leonyd Krunliv</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="PaleCe nsor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Censor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
