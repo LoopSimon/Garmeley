@@ -44,7 +44,7 @@
 	        <div class="timeline-item" data-date="100000BA">Earliest evidence for upright Bihra in southern Nirydia</div>
 	        <div class="timeline-item" data-date="75000BA">The Tis, a comet, breaks apart as it nears the world and its main body strikes the far side of Luna Major; the Tisrock hits in Aisligos, The Age of Roil ends in Aisligos and the land rests</div>
 	        <div class="timeline-item" data-date="50000BA">Birth of the Alder in Aisligos, start of the Aldercycle</div>
-	        <div class="timeline-item" data-date="40000BA">Humans can be found everywhere in Inara, colonization of the Hykmar, Zefellis and Sirenna.</div>
+	        <div class="timeline-item" data-date="40000BA">Humans can be found everywhere in Nirakhera, colonization of the Hykmar, Zefellis and Sirenna.</div>
 	        <div class="timeline-item" data-date="35000BA">Approximate dating for the murals on the Spire of On</div>
 		    <div class="timeline-item" data-date="33000BA">Trogg cultures begin settling around the Terem Zal, entering Torpor</div>
 			<div class="timeline-item" data-date="32000BA">First Evidence of Proto-Mogyri Shroombondage in the Drizan Jungle </div>
