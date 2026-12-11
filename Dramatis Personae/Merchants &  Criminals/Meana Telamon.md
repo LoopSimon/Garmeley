@@ -36,7 +36,7 @@
         <span>Agriculture, Trade, Mercenary Work</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Meana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Meana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Meana Tofir Telamon is the current head of the Telamon Family of old asefi nobility, living within Telamon Keep just south of <a href="Ikara" class="internal-link">Ikara</a> itself, she is the richest citizen of the City of Fate, owns a large portion of the Toumis Farmland, sponsors the Skyrider Company of the Falcons Pit, the owner of various businesses within the city such as the armour outfitter and weaponsmith Pieros Blades, and the head of the Glimmercapes Band of Mercenaries. As a wealthy and important celebrity of the city, she is a figure of influence only rivalled by the highest elven officials and most powerful of Magisters.</p>

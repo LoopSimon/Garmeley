@@ -37,7 +37,7 @@
 <span><a href="Gethricism" class="internal-link">High Gethricism</a>, said to have lost her faith</span>
 </div>
 <hr class="wiki-hr">
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Getrude.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Getrude.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Gertrud the Blue is a knight of <a href="Trykkerog" class="internal-link">Trykkerog</a> who once wielded divine powers. She is remembered as the champion of the March of Endsbrig, who fought <a href="Lars Sigilson" class="internal-link">Lars Sigilson</a> in a <a href="Candle Oath" class="internal-link">Candle Oath</a> before the gates of Endsbrig in 906PA and lost. She was one of the most gifted warriors the Grovefellers ever counted among them, and her defeat did more than anything else to break their name.</p>
 <h2>Early Life</h2>

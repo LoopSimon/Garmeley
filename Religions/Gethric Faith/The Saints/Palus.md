@@ -46,7 +46,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Palus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Palus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Palus</i></small>
 </div>
 <p>Saint Palus Aergestes, often titled "Gnome Friend" represents Runes and Erosion within the Gethric Canon, his favoured Weapon is the Shortsword. Palus was born an Urien nobleman in 481PA and died at the age of 82 in 563PA, he was canonised at the Conclave of 577PA.</p>

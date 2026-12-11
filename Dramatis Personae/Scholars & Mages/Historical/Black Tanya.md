@@ -45,7 +45,7 @@
  <span>zi Syd</span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Tanya.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Tanya.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Black Tanya, born Tanya zi Syd, was the Gri of Sydrow from around 362PA until her death around 400PA, and one of the most infamous witches in the history of <a href="Vihr" class="internal-link">Vihr</a>. From Syd Keep on the southern cape of Sydrow Isle, the castle that would later become the <a href="Iron Hole" class="internal-link">Iron Hole</a>, she practised blood magic and enchanting, and for almost forty years she took sailors, travellers and the native people of the island for her rituals, until she was killed by the three adventurers remembered as the Heroes of Sydrow.</p>  
 <h2>Early Life</h2>  

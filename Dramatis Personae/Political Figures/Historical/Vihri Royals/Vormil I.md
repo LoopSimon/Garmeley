@@ -58,7 +58,7 @@
 <span>zi Ralpia</span>   
 </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/VormilI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ <img src="VormilI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 </div>   
 <p>Vormil I zi Ralpia, called Seaborn, was Ras of <a href="Vihr" class="internal-link">Vihr</a> from 713 to 742PA and the second king of the House of Ralpia. Born at sea and raised in the harbour of Trazlov, he was the most seafaring of all the kings of Vihr, and it was said of him that "The Ras of Vihr ruled more from the deck of his ships than from the throne of Zavlech", a remark he would not have minded. In his reign the Table of Trazlov became the <a href="Trazlov Consortium" class="internal-link">Trazlov Consortium</a>, the White Fleet was built and the pirate called the Dead Shark was broken, and the city of <a href="Uhl" class="internal-link">Uhl</a> came under the protection of Vihr. He kept the peace at home through nearly thirty years of growth before the great wars of the 8th century, and he is remembered as one of the most beloved kings the realm has had.</p>   
 <h2>Early Life</h2>   

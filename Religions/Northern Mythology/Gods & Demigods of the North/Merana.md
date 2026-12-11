@@ -11,7 +11,7 @@
 [[Alma Laridottr]]
 [[Aelf]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Merana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Merana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Merana the Southern Wind</i></small>
 </div>
 <p>Merana, known as the Southern Wind, is a demigod of the tales of the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> and of <a href="Forrvegur" class="internal-link">Forrvegur</a>, the daughter of the storm god <a href="Yaalwe" class="internal-link">Yaalwe</a> and of a mortal woman named Eir. Half eagle and half woman, she is the huntress of her father's wrath, who pursues those who anger Yaalwe and break the oaths sworn in his name, and the enemy of the Fey Sraufin and of the descendants of the Giants. She is also remembered as the mother of heroes, for she took mortal men as her consorts over the centuries, and some of the heroes of the north, old and new, are counted among her children and their descendants.</p>

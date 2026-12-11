@@ -33,7 +33,7 @@
  <span>ca. 599PA</span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/IronHole.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="IronHole.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
  <small><i>The Iron Hole in the distance during a storm</i></small>  
 </div>  
 <p>The Iron Hole is a prison fortress on the southern coast of Sydrow Isle in the Torn Sea, north of Trazlov Bay. It is built over a sea cave on the ruins of Syd Keep, the castle of the old Gri of Sydrow and the seat of the witch <a href="Black Tanya" class="internal-link">Black Tanya</a>. The island belongs in name to the Vadcy of <a href="Trazlova" class="internal-link">Trazlova</a>, but the Iron Hole is in the hands of the <a href="Vaergriff" class="internal-link">Vaergriff</a>, and it is no prison for ordinary criminals. Those sent to it are high value political prisoners, dangerous individuals and others whom the Crown and its Secretariat want kept out of the world, and few of them ever leave it.</p>  

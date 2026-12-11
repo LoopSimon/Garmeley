@@ -48,7 +48,7 @@
         <strong>Formed</strong>
         <span>870PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Torry_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Torry_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p> Situated alongside the former wermian border, Torry is the newest of the major Vadcy within <a href="Vihr" class="internal-link">Vihr</a>. While geographically the smallest Vadcy of the Realm it holds a sizeable portion of the Vihri population in its coastal settlements. Its creation during the Council of 870 drew criticism from parts of the country's elite, though most of the great nobles welcomed it, as it was seen as a clear move against encroaching church power following sentiments that the clergy had "betrayed and sabotaged" the country during the preceding <a href="War of Horn and Fang" class="internal-link">Great War with Meadrath</a>.</p>

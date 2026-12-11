@@ -46,7 +46,7 @@
  <strong>Formed</strong>
  <span>Recognised in 879PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Taar_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Taar_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Gri zi Taar, or simply Taar, is a minor human realm in western Wermia situated between the Wermian Moor, the Taar delta, and Lake Ir. Various small settlements, villages and agricultural communities of the native Taarmen can be found, mostly on the coast of the Bay of Uhl, but the only two major towns in the area are the capital of Taarpel and the town of Irgshil. While officially recognised by the Throne of Vihr as part of its dominion, the Count, or Gri, of Taar acts largely autonomously, governing a culturally unique realm that often finds itself closer to its western neighbours in Uhl than to its eastern overlords in Vihr.</p>
 <h2>Geography</h2>

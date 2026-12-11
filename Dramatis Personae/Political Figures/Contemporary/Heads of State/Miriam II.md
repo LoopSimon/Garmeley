@@ -38,7 +38,7 @@
         <span><a href="Hainach" class="internal-link">Hainach</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Miriam.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Miriam.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Prince Miriam Ispe Pikris, second of her Name, is the current Ruler of Hainach and a direct descendant of Prince Theris I.<br>

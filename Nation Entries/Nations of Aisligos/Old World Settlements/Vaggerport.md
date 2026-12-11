@@ -46,7 +46,7 @@
         <strong>Allegiance</strong>
         <span>formerly: <a href="Nahr" class="internal-link">Nahr</a></span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Vaggerport_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Vaggerport_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>Vaggerport is a free port and haven of pirates, smugglers and outlaws on a cluster of small islets east of <a href="Almersport" class="internal-link">Almersport</a>, and the most makeshift of all the settlements of the new world. The town is built into a great sea cavern, whose roof is pierced by three holes through which the sun shines in at different points of the day, an image that gave the city its heraldry, the United Arms under three Suns. Its people have no love for their old overlords or for the would-be rulers of the new world, and the city is known above all for its lawlessness.</p>

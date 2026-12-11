@@ -6,7 +6,7 @@
 [[Gesellschaft für Westmeadischen Handel]]
 [[Pieter van Dielen]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/GUV_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GUV_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Company Flag</i></small>
 </div>
 <p>The Geldfield Unie van Vrijhandel, usually shortened to G.U.V. is one of the first joint stock companies in the world, modelled after principles of the international dwarven and gnomish cartels  and the example of internationally operating merchant conglomerates such as the <a href="Grand Ziflis Company" class="internal-link">elven Ziflis Company</a> as a greater union of many smaller existing trading companies, shipping Kontors and the old blijgrater merchants guilds. It is the first chartered trading company of its time created by independent citizens and was established in 861PA, even the GFZ that technically preceded it would later adopt many of its policies of autonomous trading cells. </p>

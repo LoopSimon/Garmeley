@@ -63,7 +63,7 @@
  <strong>Disbanded</strong>  
  <span>767PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Zepria.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Zepria.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Zeprian Empire, also known as the United Lands of Gorat, was a Gorati state that emerged from the Kingdom of Zepria. It was established in 491PA by <a href="Suzana Dragović" class="internal-link">Suzana the Cruel</a>, who significantly expanded the Kingdom and was crowned Sun Empress in Aviv. During the reign of Suzana and her immediate heirs Zepria became one of the most powerful nations in Nirydia, stretching from the northern Drizan Peninsula to the Shirin of the <a href="Twintail Imperium" class="internal-link">Twintail</a>. It is the only state ever to have united the <a href="Gorati" class="internal-link">Gorati</a>, and its collapse almost three centuries later, in 767PA, led to the formation of the modern Gorati nation states.</p>  
 <h2>History</h2>  

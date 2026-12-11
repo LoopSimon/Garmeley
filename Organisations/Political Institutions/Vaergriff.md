@@ -8,7 +8,7 @@
 [[Szulbod]]  
 [[Vormil III]]  
 %%  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Vaergriff_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Vaergriff_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 <small><i>Vaergriff Heraldry</i></small>  
 </div>  
 <p>The Vaergriff, also known as "The Vaergriff Secretariat", is an organisation within <a href="Vihr" class="internal-link">Vihr</a> that acts as a direct agency of the Ras and the Sekretar of Vihr. The full name of the institution is the "Biuro sekretarzy królewskich Vaergriff na rzecz pokoju i dobrobytu", roughly translating from Vihri as "The royal secretaries office of the Vaergriff for peace and prosperity". In essence it acts as an internal and external intelligence service, with agents reporting outside of any other hierarchy of power directly to the Crown and the office of the Sekretar.</p>  

@@ -9,7 +9,7 @@
 [[Sadizka Ovoletru]]   
 %%  
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Shifter.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Shifter.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Geoli Shifter, western Behera</i></small>
 </div>
 <p>Shifting is the transformation of a living body, wholly or in part, into the form of an animal. It is associated above all with the druidic traditions of Ilrakhan and with the shifters of Nirydia, the <a href="Ral" class="internal-link">Ral</a>. Where the druids of Ilrakhan practise it as one art among many, the Ral are more martially inclined and are capable of little or no other magic, so that among them Shifting is less a field of study than an inheritance passed down within their clans.</p>   

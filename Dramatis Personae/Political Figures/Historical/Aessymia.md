@@ -40,7 +40,7 @@
         <span><a href="Cyraclion" class="internal-link">Cyraclion</a></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/cyclopsw1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="cyclopsw1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Aessymia was a Leadi Cyracli Mage and the Oracle of <a href="Urden" class="internal-link">Shoyal</a> during the mid to late 6th century BA. As the Oracle of Shoyal she was the effective spiritual Leader of the United League of Cyraclion and responsible with divining the future. She oversaw the large scale conflict with the emerging Empire of <a href="Rakh" class="internal-link">Rakh</a> and successfully lead her people to victory at the Battle of Milasam. Her eventual political decline followed a stern campaign of anti-kynotic restriction and accusations of many opponents the Oracle was attempting to crown herself as a tyrant of the Cities. In 489BA she committed suicide in the tradition of ancient Cyraclion by swallowing a poisonous herb known as the Tanlea.</p>

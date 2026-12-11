@@ -38,7 +38,7 @@
         <span><a href="Yl-Lhatsi" class="internal-link">Temple of Yl-Lhatsi</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Suolang.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Suolang.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>A member of the clerical caste of the Propolomopsis Clan in the north east of Drizan, Suolang is the current Mycomother of the Temple of Yl-Lhatsi and Head of the <a href="Tsurigism" class="internal-link">Faith</a>; as such being both the spiritual and religious leader of the Mogyri people, following the death of her predecessor, Chorioactis Lingpa Arjanuva. She was born in Rangeen, the largest settlement of the Chorioactis in the year 798PA and ascended the High Chair of the Temple in 907PA, at the age of 109 years old.</p>

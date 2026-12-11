@@ -52,7 +52,7 @@
  <strong>Disbanded</strong>  
  <span>532PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Golden_Empire_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Golden_Empire_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>
 <p>The Golden Empire was the realm that ruled <a href="Tal" class="internal-link">Tal</a> from 283PA to 532PA, the first great realm of the <a href="Ashcult" class="internal-link">Ashcult</a> of <a href="Sochor" class="internal-link">Sochor</a> and the age that the Yppori remember as the Golden Rule. It rose out of the Kingdom of Rin, whose king <a href="Laizin" class="internal-link">Laizin</a> converted to the Ashcult in 283PA and was proclaimed Guardian of the Ngalas, and it ruled from the southern city of Fiyang on the river Fohang.</p>
 <h2>The Kingdom of Rin</h2>

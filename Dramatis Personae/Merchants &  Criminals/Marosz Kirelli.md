@@ -33,7 +33,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kirelli.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Kirelli.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The enigmatic Head of the Kirelli Cartel, Marosz Kirelli is one of the richest men in eastern Ilrakhan and one of the least scrupulous ones as well. He rose to power as the head of the Velvet Tears Mercenary Band in early 10th century central <a href="Vihr" class="internal-link">Vihr</a> where he garnered a reputation of brutal tactics when tasked with pacifying the region of Eskerel south of <a href="Opuzna" class="internal-link">Opuzna</a> by the local Gri. The Velvet Tears disbanded and were essentially turned into the foundation for what is now known as the Kirelli Cartel. Eskerel itself has been Cartel country ever since, and the Gri of Eskerel rules it in name only.</p>

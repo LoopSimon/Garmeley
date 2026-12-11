@@ -2,7 +2,7 @@
 [[Yari]]
 [[Pravazik Pantheon]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/GIanor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GIanor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Gianor, Who-Crafts-the-Light</i></small>
 </div>
 <p>Gianor, in old Safiri literally "Who Crafts the Light" is the Yari associated with Truth, Illumination and the Sun and one of the "Great Three" <a href="Yari" class="internal-link">Yari</a> that make up the <a href="Pravazik Pantheon" class="internal-link">Pantheon of Pravazik</a>.</p>

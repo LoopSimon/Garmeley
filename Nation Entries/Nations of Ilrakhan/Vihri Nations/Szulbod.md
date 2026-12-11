@@ -39,7 +39,7 @@
  <div class="wiki-row">  
  <strong>Free City since:</strong>  
  <span>778PA</span>  
- </div> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Szulbod_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ </div> <img src="Szulbod_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 </div>  
 <p>Szulbod is a free city of Vihr east of the capital <a href="Zavlech" class="internal-link">Zavlech</a>, and the seat of the Royal Mint, which strikes the coin of the realm. It owes its freedom to the Guest Charter that Ras Orian I granted it in 778PA, when he ended the <a href="Gethric Pogroms" class="internal-link">Gethric Pogroms</a>. Under that charter only the law of the crown runs within its walls, and any free person under the protection of the Ras may live and trade there, whatever their faith or blood. The same freedom later made it the one place where the Mint could stand without belonging either to the crown's own lands or to any Var, and today Szulbod is known in Vihr above all as the Mint City.</p>  
 <h2>Geography</h2>  

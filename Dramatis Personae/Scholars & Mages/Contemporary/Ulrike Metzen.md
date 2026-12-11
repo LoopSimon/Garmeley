@@ -35,7 +35,7 @@
         <span>Kasper Vilatius</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ulrike.jpeg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Ulrike.jpeg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ulrike Ror von Metzen is the current Chair of Astronomy at <a href="Korsfall College" class="internal-link">Korsfall College</a> and one of, if not the, single greatest authority on Planar Conflux, known as the Creator of <a href="Conflux" class="internal-link">modern Conflux Theory</a>. Her work titled "Conflux: Tide of the Stars", published in 905PA was noted as revolutionary and admirable by scholars and researchers of the field, crossing the borders of not only international academia but also the membrane between beheran and ilrakhani study.</p>

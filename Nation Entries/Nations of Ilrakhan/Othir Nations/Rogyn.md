@@ -46,7 +46,7 @@
         <strong>Formed</strong>
         <span>approx. late 4th century BA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Rogyn_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Rogyn_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Elfrealm of Rogyn, meaning "Land of Names" in western elvish, stretches through the Rogyn Forest between Cevolia, Othirdon and Sertova in Eastern Ilrakhan. It has been dominated by the Cult of Names of the Book of Nimru, also simply known as <a href="Minruism" class="internal-link">Minruism</a>, for over a millennia and strictly follows the old teachings of the Book of Names. The Elfs within are extremely xenophobic and isolationist but during different periods in history military and diplomatic contact with the nation was way more frequent. In the current day and age almost nothing is known about the ongoings within the Forest and only few outsiders are permitted to enter.</p>
 

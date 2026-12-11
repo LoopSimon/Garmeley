@@ -40,7 +40,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a> (convert)</span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Thiar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Thiar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Thiar, often called Thiar the Elf, was a legendary swordsman of the 4th century PA and a companion of Saint <a href="Berengar" class="internal-link">Berengar Starknife</a> among the Silverhearts. He is remembered as Berengar's closest friend and the only one of his companions who could equal him with a blade. Long after the deeds of the Silverhearts, he was one of the three Heroes of Sydrow who killed the witch <a href="Black Tanya" class="internal-link">Black Tanya</a> around 400PA.</p>  
 <h2>With the Silverhearts</h2>  

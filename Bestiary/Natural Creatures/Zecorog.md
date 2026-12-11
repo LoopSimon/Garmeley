@@ -5,7 +5,7 @@
 [[Kareli Hierarchy]]  
 [[Alchemy]]  
 %%  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zecorog.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Zecorog.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>_An adult Zecorog, native to Gorat_</i></small>
 </div>
 <p>The Zecorog is a large horned hare native to the hills and highlands of <a href="Gorat" class="internal-link">Gorat</a>. It is common in the hills around the Free City of <a href="Sredit" class="internal-link">Sredit</a>, in the Gorati Highlands and in the valleys of the Limsul Peaks, and it is the heraldic beast of Sredit, whose arms show a Zecorog on red and gold.</p>  

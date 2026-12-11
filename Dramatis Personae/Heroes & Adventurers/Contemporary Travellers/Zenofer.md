@@ -35,7 +35,7 @@
         <span>Iskrel</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zenifer.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Zenifer.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Zenofer of the Iskrel Blood, is a Ginru of Ihisa and a Paladin within her Cult as well as one of the advisors to the current, 15th, Tazamosh of Yokosch. He is the only living Ginru of Ihisa and often hailed as her greatest servant on the quest to fully awaken her from the eternal slumber she resides in. Zenofer led his people against the Dwarves of the north and successfully defended Yokosch from their invasion. Zenofer is also the unofficially leader of the Cult of Ihisa itself as an institution within northern Vinjira and has served as its High-Priest and Envoy on multiple occasions throughout his life.</p>

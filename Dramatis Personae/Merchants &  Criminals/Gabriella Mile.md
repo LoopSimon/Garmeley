@@ -33,7 +33,7 @@
     </div>
     <div class="wiki-row"> <strong>Affiliation</strong> <span><a href="Pastelliora" class="internal-link">Pastelliora</a></span> </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gabriella.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Gabriella.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The unknowable and mysterious Gabriella Mile is the proprietor of Pireggi & Mile, the largest auction house in <a href="Battvia" class="internal-link">Battvia</a>, and one of the leading members of the <a href="Pastelliora" class="internal-link">Pastelliora</a>. Her reputation spreads throughout <a href="Cevolia" class="internal-link">Cevolia</a>, <a href="Meadland" class="internal-link">Meadland</a> and Urland as do her agents and influence. Although an avid socialite and desired guest, essentially nothing is known about her past or road to power and wealth.</p> 

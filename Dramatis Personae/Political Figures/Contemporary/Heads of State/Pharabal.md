@@ -38,7 +38,7 @@
         <span><a href="Gaal" class="internal-link">Great Gaal</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Minotaur1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Minotaur1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Kur Pharabal is the ninth Karnak of the Great Gaal, also known as the Gaal Empire and the former Leader of the Great Army. Due to his exploits during the Crisis of 738PA he is known as the Thorn of Vezan, having vanquished the <a href="Daemon" class="internal-link">Great Other</a> in personal combat. Pharabal became the Karnak of the Gaal in 882PA following the death of Kur Urasal, the eight Karnak.</p>

@@ -52,7 +52,7 @@
  <strong>Formed</strong>
  <span>381PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Dirneux_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Dirneux_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Archduchy of Dirneux is one of the oldest persisting human realms in the world, ruled in an unbroken line by the Dukes du Jera for over five hundred years. It holds the upper valley of the Mead in the west of <a href="Meadland" class="internal-link">Meadland</a>, within the Kingdom of <a href="Meadrath" class="internal-link">Meadrath</a>, from the Kortopi Mountains in the south to the Meadi Lowlands in the north, and it is the homeland of the High Meadi, whose tongue became the language of the Crown, the courts and the Church. Its capital <a href="Jera" class="internal-link">Jera</a> is the seat of the oldest university in western Ilrakhan.</p>
 <h2>Land</h2>

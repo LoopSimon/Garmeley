@@ -51,7 +51,7 @@
  <strong>Formed</strong>  
  <span>767PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Disela_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Disela_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Dišela is an aristocratic maritime Republic centred on the city of <a href="Diprije" class="internal-link">Diprije</a> on the island of Zelarvo, in central <a href="Gorat" class="internal-link">Gorat</a>. Ruled by the Five Families, it controls the whole island as well as a number of coastal settlements and merchant towns in the Gavivag Bay and the Gorati Sea, and holdings on islands of the Vanpur Ocean and the <a href="Pepper Islands" class="internal-link">Pepper Islands</a>. With one of the largest navies in Nirydia it is the leading sea power of the region and one of the most commercially dominant states of the continent, and much of the <a href="Vanpur Pepper Trade" class="internal-link">Vanpur Pepper Trade</a> into and out of Gorat passes through its hands. The Republic has entered an era of decline since the Bruša Emancipation of 885PA.</p>  
 <h2>Geography</h2>  

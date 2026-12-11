@@ -44,7 +44,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Versy.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Versy.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>This disgraced former lecturer at Szievek University is said to have fled back to his home in the <a href="Grachy" class="internal-link">Republic of Grachy</a> after authorities discovered his heinous experiments in the realm of Necromancy and Biomancy, breaking numerous laws and going against the <a href="Wermian Accords" class="internal-link">Accords of Wermia</a>.</p>

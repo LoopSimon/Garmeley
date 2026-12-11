@@ -41,7 +41,7 @@
         <span><a href="Magda Bazena Nib" class="internal-link">Magda Bazena Nib</a>,<br>Mex Harfal</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Mamus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Mamus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Mamus Rolim was a dwarven Symposar and mineralist scholar, famous for the discovery of what he dubbed "the Current" and his following part in the development of <a href="Currentbending" class="internal-link">Currentbending</a>. He lived during the 8th and 9th century and is considered by modern standards one of the great founders of Currentbending, alongside figures such as <a href="Magda Bazena Nib" class="internal-link">Magda Bazena Nib</a>. </p>

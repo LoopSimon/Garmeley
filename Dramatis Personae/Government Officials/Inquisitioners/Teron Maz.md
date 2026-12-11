@@ -43,7 +43,7 @@
  <span><a href="Kherovan Inquisition" class="internal-link">Kherovan Inquisition</a></span>  
  </div>  
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/IronMaz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="IronMaz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>  
 <p>Teron Maz, known as Iron Maz, was an Ankheri Inquisitor of the <a href="Kherovan Inquisition" class="internal-link">Kherovan Inquisition</a> and the High Inquisitor of the Tribunal of the Marble Script in the middle of the 9th century. He is remembered above all for his part in the Grain Rising of 854 in <a href="Vihr" class="internal-link">Vihr</a>, where he burned dozens of Sarloni villages and had the healer Urilla burned as a witch at Atej. He was killed in the Kairos Incident of 877PA.</p>  
 <h2>Early Life and Rise</h2>  

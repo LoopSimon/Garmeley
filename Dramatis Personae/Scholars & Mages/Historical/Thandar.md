@@ -37,7 +37,7 @@
         <span> <a href="Elemental" class="internal-link">Elemental</a> Order & Magic</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Thandar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Thandar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ung Thandar, better known simply as "The Athaw" (a traditional yppori honorific meaning roughly "the greatest teacher"), was a yppori <a href="Elemental" class="internal-link">Elementalist</a> and Channeller , credited with founding the Arts of Change, the most popular school of the supernatural and magic within the lands of eastern Kaito.  </p>

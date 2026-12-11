@@ -5,7 +5,7 @@
 [[Rivid Tepor]]   
 [[Sadizka Ovoletru]]   
 %%   
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Werewulf.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Werewulf.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>The Werewolf</i></small>
 </div>
 <p>Lycanthropy is an affliction that turns its victims, against their will, into wolves or wolf-like beasts,and is most feared in the <a href="Blodrise Dark" class="internal-link">Blodrise Dark</a> of southern Nirydia, whose werewolves are told of across the region. It is passed by the bite or the blood of one already afflicted, and the wolves of the forest are said to carry it as surely as its people do. Physicians who have studied the afflicted compare it to the madness that some bitten beasts carry, which turns a gentle dog into one that bites in turn, for those who suffer it are driven to spread it.</p>  

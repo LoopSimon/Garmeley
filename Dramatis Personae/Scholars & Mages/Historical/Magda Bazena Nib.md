@@ -41,7 +41,7 @@
         <span>Brean Eduak</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Nib.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Nib.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Magda Bazena Nib was a dwarven Symposar and mineralist scholar, famous for the so called "Taming of Strikestone"  and her following parts in the development of <a href="Currentbending" class="internal-link">Currentbending</a>, she served as a Chair of the Council between 886 and 907PA before her health began to decline and she largely retired from public office, dying at the age of 140 in 911PA.</p>

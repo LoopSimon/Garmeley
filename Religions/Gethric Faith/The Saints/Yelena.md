@@ -47,7 +47,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Yelena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Yelena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Yelena</i></small>
 </div>
 <p>Saint Yelena of Dreva represents Protection and Destruction within the Gethric Canon, her favoured weapon is the Lucerne. Yelena was born a Reani human in Dreva in 576PA and died at the age of 45 in 621PA during the Reanport Uprising. She was canonised at the Conclave of 630PA by High-Bisop Jarnas I and is the patron Saint of <a href="Reanport" class="internal-link">Reanport</a>.</p>

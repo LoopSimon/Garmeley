@@ -60,7 +60,7 @@
 <strong>Capital of Juelfluk since</strong>
 <span>617PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Juelrup_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Juelrup_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Juelrup is the capital of the Kingdom of <a href="Juelfluk" class="internal-link">Juelfluk</a> and the seat of House Udry, standing at the south-western tip of the eastern peninsula of <a href="Trykkerog" class="internal-link">Trykkerog</a>, where the Malksbay opens into the sea. It is a city of sailors, shipwrights and merchants, built around its harbours and canals, and every ship that enters or leaves the Malksbay passes under its walls. The city takes its name from Juel, the Eel of the West, whose golden tower still rises from a rock off its harbour as the greatest lighthouse of the island and the tomb of the Jueli monarchs. Juelrup is also the home of the Pilots of the Passage, the keepers of the secret of <a href="Henmars Passage" class="internal-link">Henmars Passage</a>, and the court at which the Chapter of <a href="Mørbrig" class="internal-link">Mørbrig</a> has kept a High Weaver since the <a href="Great Quarrel" class="internal-link">Great Quarrel</a>. Like <a href="Alsebyn" class="internal-link">Alsebyn</a>, it has never been reached by an enemy army.</p>
 

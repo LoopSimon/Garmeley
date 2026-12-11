@@ -14,7 +14,7 @@
 [[Iron Hole]]  
 [[Torry]]  
 %%  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Trazlov_Consortium_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Trazlov_Consortium_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 <small><i>Trazlov Consortium Seal</i></small>  
 </div>  
 <p>The Trazlov Consortium for Free Trade, commonly just called the Consortium, is a commercial and defensive network of merchant houses, guilds and trading ventures in the Torn Sea that grew from <a href="Trazlova" class="internal-link">Trazlov</a> in the 7th century PA. It was founded in 639PA as the Table of Trazlov, a council of the nineteen richest merchants of the city, and took its present name in 717PA. No single person rules it. The Table sits above all, and to those who deal with it the Consortium has no face, only a seal, a ledger and a long memory.</p>  

@@ -3,7 +3,7 @@
 [[Twintail Imperium]]
 [[Vas Ira]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Bigronism.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Bigronism.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A classical Bigro</i></small>
 </div>
 <p>Bigronism is a group of physical, mental, and spiritual practices of disciplines that originated in modern day <a href="Jorvistan" class="internal-link">Jorvistan</a>, aimed at controlling body and mind to attain the liberation of ones soul from its earthly tethers. It is considered one of the major denominations of the Vas Ira, but almost entirely confined to the Chunri Region and practiced almost exclusively by its human residents.</p>

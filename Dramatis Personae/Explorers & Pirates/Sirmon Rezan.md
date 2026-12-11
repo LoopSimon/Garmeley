@@ -39,7 +39,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/orccaptain.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="orccaptain.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Sirmon Rezan, commonly referred to as "the Weasel" is the infamous Captain of the Albatross, a Qahori Galleon sailing under the Banner of the <a href="Grand Ziflis Company" class="internal-link">G.Z.C.</a> as far as latest reports show. While a reputable Captain now, his past is a chequered vest of more or less sanctioned piracy, as he was one of the most successful Pirates during the two decades following the Peace at Algolom that ended the <a href="Great Elbae Golomid War" class="internal-link">Golomid War</a> at the end of the 9th century. His knowledge of the Niryd Sea is unrivalled and the Weasel is said to have broken many blockades and fought of hundreds of vessels in his time, stepping foot on the shores of <a href="Mogyr" class="internal-link">Drizan</a> and Durenni, smoking with the <a href="Shirin" class="internal-link">Shirin</a> of the <a href="Twintail Imperium" class="internal-link">Twintail</a> and bartering with the <a href="Safir" class="internal-link">Safir</a> Lords of <a href="Pravazik" class="internal-link">Pravazik</a>. </p>

@@ -4,7 +4,7 @@
 [[Adate]]
 %%
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pangomor.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Pangomor.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Domesticated Pangomors</i></small>
 </div>
 <p>The Pangomor is a massive scaled mammal native to mainland <a href="Aisligos" class="internal-link">Aisligos</a> and the adjacent lands of <a href="Verzi" class="internal-link">Verzi</a>, representing an evolutionary lineage derived from the common pangolin but grown to a scale that places it among the largest land animals of the known world, dwarfing a standing human many times over. The Pangomors body is entirely covered in broad overlapping plates of dense keratin that have proven resistant to virtually all conventional weapons and to the claws and teeth of every predator in Aisligos save the bravest <a href="Spinemarder" class="internal-link">Spinemarders</a>. The Pangomor moves on four heavy limbs, is slow to anger, and in its natural state grazes on vegetation and insects, producing milk sufficient to sustain young for extended periods and exhibiting a notable capacity to form lasting bonds with individual humans who handle it consistently over time.</p>

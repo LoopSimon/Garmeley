@@ -44,7 +44,7 @@
   <span>ca. 780BA</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Ikara_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Ikara_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Ikara, often called the City of Fate, and known to its oldest residents by the ancient name Ikaharal, "Garden at the River" in the old Asefi tongue, is a walled city sitting on the Toumis River in the northern Asef Desert, at the crossroads of the roads from Erun to Larash and from Emiz to the border fortress of Dor Beher. Ikara is the third largest walled city of the northern Asef and a common destination of caravans, tourists and adventurers in the lands of the Stormy Sea.</p> 
@@ -52,7 +52,7 @@
 <p> The city is most celebrated for the Falcon's Pit, its great hippodrome arena whose tournaments draw visitors from across the northern Asef and beyond to its grand tournaments and epic festivities, but Ikara is equally a city of artisans, caravans, ancient faith, and of the particular quiet pride that belongs to places that have endured longer than the empires that govern them.</p>
 
 <div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ikara_Map.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Ikara_Map.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>Map of Ikara, Year 2687 of the Elven Calendar (927PA)</i></small>
 

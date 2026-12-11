@@ -51,7 +51,7 @@
  <span>zi Zav</span>  
 </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/thMerry.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+ <img src="thMerry.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
  
 </div>  
 <p>Viago V zi Zav, called the Merry, was Ras of <a href="Vihr" class="internal-link">Vihr</a> from 456 to 486PA. He was a singer, poet and dancer who came to the throne when his elder brother fell against the Zuzka, and he ruled for thirty years from the road rather than from Zavlech. He is remembered as one of the most colourful kings of the House of Zav, for his bastards, the Leafblown, for the ring that let him float above the earth, and for letting the councils that split the Church meet on his soil.</p>  

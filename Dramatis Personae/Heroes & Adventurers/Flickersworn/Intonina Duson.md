@@ -30,7 +30,7 @@
 <span>Var Zeslav zi Wogrov of <a href="Rovgi" class="internal-link">Rovgi</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Intonina.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Intonina.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Intonina Duson is a Pilvian duellist from <a href="Grevenna" class="internal-link">Grevenna</a> and the <a href="Flickersworn" class="internal-link">Flickersworn</a> of Var Zeslav zi Wogrov of <a href="Rovgi" class="internal-link">Rovgi</a>, whom she has served for the last decade. She is one of the best-known champions of the <a href="Candle Oath" class="internal-link">Candle Oath</a> in Vihr, and one of the few foreigners whom the stubborn people of the Oathhills have come to accept as their own.</p>  
 <h2>Early Life</h2>  

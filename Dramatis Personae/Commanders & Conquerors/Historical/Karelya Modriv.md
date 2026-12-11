@@ -43,7 +43,7 @@
 <span><a href="Halgrach" class="internal-link">Rascy zi Halgrach</a>,<br>Republic of <a href="Grachy" class="internal-link">Grachy</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Karelya.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Karelya.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Karelya Modriv of Izhevk was a Grachi Boyar and commander of the <a href="Brothers War" class="internal-link">Brothers War</a>, known as the Great Southern War in <a href="Grachy" class="internal-link">Grachy</a>. In the first weeks of the war she took Tuskwatch, the watch-town at the eastern end of the Hyllpass, and she held it for seven years through harsh mountain winters, on scant supply and against every attempt of the Vihri to retake it. Tuskwatch was the only ground that changed hands in the whole war. After the fall of the monarchy she became the first Gram of the Hyllpass Region in the new Republic, and her family has held the title ever since.</p>  
 <h2>Early Life</h2>  

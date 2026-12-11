@@ -7,7 +7,7 @@
 [[The Alchemists Guild]]
 [[Xerental]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Syndicate_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Syndicate_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Rune of the Syndicate</i></small>
 </div>
 <p>The Ottian Syndicate is the guild of graduates of the Ottian Schools and a more or less official branch of the government of <a href="Ott" class="internal-link">Ott</a>. It oversees the practice and trade of <a href="Artificery" class="internal-link">Artificery</a>, the three schools of magical research related to artefacts, Maintenance, Modulation and Creation, and nobody can deny the gnomes of Ott their superiority in this field. While Maintenance is common enough knowledge to be found elsewhere, Modulation is a much more complex subject to tackle, and Creation is a school so occult that it is taught and practiced to any large extent only within the Twin City itself.</p>

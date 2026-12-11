@@ -31,7 +31,7 @@
         <span>Daemonology,<br> Summoning</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Visham.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Visham.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Mahrab Ikiro Visham, commonly just referred to as Visham, was a hessefi philosopher, astronomer and author that is best known for his critical view on beings from beyond our world, commonly referred to as <a href="Daemon" class="internal-link">Daemons</a>, <a href="Greater Spirit" class="internal-link">Spirits</a> or other culturally and historically relevant distinctions. He lived in the 6th century PA and his thoughts were largely ignored by many scholars within and outside of the Sultanate, where he lived and worked his entire life, until it received a controversial resurgence in modern times as part of various neo-academic movements. The famous thought experiment known simply as <a href="Vishams Question" class="internal-link">"Vishams Question"</a> was his most lasting contribution to greater academic consciousness but rumours of large Codexis and grimoires, compiled with controversial observations and nomenclature of the outer worlds, created by Visham, have never fully subsidied either.</p>

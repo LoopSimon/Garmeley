@@ -72,7 +72,7 @@
 <h2>The Coalition and the Changed World</h2>
 
 <p>The Third War began in a world that the <a href="Second War of Elbae Aggression" class="internal-link">Secodn</a> War had reshaped. <a href="Hainach" class="internal-link">Hainach</a>, which had fought in the first two coalitions, now fought for the Sultanate as an Eyalet, meaning that the Reani peoples who had settled there under Sultanate governance faced the prospect of fighting against their own cousins from <a href="Grevenna" class="internal-link">Grevenna</a> and <a href="Vihr" class="internal-link">Vihr</a>. <a href="Kherova" class="internal-link">Kherova</a>, whose Spellbreaker regiments had been the decisive factor in the First War, was absent and  bound by the non-aggression pact it had signed with the Sultanate after its forced withdrawal from the Second Conflict. The 3rd Coalition was therefore a different formation from its predecessors: <a href="Grevenna" class="internal-link">Grevenna</a> and <a href="Vihr" class="internal-link">Vihr</a> as its backbone, the <a href="Duchy of Garmeley" class="internal-link">Duchy of Garmeley</a> contributing its armies, and the <a href="Duchy of Urbridge" class="internal-link">Duchy of Urbridge</a> sending not a full army but a chapter of nearly one hundred and fifty knights under Sir William "the Staunch" of Merville, proud warriors who came at the call of Gethric declarations circulating through Vihr and Urland framing the war as a sacred duty to protect humanity from elven "heathen spellmongers." The <a href="Reanport" class="internal-link">Republic of Reanport</a> aligned diplomatically with the coalition, its interests in the Stormy Sea's future making the war's outcome a matter of direct commercial consequence.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Torsal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Torsal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Torsal I, Grand Lord of Grevenna</i></small>  
 </div>
 <p>The coalitions supreme commander was <a href="Rezvyr zi Sribo" class="internal-link">Rezvyr zi Sribo</a>, Var of Selbia,, a Vihri military mind whose appointment reflected a genuine assessment of ability rather than political convenience, and who proved across the wars ten years to be the finest coalition commander of all three conflicts. Grand Lord Torsal I of Grevenna commanded his nation's forces, his sister Marfenna, a renowned duellist who had urged him to war with a persuasiveness that some later histories would hold partly responsible for what followed, fighting alongside him. The elder Lord Arjak of Bilin, Grevennas veteran of the First and Second Wars, had died before the Third began, leaving the coalition without the man who had achieved its only naval victory. On the Sultanates side, the central theatre at the Horad Isthmus was commanded by Masir Meas Arsifan Elbae, the Sultans third son and a former student of Masir Ulrun Parak, who himself managed the western theatre in Hainach at an older age, charged with holding the frontier against Garmish and Urbridge pressure.</p>
@@ -80,7 +80,7 @@
 <h2>The Opening, Ialopis and the Crossing</h2>
 
 <p>The war's first major engagement established the pattern for the western theatre. At the Battle of Ialopis in the Vale of Rean, Garmish and Urbridge forces defeated the combined Elbae and Hainach forces in an engagement where the Urbridge knights impact was disproportionate to their numbers as Parak's forces were pushed back, and the coalition established its presence in the Vale of Rean. It was a coalition victory, though not a decisive one.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rezvyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Rezvyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Rezvyr zi Sribo, Var of Selbia</i></small>  
 </div>
 
@@ -89,14 +89,14 @@
 <h2>The Stalemate and the Battle of Thunders</h2>
 
 <p>Following the Crossing and its immediate aftermath, both theatres entered a period of consolidation. The coalition retreated back over the Isthmus, regrouped, and prepared to apply pressure in the Vale of Rean. The Sultanate reinforced both its Isthmus positions and its Hainach frontier. For approximately three years no major engagement occurred on either front, a pause that reflected the genuine exhaustion of the war's opening campaigns and the strategic difficulty both sides faced in converting their respective advantages into decisive action.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Orectus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Orectus.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Orectus the Eagle, Hero of Behera</i></small>  
 </div>
 <p>The stalemate broke at the Battle of Thunders, where the Sultanates plan to finally break the Danipol position took its most ambitious form yet. While Arsifan applied direct pressure on Danipol from the south, Ferik Maros al-Corum, a senior elven officer whose enthusiasm for magical solutions to military problems was his strongest conviction, led a naval force that landed on Danipols eastern cliffs and fought through the swamps surrounding the fortress, supported by Magi of Karajal and a fully invulnerable Golem that Jurahim al-Biad himself had constructed specifically for the campaign.</p>
 <p> The combined pressure of the direct assault and the swamp approach forced Rezvyr into a tactical decision that remained controversial long after the war ended: he withdrew from Danipol rather than risk full entrapment of the consolidated armies. His defenders argued that the withdrawal was sound, a coherent force in the field was worth more than a besieged garrison and that the coalition subsequently demonstrated his wisdom. His critics argued he had abandoned the wars primary objective at the moment it was most threatened.</p>
 
 <h2>Helena of Kontini and the Western Theatre</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Helena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Helena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Helena of Kontini</i></small>  
 </div>
 
@@ -109,7 +109,7 @@
 <h2>The Battle of Orzina and the End of Helena</h2>
 
 <p>With Danipol besieged and the coalitions position in the central theatre at its strongest, the western front saw the wars final major engagement. Parak, older now and fighting a frontier war he had been conducting with considerable skill for nearly a decade, launched the Hainachi offensive at Orzina, threatening to pierce into the Garmish Heartlands. Helena of Kontini was the wa's living myth by this point, a figure whose name the Hainachi troops shouted and whose presence transformed the character of any engagement she joined. The charge at Orzina was inspired by that myth. It was also anticipated.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/William.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="William.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Sir William "the Staunch" of Merville</i></small>  
 </div>
 
@@ -126,7 +126,7 @@
 <p>The Horad Isthmus ceased to exist. The waters of the Stormy Sea and the Pilvian Gulf connected through what the surviving world named the <a href="Strait of Horad" class="internal-link">Strait of Horad</a>. Everyone present at Danipol, coalition and Sultanate alike, died: Rezvyr zi Sribo, the finest commander the coalition had produced in all three wars; Marfenna of Grevenna, who had led the force that took the fortress; Sir Boris of Szulblood of Vihr; Maros al-Corum, the suspected architect of the invocation himself, killed by what he may have ordered; Orectis "the Eagle"; Ilare Morag the Drow Oracle. Thousands more on both sides who had no part in any of the decisions that led to this moment. Jurahim al-Biad perished in self-disintegration, the spell consuming the elf who had cast it at the moment of its completion. His epithet, Urul Horad in elvish "the one who swallowed the Horad." It was not intended as a compliment.</p>
 
 <h2>Aftermath</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Arsifan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Arsifan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Meas Arsifan Elbae, Masir of the Sultanate</i></small>  
 </div>
 

@@ -51,7 +51,7 @@
  <strong>Formed</strong>  
  <span>885PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Brusa_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Brusa_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Republic of Bruša is a city state on the northern shore of Sgar Isle in <a href="Gorat" class="internal-link">Gorat</a>, at the meeting of the Gorati Sea and the greater Vanpur Ocean. Founded in the time of the <a href="Zepria" class="internal-link">Zeprian Empire</a> by dissidents who rejected imperial rule, it later became a subject of the <a href="Dišela" class="internal-link">Republic of Dišela</a> and won its independence in the Bruša Emancipation of 885PA with the support of the <a href="Amlija" class="internal-link">Kingdom of Amlija</a>. Bruša is ruled by the Grandmaster, whose identity is kept secret from all outsiders, and is known throughout Gorat as the City of Masks and as the home of the guild of assassins called <a href="Opal Ring" class="internal-link">the Opal Ring</a>. It is a young and emerging state that has positioned itself as a central port between the Gorati Sea and the Vanpur Ocean, and its island, often called the Turmeric Island, grows a vast share of the world's turmeric.</p>  
 <h2>Geography</h2>  

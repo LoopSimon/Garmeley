@@ -8,7 +8,7 @@
 [[Safir Rules]]
 %%
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/yariginru.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="yariginru.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Zechelon, a Pravi Safir</i></small>
 </div>
 <small><i> This race has a unique rule set for play in Pathfinder 1e, see <a href="Safir Rules" class="internal-link">Safir Rules</a></i></small>
@@ -24,21 +24,21 @@
 
 <p>The most immediately striking feature of the Safir as a species is the range of physical forms they exhibit, a spectrum running from fully bipedal humanoid bodies, through forms with partially or fully serpentine lower halves, to individuals possessing additional limbs beyond the standard four, to forms so serpentine as to be nearly indistinguishable from the Astafir that preceded them. This variation is not random and is not primarily determined by colour group or regional origin. It is a consequence of generational Yari Ichor accumulation: lineages whose ancestors have received Yari blood across many generations tend toward more humanoid forms, while lineages with little or no Ichor exposure over their history retain the serpentine characteristics of the Astafir.</p>
 <p>Colour group and morphology are entirely independent variables, a green Irud Safir may be fully bipedal or fully serpentine, and a dark Vekti Safir may have four functioning limbs or only a massive tail, depending entirely on their community's Yari history rather than their colouration. Among the Zoroi, the most aquatically adapted colour group, tail-dominant morphology is the most common form as many Zoroi possess only a large tail and arms rather than full legs, a body plan well-suited to life in the reef systems and river networks they inhabit but relatively unusual among the other three groups.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kash.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Kash.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Kash from Vinjira</i></small>
 </div>
 <p>Safir are egg laying rather than viviparous, clutches are small and carefully tended, and the communal protection of eggs is one of the more consistent cultural practices across all four colour groups regardless of other differences. They can interbreed across colour lines without difficulty, and mixed-colour individuals are not uncommon in communities where multiple groups live in proximity, typically displaying blended or patterned colouration that reflects both parental lineages in varying proportions. Colour itself is not a cultural construct or a social designation but a biological one, the four dominant colour groups represent ancient regional adaptations to different environments within southern Behera, present in the Astafir before Atul's gift and preserved through the Safir transition, each originally suited to the specific light conditions, vegetation and terrain of a different jungle ecosystem. The Pravi warm colours blend with the dappled interior jungle; the Vekti dark tones suit the deep shadow of cave systems and dense canopy floor; the Irud greens provide camouflage in the most light-saturated jungle undergrowth; the Zoroi blues adapt to coastal light and underwater environments.</p> 
 <p>The rarest biological variation of all is the Kash, Safir of pure albino complexion, bearing no colour group's markings and no camouflage adaptation. The birth of a Kash is regarded across Safir culture as an omen of change and potential doom, and <a href="Arishi" class="internal-link">Yari</a>, the prime divine figure of the Pravazik Pantheon, has issued a standing demand that all Kash be killed at birth. Any Kash alive in the present day has survived by being born beyond the Empires's reach, hidden by their community, or protected by those willing to defy the most powerful divine authority in southern Behera, and is regarded by those who encounter them with a mixture of awe, superstition and profound unease.</p>
 
 <h2>The Pravi</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pravi2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Pravi2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Pravi Priestess from Niztapur</i></small>
 </div>
 
 <p>The Pravi are the most numerous and politically dominant of the four Safir colour groups,  warm-scaled in browns, yellows and reds, their elaborate scale patterns marking genetic heritage in ways that Pravi communities can read as readily as a written genealogy. They occupy the interior heartlands of both Kaito and Vinjira, the territories that provide the most productive agricultural and resource base in southern Behera, and their deep institutional history reflects the advantages of having held the most defensible and fertile ground for the longest time. The Pravi are, above all, builders. Builders of cities, institutions and of legal and administrative frameworks capable of sustaining complex civilization across generations. Where other Safir groups organize around kinship networks, religious communities or nomadic traditions, the Pravi organize around the state, and the state the eastern Pravi have built in the <a href="Pravazik" class="internal-link">Empire of Pravazik</a> is the largest single political entity in the known world. The claim that Pravazik rules all Safir peoples is not literally enforced across the full range of the species, but the claim that Pravi culture and Pravi institutions dominate almost every significant Safir political entity is harder to dispute. More tolerant than the Zoroi and Irud of dry heat and open terrain, the Pravi have expanded beyond the jungle into adjacent environments without the biological cost that such exposure imposes on their more climate specialized kin.</p>
 
 <h2>The Vekti</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Vekti.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Vekti.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Vekti Nomad of the southern Desert</i></small>
 </div>
 
@@ -46,7 +46,7 @@
 
 <h2>The Irud</h2>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Irud2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Irud2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>An Irud Hunter of Vinjira</i></small>
 </div>
 
@@ -55,7 +55,7 @@
 <p> The Yari religious framework has largely subsumed the older God Tree worship, reinterpreting the trees through the lens of Yari theology, and the Irud are the most fanatically and comprehensively Yari devoted of all four colour groups with all Irud communities organize their social and spiritual life around service to a Yari patron. Non-Yari religious traditions are rare in Irud territories. The deep jungle's isolation from the Smaragd Sea trade routes and from Pravi urban civilization means the Irud are the least known of the four groups to outside observers, and the Astafir remnant communities, the surviving fully serpentine populations that the dominant Safir regard with a mixture of shame and hostility, are most commonly found in the deep Irud territories, where the jungle provides sufficient isolation for them to persist uncontacted.</p>
 
 <h2>The Zoroi</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zoroi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Zoroi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Zoroid noble from the southern Seas</i></small>
 </div>
 

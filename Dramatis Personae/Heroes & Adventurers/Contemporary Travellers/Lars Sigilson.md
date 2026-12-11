@@ -37,7 +37,7 @@
 <span><a href="Gethricism" class="internal-link">Gethricism</a></span>
 </div>
 <hr class="wiki-hr">
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Lars.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Lars.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Lars Sigilson, also called Lars of Endsbrig, is a warrior of the town of Endsbrig in the Kingdom of <a href="Baeling" class="internal-link">Baeling</a>. He is remembered as the man who ended the March of Endsbrig in 906PA by defeating the knight <a href="Gertrud the Blue" class="internal-link">Gertrud the Blue</a> in a <a href="Candle Oath" class="internal-link">Candle Oath</a>, standing for the people of the town against more than a thousand zealots. The <a href="Skald" class="internal-link">skalds</a> have made him the hero of many songs and in the lands of the western shore of Melmers Bay he is a hero of living memory, his name known in every village of <a href="Trykkerog" class="internal-link">Trykkerog</a> between Endsbrig and the sea.</p>
 <h2>Early Life</h2>

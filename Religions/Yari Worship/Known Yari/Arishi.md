@@ -2,7 +2,7 @@
 [[Yari]]
 [[Pravazik Pantheon]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Arishi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Arishi.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Arishi, the Queen of the Moon</i></small>
 </div>
 <p>Arishi, the Queen of the Moon, is part of the "Great Three" <a href="Yari" class="internal-link">Yari</a> that make up the <a href="Pravazik Pantheon" class="internal-link">Pantheon of Pravazik</a>, and even amongst them the most superior being. She represents the Moons and is believed to be even more powerful than the Sun as the Moons were visible during Night and Day. Her followers read the crossings of <a href="Dorcas" class="internal-link">Dorcas</a>, the dark disc that passes over the Sun twice a year, as Arishi's Seal, pressed by the Queen of the Moon upon the light of <a href="Gianor" class="internal-link">Gianor</a>. Among the Safiri a child born during a crossing is called sunmarked and held to be born removed from her grace. Arishi is believed to control the weather and growth of crops and in elder days before the Imperial Cult,  devotees sacrifice animals, birds and sentient creatures to the Moon goddess, in extreme cases even their own children whom they believed would become deified.</p>

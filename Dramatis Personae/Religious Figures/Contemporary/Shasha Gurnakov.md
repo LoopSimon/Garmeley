@@ -34,7 +34,7 @@
         <span><a href="Church of Iztaw" class="internal-link">Gethric Church of Iztaw</a>, <br><a href="Grachy" class="internal-link">Republic of Grachy</a><span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gurna.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Gurna.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Sasha "Gurna" Gurnakov, is a gethric Minister working at the Nightingale Library in the City of Izhevk, under the oversight of St. Igors Cathedral. Once on the fast track of a promising clerical career in the central regions, due to unknown and potentially scandalous circumstances he was removed from his office at Voblag and send away to Izhevk, not in charge of a Ministry but instead as lector of a library, albeit a large and old one at that. Although St. Igors is one of the larger and more imposing churches in Grachy, the position as lector is essentially a dead end and sentence to fall into dust and unknown for Gurna whose young life within the church may already be at a grueling standstill.</p>

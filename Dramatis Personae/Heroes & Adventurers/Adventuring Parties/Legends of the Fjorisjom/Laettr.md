@@ -33,7 +33,7 @@
         <span>Reasna</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Laettr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Laettr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Prince Laettr was a half-elven legendary Prince of the Aelfs of the North and the son of <a href="Tragna" class="internal-link">Queen Tragna of Skemfing</a>, during the <a href="Fjorisjom Saga" class="internal-link">Fjorisjom Saga</a> he was an antagonist of the four legendary heroes and fought against his younger brother the Prince <a href="Skemril" class="internal-link">Skemril</a> during the events of the Saga, who was one of the four heroes that set out to save Princess Gudrun, Laettrs duel with Skemril is one of the major parts of the Saga.</p>

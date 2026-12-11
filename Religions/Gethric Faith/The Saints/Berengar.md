@@ -44,7 +44,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/SaintBerengar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="SaintBerengar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Berengar</i></small>
 </div>
 <p>Saint Berengar Starknife represents the Stars and Ruins within the Gethric Canon, his favoured weapon is the Falchion. A largely legendary knight of the 4th century PA, he is said to have slain the Djinn of Redoubt and the heathen warrior Akaros of Trevi, and he is counted among the founding members of the <a href="Fellows of the Dancing Flame" class="internal-link">Fellows of the Dancing Flame</a>. It is not clear how and when he died as a physical man, but he is generally accepted to have died before 400PA. He was canonised at the Conclave of 446PA alongside <a href="Ralond" class="internal-link">Saint Ralond</a>, the second Conclave to elevate new Saints after the Conclave of 410PA had canonised <a href="Melmer" class="internal-link">Melmer</a> and <a href="Tronos" class="internal-link">Tronos</a>.</p>

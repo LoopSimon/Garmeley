@@ -45,7 +45,7 @@
  <strong>Known Students</strong>  
  <span>David Thal, <br>Sidra of Krud</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Holbrind.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ <img src="Holbrind.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
   
 </div>  
 <p>Wojciech Holbrind, called the Flying Wizard, was a great <a href="Vihri" class="internal-link">High Vihri</a> wizard of the 5th century. He served as the Kar-Zavr of <a href="Vihr" class="internal-link">Vihr</a> to four rulers of two dynasties of the Rascy: <a href="Viago V" class="internal-link">Viago V "the Merry" zi Zav</a>, <a href="Martis III" class="internal-link">Martis III "the Unlucky" zi Zav</a>, <a href="Kasimir I" class="internal-link">Kasimir I "the Elder" zi Szinmo</a> and Kasimir II "the Younger" zi Szinmo. A master of Varymancy, the arcane school of gravitational magic, he wrote the Księga Zavary, the greatest work on the subject in his age, and forged the Holmace with which <a href="Darmil zi Perliav" class="internal-link">Darmil of Perliav</a> fought the Zuzka. He was known as an eccentric, wise and mysterious man, and he became the model for the "fur-browed vihri Mage", a stock character in many a play across Ilrakhan to this day.</p>  

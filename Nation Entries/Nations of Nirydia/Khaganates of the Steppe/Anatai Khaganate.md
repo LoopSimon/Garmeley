@@ -42,7 +42,7 @@
  <strong>Formed</strong>  
  <span>ca. 796PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Anatai_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Anatai_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Anatai Khaganate is one of the four great Khaganates of the Steppe <a href="Bihra" class="internal-link">Bihra</a> and holds the western <a href="Niryd Steppe" class="internal-link">Niryd Steppe</a> and the shores of the Shavai Lakes in the north. More than any other Khaganate the Anatai are farmer and slaver lords, whose wealth rests on the great homesteads around the lakes and the slaves who work them. Its current ruler is Khan Tumbelek Anatai, said to be the richest slaver of the steppe.</p>  
 <h2>Geography</h2>  

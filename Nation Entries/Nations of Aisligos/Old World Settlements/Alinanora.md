@@ -47,7 +47,7 @@
         <strong>Allegiance</strong>
         <span><a href="Turpador" class="internal-link">Duchy of Turpador</a></span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Alinanora_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Alinanora_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <small><i>this article concerns the <a href="The Discovery of Aisligos" class="internal-link">Discovery</a> and <a href="The Colonization of Peadyr" class="internal-link">Colonization</a> of Peadyr, for overviews look here</i></small>
 <p>Alinanora is the crown colony of the Duchy of Turpador, founded in 900PA at the mouth of the Dilin River delta on the eastern coast of Peadyr, named in honour of Duccessa Alina I Sevir. The settlement takes its name and its founding spirit from <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a>, the Turpadori explorer and diplomat who first negotiated with the Narzoi of Peadyr in 842PA and after whom the river itself is named. Like its fellow mainland settlements Alinanora has established itself against the formal objections of the indigenous Narzoi peoples, yet

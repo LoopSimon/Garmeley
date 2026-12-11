@@ -45,7 +45,7 @@
  <strong>Preceded by</strong>
  <span><a href="Naigan" class="internal-link">Empire of Naigan</a> </span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Byamon_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Byamon_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Kingdom of Byamon is an absolute monarchy of the western jungles of <a href="Tal" class="internal-link">Tal</a>, ruled by King Thuriya Min from its capital Hytzen on the southern coast. It is the homeland of the Al Ypp, the people of the Yppo Riders, it is the land of the <a href="Great Kiln" class="internal-link">Great Kiln</a>, the oldest temple of <a href="Sochor" class="internal-link">Sochor</a>, and its rulers keep the Ivory Crown of the old <a href="Dynasties of Tal" class="internal-link">Dynasties of Tal</a>. Byamon is often considered the largest and most powerful of the contemporary realms of Tal.</p>
 

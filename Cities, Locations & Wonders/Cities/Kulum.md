@@ -36,7 +36,7 @@
         <span>510PA</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Kulum_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Kulum_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>The City of Kulum, now more commonly known as the Cursed City of Kulum or simply Cursed Kulum, sits in the delta of the Harva River south of the Yevan moors and is currently abandoned and safeguarded sternly by the <a href="Kherovan Inquisition" class="internal-link">Tribunal of the Onyx Cult of the Kherovan Inquisition</a>, no creature entering or leaving its ground without their ever watchful eye.</p>
 <p>However, Kulums history precedes the tyranny, cruelty and demise of <a href="Ahrmiz Saceren" class="internal-link">Ahrmiz "the Conjurer" Saceren</a> who would plunge it into darkness in the 9th century, and goes back to humbler days. In 510PA the term "Kulum" is first used to describe the growing trading and village communities of east pilvian humans. Its geography being of stellar nature, both sitting at the southern end of the Harva River that came through eastern Pilvia leading up the lands of the Sarloni, as well as the Bay of Kulum itself that offered trade opportunities and a natural harbour for orcish, elven, beheri and nirydian traders.</p>

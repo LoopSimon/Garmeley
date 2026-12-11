@@ -34,7 +34,7 @@
         <span>Slavery & Drug Trade</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ayerlan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Ayerlan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The Elf known to many as Ayerlan, although it is unlikely this was his real birth name, was a slave and drug dealer and general facilitator of illegal activities such as smuggling and criminal auctions in the lands of the Storm Sea during the early 10th century. Ayerlan served many masters over his lifespan, all of them unknown to this date, and was able to circumvent authorities through a mix of blackmail, bribery, murder and connections.</p>

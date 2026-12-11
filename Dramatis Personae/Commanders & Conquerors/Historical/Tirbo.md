@@ -43,7 +43,7 @@
         <span><a href="Ak-Saray" class="internal-link">Ak-Saray</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Tirbo.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Tirbo.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Tirbo was the infamous warlord who led the his Clan and many othhers out of the collapsing <a href="Mitimgar" class="internal-link">Mitimgar</a> cave network and into the western valleys of <a href="Urland" class="internal-link">Urland</a> in the winter of 690PA, initiating the <a href="Hobgoblin Invasion of Urland" class="internal-link">Hobgoblin Invasion</a> that destroyed the Kingdom of Urland and established what became the <a href="Ak-Saray" class="internal-link">Ak-Saray</a> confederation.</p>  

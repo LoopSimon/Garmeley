@@ -42,7 +42,7 @@
  <span><a href="Olaf the Old" class="internal-link">Olaf the Old</a>,<br>Ketil Helgasdottr,<br>Gunnar the Bear</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Leifr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Leifr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Leifr the Sundersong was a Skori <a href="Skald" class="internal-link">skald</a> who, according to the tales, brought an end to the <a href="Baeling Empire" class="internal-link">Baeling Empire</a>. Born on a shipwreck amidst salt and stars, he was given a prophecy that he would sing the Whale into the deep, and in 590PA he led a band of about a dozen companions aboard the Gyllehelm, the flagship of Emperor Erik II, where Erik fell and Leifr was slain by the Emperor's legendary huscarl <a href="Arvid Svaryxa" class="internal-link">Arvid Svaryxa</a>. Emperor Erik died without an heir and the Empire broke apart. Leifr's life and death are known above all from the Song of Leifr, written by his young friend and the only survivor of his band, <a href="Olaf the Old" class="internal-link">Olaf the Old</a>.</p>
 

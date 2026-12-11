@@ -73,7 +73,7 @@
         <strong>Formed</strong>
         Korsfall in 262PA,<br>Gisvale in 273PA,<br>United in 664PA
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Meadrath_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Meadrath_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p> Dominated by two mighty Rivers, the Mead in the west and the <a href="Trinmo" class="internal-link">Trinmo</a> to the east, the lands of the meadi are rich and prosperous. Second only to the Gethric Kingdom of <a href="Vihr" class="internal-link">Vihr</a> in the east, Meadrath remains one of the largest human realms in the known world as far as population is concerned, Meadraths largest cities are the Capital <a href="Korsfall" class="internal-link">Korsfall</a>, the population centres of Praum, Bellhome, Jera, Morelle and Wormill as well as its largest port Meadhavn. The Banner of the Kingdom shows the Black Dragon <a href="Dragon" class="internal-link">Heximar</a>, known as the Unlit, that was slain in the Drakeshills, near what is now the town of Drakesfall, by the legendary Hero <a href="Gismar" class="internal-link">Gismar</a>.</p>

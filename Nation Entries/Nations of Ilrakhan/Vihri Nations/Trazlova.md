@@ -50,11 +50,11 @@
         <strong>Formed</strong>
         <span>377PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Trazlov_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Trazlov_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p> Trazlova is one of the major Vadcy within Vihr and its most populated one. The Var of Trazlova has traditionally held the prestigious Office of Foreman of the <a href="Honoured Assembly" class="internal-link">Honoured Assembly</a>. A vast majority of the Vadcy's population resides within the city of Trazlov itself: sometimes referred to as "old Grach" due to its cultural ties with Grachy, at over 120000 inhabitants the port city is the largest city within the entire Country of Vihr, even exceeding the capital Zavlech. Trazlov is home to two major international organisations of commerce and importance: the <a href="Trazlov Consortium" class="internal-link">Consortium of Trazlov</a> as well as the <a href="The Alchemists Guild" class="internal-link">Men of Glass</a>.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Maps/Trazlova1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Trazlova1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>A map of Trazlova, dated 927PA</i></small>
 <p>Trazlova is under the rule of House Lawchlaw, a Cadet Branch and distant relative to the royal House of Ralpia, although especially in recent times this century long connection has not always held up on the chessboard of vihri regional politics.</p>

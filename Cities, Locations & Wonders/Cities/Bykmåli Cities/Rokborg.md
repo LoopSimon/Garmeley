@@ -54,7 +54,7 @@
 <strong>Sacked</strong>
 <span>c. 855PA, by Mor Gundarod,<br>retaken 857PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Rokborg_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Rokborg_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Rokborg is a port city on the eastern coast of <a href="Trykkerog" class="internal-link">Trykkerog</a> and the third city of the Kingdom of <a href="Juelfluk" class="internal-link">Juelfluk</a>, lying at the mouth of a river in a green valley east of the Ansrocks and south of the Furkenheights, looking out towards the Giants Steps. Known as the Gate to the East, it is the last true city in the north and east of the island, the port from which the ships of the Giants Steps and <a href="Henmars Passage" class="internal-link">Henmars Passage</a> set out, and the market of the whole eastern peninsula. It is as much a shield as a gate, for beyond its valley there are only villages, outposts and the lawless heights of the mountains. The city grew around the Rokborg, a castle of black stone from which it takes its name. It was sacked by the <a href="Ogre" class="internal-link">ogres</a> of Mor Gundarod in the <a href="Great Quarrel" class="internal-link">Great Quarrel</a>, one of the most terrible events in the history of Trykkerog, and it was before its walls that <a href="Arsgeir Blinskud" class="internal-link">Arsgeir Blinskud</a> brought the warlord down in 857PA.</p>
 

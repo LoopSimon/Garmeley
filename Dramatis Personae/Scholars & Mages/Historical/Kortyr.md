@@ -40,7 +40,7 @@
         <span>N/A</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kortyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Kortyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Kortyr, sometimes referred to as "the Kortyr" or simply "Paleblood" was a near legendary spiritual leader in southern Vihr and Pilvia during the 1st and 2nd century PA. He amassed a sizeably following during the times of the <a href="Vihrmen Federation" class="internal-link">Vihri Federation of Tribes</a>, and led a cult of radical <a href="Turvik Paganism" class="internal-link">turvik</a> followers that eventually grew into a fanatical sect following Kortyrs every command. It is unclear wether or not Kortyr is the true name of Paleblood or was simply a regional title for a man of his position within the local turvik cults that became synonymous with the half-elf due to his infamous activities.</p>

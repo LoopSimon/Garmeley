@@ -31,7 +31,7 @@
  <span>Unknown in 927PA</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Guasa.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Guasa.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Guasa is a moon of <a href="Vodal" class="internal-link">Vodal</a> and the most restless body in the <a href="Inaran System" class="internal-link">Inaran System</a>, a world of rock about 2,500 km across whose volcanoes never fall silent. Its surface is painted purple, pink and green by what they throw out. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>

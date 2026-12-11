@@ -3,7 +3,7 @@
 [[Forrvegur]]
 [[Luna Major]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Lotung.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lotung.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Lotung, Guide to Mystery</i></small>
 </div>
 <p>Lotung, known on Trykkerog as Lölkyng, is the god of the moon and of secrecy in the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a> and in <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of <a href="Trykkerog" class="internal-link">Trykkerog</a>. The god is closely tied to magic and knowledge and is rarely portrayed with a face, but is instead shown veiled in ethereal robes.</p>

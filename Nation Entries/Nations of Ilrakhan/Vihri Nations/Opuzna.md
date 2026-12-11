@@ -47,7 +47,7 @@
         <strong>Formed</strong>
         <span>377PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Opuzna_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Opuzna_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p> The geographically largest Vadcy of <a href="Vihr" class="internal-link">Vihr</a>, Opuzna nominally controls the southern Expanse and the Ravenleaf Forest, which remains largely uninhabited. It is ruled by the House zi Terjan and vaguely related to the Worocek Dynasty that ruled the Rascy from 562 to 692PA, its capital Opuzna is one of the largest cities within the entire realm. Most of its people are Sarloni, one of the five main cultural groups within the land, while the Wyt live in the east of the Vadcy, along the Ravenleaf and toward the Wytlands, and both are proud of their regional traditions and history.</p>

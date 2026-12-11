@@ -46,7 +46,7 @@
         <strong>Formed</strong>
         <span>262PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Kherova_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Kherova_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>In the far east lie the lands of Kherova around the grand lake Kher. The last bulwark of the so called civilized world, the people of Kherova have long kept to themselves and value tradition, honesty and hard work. An oddity in the grand stage of the Continent, Kherova is the only country in the world where <a href="Human" class="internal-link">humans</a> and <a href="dwarf" class="internal-link">dwarves</a> coexist in every place of society in a synallagma that predates most of history. The Khatrym is placed on the trade routes between eastern nirydia and western Ilrakhan and has acted throughout many times in history as a communicator and gateway between the two continents, similar to their elven neighbours across the southern waves.</p>
@@ -64,7 +64,7 @@
 <p>Around 75% of the country's citizens are kher human, while kher dwarves make up almost the entire remaining quarter, although <a href="Orc" class="internal-link">orcish</a> and half orcish minorities are prominent in the southern towns.</p>
 <p>The capital and largest city, Kher itself, is home to almost 60000 souls, making it one of the largest human settlements on the continent, while the towns of Erbil and Kairos are also sizable communities of likely between 15 and 20 thousand people.</p>
 <p>The Dwarven Hold of Daban-Kol makes up for a vast majority of the dwarvish population of the country but still many humans have made their home here as well.</p>
-<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/adsal.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="adsal.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>Fort Adsal Soldier in traditional kheri armour</i></small>
 

@@ -2,7 +2,7 @@
 [[Aeld Faith]]
 [[Forrvegur]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Vunruavatar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Vunruavatar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Avatar of Vunru, Fury of the Wild</i></small>
 </div>
 <p>Vunru, known on Trykkerog as Villdy, is the god of fury and vengeance in the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a> and in <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of <a href="Trykkerog" class="internal-link">Trykkerog</a>. Vunru is the animal left with no way out, the rage that overcomes a warrior in battle and the endless fall into vengeance and hatred, and is feared at least as much as revered.</p>

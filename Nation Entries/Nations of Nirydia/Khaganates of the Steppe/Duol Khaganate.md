@@ -43,7 +43,7 @@
  <strong>Formed</strong>  
  <span>851PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Duol_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Duol_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Duol Khaganate is the largest and most powerful of the four great Khaganates of the Steppe <a href="Bihra" class="internal-link">Bihra</a> in the modern day, holding the southern and south-western <a href="Niryd Steppe" class="internal-link">Niryd Steppe</a> from its administrative centre, the massive encampment of Duol Rabad on the Cliffs of Rabad. Founded by heirs of the <a href="Jigallor Khaganate" class="internal-link">Jigallor</a>, it rose to primacy over the other Khaganates in 851PA, and although they have long since refused it service, its Khans still style themselves the Khan of Khans. The current Khan is <a href="Orsogai Duol" class="internal-link">Orsogai Duol</a>, called Ogujan, the Invincible.</p>  
 <h2>Geography</h2>  

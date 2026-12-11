@@ -3,7 +3,7 @@
 [[Gladeen]]
 [[Alchemy]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/adeen.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="adeen.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Othiri Adeen</i></small>
 </div>
 <p>The Adeen are a race of molluscoids that dwell in high elevations. While varying considerably between sub species, most Adeen possess a large, sack-like body and various sensitive tentacle like arms. They are sentient and intelligent beings capable of forming emotional bonds and building societies. Adeen exist within Inara and Sirenna, usually habiting hilly or mountainous climates. They emit a gaseous substance, usually invisible to humanoid sight that they float in and can use to communicate with by changing pressure and quality of the gas known as the Ad. Adeen grow to a mass of around 50-60 kg when reaching adulthood after 20 years of childhood and tend to live for around 100-120 years. It is often speculated that Adeen posess an innate affinity to what we in modern science describe as <a href="Alchemy" class="internal-link">Kynosis</a> or Alchemy, as dissection and research has not been able to explain the Adeen ability to fluently manipulate their gas.</p>

@@ -38,7 +38,7 @@
         <span>The Ulyanov Family</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rodomyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Rodomyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Grigory Rodomyr was the sworn protector and Headsman of the Ulyanov Family of Boyars, serving two generations first under Andre Ulyanov and then later young Katerina Ulyanov, before his own death he saw both of his liege lords die before his eyes. He cared for Katerina like a daughter of his own and followed her into the same mad pursuit for immortality that had consumed old Boyar Ulyanov beforehand, a fire churned on by the whispers and prophecies of Father <a href="Leonyd Krunliv" class="internal-link">Leonyd Krunliv</a>, who had become the spiritual advisor of the Ulyanovs in recent years. </p>

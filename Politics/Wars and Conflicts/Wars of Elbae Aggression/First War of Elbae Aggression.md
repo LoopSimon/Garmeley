@@ -63,7 +63,7 @@
 <h2>Origins</h2>
 
 <p>The wars causes ran deeper than any single incident. The Horad Isthmus, the narrow land bridge separating the Stormy Sea from the Pilvian Gulf, had been a point of competing ancient claims for centuries, with the Asefi peoples of Beheras north and the Pilvian peoples of southern Grevenna both asserting historical rights over its control. Cultural rivalries between the Horadi and Asefi humans and their Pilvian neighbours ran deeper still, predating the Sultanate itself. For the <a href="Elbae" class="internal-link">Elbae</a>, the economic logic of the coming wars was clear: the Sultanate was the worlds foremost maritime trade empire, its merchant networks spanning three continents, and full control of the Horad chokepoint represented a consolidation of mercantile power. That the <a href="Grand Ziflis Company" class="internal-link">Grand Ziflis Company</a> received its formal charter from Sultan Fasmer I in 754PA, four years into the fighting, was not coincidenc, the commercial infrastructure for Elbae dominance was being built alongside the military campaign to secure it.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Waskor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Waskor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Gri Waskor zi Treblin</i></small>  
 </div>
 
@@ -80,7 +80,7 @@
 <p>With Danipol secured, Hazir turned to the Pilvian Gulf. At the Battle of the New Sun, the Sultanates fleet, with Mons Garyal's conjured swarms providing arcane support across the waters, defeated the coalition navy under Lady Gistan of Melldock, Grevennas admiral. The Gulf was effectively blockaded and Sultanate naval supremacy established. Elven forces landed near Sandri, and Inrafir Elbae with his Falcon Brigade took the city at the Battle of Sandri, securing the supply base from which the inland campaign would proceed. The Sultanate was now fighting on Grevenni soil, supplied by sea, and advancing north toward Dimelski.</p>
 
 <h2>The Slaughter of Orom and the Tower of Seriak</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Israfer2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Israfer2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Ferik Israfer Elbae</i></small>  
 </div>
 
@@ -91,7 +91,7 @@
 <p>What Fredric did next was the fulcrum on which the entire war turned. The Sultanates advance on Dimelski required the Tower of Seriak, the fortification controlling the chokepoint between Orom and the city. With Seriak open, Sultanate reinforcements could flow freely and the siege of Dimelski would be supported by fresh forces arriving continuously. Fredric took Seriak with his two hundred men and held it for seven days against nearly five thousand Sultanate soldiers. The tower did not fall.</p>
 
 <h2>The Siege of Dimelski and the Kherovan Arrival</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zirvid.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Zirvid.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Lord Zirvid "the Bear" of Mirzan</i></small>  
 </div>
 <p>Seven days was precisely what Lord Zirvid of Mirzan needed. The Kherovan commander, approaching sixty, described by those who served alongside him as genuinely mountainous in physical presence, arrived with a kheri army and his <a href="Kherovan Inquisition" class="internal-link">Spellbreaker regiments</a> and broke the Siege of Dimelski. The Sultanates reinforcements, delayed by Fredrics hold on Seriak, were too late. The coalition stabilized as Dimelski held. The strategic momentum of the wars first two years, Victories at Danipol, the New Sun, Sandri and Orom, was suddenly and completely reversed.</p>
@@ -99,7 +99,7 @@
 <p>Gri Waskor zi Treblin coordinated the relief with the little competence managing a successful siege break required, and with the tactical limitations that would define his reputation across both wars. His racial convictions concerning elves were not strategically useful at Dimelski, the Kherovan Spellbreakers were.</p>
 
 <h2>The Second Battle of Danipol</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Mons.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Mons.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Mons Garyal, Citrine Eye of Karajal</i></small>  
 </div>
 

@@ -51,7 +51,7 @@
 <span><a href="Vihr" class="internal-link">Rascy zi Vihr</a>,<br>Reani Coalition</span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rezvyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Rezvyr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Rezvyr zi Sribo was Var of <a href="Selbia" class="internal-link">Selbia</a> from 788 to 814PA and the supreme commander of the Reani Coalition in the <a href="Third War of Elbae Aggression" class="internal-link">Third War of Elbae Aggression</a>. He is counted the finest commander the coalition produced in all three wars. At the Battle of the Crossing he became the first coalition commander to win a victory on Elbae homeland soil, and at the Battle under the Stars he took Danipol back from the Sultanate. He died at Danipol in 814PA, when <a href="Jurahim al-Biad" class="internal-link">Jurahim al-Biad</a> sank the Horad Isthmus into the sea and killed everyone on the field. A student of history and of war, he distrusted magic, faith and allies alike and put his trust in ground, supply and strategy, and he is sometimes credited with turning the warfare of Ilrakhan toward logistics. The military tradition for which Selbia is known is above all his work.</p>  
 <h2>Early Life</h2>  

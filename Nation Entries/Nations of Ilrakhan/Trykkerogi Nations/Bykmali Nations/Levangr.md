@@ -46,7 +46,7 @@
 <strong>Formed</strong>
 <span>829PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Levangr_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Levangr_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Levangr is a free city on the eastern shore of the Wolfsbay in western <a href="Trykkerog" class="internal-link">Trykkerog</a>, at the meeting point of the Skori lands of <a href="Vignasoya" class="internal-link">Vignasoya</a> and the Olbellinge lands of <a href="Baeling" class="internal-link">Baeling</a>. A small city with a large harbour, it lives from the trade between the Wolfsbay, the Gullsong Sea and the ports of Weadland. Levangr broke away from Baeling in 829PA in the Levangr War of Independence with the help of the <a href="Blijgrat" class="internal-link">Blijgrat League</a>, of which it has been a member ever since, and it is the reason the Kings of Baeling have never forgiven the merchants of Blijgrat.</p>

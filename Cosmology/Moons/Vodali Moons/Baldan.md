@@ -38,7 +38,7 @@
  <span>Baldan</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Baldan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Baldan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Baldan is the greatest moon of <a href="Vodal" class="internal-link">Vodal</a> and the largest moon of any of the Sun's worlds, larger even than <a href="Luna Major" class="internal-link">Luna Major</a>. It is a frozen world of pink and blue-green ices, and in 927PA no one on the <a href="Globus" class="internal-link">Globus</a> knows of it.</p>

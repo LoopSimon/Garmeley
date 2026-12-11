@@ -27,7 +27,7 @@
         <span><a href="Viagoris" class="internal-link">Viagoris</a>,<br><a href="Filip of Leston" class="internal-link">Filip of Leston</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Abjurer.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Abjurer.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The Sword of the Abjurer is a relic blade of incredible abjuring power, able to cut through woven spells as if they were made matter. It resembles a large longsword, its blade painted by dancing runes of a dozen colours and its hilt made of solid shining bronze. Its first mentions are dated back to the time of the old meadi Augur, powerful and primal magi that forged power into reality and sought means to fight back against the forces of the great Empire of Rakh, this blade was the result of many of their sages coming together to forge a weapon to best the Rakhi Thaumaturges.</p>

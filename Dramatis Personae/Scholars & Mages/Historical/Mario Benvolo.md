@@ -30,7 +30,7 @@
         <span>Ancient Rakh</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/excavator.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="excavator.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Born as the firstborn son to the Count of Rilsa on the Isle of Butera, Mario Benvolo, full name Mario Piero Juzifer Benvolo, would become known as the legendary Leader of the First Expedition into the ancient ruins of <a href="Rakh" class="internal-link">Rakh</a> in the year 580PA, better known as the Great Expedition. He would make over 14 ventures into the ruins of Rakh and its sorroundings and is largely held responsible for the founding of the <a href="Excavators Guild of Butera" class="internal-link">Excavators Guild of Butera</a> together with both wealthy sponsors, the Duc of Butera himself and other successful adventurers that had joined him in his ventures.</p>

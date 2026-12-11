@@ -35,7 +35,7 @@
         <span>Alchemy<br>Creation Magick</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Targesis.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Targesis.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Martin Rellsworth, better known by his alias "Targesis" was the Count of Rellsworth and a renowned Alchemist in southern <a href="Urland" class="internal-link">Urland</a> during the 6th century, he is best known for his supposed creation of a functioning <a href="Homunculus" class="internal-link">Homunculus</a> capable of speech and thought. Martin was the last of the Rellsworth line and his ancestral home, Castle Rell, was later given to the House Lindsley when they were rewarded for services rendered to the King of Urland. </p>

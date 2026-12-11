@@ -35,7 +35,7 @@
 <span>House Terjan of <a href="Opuzna" class="internal-link">Opuzna</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Carguez.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Carguez.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Carguez di Mindano is a fencer and duellist from <a href="Mindano" class="internal-link">Mindano</a> and the <a href="Flickersworn" class="internal-link">Flickersworn</a> of Var Ilia of <a href="Opuzna" class="internal-link">Opuzna</a>. He fights with a violet blade imbued with magic, and he has a reputation for cruelty that no other champion of the realm can match. He is best known, and most hated, for the <a href="Candle Oath" class="internal-link">Candle Oath</a> of 922PA, in which he killed <a href="Beladoz the Black" class="internal-link">Beladoz the Black</a> of Selbia and cleared his lord of the charge of rape.</p>  
 <h2>Early Life</h2>  

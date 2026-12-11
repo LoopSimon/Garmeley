@@ -52,7 +52,7 @@
  <span>Vodal</span>
  </div>
  <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Vodal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Vodal.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Vodal is a giant world that circles <a href="The Sun" class="internal-link">the Sun</a> far beyond the <a href="Globus" class="internal-link">Globus</a>, nearly thirty times as far out. It shines as a faint star, barely visible to the bare eye on a dark night, and moves so slowly among the stars that no one in 927PA knows it for anything but a star. Its name is Cyracli. It is the name of a star in the <i>Diolagma</i> of <a href="Tripparch" class="internal-link">Tripparch</a> that no one has been able to find since antiquity.</p>

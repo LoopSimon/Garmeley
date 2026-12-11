@@ -36,7 +36,7 @@
  <strong>Patron Saint</strong>
  <span><a href="Berengar" class="internal-link">Berengar</a></span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/dancingflame_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="dancingflame_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Banner of the Dancing Flame</i></small>
 </div>
 <p>The Fellows of the Dancing Flame are a Cevolian knightly order and one of the most powerful and influential institutions in <a href="Battvia" class="internal-link">Battvia</a>, where they hold great sway with the Prince and are often employed as an elite fighting force in its military campaigns. The order also seeks to root out heathens and foul monsters throughout the region of <a href="Cevolia" class="internal-link">Cevolia</a>. Its headquarters is the Fortress Complex of <a href="Teggio" class="internal-link">Teggio</a> in eastern Cevolia, a fortress-city that the order has governed since the early 5th century.</p>

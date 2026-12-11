@@ -58,7 +58,7 @@
 <span><a href="Vihr" class="internal-link">Rascy zi Vihr</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Idrov.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Idrov.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Idrov zi Sribo, called Quick Idrov, was Var of <a href="Selbia" class="internal-link">Selbia</a> from 819 to 849PA and Hetman of the <a href="Selbia Brigade" class="internal-link">Selbia Brigade</a> in the <a href="Brothers War" class="internal-link">Brothers War</a>. The younger son of Rezvyr zi Sribo, the coalition commander of the <a href="Third War of Elbae Aggression" class="internal-link">Third War of Elbae Aggression</a>, he took command of the Vihri armies after Ras <a href="Vormil II" class="internal-link">Vormil II</a> was wounded at the Battle under the Red Cloud in 830PA. At the Battle of Kanyak Keep in 831PA he killed Gri Volodmir zi Bryansk of <a href="Halgrach" class="internal-link">Halgrach</a> with his own hand, in the last great Vihri victory of the war, and he brought the army home across the Iron Claw when the war was lost. Ironically, he came out of a lost war as its hero, while the blame fell on the king. In his old age he was a senior figure of the realm during the <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a> and a father to the young <a href="Andre" class="internal-link">Andre of Trydlew</a>, and the Idrovstar, the honour of Vihr for bravery against the odds, bears his name.</p>  
 <h2>Early Life</h2>  

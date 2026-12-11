@@ -55,7 +55,7 @@
 <strong>Formed</strong>
 <span>617PA</span>
 </div>
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Juelfluk_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<img src="Juelfluk_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>The Lords and Ladies of Juelrup Castle have controlled the lands and seas of the Malksbay and the Giants Steps for centuries, and even though they are hemmed in by the Kings of <a href="Baeling" class="internal-link">Baeling</a> to the west and the wilds of <a href="Trykkerog" class="internal-link">Trykkerog</a> to the north, these adventurous sailors have carved a rich nation out of the unforgiving lands of the North. Juelfluk is an industrious nation of sailors, explorers and traders who have even ventured across the cold waters of <a href="Henmars Passage" class="internal-link">Henmars Passage</a> to the east beyond the Waelajokull and into the rough Nilbay of northern <a href="Nirydia" class="internal-link">Nirydia</a>.</p>

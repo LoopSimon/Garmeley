@@ -43,7 +43,7 @@
         <span><a href="Wulfrick" class="internal-link">Wulfrick the Elder</a></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Galiatar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Galiatar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Galiatar Mardim, given name Heinrich Mardim, was an important <a href="Meadland" class="internal-link">meadi</a> Academic and Scholar of the 6th & 7th century. Born the 2nd son of Ulrich Mardim, Count of Trinfurt in the Kingdom of <a href="Gisvale" class="internal-link">Gisvale</a> he left politics behind for a life of learning and teaching. His most famous work are the Rudimenta Targorae, a series of seven volumes containing translations and transcriptions of elven, cyracli and rakhian works of arcane research and knowledge of natural sciences. 

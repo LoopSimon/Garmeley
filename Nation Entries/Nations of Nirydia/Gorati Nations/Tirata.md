@@ -48,7 +48,7 @@
  <strong>Formed</strong>  
  <span>618PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Tirata_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Tirata_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The League of Tirata is a confederation of cantons in the higher valleys of the Limsul Peaks in <a href="Gorat" class="internal-link">Gorat</a>, west and south-west of the Kingdom of <a href="Plašato" class="internal-link">Plašato</a> and north of the Principality of <a href="Ruginë" class="internal-link">Ruginë</a>. Its people are drawn from two of the Gorati peoples, the Zepri and the Opmani, who live side by side in its valleys. The League was born in a revolt against the <a href="Zepria" class="internal-link">Zeprian Empire</a> between 616PA and 618PA, during the rule of Emperor Zižka II, and it has kept its freedom ever since. It has neither a capital nor a single ruler, and its cantons govern themselves while sending envoys to a common assembly. Its five suns recall the five valleys that first swore to stand together against the Empire.</p>   
 <h2>Geography</h2>   

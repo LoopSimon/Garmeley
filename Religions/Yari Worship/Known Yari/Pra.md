@@ -2,7 +2,7 @@
 [[Yari]]
 [[Pravazik Pantheon]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pra.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Pra.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Pra, the Songmaker</i></small>
 </div>
 <p>Pra, in old Safiri literally "Voice" is the Yari associated with Civilization, Culture and Art and one of the "Great Three" <a href="Yari" class="internal-link">Yari</a> that make up the <a href="Pravazik Pantheon" class="internal-link">Pantheon of Pravazik</a>.</p>

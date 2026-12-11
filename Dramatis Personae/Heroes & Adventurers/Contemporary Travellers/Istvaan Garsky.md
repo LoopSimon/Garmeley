@@ -53,7 +53,7 @@
 <span><a href="Vihr" class="internal-link">Rascy zi Vihr</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Istvaan.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Istvaan.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Sir Istvaan Garsky, called the Elegant, is a <a href="Vihr" class="internal-link">Vihri</a> knight errant from <a href="Szievek" class="internal-link">Szievek</a> and the titular hero of Istvaan's Adventuring Guidebook, one of the most successful books ever printed in Ilrakhan. The Guidebook recounts his deeds against ogres, goblins, brigands and at least one dragon, and offers its readers his advice on monsters, travel, etiquette and the importance of looking well while facing all three. Most of it is exaggerated and some of it is invented, but it has made Istvaan perhaps the most famous knight alive, a celebrity in the courts and market squares of half the continent, and a figure of gentle ridicule among everyone who has ever actually held a sword in anger.</p>  
 <h2>Early Life</h2>  

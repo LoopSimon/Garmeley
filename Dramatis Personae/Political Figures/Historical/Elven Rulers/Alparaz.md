@@ -60,7 +60,7 @@
  <span>Alparid <a href="Elven Dynasties" class="internal-link">Dynasty</a></span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/alparaz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+ <img src="alparaz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
   
 </div>  
 <p>Alparaz Khanru Alparid, 4th of his name, was the eighth Pharaoh of the Alparid Dynasty, who ruled the united Tomb Cities from 640BA to 618BA and ascended as a Paragon following his earthly death. While little is known about his policies or reign, he is remembered above all for his deeds and works in the arcane arts as a magnificent summoner. Alparaz infamously summoned the greater <a href="Daemon" class="internal-link">Demon</a> Grahul and bound him to our plane, conversing with the entity for decades and deepening his knowledge of the <a href="The Abyss" class="internal-link">Abyss</a> beyond. These conversations and many of Alparaz's findings were compiled in the Vyr-Ench Scrolls, often referred to as the so-called "Book of Promise", whose remaining transcriptions have either been lost in time or are well guarded by their keepers, unavailable to the wider public. Among them are the oldest written accounts of the <a href="Masakh" class="internal-link">Masakh</a>, on which <a href="Milan Kabaar" class="internal-link">Milan Kabaar</a> built her study of the curse in the 6th century PA.</p>  

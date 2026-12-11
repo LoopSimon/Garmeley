@@ -36,7 +36,7 @@
         <span><a href="Uhl" class="internal-link">Uhl</a>,<br><a href="Vrieman Bank of Uhl" class="internal-link">Vrieman Bank of Uhl</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Nargo.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Nargo.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Sir Beric Nargo is a Knight of the City of Uhl and one of the Adjudicators of the City, hunting down criminals that threaten to interfere with the official minting of the Gryphon according to the Treaty of Uhl and the laws of the City. He is currently operating in the eastern Torn Sea and has been spotted in the port cities of Nostroya. As an official envoy of the Vrieman Bank and Adjudicator of the City, he enjoys certain privilieges in many foreign cities as almost all rely on the gryphon as a currency, the banks business and the various trading agreements with the city of Uhl itself.</p>

@@ -53,7 +53,7 @@
  <strong>Formed</strong>
  <span>833PA</span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Mear_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Mear_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Duchy of Mear is a subject of the Kingdom of <a href="Meadrath" class="internal-link">Meadrath</a> and located at the delta of the Mead River in the northernmost part of the Kingdom. It was created from the lands of the former Archduchy of <a href="Morelle" class="internal-link">Morelle</a> after the latter was disgraced during the Fiseux Uprising in 832PA and judged guilty by King Giselher I in 833PA. The Duchy is currently ruled by Albrecht von Firsberg, who is also High Mariner of the Kingdom, and has become instrumental in the operations of the <a href="Gesellschaft für Westmeadischen Handel" class="internal-link">K.G.W.</a> in <a href="Othirdon" class="internal-link">Othirdon</a>, <a href="Sertova" class="internal-link">Sertova</a> and most importantly the new world of far <a href="Aisligos" class="internal-link">Aisligos</a>.</p>
 <h2>Land</h2>

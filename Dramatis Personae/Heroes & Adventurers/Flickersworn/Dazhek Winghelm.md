@@ -37,7 +37,7 @@
 <span><a href="Wermia" class="internal-link">Wermia</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Winghelm.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Winghelm.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Dazhek Winghelm was a <a href="Wermia" class="internal-link">Wermian</a> knight of the 5th century and the most famous champion of the <a href="Candle Oath" class="internal-link">Candle Oath</a> in the old tales. He is said to have won more than thirty oaths, and he fought them not with sword or lance but with his fists, in a suit of armour made of pure mithril. He is remembered above all for his two duels with Vinitia of Gardhill, and his fame made the hiring of a famous champion a matter of prestige among the lords on both sides of the Oathhills, long before the <a href="Flickersworn" class="internal-link">Flickersworn</a> had their name.</p>  
 <h2>Life</h2>  

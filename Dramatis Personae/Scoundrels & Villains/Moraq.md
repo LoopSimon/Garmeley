@@ -45,7 +45,7 @@
  <span><a href="Elbae" class="internal-link">Elbae Sultanate</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Moraq.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Moraq.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Moraq, known in the villages of <a href="Il Haena" class="internal-link">Il-Haena</a> as "the Breaker", is an Orcish insurgent turned brigand, a zealot of the violent strain of the <a href="Path of the Second Moon" class="internal-link">Path of the Second Moon</a> and one of the most wanted criminals on the island. He is a lone swordsman of terrible strength who walks into the rural communities of the Il-Haena mainland unannounced, challenges whom he pleases, takes what he wants, and is said to fall into endless rages. He has no band, no banner and no patron, and the Sultanate has never held him.</p>
 <p>Moraq is a massive, heavily scarred Orc with a heavy brow, small tusks, rings through his ears and a mane of long black hair swept back from his head. He carries a great curved blade over his shoulder and wears a harness of leather, iron rings and rivets, never the bone of the Qari. To the Qari the blade and the iron are the first sign of what he is, since the bone-craft is the craft of a people who would rather endure a blow than strike one, and Moraq goes armed and armoured in the manner of those who took Qa. His shoulders and arms are covered in raised scars, some taken in his fights and, it is said, some cut by his own hand, one for every follower of the First Path he has made raise a hand against him.</p>

@@ -38,7 +38,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/ralpia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="ralpia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Jakub zi Ralpia is the second son of <a href="Vormil III" class="internal-link">Ras Vormil III of Vihr</a>, the younger brother of Kisras <a href="Waśko Ralpia" class="internal-link">Waśko zi Ralpia</a> and a Kis or "Prince" of Vihr, as his brother remains childless he is 2nd in line to the throne. Jakub is a successful military commander and tournament knight, as well as a Captain of the famed knightly Order of the Unicorn. Following the events of the <a href="Niedrest" class="internal-link">Niedrest Incident of 923PA</a> and the start of the <a href="Garmish Succession Crisis" class="internal-link">Garmish Civil War</a>, he participated in the fighting against the wishes of his father on the side of <a href="Coster of Melmbirth" class="internal-link">Count Coster of Melmbirth</a> and the Green Banner League to uphold gethric values and smite southern heathens. His participation in the raids of eastern Garmeley alongside the Kol river have made him an infamous commander on both sides of the battlefield, his eagerness to join the fighting at all is often cited as a reason for the international escalation of the conflict and the worrying threat to draw in the Vihri Kingdom itself.</p>

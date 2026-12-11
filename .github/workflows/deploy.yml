@@ -34,6 +34,21 @@ jobs:
             }
             fs.writeFileSync("quartz.lock.json", JSON.stringify(lock, null, 2))
           '
+      # Pages load their images from the site (<img src="Chimera.jpg">), so compress them here, in place and not
+      # committed: the repository keeps the originals. Compressed copies are cached, keyed on the originals.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/cache@v6
+        with:
+          path: ${{ runner.temp }}/compressed-images
+          key: compressed-images-${{ hashFiles('.github/scripts/compress-images.mjs', '**/*.jpg', '**/*.jpeg', '**/*.png', '**/*.webp') }}
+          restore-keys: compressed-images-
+      - name: Compress images
+        working-directory: ${{ runner.temp }}
+        run: |
+          npm install --no-save --no-audit --no-fund sharp@0.34.3
+          node "$GITHUB_WORKSPACE/.github/scripts/compress-images.mjs" "$GITHUB_WORKSPACE" "$RUNNER_TEMP/compressed-images"
       - uses: quartz-community/action@v1
         with:
           directory: . # the vault is the repository root

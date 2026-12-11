@@ -2,7 +2,7 @@
 [[Hubert of Tanverley]]
 [[Vihr]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Glinsar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Glinsar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>An adult male Glinsar</i></small>
 </div>
 <p>The Glinsar are feliform carnivoran mammals native to eastern ilrakhan and northern Beheran, primarily found in the wilds of Vihr, but also reported to have adapted to the southern climates of Grevenna, Kherova and even northern Behera. </p>

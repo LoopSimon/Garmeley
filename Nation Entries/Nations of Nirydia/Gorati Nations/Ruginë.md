@@ -51,7 +51,7 @@
         <strong>Formed</strong>
         <span>325PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Rugine_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Rugine_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Ruginë Principality is a landlocked mountain realm in the southern Limsul Peaks, in the west of <a href="Gorat" class="internal-link">Gorat</a>, and the homeland of the Northern Opmani, the most isolationist of the <a href="Gorati" class="internal-link">Gorati</a> peoples. It is a league of mountain valleys, each held by its own clans, whose banner-lords elect the ruler of the realm, the Prijës, from their own ranks. United in 325PA, Ruginë is older than any other Gorati realm that survives today, and it takes great pride in never having been truly conquered, even in the days of the <a href="Zepria" class="internal-link">Zeprian Empire</a>. Its strategic position on the southern ranges gives it great influence over the <a href="Velvet Caravan" class="internal-link">Velvet Road</a>, and its mercenaries, its herds and its cheese are known far beyond its borders.</p>  
 <h2>Geography</h2>  

@@ -41,7 +41,7 @@
         <span>Giulia Manracelli</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/di pora.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="di pora.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Perhaps one of the most famous and infamous practitioners of the arcane alive in our times, Archmage di Pora is the face and leading voice of the di-Pora Revolution; the academic movement against clerical oppression of magical research and practice through the Wermian Accords. He is most famous for his public renouncement of the entire Gethric clergy and faith in 856PA and currently lives under the protection of the Prince of Battvia in Ciravelli Tower. He is known as one of the leaders of the <a href="Luminists" class="internal-link">Luminist Movement</a>.</p>

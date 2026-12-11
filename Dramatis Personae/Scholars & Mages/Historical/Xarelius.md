@@ -35,7 +35,7 @@
 		 <span><a href="Larkomas" class="internal-link">Larkomas of Ott</a></span>
  </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Xarelius.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Xarelius.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Xarelius Mi Hator, better known simply as Xarelius, was the Pirixim ur Ott between 565 and 609PA and is one of, if not the single most celebrated Arcanist in ottian history. His student <a href="Larkomas" class="internal-link">Larkomas Mi Terix</a>, sometimes referred to by outsiders as Larkomas of Ott, reached great fame as well and succeeded him as Pirixim, albeit only for  a short while. </p>

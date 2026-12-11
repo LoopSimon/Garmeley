@@ -41,7 +41,7 @@
         <span><a href="Roxeria" class="internal-link">Chosen Realm of Roxeria</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Rox.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Rox.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Rox Mahr, called Rox the Chosen and, by her enemies, Rox the Annihilator, was the leader of the <a href="Revolution of Rox" class="internal-link">Revolution of Rox</a> and the first ruler of <a href="Roxeria" class="internal-link">Roxeria</a>, which bears her name. Born in the Sincali Moors in 535PA, the younger sister of the prophet <a href="Fenhir" class="internal-link">Fenhir</a>, she led the Kheri of the eastern Bay of Azuv in their revolt against the <a href="Azuvke" class="internal-link">Khatrym of Azuvke</a> from 560PA to 564PA, and ruled the realm she had won for thirty-six years. She is famed above all as a warrior and as the wielder of Livar, the Nullblade. In 600PA she climbed Mount Javal and stepped into the Pillar of the One; To this day she is venerated by the <a href="Javalim" class="internal-link">Javalim</a> as the hero the One had foreseen.</p>

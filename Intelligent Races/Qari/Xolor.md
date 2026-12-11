@@ -4,7 +4,7 @@
 [[Iratism]]
 [[Xolor Rules]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Xolor_two.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Xolor_two.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Xolori Captain of Pin-Hub</i></small>
 </div>
 <small><i> This race has a unique rule set for play in Pathfinder 1e, see <a href="Xolor Rules" class="internal-link">Xolor Rules</a></i></small>

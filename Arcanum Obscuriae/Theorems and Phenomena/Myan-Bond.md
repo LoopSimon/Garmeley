@@ -9,7 +9,7 @@
 %%
 
 <p>The Myan-Bond is the theory, set out by the yppori arcanist <a href="Szuan" class="internal-link">Tihir Szuan</a> in the 7th century PA, that the great wills, the beings known elsewhere as <a href="Greater Spirit" class="internal-link">spirits</a>, can attach themselves to <a href="Elemental" class="internal-link">elementals</a> and live with them as a single being, which Szuan called a Myan. Together with the Circle of <a href="Thandar" class="internal-link">Thandar</a> it forms the core of the southern canon of the arcane, and it is taught in the lands of the Purple Sea to this day.</p>  
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Ilandin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Ilandin.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Ilandin, Myan of the Second Pillar</i></small>
 </div>
 

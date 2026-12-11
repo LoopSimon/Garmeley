@@ -4,7 +4,7 @@
 [[Hubert of Tanverley]]
 [[Erlmondy]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Cockatrice.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Cockatrice.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A giant female cockatrice</i></small>
 </div>
 <p>The cockatrice is a monstrous animal that can be found in the northern hemisphere of Inara, particularly in western Nirydia, <a href="Nostroya" class="internal-link">Nostroya</a>, <a href="Sertova" class="internal-link">Sertova</a> and <a href="Othirdon" class="internal-link">Othirdon</a>. The creature is of the avian variety and has the body of a gigantic emaciated rooster, the wings of a bat and a long, scaly tail, its fierce bite is to be feared as it is rumoured to possess the ability to cause organic matter to calcify and harden, eventually fossilizing its prey into stone. Cockatrices are hunted as dangerous predators in the regions they appear and were almost completely wiped out within Vihr, Ur and Meadland during the Age of Silver. </p>

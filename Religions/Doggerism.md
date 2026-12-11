@@ -4,16 +4,16 @@
 [[Bilsworth]]
 [[Arzum]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Lorel.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lorel.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Lorel, The Spring</i></small>
 </div>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/doggergod1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="doggergod1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Vanter, The Summer</i></small>
 </div>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Doggergod2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Doggergod2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Wissger, The Autumn</i></small>
 </div>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/GodofBones.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GodofBones.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Kallag, The Winter</i></small>
 </div>
 <p>Doggerism is an ancient and organised Faith that worships a Pantheon of four deities, the gods Lorel, Vanter, Wissger and Kallag. It was the largest and dominant faith in ancient  <a href="Geol" class="internal-link">Geol</a>, as well as the Kingdom of  <a href="Spursley" class="internal-link">Spursley</a> and its successor, the undead state of  <a href="Bilsworth" class="internal-link">Bilsworth</a>. It replaced the initially Vokti and later on human regional cults of <a href="Arzum" class="internal-link">Arzum Worship</a>, and many aspects of her can be found in the four Gods of Doggerism or in their traditional mythos as antagonistic figures. Similarly Doggerism is seen as a distinctly human belief and projects clearly racist views on Gnomes depicting them as lesser and villainous creatures.</p>

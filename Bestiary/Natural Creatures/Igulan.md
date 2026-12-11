@@ -7,7 +7,7 @@
 [[Ossur]]
 %%
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Igulan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Igulan.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>An adult Igulan, with a hunter for scale</i></small>
 </div>
 <p>The Igulan is a great upright predator of the dry country of <a href="Il Haena" class="internal-link">Il-Haena</a>, found nowhere else in the world. It stands five or six metres tall on powerful hind legs, with a thin, whip-like tail half as long again, and its forelimbs end in great hooked claws of dark horn. A crest of pale spines runs from its narrow, long-jawed head along its back, and its body is banded from neck to tail in overlapping plates of salmon, rust and ochre that match the stone and sand of its home. These plates are not scales but bone, set into the skin like armour, and they are what the <a href="Orc" class="internal-link">Orcs</a> prize it for.</p>

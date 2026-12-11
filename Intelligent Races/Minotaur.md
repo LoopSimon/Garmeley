@@ -4,7 +4,7 @@
 [[Nirydia]]
 %%
 <p>Minotaurs are a species of large, bovine headed bestial humanoids, some minotaurs are said to possess a more goat-,antelope-, or moose-like  appearance. While often speculated to originate on the lost continent of Hyklamok, their exact origin is unknown and they can be found primarily in the lands of eastern <a href="Nirydia" class="internal-link">Nirydia</a>, <a href="Bricea" class="internal-link">Bricea</a> and <a href="Sirenna" class="internal-link">Sirenna</a>, as well as on a plethora of islands. </p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Minotaur4.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Minotaur4.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A Baravi Minotaur of southern Behera, ready to charge</i></small>
 </div>
 <p>Minotaurs do not age, they stop growing at the age of 30 in most ways, although their horns often continue to grow forever, sometimes even to their own detriment. Uniquely among almost all known races, male Minotaurs can only reproduce and create life once in their own live, leading to many cultural traditions woven around this fact.</p>

@@ -39,7 +39,7 @@
         <span>Cyril Effrin, <br> Trieto Barlini</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Chentoor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Chentoor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>A Meadi Wizard and prior to taking his leave the youngest Rector in the history of <a href="Korsfall College" class="internal-link">Korsfall College</a>, he is known as one of the greatest Magical Authorities alive among non-elven Practitioners and currently resides in he Tower of Alban in southern Meadrath. Aside from his prolific academic career and various exploits in politics and the like, von Alban is known for his extravagant dresses and style of fashion.</p>

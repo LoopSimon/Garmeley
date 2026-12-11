@@ -2,7 +2,7 @@
 [[Yari]]
 [[Hilcarax]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Pnurfezec.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Pnurfezec.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Pnurzefec, dead Yari of the Mists</i></small>
 </div>
 <p>Pnurzefec was a <a href="Yari" class="internal-link">Yari</a> worshipped within the Cult of the Mist and the old Council of the Trees of central Kaito, where his hicui was located. He was infamously killed by <a href="Hilcarax" class="internal-link">Hilcarax of Koshtir</a> and his power absorbed in the latters ascension as a Yarimanji.</p>

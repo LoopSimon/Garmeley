@@ -40,7 +40,7 @@
  <span><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Yahrwick.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Yahrwick.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Yahrwick</i></small>
 </div>
 <p>Saint Yahrwick of <a href="Zeeport" class="internal-link">Zeeport</a> represents Liberation and Air within the Gethric Canon, his favoured Weapon is the Cutlass.</p>

@@ -7,7 +7,7 @@
 [[Sarmi]]
 [[The Tis]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Alder1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Alder1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Alder</i></small>
 </div>
 <p>The Alder are the mysterious precursors to the modern day Narzoi, often associated with the so called "Great Gift" that gave the primitive Purmen great abilities and elevated them to the race now known as the Narzoi. </p>

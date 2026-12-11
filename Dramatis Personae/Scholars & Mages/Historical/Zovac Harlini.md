@@ -50,7 +50,7 @@
         <span><a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a>, <br><a href="Jevana" class="internal-link">Jevana of Leston</a>, <br> Jan Midroviz</span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Harlini.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Harlini.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Zovac "Marblehand" Harlini, usually referred to as just Harlini, was one of the most important researchers into the connection of the spiritual realm, dulmic gates and the forces governing the transition between both, as well as essentially founding the science of Realmatic Theory itself, he is often referred to as the Father of Realmatic Theory. Harlini, was a politically influential member of the Court of Vihr and would serve multiple monarchs at Zavlech as Kar-Zavr before publicly disavowing the <a href="Gethric Pogroms" class="internal-link">Gethric Pogroms</a> of elves and leaving the court and politics behind to become the Archmage of Edessa. Two of the most important students Harlini taught were Jevana of Liston, who would make monumental strides in the discovery of the Leyprism and the Mirai herself, the elven progidy Carassa al-Kael. </p>

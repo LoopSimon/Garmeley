@@ -10,7 +10,7 @@
 [[Vannsi Deep Worship]]
 [[Leifr the Sundersong]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Nyllena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Nyllena.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>The Saltmother</i></small>
 </div>
 <p>Nyllena, the Saltmother, is the goddess of the sea in the <a href="Aeld Faith" class="internal-link">Aeld Faith</a> of <a href="Nostroya" class="internal-link">Nostroya</a> and in <a href="Forrvegur" class="internal-link">Forrvegur</a>, the old faith of <a href="Trykkerog" class="internal-link">Trykkerog</a>. She is the Queen of the Waves, the weaver of ebb and flow and the personification of patience, and she is often seen as the creator of all <a href="Merfolk" class="internal-link">Mermaids</a>.</p>

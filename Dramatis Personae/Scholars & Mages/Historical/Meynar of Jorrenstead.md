@@ -30,7 +30,7 @@
         <span>History of Urland, <br>History of Garmeley,<br>Rakhian Collapse, <br> <a href="Turvik Paganism" class="internal-link">Turvik Traditions</a></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Meynar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Meynar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Meynar Stipjan was born in the year 780PA in the <a href="Garmeley" class="internal-link">Garmeley</a> city of Jorrenstead, at the bend of the Melm River, he visited Redflow College and worked as a scribe for various government officials until around 828PA. Following his administrative career he became an "advisor" to Zigmund III, the King of <a href="Gelmsburg" class="internal-link">Gelmsburg</a>, who essentially sponsored Meynars work as a writer and codifier of urien and garmish history and traditions.</p>

@@ -35,7 +35,7 @@
         <span><a href="Japhal" class="internal-link">Omna of Japhal</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Bihra2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Bihra2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ajaran Mor was a Durenni Bihra Philosopher and Teacher during the 3rd and 2nd century BA and one of the Yova, the "Great Teachers" of the Vas Ira Traditions. He is notable for transcribing many core principles within the greater umbrella of the Vas Ira belief and founding the unified denomination known as the <a href="Rayadan" class="internal-link">Rayadan</a>. Mor died in 169BA in his domicile at the Spire of Arag, within the outskirts of the great City of Balramur while meditating, he apparently had rejected all food as worldly sustenance to rid himself of earthly tethers.</p>

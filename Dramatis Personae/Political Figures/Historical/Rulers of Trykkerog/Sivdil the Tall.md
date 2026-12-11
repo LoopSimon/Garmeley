@@ -61,7 +61,7 @@
  <span><a href="Baeling" class="internal-link">Baeling</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Sivdil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Sivdil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Sivdil the Tall was the captain of the Runeblade Mercenary Company and the founder and first king of the Kingdom of <a href="Baeling" class="internal-link">Baeling</a>, which he ruled from 684PA until his death in 711PA. Rising from the chaos of the <a href="Interregnum of the Runeblades" class="internal-link">Interregnum of the Runeblades</a>, he took <a href="Alsebyn" class="internal-link">Alsebyn</a> and <a href="Sallesand" class="internal-link">Sallesand</a>, claimed to be a direct descendant of <a href="Valund Baeling" class="internal-link">Valund Baeling</a> and took the Baeling name, and laid claim to all the former lands of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a>. The Baeling Restoration he began ended almost a century without a king on Melmers Bay, and his claim began the long <a href="Wars of Baeling Succession" class="internal-link">Wars of Baeling Succession</a> with <a href="Juelfluk" class="internal-link">Juelfluk</a>. He carried Skafnung, the Mindtaker, one of the so-called Eleven Great Blades, which still rests with his line, and wore the Ormfjäll, the tunic of the huscarl <a href="Arvid Svaryxa" class="internal-link">Arvid Svaryxa</a>.</p>
 
@@ -72,7 +72,7 @@
 <p>The Runeblade Mercenary Company was already old when Sivdil joined it. It was founded by Roetta Jötbani, a legendary hero of the late 3rd century PA, who gathered strong arms around herself and her sword, Skafnung, the Mindtaker, one of the so-called Eleven Great Blades. No one knows how she acquired it. When she died, Skafnung came to be seen as the sign of leadership within the company, and her successor wielded it, as did every captain after. The company took its name from the sword, and its warriors carried blades engraved with runes of victory and warding in its honour. By the second half of the 7th century it was the strongest of the hired companies of the bay.</p>
 <p>Sivdil won the captaincy and Skafnung the way he would later win his crown, through blood and strength, and by around 670PA he led the company.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Skafnung.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Skafnung.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Skafnung, the Mindtaker</i></small>  
 </div>
 <p>Skafnung is a long, straight sword with a runed blade that shines with a pale light of its own. Its power is the stuff of myth. Some say that it takes the souls and minds of those it slays and that it houses the spirits of furious berserkers and bloodlusted barbarians. What is known is that wielding it can take a heavy toll on a weak mind, and many tales of Sivdil's victories credit the sword as much as the man.</p>

@@ -31,7 +31,7 @@
         <span>Boyar Ulyanov, <a href="Rodomyr" class="internal-link">Grigory Rodomyr</a> </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Odric.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Odric.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Odric Pizak was a grachi Swordsman and men at arms who, alongside his brother <a href="Ormir Pizak" class="internal-link">Ormir Pizak</a>, led a band of hardened and cutthroat  mercenaries in northern Grachy. For the past year the brothers were hired on by <a href="Rodomyr" class="internal-link">Grigory Rodomyr</a> in the name of the Ulyanov family of Soludha and eventually moved alongside their main operation further east to the Lenkov Estate.</p>

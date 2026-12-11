@@ -37,7 +37,7 @@
 <strong>Allegiance</strong>
 <span>Archbishop of Trykkerog, <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a></span>
 </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Trident_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Trident_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Banner of the Knights of the Trident</i></small>
 
 </div>

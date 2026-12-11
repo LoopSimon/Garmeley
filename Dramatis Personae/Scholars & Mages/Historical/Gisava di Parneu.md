@@ -31,7 +31,7 @@
         <span><a href="Parneu Field" class="internal-link">Parneu Fields</a>,<br>Leygrid Theory,<br>Prism-Dependency,<br>Artificery<br></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gisava.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Gisava.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The Discoverer of the eponymous "<a href="Parneu Field" class="internal-link">Parneu Field</a>", although only in the context of contemporary western Academica one must add, Gisava Vitrina di Parneu was a powerful Arcanist operating in the lands of Cevolia during the 7th century. She not only gained notice for her extremely influential scientific treaties but also for her active role during the War of 672 between the Duchy of Jeledo and the Realm of Battvia, during which she took a more than active role in supporting her homeland of Jeledo, being often cited as the primary reason as to why early efforts of battvian Royalty to re-unite the falled Kingdom of Cevolis failed. She fought at the Battle of Zavix and was largely responsible for the Treaty of Ciravelli that would grant the Tower political independence from both countries following the end of the war.</p>

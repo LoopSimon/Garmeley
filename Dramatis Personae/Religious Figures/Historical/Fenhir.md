@@ -38,7 +38,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Fenhir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Fenhir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Fenhir Mahr, called Fenhir the Seer, was the prophet whose words founded the modern <a href="Javalim" class="internal-link">Javalim</a>, and the elder brother of <a href="Rox" class="internal-link">Rox</a>, with whom he led the <a href="Revolution of Rox" class="internal-link">Revolution of Rox</a> against the <a href="Azuvke" class="internal-link">Khatrym of Azuvke</a>. Born in the Sincali Moors in 530PA, he became the Prophet of the Javalim in 558PA and served as Great Seer of <a href="Roxeria" class="internal-link">Roxeria</a> until his death in Bakalas in 614PA. He is venerated alongside his sister as one of the two founders of the realm, and the two are remembered together in the Siblings Tomb near Bakalas.</p>

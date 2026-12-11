@@ -36,7 +36,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/sherif.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="sherif.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Adral Fidrakis is somewhat of a local legend in eastern Hainach and currently the acting Sheriff of Kontini and the surrounding Region. Although of advanced age, his physical presence has not been diminished and his impressive white hair and woolly beard frame a weathered and uncompromising face; Fidrakis has seen over 7 decades pass and his mind has only grown sharper with time.</p>

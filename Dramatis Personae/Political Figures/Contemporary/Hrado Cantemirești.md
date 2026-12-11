@@ -35,7 +35,7 @@
         <span><a href="Dalniz" class="internal-link">Rascy zi Dalniz</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Hrado.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Hrado.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Hrado Cantemirești is the current Gri of Sarack Keep and Head of the ancient southern sarloni line of nobility, the Cantemirești. He is a leal subject to his majesty Ras Ildan IV of <a href="Dalniz" class="internal-link">Dalniz</a> and his line has held Sarack for houndreds of years. While not the richest clan of members of the more influential higher nobility, Cantemirești knows how to play the game of games well and has done so since he inherited the Keep from his father at the age of 32. The Cantemirești family is a well respected name, and aside from his two children, Marek & Despina, many landed or landless members of the dalniz nobility are part of their blood as well. The Cantemirești Coat of Arms depicts a Blue Eagle upon red and Gold.

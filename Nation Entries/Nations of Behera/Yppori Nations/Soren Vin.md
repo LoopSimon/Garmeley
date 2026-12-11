@@ -45,7 +45,7 @@
  <strong>Preceded by</strong>
  <span><a href="Naigan" class="internal-link">Empire of Naigan</a> </span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/SorenVi_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="SorenVi_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Kingdom of Soren Vin is an absolute monarchy of the Talang in the south east of <a href="Tal" class="internal-link">Tal</a>, ruled by King Molopgar V from its capital Natein. Its banner shows the Golden Elephant, and its crown goes back to the warlord <a href="Molopgar I" class="internal-link">Molopgar I</a>, the victor of the Pact of Water.</p>
 

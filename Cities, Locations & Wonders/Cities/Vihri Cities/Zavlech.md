@@ -45,7 +45,7 @@
  <div class="wiki-row">
  <strong>First settled:</strong>
  <span>80PA</span>
- </div> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Zavlech_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+ </div> <img src="Zavlech_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <p>Zavlech is the capital of Vihr and the seat of the Ras, a city of some 56,000 people on the Tryd River, where the river opens into Lake Zav. It stands in the heart of the crownlands, the part of the realm that belongs to no Vadcy, and it has been the political centre of the Vihri since the kingdom was proclaimed in 241PA.</p>
 <h2>Geography</h2>

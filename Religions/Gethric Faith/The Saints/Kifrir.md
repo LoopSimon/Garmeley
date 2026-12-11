@@ -49,7 +49,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Kifrir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Kifrir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Kifrir</i></small>
 </div>
 <p>Saint Kifrir the Mirror-Dwarf represents Trickery and Evil within the Gethric Canon, his favoured weapon is the Ram-Hammer. Kifrir was born a <a href="Trollbacks" class="internal-link">Trollback</a> <a href="Dwarf" class="internal-link">Dwarf</a> of <a href="Xer-Kol" class="internal-link">Xer-Kol</a> in 620PA and died at the age of 99 in 719PA, he was canonised at the Conclave of 720PA. He is best known for slaying <a href="Tirbo" class="internal-link">Tirbo the Warlord of the Clans</a> at the Battle of Gobsfall Keep in 696PA.</p>

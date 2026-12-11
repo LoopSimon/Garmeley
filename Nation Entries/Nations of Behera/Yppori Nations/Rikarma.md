@@ -44,7 +44,7 @@
  <strong>Preceded by</strong>
  <span><a href="Naigan" class="internal-link">Empire of Naigan</a> </span>
  </div>
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Rikarma_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Rikarma_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Kingdom of Rikarma is a feudal kingdom of the Anpon in the north eastern highlands of <a href="Tal" class="internal-link">Tal</a>, ruled by King Quang Hùng from its capital Pienun. Its emblem is the Head of <a href="Sochor" class="internal-link">Sochor</a> and the realm is often known as the Burning Kingdom, practicing the rites of the Ashcult excessively. Rikarma is a country of highlands in the north east of the mainland and the home of the Anpon, the <a href="Yppori" class="internal-link">Yppori</a> of the north. Talang is the official language of the court, and the Anpon keep their own speech beside it. </p>
 

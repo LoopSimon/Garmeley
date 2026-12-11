@@ -33,7 +33,7 @@
 <span>Kisras <a href="Waśko Ralpia" class="internal-link">Waśko zi Ralpia</a></span>  
 </div>  
 <hr class="wiki-hr">  
-<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Boleslaw.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<img src="Boleslaw.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Boleslaw, called the Bull, is the sworn sword of the Kisras <a href="Waśko Ralpia" class="internal-link">Waśko zi Ralpia</a>, the heir to the throne of <a href="Vihr" class="internal-link">Vihr</a>, and likely the most famous <a href="Flickersworn" class="internal-link">Flickersworn</a> in the realm. He has fought more than twenty <a href="Candle Oath" class="internal-link">Candle Oaths</a> and has never lost one, and he is as well known in the taverns of Zavlech as the Kisras he serves.</p>  
 <h2>Early Life</h2>  

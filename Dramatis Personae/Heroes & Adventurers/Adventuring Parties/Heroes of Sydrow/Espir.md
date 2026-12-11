@@ -38,7 +38,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a></span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Espir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Espir.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>Sir Espir of the Oathhills was a Vihri knight of the late 4th and early 5th century PA, a Knight of Grand Renown and one of the three Heroes of Sydrow who killed the witch <a href="Black Tanya" class="internal-link">Black Tanya</a> around 400PA. He declined the rule of Sydrow that was offered to him afterwards, and instead joined the company of Vihri and Bykmåli merchants, adventurers and travellers that founded<a href="Jallbreg" class="internal-link">Jallbreg</a> in 411PA, where the Great Gate of the city is still known as Espir's Gate.</p>  
 

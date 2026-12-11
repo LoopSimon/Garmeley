@@ -38,7 +38,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/ivanova2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="ivanova2.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Ivanova Orin is the current Gram of the northern Grachwoods, encompassing the towns of Wangrad and Kharnov, the Ruins of the former roymer capital of Royba, and large stretches of the northern Grachwoods. Her family owns the Whytesmoke Distilleries that produces various liquors including the extremely popular Whytesmoke Vodka. She is a known supporter of Bagram <a href="Ilya Zemov" class="internal-link">Ilya Zemov</a> on the greater grachi political stage but has otherwise preferred a softer touch in terms of her rule, favouring personal financial success over strong governance. She is in contact with Stadtholder <a href="Jan van de Spiegel" class="internal-link">Jan van de Spiegel</a> of the Blijgrat League, and their dealings are mainly in the alcohol trade, which brings spirits from Grachy to the cities of the League.. With the Grachwoods being essentially no mans land she has done little to limit the various Boyars within the Region in their extensive abuse of the people and countryside.</p>

@@ -57,7 +57,7 @@
         <strong>Known Teachers</strong>
         <span><a href="Joakim zi Szarbel"class="internal-link">Joakim zi Szarbel</a></span>
     </div>
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Farkiz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Farkiz.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Farkiz II, sometimes simply referred to as "the Silent Monarch", was the fifth Ras of Dalniz and ruled the east Ilrakhani realm between 767-780PA. He was a prestigious scholar and adept mage that studied under the great Professor <a href="Joakim zi Szarbel"class="internal-link">Joakim zi Szarbel</a> at Szievek University and was never expected to inherit the Throne as the fourth son of his father, Ras Aldrig I. His reign is often associated with various plays and stories about a "Witch King" or "Sorcerer Lord" but was in truth rather uneventful and there is no evidence to the matter that Farkiz was a particularly gifted Channeller of Magicks himself, preferring the world of theory instead, a claim which his amicable and good relationship with the neighbouring Khatrym of <a href="Kherova"class="internal-link">Kherova</a>, exceptionally skeptical of the Arcane and Occult, substantiates.</p> 

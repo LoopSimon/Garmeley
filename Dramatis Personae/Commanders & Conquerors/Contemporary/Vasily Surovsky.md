@@ -40,7 +40,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/surovsky.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="surovsky.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Boyar Vasily Surovksy is the head of the Grachy armed Forces in modern days, and in many ways one of the most influential people in the entire country, taken commands directly from the Grand Ushkyn assembled at Halgrach. He gained widespread notoriety for his exploits during the Kulyat Incident and the appeasement of Gram Derianov during the Derianov Uprising. </p>

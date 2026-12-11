@@ -46,7 +46,7 @@
         <span><a href="Meadrath" class="internal-link">Meadrath</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/GiselaIV.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="GiselaIV.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Gisela IV is the current Queen of Meadrath, the Lady Protector of the <a href="Freelands" class="internal-link">Freelands</a> and the sovereign of <a href="Zmalig" class="internal-link">Zmalig</a>. She ascended the throne at the age of 13 in the year 910PA.</p>

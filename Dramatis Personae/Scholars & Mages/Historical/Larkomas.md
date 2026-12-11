@@ -41,7 +41,7 @@
         <span><a href="Xarelius" class="internal-link">Xarelius</a></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gnomus1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Gnomus1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Larkomas Mi Terix was a gnomish Physicist and Planar Theorist whos considerations on planar forces and their relativity lay the bedrock for the modern universal model of planar theory and cosmic forces such as <a href="Vilkin" class="internal-link">Roizar Vilkins</a> Universal Model or the even more cutting edge <a href="Modern Realmatic Theory" class="internal-link">Triquetra Model</a> of <a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a>. He is revered as an icon of gnomish ingenuity and a rare example of Ottian scholarship in constant exchange with the surface world, and is the most celebrated student of the legendary ottian Arcanist <a href="Xarelius" class="internal-link">Xarelius</a>. He was a lifelong admirer of <a href="Palus" class="internal-link">Saint Palus</a> albeit he never officially converted to the Gethric Faith himself.</p>

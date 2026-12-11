@@ -49,7 +49,7 @@
  <strong>Formed</strong>  
  <span>initial: 287PA, <br>current: 767PA </span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Jates_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Jates_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Duchy of Jateš is the northernmost nation of <a href="Gorat" class="internal-link">Gorat</a>, lying between the Kingdom of <a href="Plašato" class="internal-link">Plašato</a> to the south and the <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a> to the north. Having been under the control of both the Shirin and the <a href="Zepria" class="internal-link">Zeprian Empire</a> several times throughout its history, it is fully independent in the modern day and is ruled from Basnik by the Khir, currently Dragan od Hajdarević. Jateš is the home of the Kraguvci and of many of the Mustari, two Gorati peoples who have been rivals since ancient times, and of the largest Shirin population of any Gorati nation. Caught between its two mighty neighbours, it has become adept at playing one against the other, and its desire to regain the Free City of <a href="Sredit" class="internal-link">Sredit</a>, lost in 880PA, is the greatest conflict of the region.</p>  
 <h2>Geography</h2>  

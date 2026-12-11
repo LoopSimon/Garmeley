@@ -4,7 +4,7 @@
 [[Tur Enzal]]
 [[Skemfing]]
 %%
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Aelf1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Aelf1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>A female adult Aelf of Skemfing</i></small>
 </div>
  <p>The Aelf, viewed by most surface civilizations as an entirely distinct elven species, though their origins tell a more specific story, are the descendants of <a href="Drow" class="internal-link">Drow</a> refugees who emerged from the far northern arctic lands of Jeturlund following the collapse of the great Drow civilization of <a href="Tur Enzal" class="internal-link">Tur Enzal</a> in approximately 1013BA, in an event the old records call the Promise of Resar.  What followed over the next millennium was a transformation wrought by both circumstance and deliberate magical adaptation: the cave-dwelling, light-sensitive Drow biology reshaping itself for a world of arctic surface life, extreme cold, permanent seasonal darkness & light, as well as the particular demands of surviving in a landscape dominated by some of the most dangerous predators and beings known to the world. The Aelf that exist in 927PA are the product of nearly two thousand years of that reshaping and recognizably elven in their fundamental biology, visibly distinct from both their Drow ancestors and the surface High Elves in almost every other particular.</p> 

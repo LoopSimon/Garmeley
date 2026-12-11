@@ -43,7 +43,7 @@
         <strong>Formed</strong>
         <span>779PA</span>
     </div>
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Revelle_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="Revelle_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Once a part of the Republic of Nahr, Revelle is now an independent realm ruled by and governed for the Halflings of Sertova, embodying an interpretation of Nyrkalbinist Tenents that would be called radical by most, the Dominion of Revelle has essentially become an ethnostate offering a haven and opportunity for any Halfling of pure blood that makes their pilgrimage to its towns.</p>
 

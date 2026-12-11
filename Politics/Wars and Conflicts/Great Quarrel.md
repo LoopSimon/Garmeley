@@ -56,7 +56,7 @@
 <p>The ogres of the north revere the Borrlik, the Great Ones, beings their tales link with the Giants and the feylords of old. Among the northern clans the female ogres are the spiritual guides of their people, while male ogres who show a gift for magic are shunned or killed. For centuries the clans fought one another as often as they fought anyone else, and no chief had ever held more than a few valleys.</p>
 
 <h2>Mor Gundarod</h2>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Gundarod.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gundarod.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Mor Gundarod</i></small>  
 </div>
 <p>Gundarod, whose name means Ever Standing in the Talltongue, was a great warrior and leader of his kind. He was no mage, but he was exceptionally clever for an ogre, with a mind for battle and strategy that his enemies learned to fear. The ogres believed that he had been blessed by the Borrlik, and the tales of the war agree that no weapon could harm him. He was called immortal and invincible, and those who faced him in battle found little reason to doubt it. Clan after clan of the north bent to him, and he took the title Mor, meaning grand or great in the Talltongue. Under him the ogres of the north were united for the first time in living memory.</p>
@@ -72,7 +72,7 @@
 <p>Around 855PA Mor Gundarod marched on Rokborg, the third city of Juelfluk, known as the Gate to the East, which lies east of the Ansrocks and south of the Furkenheights. The Weavers of Mørbrig stood with its defenders, but even they could not best Gundarod when he took the field himself, and Rokborg fell. The city was sacked and much of its people slain or carried off, and the fall of Rokborg is still remembered as one of the most terrible events in the history of Trykkerog.</p>
 <h3>The Fall of Mor Gundarod</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Arsgeir.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Arsgeir.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Arsgeir Blinskud, Slayer of Gundarod</i></small>  
 </div>
 <p>Since no weapon could harm the warlord, the Menders of Mørbrig wove an arrow for him alone, and they gave it to <a href="Arsgeir Blinskud" class="internal-link">Arsgeir Blinskud</a>, the archer of the Horn Valley who was said never to miss. In 857PA, on the field before Rokborg, Arsgeir loosed it from his bow Karme, and Mor Gundarod fell in the midst of his warriors. The Weavers carried the warlord away to Mørbrig, and his body was never shown to anyone. The Jueli hold that Arsgeir slew him and saved the kingdom, and the Chapter has never said otherwise.</p>

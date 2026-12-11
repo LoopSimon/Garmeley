@@ -58,7 +58,7 @@
  <span>Divine Liturgy,<br>Lex Novelis,<br>Codex Vazenis</span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/WhiteBook.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="WhiteBook.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>A modern version of the White Book</i></small>
 </div>
 <p>The White Book is the holy scripture of <a href="Gethricism" class="internal-link">Gethricism</a> and the foundational text of the faith. Its author is Saint <a href="Razmyr" class="internal-link">Razmyr</a> the Soul Shepherd, companion of the Prophet <a href="Gethric" class="internal-link">Gethric</a> and one of the Iztaw Three, and the core of his writing is the words and prophecies of Gethric himself. In most versions the book is made up of four parts: the Vita flammae, a chronicle of the life of the Prophet and of the <a href="The Incursion" class="internal-link">Incursions</a>; the Sedesarium, which records the visions of Gethric that Razmyr received after the Prophet's death and his teaching on the soul and the Homestead Beyond; the Pandecta, a collection of tales of the early faithful; and the Institutiones Volboria, the letters in which Saint <a href="Volboris" class="internal-link">Volboris</a> set out the foundations of the Church.</p>

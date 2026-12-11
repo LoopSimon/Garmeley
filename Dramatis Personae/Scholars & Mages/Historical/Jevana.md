@@ -43,7 +43,7 @@
         <span><a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></span>
     </div>
     <hr class="wiki-hr">
-    <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Jevana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+    <img src="Jevana.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Jevana Loxley, commonly referred to as Jevana of Leston was a 8th & 9th century Wizard and Mathematician, mainly concerned with Leygrid Theory, she is most famous for developing the so called Leyprism-Model that seeks to improve upon classical Fluxbridge Theory and the elven Leygrid Model. Her treaties on the Leyprism caused a re-evaluation of ancient casting principles and would be universally embraced in elven, gnomish and human communities. </p>

@@ -47,7 +47,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Fredric.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Fredric.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Fredric</i></small>
 </div>
 <p>Saint Fredric Foehammer, the Hero of Danipol, represents Glory and War within the Gethric Canon, his favoured weapon is the Warhammer. Fredric was born an Urien human in 720PA and fell in battle at the age of 42 at the Second Battle of Danipol in 762PA. He was canonised at the Conclave of 763PA under High-Bisop Manral I, the same Conclave that ratified the controversial <a href="Gethric Pogroms" class="internal-link">Gethric Pogroms</a>, which ultimately led to the <a href="The Great Schism" class="internal-link">Great Schism</a>.</p>

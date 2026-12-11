@@ -42,7 +42,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Luca.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Luca.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Luca Cadente</i></small>
 </div>
 <p>Saint Luca Cadente represents Love and the Moon within the Gethric Canon, his favoured weapon is the Halberd. Luca was born a Cevoli human in 531PA in the city of Cefran and died at the age of 58 in 589PA, he was canonised at the Conclave of 592PA under High-Bisop Servann II. He is the Patron Saint of <a href="Cevolis" class="internal-link">Cevolis</a> and her successor states and is beloved across all three major denominations, his primary place of worship is the Duomo delle Lune in the city of Molina, containing the tallest Tower of any known building in Ilrakhan.</p>

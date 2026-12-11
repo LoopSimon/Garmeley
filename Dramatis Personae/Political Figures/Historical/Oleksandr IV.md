@@ -49,7 +49,7 @@
         <span><a href="Halgrach" class="internal-link"> Rascy zi Halgrach</a> </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Oleksandr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Oleksandr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Oleksandr IV was the last <a href="Rulers of the Grachi" class="internal-link">Monarch</a> of the Rascy zi Halgrach up until his death in 834PA, after which the countries monarchy was dissolved and it was restructured under the Ushkyn System of the Republic of Grachy. He ruled Halgrach for 23 years from 811PA and ascended the Throne at the age of 26, following the death of his father, Ras Fyodor VII. Oleksandr was a military leader and famously fought in the <a href="Brothers War" class="internal-link">Brothers War</a> against the neighbouring country of Vihr, leading his countries forces to many victories against the numerically superior and much larger country. In the summer of 834PA he won the Battle of White Bear Crag near the Hyllpass, and a few weeks later, in the Fall of 834PA, he died following a minor engagement at the Battle of Gorling Vale. In Grachy the war is remembered as the Great Southern War. </p>

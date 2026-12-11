@@ -11,7 +11,7 @@
 %%
 
 <p>Nostroya or in Grachi "new home" is the grachi and commonly used term for the Lands beyond the Grachhyll, including the Aeldveil and the Waelajokull.</p>
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Maps/Nostroya1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Nostroya1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Nostroya, 927PA</i></small>
 </div>
 <h2>A broad history of Nostroya</h2>

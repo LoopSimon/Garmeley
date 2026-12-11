@@ -42,7 +42,7 @@
  <strong>Succeeded by</strong>
  <span><a href="Urbridge" class="internal-link">Order of Urbridge</a></span>
  </div>
-  <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Knights_Gryphon_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+  <img src="Knights_Gryphon_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Banner of the Knights of the Gryphon</i></small>
 </div>
 

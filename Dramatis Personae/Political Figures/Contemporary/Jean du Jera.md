@@ -38,7 +38,7 @@
         <span><a href="Dirneux" class="internal-link">Archduchy of Dirneux</a>,<br><a href="Meadrath" class="internal-link">Kingdom of Meadrath</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Jera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Jera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Jean du Jera is the Archduke of <a href="Dirneux" class="internal-link">Dirneux</a>, the head of House du Jera and the former Prince-Consort of Queen <a href="Rulers of the Meadi" class="internal-link">Gisela III</a> of <a href="Meadrath" class="internal-link">Meadrath</a>. Born in 875PA at Jera, he served as Lord-Regent of the realm for his daughter, Queen <a href="Gisela IV" class="internal-link">Gisela IV</a>, until she took the government into her own hands in 913PA, and he is the foremost figure of the so called old guard of the Meadi nobility, the great houses that favour the decentralization of the realm. His great rival is the High-Chancellor, Count <a href="Odrick von Fulmer" class="internal-link">Odrick von Fulmer</a>. The older style of Duke du Jera, borne by his house since its beginnings, remains in common use.</p> 

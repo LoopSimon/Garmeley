@@ -36,7 +36,7 @@
         <span>unknown</span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Xara.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Xara.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Xara Ilig is a dwarven bounty hunter and ranger that has been active for the better part of six decades in a rather dangerous business. She was born in the sarloni town of Yevarin in Dalniz, on the border to kherova south of the Mistspire mountains to parents that would leave her to fend for herself on the surface, as is the fate of many unfortunate dwarven children born outside of the mountains to the most conservative and loveless parents.</p>

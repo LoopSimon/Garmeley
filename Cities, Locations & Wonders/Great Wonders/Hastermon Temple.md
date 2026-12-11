@@ -8,7 +8,7 @@
 [[Vimgalab Monsis]]   
 [[Xolor]]   
 %%   
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Hastermon.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Hastermon.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 <small><i>Hastermon Temple atop Hastermon Mount</i></small>   
 </div>   
 <p>Hastermon Temple is a temple complex atop Hastermon Mount in the north of the Kingdom of <a href="Amlija" class="internal-link">Amlija</a> in <a href="Gorat" class="internal-link">Gorat</a>, on the spot where the prophet Hastermon is said to have reached communion with Pen Zuhur. It is one of the four great holy sites of <a href="Zuhurism" class="internal-link">Zuhurism</a> and the centre of the Gorati church, led by the high cleric known as the Arunča, and it draws pilgrims from all over the Zuhuri world.</p>   
@@ -17,7 +17,7 @@
 <h2>The Temple</h2>   
 <p>Hastermon Mount is a sheer pillar of rock that rises above the clouds among the jagged peaks of northern Amlija. The great temple crowns its summit, while lesser shrines, halls and colonnades cling to ledges on its flanks, and a long stair cut into the rock winds from the foot of the mount up to the summit. Pilgrims make the climb on foot, and the first light of dawn, which strikes the temple long before it reaches the valleys below, is held to be the light that once poured from Hastermon's eyes.</p>   
 <h2>Priesthood</h2>   
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Zuhurist1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Zuhurist1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">   
 <small><i>A Master of Hastermon, servant to Pen-Zuhur_</i></small>   
 </div>   
 <p>The temple is led by the Arunča, the highest cleric of the Gorati church. Its priests and monks guard the holy site fiercely, and its highest-ranking members wear masks of brass and gold in the shape of the face of the sun, for which the common folk call them the Maskers. It is rumoured that some of the highest clerics have burned away the flesh beneath their masks and fused them to their faces for good. Unlike some members of the Pagri church, who blind themselves in the service of the god, the clergy of Hastermon rarely practise ritual blinding, though blindness from staring into the sun is as common among them as elsewhere in the priesthood. In Gorat divination is almost entirely restricted to the shrines and temples of the Sunpriests, and Hastermon is foremost among them.</p>

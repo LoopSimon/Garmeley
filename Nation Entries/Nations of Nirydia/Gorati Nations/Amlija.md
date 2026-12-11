@@ -52,7 +52,7 @@
  <strong>Formed</strong>  
  <span>767PA</span>  
  </div>  
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Amlija_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Amlija_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Kingdom of Amlija is a Zuhuri kingdom of the Buzinci Gorati in the south of <a href="Gorat" class="internal-link">Gorat</a> that emerged after the fall of the <a href="Zepria" class="internal-link">Zeprian Empire</a>. The second most populous and the richest of the Gorati nations, it rivals the <a href="Plašato" class="internal-link">Kingdom of Plašato</a> for dominance in the region. It is ruled from Rashice, the largest city of Gorat, by the House od Bran, whose current Ubrut is Ljiljana, and is home to <a href="Hastermon Temple" class="internal-link">Hastermon Temple</a>, one of the great holy sites of <a href="Zuhurism" class="internal-link">Zuhurism</a>, which draws pilgrims from all over the Zuhuri world. As the eastern end of the Velvet Road Amlija is one of the most important trading hubs of Nirydia, and it is a close ally of the <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a>.</p>  
 <h2>Geography</h2>  

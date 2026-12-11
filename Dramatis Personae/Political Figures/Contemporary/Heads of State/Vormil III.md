@@ -50,7 +50,7 @@
         <span><a href="Vihr" class="internal-link">Vihr</a></span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Vormil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Vormil.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Vormil III, Ras zi Vihr, Guardian of the Faith and Shield of Wermia has ruled the mighty Rascy zi Vihr for almost 26 years, following his ascension to power in 901PA. He succeeded his grandfather, Ras Jakub II also known as "Good Jakub" due to the early death of his father, the Kisras Miskomir zi Ralpia, son of Jakub II and namesake of his uncle who fell at Orsfurt. Vormil is the 12th Ras of the zi Ralpia Dynasty and regarded as the 2nd of the "Farmer Lords", a term describing him and his grandfather, noting their exceptionally peaceful rule compared to the bloody decades preceding them. Vormil enjoys great popularity among the commonfolk and is known for the many roads built under his rule.</p>

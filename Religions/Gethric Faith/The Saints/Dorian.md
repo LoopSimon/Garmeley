@@ -44,7 +44,7 @@
  <span><a href="Gethricism" class="internal-link">Gethricism</a>,<br><a href="Kethricism" class="internal-link">Kethricism</a>,<br><a href="Trinicism" class="internal-link">Trinicism</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Dorian.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Dorian.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
  <small><i>Saint Dorian</i></small>
 </div>
 <p>Saint Dorian the Kind represents Charm and Plants within the Gethric Canon, his favoured weapon is the Longsword. Dorian was born a Garmish commoner in 641PA and died at the age of 40 in 681PA, he was canonised at the Conclave of 681PA in the same year.</p>

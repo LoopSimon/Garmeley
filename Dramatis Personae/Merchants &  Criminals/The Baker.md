@@ -33,7 +33,7 @@
     </div>
     
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Baker.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Baker.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>The figure only known as ”The Baker” controls the flow of Drugs across the entire Gulf of Butera and can be seen as the closest to a Ruler to the  crime ridden City of Ligoggia. He is in exchange with criminal elements in Battvia, Niedrest, Ogul-Vosko and even Meadrath and responsible for the shipping and creation of most of the worlds <a href="Battvian Flour" class="internal-link">Battvian Flour</a>. His nickname stems not only from embracing baking motives with his gang and practices early on in his career, but also the practice of killing those that cross his path by grinding them up under a large millstone.</p>

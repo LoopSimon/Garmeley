@@ -52,7 +52,7 @@
         <span><a href="Halgrach" class="internal-link">Halgrach</a> </span>
     </div>
     <hr class="wiki-hr">
-	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Vlad.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+	<img src="Vlad.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
 <p>Vlad V was King of Halgrach from 600PA until 628PA and the last Ruler of the of Jerinov Dynasty that had ruled the country from 448PA onwards, due to the tragic events surrounding his rule and death, he is colloquially known as "the Cursed", his body is currently buried in the Grey Mausoleum of <a href="Izhevk" class="internal-link">Izhevk</a>. Vlad ascended the Throne following the death of his father, the King Andrej I, in 600PA at the age of 22 as the only surviving child of the former king. Vlad married Irina of Berzi, later known as "The good Queen Irina" who was said to possess a great love for the commonfolk and reached near saintly status for her work to improve the life of orphans and victims of druid raids during the <a href="Roygviil" class="internal-link">Roymer</a> War. Irina would live to see the death of her husband and her two children as mentioned below, living until her 84th birthday under the protection of the Kings of Stir and the honoured late Monarch of the Realm.</p>
