@@ -8,10 +8,21 @@
 	        <div class="timeline-item" data-date="4.6B BA">The Sun forms from a cloud of gas and dust, ringed by a disc whose inner part is tilted steeply and rich in carbon;<br>Dorcas and the giant that will become Thecla drift inward through the tilted inner disc, while Severil forms from the carbon dust nearest the Sun</div>
 	        <div class="timeline-item" data-date="4.55B BA">The Planet Inara forms in the outerdisc, and Palam beyond it</div>
 	        <div class="timeline-item" data-date="4.5B BA">Another young world strikes Inara a glancing blow, and Luna Major gathers from the rock thrown out</div>
+	        <div class="timeline-item" data-date="4.45B BA">The crust of Inara cools, and its first seas condense from the steam of the young world, swelled by water from icy bodies falling in from the outer disc</div>
 	        <div class="timeline-item" data-date="4.4B BA">The heat of the Sun strips Thecla of its air, leaving the bare core of a giant</div>
 	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it</div>
+	        <div class="timeline-item" data-date="4.2B BA">Luna Major, born close above Inara, draws slowly outward, while the day of Inara, only a few hours long at first, lengthens as the moon recedes</div>
 	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons; the inner Abdiesi later gather from the debris</div>
-	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound Inara and Luna Major for some hundred million years, leaving the dark plains on the face of the moon</div>
+	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound Inara and Luna Major for some hundred million years, leaving great basins on the face of the moon</div>
+	        <div class="timeline-item" data-date="3.8B BA">The young Sun shines about a quarter weaker than it does today, and only the thick early air, rich in carbon dioxide, keeps the seas from freezing</div>
+	        <div class="timeline-item" data-date="3.6B BA">Lava wells up from within Luna Major and floods the basins of the bombardment, setting into the dark plains that still mark its face</div>
+	        <div class="timeline-item" data-date="3.0B BA">The first lasting continents rise above the seas as the crust of Inara thickens and its plates begin to drift</div>
+	        <div class="timeline-item" data-date="2.3B BA">Inara freezes nearly from the poles to the equator for millions of years, the first of the great freezes</div>
+	        <div class="timeline-item" data-date="730M BA">Inara freezes over twice more within some ninety million years, its seas sealed beneath the ice for millions of years at a time</div>
+	        <div class="timeline-item" data-date="255M BA">The Great Dying: lava pours out over a vast region for close to a million years, fouling the air and the seas, until most life in the seas has perished with much of the life on land</div>
+	        <div class="timeline-item" data-date="71M BA">A body some ten kilometres across, thrown loose from the Cyric Belt, strikes Inara; fire and a winter of years follow, and the great beasts of the age die out, leaving the world to smaller kinds</div>
+	        <div class="timeline-item" data-date="15M BA">A body of stone and iron some one and a half kilometres across falls in the south of what is now Meadland and blasts out the Allwund, a crater some twenty-five kilometres wide whose ring of hills, worn low by the ages, still stands in Wargel</div>
+	        <div class="timeline-item" data-date="3M BA">The present age of ice begins: since then great sheets of ice have spread from the poles and drawn back many times, in a rhythm set by the slow wobble of the axis of Inara</div>
         </div>
     </div>
     <div class="grid-item span-col-2-single-block">
@@ -19,6 +30,7 @@
         <div class="timeline-list">
 	        <div class="timeline-item" data-date="2.8M BA">Earliest use of Stone Tools by the Idrim</div>
 	        <div class="timeline-item" data-date="2.5M BA"> The Binding of the Gods; End of the Aldubyggja</div>
+	        <div class="timeline-item" data-date="780000BA">The magnetic field of the world last turns over, its north and south poles trading places</div>
 	        <div class="timeline-item" data-date="700000BA">Likely evolution of the Purman in southern Behera</div>
 	        <div class="timeline-item" data-date="300000BA">The modern day human evolves in Behera replacing and interbreeding with its Purman ancestor</div>
 	        <div class="timeline-item" data-date="250000BA">Underland Trolls slowly evolve into the smaller Trogs</div>
@@ -351,7 +363,7 @@
             <div class="timeline-item" data-date="149PA">Giants retreat beyond the Waelajokull and the Heavens Furrow</div>
             <div class="timeline-item" data-date="156PA">Battle at the Yevan River</div>
             <div class="timeline-item" data-date="159PA">Auguri Invasion of Thirdonis begins</div>
-            <div class="timeline-item" data-date="160PA">Great Pagri Migration Period in eastern Nirydia ends</div>
+            <div class="timeline-item" data-date="160PA">Great Pagri Migration Period in eastern Nirydia ends;<br>A great strong era begins: the Sun falls quiet, showing almost no spots for some seventy years, while Conflux stays strong throughout and the winters of the north grow longer and harder</div>
             <div class="timeline-item" data-date="161PA">After centuries of slow settlement of Il-Haena, conflicts between elven communities and orcs become more and more hostile, the east coast of Il-Haena is now essentially fully under elven control</div>
             <div class="timeline-item" data-date="162PA">Kwarzimi of Corbaik creates the Leypoint Model</div>
              <div class="timeline-item" data-date="168PA">The Channeller Ung Thandar completes the Circle of Thandar and founds the Art of Change</div>
@@ -364,6 +376,7 @@
             <div class="timeline-item" data-date="215PA">1st Wermian Incursion</div>
             <div class="timeline-item" data-date="219PA">The 1st Wermian Incursion ends & the Kingdom of Wermia ceases to exist;<br>Massacre of the Dres-Ma Clan, Rise of the Ekazadi in Drizan</div>
             <div class="timeline-item" data-date="226PA">2nd Wermian Incursion</div>
+            <div class="timeline-item" data-date="230PA">The great strong era ends as spots return to the face of the Sun, and Conflux falls back into its usual cycle</div>
             <div class="timeline-item" data-date="237PA">Danbry Warlord Caelmer declares himself the first King of Spursley</div>
             <div class="timeline-item" data-date="238PA">Azuvke conquers Uzra Vol, end of the Empire of Vol</div>
             <div class="timeline-item" data-date="240PA">End of the 2nd Wermian Incursion;<br> Formation of the holy realm of Iztaw</div>

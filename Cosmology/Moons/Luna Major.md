@@ -47,6 +47,8 @@
  <strong>Elves</strong>
  <span>Milin</span>
  </div>
+ <hr class="wiki-hr">
+	<img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/LunaMajor.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
 <p>Luna Major is the great moon of the <a href="Globus" class="internal-link">Globus</a>, the larger and brighter of the two moons that the peoples of the world name. It is about 3,470 km across, a little over a fifth of the width of the Globus, and circles it at an average distance of about 592,000 km. One orbit takes about 36 days, but the Globus moves on around the Sun in the meantime, so the phases take longer, and the moon runs from new to new, or from full to full, in 40 days. That is the length of a month of the Common Calendar, ten to the year, and the Alder Calendar is built on the same cycle (see <a href="Calendars" class="internal-link">Calendars</a>). Luna Major is almost as old as the Globus itself, some 4.5 billion years, and was born from it in a great collision.</p>
