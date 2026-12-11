@@ -1,3 +1,6 @@
+---
+featured-on: 2026-12-11
+---
 %%
 [[The Sun]]
 [[Globus]]
