@@ -1,10 +1,10 @@
+<p>2026-12-11T2101 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-11T2100 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-11T2059 · <a href="History of Astronomy" class="internal-link">History of Astronomy</a></p>
 <p>2026-12-11T2059 · <a href="Baldan" class="internal-link">Baldan</a></p>
 <p>2026-12-11T2059 · <a href="Severil" class="internal-link">Severil</a></p>
 <p>2026-12-11T2059 · <a href="Aunas Ring" class="internal-link">Aunas Ring</a></p>
 <p>2026-12-11T2058 · <a href="Agia" class="internal-link">Agia</a></p>
-<p>2026-12-11T2058 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-11T2057 · <a href="Outer Womb" class="internal-link">Outer Womb</a></p>
 <p>2026-12-11T2057 · <a href="Typol" class="internal-link">Typol</a></p>
 <p>2026-12-11T2057 · <a href="Piar" class="internal-link">Piar</a></p>
