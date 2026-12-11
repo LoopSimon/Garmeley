@@ -1,3 +1,6 @@
+<p>2026-12-11T1700 · <a href="Luna Obscura" class="internal-link">Luna Obscura</a></p>
+<p>2026-12-11T1700 · <a href="Guasa" class="internal-link">Guasa</a></p>
+<p>2026-12-11T1700 · <a href="Typol" class="internal-link">Typol</a></p>
 <p>2026-12-11T1646 · <a href="index" class="internal-link">index</a></p>
 <p>2026-12-11T1646 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-11T1645 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
@@ -395,6 +398,3 @@
 <p>2026-11-18T1920 · <a href="The Tragedy of the Dobrys" class="internal-link">The Tragedy of the Dobrys</a></p>
 <p>2026-11-18T1919 · <a href="Direnna" class="internal-link">Direnna</a></p>
 <p>2026-11-18T1725 · <a href="Orsogai Duol" class="internal-link">Orsogai Duol</a></p>
-<p>2026-11-18T1725 · <a href="Yadu Khaganate" class="internal-link">Yadu Khaganate</a></p>
-<p>2026-11-18T1725 · <a href="Gökol Khaganate" class="internal-link">Gökol Khaganate</a></p>
-<p>2026-11-18T1724 · <a href="Duol Khaganate" class="internal-link">Duol Khaganate</a></p>
