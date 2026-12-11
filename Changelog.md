@@ -1,7 +1,15 @@
-<p>2026-12-11T2056 · <a href="Piar" class="internal-link">Piar</a></p>
+<p>2026-12-11T2100 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-11T2059 · <a href="History of Astronomy" class="internal-link">History of Astronomy</a></p>
+<p>2026-12-11T2059 · <a href="Baldan" class="internal-link">Baldan</a></p>
+<p>2026-12-11T2059 · <a href="Severil" class="internal-link">Severil</a></p>
+<p>2026-12-11T2059 · <a href="Aunas Ring" class="internal-link">Aunas Ring</a></p>
+<p>2026-12-11T2058 · <a href="Agia" class="internal-link">Agia</a></p>
+<p>2026-12-11T2058 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
+<p>2026-12-11T2057 · <a href="Outer Womb" class="internal-link">Outer Womb</a></p>
+<p>2026-12-11T2057 · <a href="Typol" class="internal-link">Typol</a></p>
+<p>2026-12-11T2057 · <a href="Piar" class="internal-link">Piar</a></p>
 <p>2026-12-11T2056 · <a href="Vodal" class="internal-link">Vodal</a></p>
 <p>2026-12-11T1957 · <a href="Narzoi Slavetrade" class="internal-link">Narzoi Slavetrade</a></p>
-<p>2026-12-11T1957 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-11T1957 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-11T1956 · <a href="The Discovery of Sirenna" class="internal-link">The Discovery of Sirenna</a></p>
 <p>2026-12-11T1956 · <a href="Orc" class="internal-link">Orc</a></p>
@@ -176,14 +184,10 @@
 <p>2026-12-11T1847 · <a href="Thiar" class="internal-link">Thiar</a></p>
 <p>2026-12-11T1847 · <a href="Signa Nylldottr" class="internal-link">Signa Nylldottr</a></p>
 <p>2026-12-11T1847 · <a href="Guest Right" class="internal-link">Guest Right</a></p>
-<p>2026-12-11T1847 · <a href="Typol" class="internal-link">Typol</a></p>
 <p>2026-12-11T1847 · <a href="Thecla" class="internal-link">Thecla</a></p>
-<p>2026-12-11T1847 · <a href="Severil" class="internal-link">Severil</a></p>
 <p>2026-12-11T1847 · <a href="Palam" class="internal-link">Palam</a></p>
 <p>2026-12-11T1847 · <a href="Dorcas" class="internal-link">Dorcas</a></p>
-<p>2026-12-11T1847 · <a href="Agia" class="internal-link">Agia</a></p>
 <p>2026-12-11T1847 · <a href="Guasa" class="internal-link">Guasa</a></p>
-<p>2026-12-11T1847 · <a href="Baldan" class="internal-link">Baldan</a></p>
 <p>2026-12-11T1847 · <a href="Luna Minor" class="internal-link">Luna Minor</a></p>
 <p>2026-12-11T1847 · <a href="Unðimaðr" class="internal-link">Unðimaðr</a></p>
 <p>2026-12-11T1847 · <a href="Wadi" class="internal-link">Wadi</a></p>
@@ -210,8 +214,6 @@
 <p>2026-12-11T1824 · <a href="Enrash" class="internal-link">Enrash</a></p>
 <p>2026-12-11T1823 · <a href="Bassara" class="internal-link">Bassara</a></p>
 <p>2026-12-11T1817 · <a href="Niedrest" class="internal-link">Niedrest</a></p>
-<p>2026-12-11T1728 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
-<p>2026-12-11T1706 · <a href="Outer Womb" class="internal-link">Outer Womb</a></p>
 <p>2026-12-11T1706 · <a href="Luna Major" class="internal-link">Luna Major</a></p>
 <p>2026-12-11T1700 · <a href="Luna Obscura" class="internal-link">Luna Obscura</a></p>
 <p>2026-12-11T1646 · <a href="index" class="internal-link">index</a></p>
@@ -231,7 +233,6 @@
 <p>2026-12-10T2209 · <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a></p>
 <p>2026-12-10T1936 · <a href="Jolenta" class="internal-link">Jolenta</a></p>
 <p>2026-12-10T1936 · <a href="Star-iron" class="internal-link">Star-iron</a></p>
-<p>2026-12-10T1936 · <a href="Aunas Ring" class="internal-link">Aunas Ring</a></p>
 <p>2026-12-10T1936 · <a href="Cyric Belt" class="internal-link">Cyric Belt</a></p>
 <p>2026-12-10T1920 · <a href="Berengar" class="internal-link">Berengar</a></p>
 <p>2026-12-10T1920 · <a href="Arvid Svaryxa" class="internal-link">Arvid Svaryxa</a></p>
@@ -242,7 +243,6 @@
 <p>2026-12-10T1826 · <a href="Rulers of the Beheran Elves" class="internal-link">Rulers of the Beheran Elves</a></p>
 <p>2026-12-10T1826 · <a href="Immersong" class="internal-link">Immersong</a></p>
 <p>2026-12-10T1826 · <a href="Winds and Currents" class="internal-link">Winds and Currents</a></p>
-<p>2026-12-10T1825 · <a href="History of Astronomy" class="internal-link">History of Astronomy</a></p>
 <p>2026-12-10T1825 · <a href="The Sun" class="internal-link">The Sun</a></p>
 <p>2026-12-10T1824 · <a href="Calendars" class="internal-link">Calendars</a></p>
 <p>2026-12-10T1806 · <a href="Eye of Kasimir" class="internal-link">Eye of Kasimir</a></p>

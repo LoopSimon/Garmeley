@@ -45,7 +45,7 @@
 
 <h2>Nature</h2>
 <p>The bodies of the ring are mixtures of rock and ice. Their water ice is as hard as stone in that cold. Frosts of nitrogen, methane and carbon monoxide cover their surfaces, darkened and reddened over the ages by the faint sunlight. Out here the Sun is no more than a very bright star, and its warmth is almost nothing.</p>
-<p>Many of the bodies keep in step with Vodal as Agia does, going three times round the Sun for every two rounds of the planet, which keeps them from ever meeting it. Others circle at the outer edge of the ring, beyond Vodal's reach, while a scattered few have been thrown onto long, steeply tilted paths that carry them far out and back again.</p>
+<p>Many of the bodies keep in step with Vodal as Agia does, going twice round the Sun for every three rounds of the planet, which keeps them from ever meeting it. Others circle at the outer edge of the ring, beyond Vodal's reach, while a scattered few have been thrown onto long, steeply tilted paths that carry them far out and back again.</p>
 
 <h2>History</h2>
 <p>The bodies of the ring are leftovers of the outer part of the disc from which the system formed. When Vodal drifted outward early in the life of the system, it swept many of them ahead of it and caught some in step with itself, Agia among them. Others it threw inward, where they took part in the Great Bombardment of the inner worlds, or outward into the <a href="Outer Womb" class="internal-link">Outer Womb</a>.</p>
