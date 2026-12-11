@@ -1,3 +1,4 @@
+<p>2026-12-11T1645 · <a href="Vodal" class="internal-link">Vodal</a></p>
 <p>2026-12-11T1643 · <a href="Piar" class="internal-link">Piar</a></p>
 <p>2026-12-11T1545 · <a href="Trazlov Consortium" class="internal-link">Trazlov Consortium</a></p>
 <p>2026-12-11T1542 · <a href="Urbridge" class="internal-link">Urbridge</a></p>
@@ -37,7 +38,6 @@
 <p>2026-12-10T1917 · <a href="The Tis" class="internal-link">The Tis</a></p>
 <p>2026-12-10T1915 · <a href="Baldan" class="internal-link">Baldan</a></p>
 <p>2026-12-10T1915 · <a href="Agia" class="internal-link">Agia</a></p>
-<p>2026-12-10T1914 · <a href="Vodal" class="internal-link">Vodal</a></p>
 <p>2026-12-10T1826 · <a href="Rulers of the Beheran Elves" class="internal-link">Rulers of the Beheran Elves</a></p>
 <p>2026-12-10T1826 · <a href="Cyraclion" class="internal-link">Cyraclion</a></p>
 <p>2026-12-10T1826 · <a href="Immersong" class="internal-link">Immersong</a></p>
