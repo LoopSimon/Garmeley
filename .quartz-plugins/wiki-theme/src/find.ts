@@ -4,6 +4,7 @@
 //
 // Matching ignores case and accents ("rose" finds "Rosé") and treats any run of spaces or line breaks as one space.
 // Only text that is showing is searched (not a closed callout or fold).
+import { findKeyAction } from "./find-keys";
 
 const MAX_HITS = 1000;
 const supportsHighlights = typeof CSS !== "undefined" && "highlights" in CSS;
@@ -250,20 +251,15 @@ export const buildFind = (): void => {
   status();
 };
 
-// Ctrl+F (Cmd+F) always opens this bar instead of the browser's own find, on every screen size; with the bar open it
-// goes back to the field. F3 / Ctrl+G (Shift for back) step through the matches, opening the bar if it is closed.
+// Ctrl+F (Cmd+F) opens this bar in place of the browser's own find, on every screen size; with the bar open it goes
+// back to the field, and pressed again in the field it is left to the browser (its own find stays two presses away).
+// F3 / Ctrl+G (Shift for back) step through the matches, opening the bar if it is closed. See find-keys.ts.
 document.addEventListener("keydown", (ev) => {
-  if (ev.altKey) return;
-  const mod = ev.ctrlKey || ev.metaKey;
-  const key = ev.key.toLowerCase();
-  if (mod && !ev.shiftKey && key === "f") {
-    ev.preventDefault();
-    openFind();
-  } else if (ev.key === "F3" || (mod && key === "g")) {
-    ev.preventDefault();
-    if (!isOpen()) openFind();
-    else step(ev.shiftKey ? -1 : 1);
-  }
+  const action = findKeyAction(ev, isOpen(), document.activeElement === q(".wiki-find-input"));
+  if (!action || action === "native") return;
+  ev.preventDefault();
+  if (action === "open" || action === "focus") openFind();
+  else step(action === "next" ? 1 : -1);
 });
 
 // A new page: close the bar (its matches belonged to the old one).
