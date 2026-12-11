@@ -482,20 +482,21 @@
             <div class="timeline-item" data-date="403PA">Crisis of the Golden Throne ends</div>
             <div class="timeline-item" data-date="404PA">First Korre of Vignasoya is declared;<br>The arcanist Fasimir the Great enters the service of the Lords of Medlan and raises the river bridge of Wormill Keep</div>
             <div class="timeline-item" data-date="405PA">Death of Dagrin "Longhand", Marshal of the Crown and founder of the House von Suld</div>
-            <div class="timeline-item" data-date="407PA">Death of Ras Boris I "the Pious", his son Jasper III becomes Ras of Vihr</div>  
+            <div class="timeline-item" data-date="407PA">Death of Ras Boris I "the Pious", his son Jasper III becomes Ras of Vihr;<br>Death of Torvald II "the Small" of Korsfall, his son Siegmund I becomes King</div>
 			<div class="timeline-item" data-date="410PA">The Conclave of 410 canonises Melmer of Uhl & Tronos of the Veil</div>
             <div class="timeline-item" data-date="411PA">The Town of Jallbreg is founded at the Hagshorn by bykmali and vihri merchants and adventurers, among them Sir Espir of the Oathhills;<br>Karrod, the red Omen Star, flares in the night sky above Qa; the Qahori later remember it as the beginning of Zolra's whispering</div>
+            <div class="timeline-item" data-date="412PA">Siegmund I of Korsfall rides into the Trinwood with the Pale Fellows to "break the Woods" and dies there on the twentieth day, his brother Thorsten II becomes King;<br>Thorsten II becomes the first King of Korsfall to be baptised, together with his household and much of the Rhilmer nobility</div>
             <div class="timeline-item" data-date="413PA">Wars of Qahori Subjugation begin;<br>Second Leveli-Shirin War begins, the Twintail crosses the Mondi at the Tiachen Bridge</div>  
             <div class="timeline-item" data-date="414PA">Fall of the Onari Empire;<br>Battle of the Rimagna Valley</div>  
-            <div class="timeline-item" data-date="415PA">Rise of Khan Odovo in Nirydia;<br>Battle of the Hazen River</div>  
+            <div class="timeline-item" data-date="415PA">Rise of Khan Odovo in Nirydia;<br>Battle of the Hazen River;<br>Red Mill War between Medlan and Gisvale begins over the lands west of the Alb River</div>
 			<div class="timeline-item" data-date="416PA">Second Leveli-Shirin War ends, the southern armies of Levelix surrender and General Hinseou presents his Iril to Natan X "Irontail"</div>  
-			<div class="timeline-item" data-date="417PA">Construction of Fort Nutun on the Hazen River begins</div>  
+			<div class="timeline-item" data-date="417PA">Construction of Fort Nutun on the Hazen River begins;<br>Third battle of Red Mill: Barella Gutslag of Medlan slays Eolter "the Fox", Medlan holds the lands west of the Alb and the Red Mill War ends</div>
             <div class="timeline-item" data-date="418PA">The Hold of Fogor-Kol begins to rapidly expand in the beheri underlands</div>
             <div class="timeline-item" data-date="419PA">The Beast of Errel emerges as the first recorded member of the Zuzka</div>
             <div class="timeline-item" data-date="422PA">Fogor-Kol and Avdan-Kol ally and divide the central beheri underlands between them;<br>Death of Natan X "Irontail", Late Natani Decline begins in the Twintail Imperium</div>  
             <div class="timeline-item" data-date="423PA">Despot Hargio takes leadership of the beheri ocean Krestasi after the fall of the Onari Empire</div>
-            <div class="timeline-item" data-date="427PA">Following nearly 3 decades of death, the Empire of Vanpur collapses under the plague, splintering into numerous island kingdoms and city states</div>
-            <div class="timeline-item" data-date="428PA">Ralond of Erbil defeats Vulg</div>
+            <div class="timeline-item" data-date="427PA">Following nearly 3 decades of death, the Empire of Vanpur collapses under the plague, splintering into numerous island kingdoms and city states;<br>Proclamation of 427: Thorsten II binds Korsfall and its vassals to the rites of the Church, the du Jera of Dirneux refuse to honour it</div>
+            <div class="timeline-item" data-date="428PA">Ralond of Erbil defeats Vulg;<br>Thorsten II of Korsfall dies in a hunting accident, his son Siegmar IV "the Silver" becomes King</div>
             <div class="timeline-item" data-date="429PA">Ardol V "the Blessed" von Gismar becomes the first Gethric born King of Gisvale;<br>Augurism and turvik paganism are dwindling as Gethricism is now the predominant religion in Meadland</div>
             <div class="timeline-item" data-date="430PA">1st Vihri-Leoki War breaks out</div>
             <div class="timeline-item" data-date="431PA">Dwarven warriors attack drow settlements and threaten connecting caves between Fogor and Elbae underland territory</div>
@@ -503,16 +504,16 @@
             <div class="timeline-item" data-date="433PA">The Omna of Ekkam retakes the Ganoa Valley from Azuvke and founds Jink on Lake Ganoa</div>
             <div class="timeline-item" data-date="434PA">Battle of the Dim Shades, Stanisław zi Usily, Var of Opuzna and called the Rambreaker, defeats the Leoki host;<br>1st Vihri-Leoki War ends in Leoki defeat, <br>Conquest of Volazc and the northern lands of Leok</div>
             <div class="timeline-item" data-date="438PA">Death of Ras Jasper III, his son Martis I becomes Ras of Vihr</div>  
-			<div class="timeline-item" data-date="439PA">Sultan Irater I organizes the Golden Dusk as the official guardians of the Paragon Tombs amidst the 1st underwar</div>
+			<div class="timeline-item" data-date="439PA">Sultan Irater I organizes the Golden Dusk as the official guardians of the Paragon Tombs amidst the 1st underwar;<br>Ardol V "the Blessed" of Gisvale makes the pilgrimage to Holy Iztaw by the Pilgrims Path</div>
             <div class="timeline-item" data-date="441PA">Vihr declares the remnants of Wermia de jure under her protection, establishing Nuv Werm</div>
-            <div class="timeline-item" data-date="445PA">The Church of Faigin is officially created from the Motherly Priesthood in Richelet</div>
+            <div class="timeline-item" data-date="445PA">The Church of Faigin is officially created from the Motherly Priesthood in Richelet;<br>Silver is found at Drakesfall in the Drakeshills and struck into the pfennigs of Siegmar IV</div>
             <div class="timeline-item" data-date="446PA">The Conclave of 446 canonises Ralond the Scaleslayer & Berengar Starknife</div>
             <div class="timeline-item" data-date="450PA">Death of Ras Martis I, his son Martis II becomes Ras of Vihr</div>  
 			<div class="timeline-item" data-date="451PA">The Kingdom of Tur Filash is almost destroyed in the Crisis of the 4th Period;<br>Siegmar IV of Korsfall almost drowns in Lake Rog, and the Stagshelm of the von Weide is lost</div>
             <div class="timeline-item" data-date="454PA">Arester is defeated and conquered at the end of the Unification Wars, <br>Golden Age of Urland begins</div>
             <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr</div>
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
-            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova</div>
+            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova;<br>Siegmar IV "the Silver" of Korsfall dies of the Gilded Sickness, his son Siegmar V becomes King</div>
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
             <div class="timeline-item" data-date="465PA">Valund Baeling defeats King Sweyn of Grelm at the Battle of Assafurd, unites the Lords of Melmers Bay and declares himself King of the Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>
             <div class="timeline-item" data-date="466PA">The Seventeen Sons of Gav raise the Eye of Zuhur on Gavivag Isle, only the youngest, Miodas, survives the casting</div>

@@ -25,7 +25,7 @@
 <p>Gisling II von Gismar, 378PA - 401PA</p>
 <p>Ardol IV von Gismar, 401PA - 410PA</p>
 <p>Gisdol I von Gismar, 410PA - 429PA</p>
-<p>Ardol V "the Blessed" von Gismar, 429PA - 451PA</p>
+<p><a href="Ardol V" class="internal-link">Ardol V "the Blessed" von Gismar</a>, 429PA - 451PA</p>
 <p>Gisling III von Gismar, 451PA - 460PA </p>
 <p>Tibor I "Strongarm" von Gismar, 460PA - 475PA</p>
 <p><a href="Marlina I" class="internal-link">Marlina I "the White Lady" von Gismar</a>, 475 - 504PA</p>
@@ -37,7 +37,7 @@
 <p>Ringil I  von Medlan, 622PA - 660PA </p>
 <p>Liara I von Gismar, 660PA - 664PA</p>
 
-<p><i>The House von Gismar, descended from the hero <a href="Gismar" class="internal-link">Gismar</a>, held the throne until Diedrik of Medlan usurped it in 589PA. The von Medlan ruled until Liara I restored the line in 660PA. Ardol V "the Blessed" was the first Gethric born King of Gisvale.</i></p>
+<p><i>The House von Gismar, descended from the hero <a href="Gismar" class="internal-link">Gismar</a>, held the throne until Diedrik of Medlan usurped it in 589PA. The von Medlan ruled until Liara I restored the line in 660PA. Ardol V "the Blessed" was the first Gethric born King of Gisvale, built the Cathedral of Giselstatt and instituted the Candleblade Honour.</i></p>
 
 <p><i>Hildegunde I, the daughter of Ardol I, was the first queen of Gisvale. Gisling I "Silverwing" took his name from a flying banner or a winged helm, and there was no magic in it. Ardol III earned the name Ogre Hammer in the wars against the ogres of the eastern foothills of the Kortopis, where he broke the Ogrelord Odyrzek Ironbelly. He was the fifth of the Warrior Kings, the first six rulers of Gisvale, and all three of his sons rose against him. Tibor I "Strongarm" was a warrior king. Gisdol II "Steelfinger" was known for an iron-fingered gauntlet or prosthetic. Marlina I "the White Lady" took no husband, was beloved for her devotion to her people and was known for her white garb, and her younger sister's son succeeded her as Ardol VI. Diedrik I and Ringil I were Lords of <a href="Medlan" class="internal-link">Medlan</a> who held the throne of Gisvale between 589PA and 660PA.</i></p>
 
@@ -58,7 +58,7 @@
 <p>Diedrik I "the Usurper" von Medlan, 579PA - 622PA</p>
 <p>Ringil I von Medlan, 622PA - 660PA</p>
 
-<p><i>Toskar, born Toskar Eisel, broke with Gisvale in 339PA and took the title Lord of the Highlands, which the throne of <a href="Korsfall" class="internal-link">Korsfall</a> held to be within his right since he did not call himself a king. His sons took the name of the realm as their own, and the house ruled the Highlands from Wormill Keep for over three centuries. Wartas I was named for his great uncle Wartas, who fell at the Battle of Unger Fields in 345PA, and earned the name "the Builder" for the work on Wormill Keep that the arcanist Fasimir the Great carried out in his service between 404PA and 425PA. Trebor I bore the name of Toskar's father, the Highland lord Trebor Eisel, and brought Bellhome under Medlan in 490PA. In 529PA Wartas II conquered Praum and its lands, the old capital of the Auguri Dominion, and the realm reached its greatest extent in the west.</i></p>
+<p><i>Toskar, born Toskar Eisel, broke with Gisvale in 339PA and took the title Lord of the Highlands, which the throne of <a href="Korsfall" class="internal-link">Korsfall</a> held to be within his right since he did not call himself a king. His sons took the name of the realm as their own, and the house ruled the Highlands from Wormill Keep for over three centuries. Wartas I was named for his great uncle Wartas, who fell at the Battle of Unger Fields in 345PA, and earned the name "the Builder" for the work on Wormill Keep that the arcanist Fasimir the Great carried out in his service between 404PA and 425PA, and he won the <a href="Red Mill War" class="internal-link">Red Mill War</a> against Gisvale in 417PA. Trebor I bore the name of Toskar's father, the Highland lord Trebor Eisel, and brought Bellhome under Medlan in 490PA. In 529PA Wartas II conquered Praum and its lands, the old capital of the Auguri Dominion, and the realm reached its greatest extent in the west.</i></p>
 
 <p><i>Diedrik I, the Lord of Wormill, supplanted Tibor II of <a href="Gisvale" class="internal-link">Gisvale</a> in 589PA. He and his son Ringil I were the only Lords of Medlan to wear a crown, and they are remembered as the Trout Kings after the trout in the arms of their house. Ringil I died in 660PA without a credible successor, and the line of Toskar died with him. The lands of <a href="Medlan" class="internal-link">Medlan</a> passed to the Crown with the union of 664PA and were broken up into the Duchies of Risfalt and Wargel in 682PA.</i></p>
 
@@ -69,10 +69,9 @@
 <p>Siegmar II von Weide, 301PA - 309PA</p>
 <p><a href="Thorsten I" class="internal-link">Thorsten I "the Sailor" von Weide</a>, 309PA - 341PA</p>
 <p>Wilhelm I von Weide, 341PA - 354PA</p><p><a href="Siegmar III" class="internal-link">Siegmar III von Weide</a>, 354PA - 382PA</p>
-<p>Torvald II "the Small" von Weide, 382PA - 407PA</p>
-<p>Siegmund I von Weide, 407PA - 412PA</p>
-<p>Thorsten II von Weide, 412PA - 432PA</p>
-<p>Siegmar IV von Weide, 432PA - 458PA</p>
+<p>Torvald II "the Small" von Weide, 382PA - 407PA</p><p><a href="Siegmund I" class="internal-link">Siegmund I von Weide</a>, 407PA - 412PA</p>
+<p><a href="Thorsten II" class="internal-link">Thorsten II von Weide</a>, 412PA - 428PA</p>
+<p><a href="Siegmar IV" class="internal-link">Siegmar IV "the Silver" von Weide</a>, 428PA - 458PA</p>
 <p>Siegmar V "the last Tree" von Weide, 458PA - 469PA</p>
 <p>Gernot I von Kor, 469PA - 480PA</p>
 <p>Karl I von Kor, 480PA - 499PA</p>
@@ -87,7 +86,7 @@
 
 <p><i>The von Weide ended with Siegmar V "the last Tree" in 469PA, and the von Kor line began with Gernot I.</i></p>
 
-<p><i>Torvald I kept the Auguric title of Lord all his life, and his son Siegmar I was the first of the house to be crowned King, in 288PA. Siegmar II died without sons, and his younger brother Thorsten I "the Sailor" opened the Trinmo to river trade and fleets, made the Berngrader Peace with the Ralfantites and brought the first Court Magus to Korsfall before he died of the Gilded Sickness. The name von Weide recalls Weidhill, the hill of willows from which the dynasty rose, and Torvald I was called the Tall for his height and the hill he ruled from. Torvald II "the Small" was a strong ruler, and the name refers to the young age at which he took the throne and above all to Torvald the Tall. Siegmar V was given the name "the last Tree" after his death, as the last ruler of the Willows. The von Kor were castellans of the von Weide and one of the emerging houses of the realm, with records going back to the middle of the 4th century. When Siegmar V died, his sons having died before him, Gernot I claimed that Siegmar had chosen him on his deathbed, a claim that is heavily debated and largely unverifiable. Karl II "The Seer King" was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true. Ulrike I "The Hazel Queen" was said to be the most beautiful woman in the lands of Trinmo and Mead, with hazel locks flowing down her shoulders.</i></p>
+<p><i>Torvald I kept the Auguric title of Lord all his life, and his son Siegmar I was the first of the house to be crowned King, in 288PA. Siegmar II died without sons, and his younger brother Thorsten I "the Sailor" opened the Trinmo to river trade and fleets, made the Berngrader Peace with the Ralfantites and brought the first Court Magus to Korsfall before he died of the Gilded Sickness. The name von Weide recalls Weidhill, the hill of willows from which the dynasty rose, and Torvald I was called the Tall for his height and the hill he ruled from. Torvald II "the Small" was a strong ruler, and the name refers to the young age at which he took the throne and above all to Torvald the Tall. Siegmund I was born unable to father children and died in the Trinwood in 412PA, hunting the witches he believed had cursed him. His brother Thorsten II was the first King of Korsfall to be baptised and died in a hunting accident. Siegmar IV was called "the Keen" in his lifetime, but posterity knows him as "the Silver" for the pfennigs of Drakesfall silver struck in his great expansion of the mints. Siegmar V was given the name "the last Tree" after his death, as the last ruler of the Willows. The von Kor were castellans of the von Weide and one of the emerging houses of the realm, with records going back to the middle of the 4th century. When Siegmar V died, his sons having died before him, Gernot I claimed that Siegmar had chosen him on his deathbed, a claim that is heavily debated and largely unverifiable. Karl II "The Seer King" was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true. Ulrike I "The Hazel Queen" was said to be the most beautiful woman in the lands of Trinmo and Mead, with hazel locks flowing down her shoulders.</i></p>
 <h3>Monarchs following the Union of Meadrath in 664PA.</h3>
 <small>664PA - present</small>
 <p>Gunther III von Kor and Liara I von Gismar, jointly, 664PA - 674PA</p>
