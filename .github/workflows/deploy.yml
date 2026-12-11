@@ -28,7 +28,7 @@ jobs:
           node -e '
             const fs = require("fs")
             const lock = JSON.parse(fs.readFileSync("quartz.lock.json", "utf8"))
-            for (const name of ["ignore-html-links", "wiki-theme"]) {
+            for (const name of ["ignore-html-links", "wiki-theme", "page-of-the-day"]) {
               const dir = process.env.GITHUB_WORKSPACE + "/.quartz-plugins/" + name
               lock.plugins[name] = { source: dir, resolved: dir, commit: "local" }
             }
@@ -52,6 +52,23 @@ jobs:
                   position: left
                   priority: 32
                   group: toolbar
+              # The Page of the day card in the right rail, after Graph view and Table of contents, before
+              # Backlinks (.docs/design-guide.md). Pages under `minWords` words, or in `exclude` (vault
+              # paths; a folder ends in /), are never picked.
+              - source: ${{ github.workspace }}/.quartz-plugins/page-of-the-day
+                enabled: true
+                options:
+                  minWords: 200
+                  exclude:
+                    - Changelog.md
+                    - Glossary.md
+                    - Dramatis Personae/Lists/
+                    - Statblocks for Pathfinder/
+                    - Cultures & Traditions/Languages (outdated + retired).md
+                    - Weather, Trade & Economy/Tradegood Hotspots (outdated).md
+                layout:
+                  position: right
+                  priority: 40
 
   deploy:
     needs: build

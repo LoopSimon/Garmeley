@@ -112,10 +112,10 @@ Link previews never open on touch.
 
 ## The page
 - **Shell at 1200 px and up**: the explorer drawer on the left (280 px), the article in the middle (at most 72
-  characters plus its infobox), a 300 px right rail with Graph view, Table of contents and Backlinks as cards, in that
-  order. The drawer and rail scroll on their own and stay put.
+  characters plus its infobox), a 300 px right rail with Graph view, Table of contents, Page of the day and Backlinks
+  as cards, in that order. The drawer and rail scroll on their own and stay put.
 - **800–1199 px**: no right rail; Table of contents moves to a fold under the page title (*On this page*, closed), and
-  Graph view and Backlinks come after the article.
+  Graph view, Page of the day and Backlinks come after the article, side by side. Under 800 px each takes its own row.
 - **Under 800 px**: a 56 px top bar (`surface-container`): menu button (opens the explorer as a modal drawer, Esc and
   a tap outside close it, focus is kept inside), the search bar across the spare room, *Find on this page*, sun/moon,
   the colour theme swatch. No wiki name (*Home* is the first breadcrumb) and no Reader mode. The article is full width.
@@ -191,6 +191,19 @@ Link previews never open on touch.
   `secondary`, links `outline-variant` at 35%, labels `on-surface-variant` 12 px. The expand button opens the global
   graph as a full-screen dialog (Esc closes). With `prefers-reduced-motion`, the layout settles without animating.
 - **Table of contents**: `h2` and `h3` only, 14 px; the section in view is bold with a 2 px `primary` bar on its left.
+- **Page of the day**: a card in the rail on every page that has one, with a different page every day, the same for
+  every reader on the same date, changing at the reader's midnight. The page's title as a link (16 px weight 600
+  `primary`, a link preview on hover), its section (the top folder) in 12 px `on-surface-variant`, then its first
+  paragraph of prose (or its `description` property) in 14 px `on-surface-variant`, at most four lines. Picked from
+  pages of at least 200 words (infobox included); never the home page, folder pages, protected or unlisted pages, or
+  the paths in the deploy's `exclude` list (Changelog, Glossary, the ruler lists, the Pathfinder statblocks, the two
+  pages marked outdated). A page
+  opts out with the property `page-of-the-day: false`, or in, whatever its length, with `page-of-the-day: true`.
+  To choose the page for a date, give that page the property `featured-on` with the date (`2026-12-12`, Obsidian's
+  Date type) or a list of dates: on those dates it is the page of the day, whatever its length, the exclude list or
+  `page-of-the-day: false` say; never on an unlisted or protected page. It shows once the vault backup has pushed and
+  the site has rebuilt (a few minutes). Two pages on one date: one of them wins, and the build log says so, with any
+  value that isn't a date.
 - **Backlinks**: a plain list of page titles with their folder in 12 px `on-surface-variant`; empty, it says *No other
   page links here.*
 - **Reader mode** hides the drawer and the rail and keeps the article where it was on the page.
@@ -252,6 +265,14 @@ embed's own job; the wiki adds nothing around it.
 - `.quartz-plugins/wiki-theme/`: the colour theme swatch and menu, the `<head>` script, the embed messages and Find
   on this page (`src/client.ts`, `src/find.ts`, `src/prescript.ts`, `src/shared.ts`, `src/hct.ts`, `src/style.css`;
   `node build.mjs` writes `dist/`, which is committed).
+- `.quartz-plugins/page-of-the-day/`: Page of the day, plain JavaScript with no build step (`dist/pick.js` which
+  pages qualify, which one each date gets and the excerpt; `dist/index.js` the transformer that stores each page's
+  excerpt and the emitter that writes `static/page-of-the-day.json`, the next 120 days' picks; `dist/client.js` the
+  browser side; `dist/components/index.js` the card; tests with `node --test test/`). Each page carries the picks for
+  the days around its build, so the card is right before the first paint; the JSON is only fetched when the site
+  hasn't been built for days. The deploy adds it to the right rail (priority 40, after Table of contents, before
+  Backlinks) with its `minWords` and `exclude` options, and pins it as for `ignore-html-links`. The card's styles are
+  in `custom.scss`, with the rail's other cards.
 - `.obsidian/snippets/grid.css` and `publish.css`: the layout blocks, kept the same as `custom.scss`.
 
 ## Checking a UI change

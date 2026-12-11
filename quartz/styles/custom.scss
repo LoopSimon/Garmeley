@@ -917,11 +917,12 @@ article::after {
 }
 
 // ------------------------------------------------------------
-// 8. Right rail: Graph view, Table of contents, Backlinks
-//    as cards
+// 8. Right rail: Graph view, Table of contents, Page of the day,
+//    Backlinks as cards
 // ------------------------------------------------------------
 .sidebar.right > .graph,
 .sidebar.right > .toc,
+.sidebar.right > .page-of-the-day,
 .sidebar.right > .backlinks {
   background: role(surface-container-low);
   border: 1px solid role(outline-variant);
@@ -992,6 +993,40 @@ article::after {
         border-left-color: role(primary);
       }
     }
+  }
+}
+
+// Page of the day (.quartz-plugins/page-of-the-day): the page's title as a card title, its
+// section, and its first sentences, at most four lines. Under the article on phones it takes a
+// row of its own, as Graph view does (sharing one with Backlinks leaves each 144 px at 375 px).
+.page-of-the-day {
+  @media all and ($mobile) {
+    flex-basis: 100%;
+  }
+  .page-of-the-day-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: role(primary);
+  }
+  .page-of-the-day-section {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: role(on-surface-variant);
+  }
+  .page-of-the-day-description {
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: role(on-surface-variant);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
+  }
+  p:empty {
+    display: none;
   }
 }
 
