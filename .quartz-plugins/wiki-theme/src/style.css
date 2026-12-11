@@ -405,7 +405,7 @@ article img:not(a img):not(button img) {
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: zoom-out;
+  cursor: pointer;
   outline: none;
   opacity: 0;
   transition:
@@ -435,6 +435,30 @@ article img:not(a img):not(button img) {
   box-shadow: var(--elev-2);
   scale: 0.97;
   transition: scale var(--dur-exit) var(--ease-exit);
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+/* Zoomed in: the picture at its zoomed size (set inline by lightbox.ts), the dialog scrolls and drag pans it.
+   margin: auto centres it while it is smaller than the window without cutting off its top or left once larger. */
+.wiki-lightbox.is-zoomed {
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.wiki-lightbox.is-zoomed .wiki-lightbox-img {
+  max-width: none;
+  max-height: none;
+  flex-shrink: 0;
+  margin: auto;
+  border-radius: 0;
+  cursor: zoom-out;
+}
+.wiki-lightbox.is-dragging,
+.wiki-lightbox.is-dragging .wiki-lightbox-img {
+  cursor: grabbing;
 }
 .wiki-lightbox[open],
 .wiki-lightbox[open]::backdrop {
