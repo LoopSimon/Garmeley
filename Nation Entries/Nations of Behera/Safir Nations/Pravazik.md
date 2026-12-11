@@ -44,7 +44,8 @@
     <img src="https://raw.githubusercontent.com/LoopSimon/Garmeley/refs/heads/main/Media/Flags/Pravazik_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
-<p> The Empire of Pravazik is one of the most populated nation states not just in Behera but all of Inara, although in modern days its influence is restricted to West of the Smaragd Sea.<br> Few trade flows out of the Jungle Empire, but reports of <a href="Orc" class="internal-link">qahori</a> and <a href="Elbae" class="internal-link">elbae</a> Sailors in the mythical Port of Niztapur have reached even the human nations of Ilrakhan. The capital of Pravazik, Niztapur, is the largest city in the known world with a population of ca 200.000 citizens.</p>
+<p>The Arishi Empire of Pravazik is the largest realm of the serpent like safir, the triumvirate of Yari that are held as its patrons within the <a href="Pravazik Pantheon" class="internal-link">Pravazik Pantheon</a> seek to dominate all others, and the authority of its chosen rulers is absolute under the holy moon, although in modern days its international influence is largely restricted to West of the Smaragd Sea.
+<br> Few trade flows out of the Jungle Empire, but reports of <a href="Orc" class="internal-link">qahori</a> and <a href="Elbae" class="internal-link">elbae</a> Sailors in the mythical Port of Niztapur have reached even the human nations of Ilrakhan. The capital of Pravazik, Niztapur, is one of the largest cities in the known world with a population of ca 200.000 citizens.</p>
 <h2>People of Interest</h2>
 
 Dhukra the Fallen Tear,
