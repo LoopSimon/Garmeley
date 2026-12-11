@@ -1,3 +1,4 @@
+<p>2026-12-11T1823 · <a href="Bassara" class="internal-link">Bassara</a></p>
 <p>2026-12-11T1817 · <a href="Niedrest" class="internal-link">Niedrest</a></p>
 <p>2026-12-11T1728 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-11T1707 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
@@ -77,7 +78,6 @@
 <p>2026-12-10T1532 · <a href="Rakhian Mythology" class="internal-link">Rakhian Mythology</a></p>
 <p>2026-12-10T1504 · <a href="Elven Dynasties" class="internal-link">Elven Dynasties</a></p>
 <p>2026-12-10T1503 · <a href="Rakhi-Meter Wars" class="internal-link">Rakhi-Meter Wars</a></p>
-<p>2026-12-10T1503 · <a href="Bassara" class="internal-link">Bassara</a></p>
 <p>2026-12-10T1502 · <a href="Palmunia" class="internal-link">Palmunia</a></p>
 <p>2026-12-10T1502 · <a href="Rakh" class="internal-link">Rakh</a></p>
 <p>2026-12-10T1333 · <a href="Ur" class="internal-link">Ur</a></p>
