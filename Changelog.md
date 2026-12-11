@@ -1,3 +1,4 @@
+<p>2026-12-11T1831 · <a href="Tal" class="internal-link">Tal</a></p>
 <p>2026-12-11T1831 · <a href="Liverleaf Amulet" class="internal-link">Liverleaf Amulet</a></p>
 <p>2026-12-11T1829 · <a href="Pale Censor" class="internal-link">Pale Censor</a></p>
 <p>2026-12-11T1829 · <a href="Lapis Lazuli of Azagon" class="internal-link">Lapis Lazuli of Azagon</a></p>
@@ -397,4 +398,3 @@
 <p>2026-11-18T2018 · <a href="Inive" class="internal-link">Inive</a></p>
 <p>2026-11-18T2018 · <a href="Kherova" class="internal-link">Kherova</a></p>
 <p>2026-11-18T2001 · <a href="Zondust" class="internal-link">Zondust</a></p>
-<p>2026-11-18T1924 · <a href="Seafoam Piercer" class="internal-link">Seafoam Piercer</a></p>
