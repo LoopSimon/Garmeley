@@ -1,5 +1,6 @@
+<p>2026-12-11T1646 · <a href="index" class="internal-link">index</a></p>
+<p>2026-12-11T1646 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-11T1645 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
-<p>2026-12-11T1645 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-11T1645 · <a href="Baldan" class="internal-link">Baldan</a></p>
 <p>2026-12-11T1645 · <a href="Vodal" class="internal-link">Vodal</a></p>
 <p>2026-12-11T1643 · <a href="Piar" class="internal-link">Piar</a></p>
@@ -16,7 +17,6 @@
 <p>2026-12-11T1521 · <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a></p>
 <p>2026-12-11T1509 · <a href="Fjorisjom Saga" class="internal-link">Fjorisjom Saga</a></p>
 <p>2026-12-11T1507 · <a href="Vihr" class="internal-link">Vihr</a></p>
-<p>2026-12-11T0140 · <a href="index" class="internal-link">index</a></p>
 <p>2026-12-11T0137 · <a href="Luna Minor" class="internal-link">Luna Minor</a></p>
 <p>2026-12-11T0132 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-11T0107 · <a href="Luna Major" class="internal-link">Luna Major</a></p>
