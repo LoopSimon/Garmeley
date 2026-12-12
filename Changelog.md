@@ -1,3 +1,7 @@
+<p>2026-12-12T0108 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
+<p>2026-12-12T0108 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
+<p>2026-12-12T0107 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
+<p>2026-12-12T0107 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
 <p>2026-12-12T0044 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-12T0044 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-12T0044 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
@@ -7,10 +11,7 @@
 <p>2026-12-12T0042 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-12T0041 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-12T0040 · <a href="Red Mill War" class="internal-link">Red Mill War</a></p>
-<p>2026-12-12T0040 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
-<p>2026-12-12T0040 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
 <p>2026-12-12T0040 · <a href="Ardol V" class="internal-link">Ardol V</a></p>
-<p>2026-12-12T0040 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
 <p>2026-12-11T2139 · <a href="Elbae" class="internal-link">Elbae</a></p>
 <p>2026-12-11T2139 · <a href="Vorellan War" class="internal-link">Vorellan War</a></p>
 <p>2026-12-11T2139 · <a href="Battvia" class="internal-link">Battvia</a></p>
@@ -307,7 +308,6 @@
 <p>2026-12-09T1646 · <a href="Ardol III" class="internal-link">Ardol III</a></p>
 <p>2026-12-09T1644 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
 <p>2026-12-09T1644 · <a href="Ginz" class="internal-link">Ginz</a></p>
-<p>2026-12-09T1640 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
 <p>2026-12-09T1638 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-07T1619 · <a href="Vihri" class="internal-link">Vihri</a></p>
 <p>2026-12-07T0109 · <a href="Altfeeld" class="internal-link">Altfeeld</a></p>
