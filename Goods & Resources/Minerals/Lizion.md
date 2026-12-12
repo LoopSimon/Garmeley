@@ -23,7 +23,7 @@
 <p>The stone holds radon in its cavities and is itself partly radioactive. Humans who work it sicken, with a dry cough, loosening teeth and a wasting that no healer can cure, and few last more than some years at the face. Drow and elves bear it far better, which is why the seams have rested largely in their hands.</p>
 
 
-<p>Lizion is found only in the shallow caves beneath eastern Behera, in the region where the magnetic field of the world is weakest (see <a href="Globus" class="internal-link">Globus</a>), and nearly all known seams lie under the lands of the <a href="Elbae" class="internal-link">Elbae Sultanate</a>. The seams are few, and what has been taken from them is mostly carved. The greatest masses of Lizion in the world are the sphinxes themselves, and these, being revered, are never sampled.</p>
+<p>Lizion is found only in the shallow caves beneath eastern Behera, in the region where the magnetic field of the world is weakest (see <a href="Inara" class="internal-link">Inara</a>), and nearly all known seams lie under the lands of the <a href="Elbae" class="internal-link">Elbae Sultanate</a>. The seams are few, and what has been taken from them is mostly carved. The greatest masses of Lizion in the world are the sphinxes themselves, and these, being revered, are never sampled.</p>
 
 <h2>Liz</h2>
 <p>The stone takes its name from Liz, whose children, in elven tradition, are the <a href="Sphinx" class="internal-link">Sphinxes of the deserts</a>. The old tales do not say who or what Liz was.</p>

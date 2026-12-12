@@ -1,5 +1,5 @@
 %%
-[[Globus]]
+[[Inara]]
 [[Luna Major]]
 [[Luna Minor]]
 [[Qalmyr]]
@@ -19,7 +19,7 @@
  </div>
  <div class="wiki-row">
  <strong>Distance</strong>
- <span>About 159 million km from the <a href="Globus" class="internal-link">Globus</a></span>
+ <span>About 159 million km from <a href="Inara" class="internal-link">Inara</a></span>
  </div>
  <div class="wiki-row">
  <strong>Apparent Width</strong>
@@ -31,7 +31,7 @@
  </div>
  <div class="wiki-row">
  <strong>Orbited by</strong>
- <span><a href="Globus" class="internal-link">Globus</a>, once in 400 days</span>
+ <span><a href="Inara" class="internal-link">Inara</a>, once in 400 days</span>
  </div>
  <hr class="wiki-hr">
  <div class="wiki-row">
@@ -44,12 +44,12 @@
  </div>
 </div>
 
-<p>The Sun is the star at the centre of the <a href="Inaran System" class="internal-link">Inaran System</a>, the solar system of the <a href="Globus" class="internal-link">Globus</a>, and the source of nearly all the light and warmth that the world receives. It is a G-type star that holds almost all of the mass of its system, and it formed about 4.6 billion years ago, some fifty million years before the Globus and a hundred million years before <a href="Luna Major" class="internal-link">Luna Major</a>.</p>
+<p>The Sun is the star at the centre of the <a href="Inaran System" class="internal-link">Inaran System</a>, the solar system of <a href="Inara" class="internal-link">Inara</a>, and the source of nearly all the light and warmth that the world receives. It is a G-type star that holds almost all of the mass of its system, and it formed about 4.6 billion years ago, some fifty million years before Inara and a hundred million years before <a href="Luna Major" class="internal-link">Luna Major</a>.</p>
 
 <h2>In the Sky</h2>
-<p>The Globus circles the Sun once in 400 days at an average distance of about 159 million km, on a slightly stretched path that carries it from about 151 million km at its nearest to about 167 million km at its farthest. From there the Sun is about half a degree wide, between 0.48 and 0.53 of a degree over the year, and the sunlight that reaches the world is weaker than it might be, so that the thick air of the Globus has to do much of the work of keeping the world warm. At present the world is nearest to the Sun in the southern summer, which is why the south has short, fierce summers and long cold winters. Because the Globus moves faster when it is near the Sun, the equinoxes do not cut the year into even halves: the half that holds the southern summer runs about 187 days, and the half that holds the northern summer about 213 (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>). The Sun itself turns once in about 25 days at its equator. Dark spots now and then mark its face, changing shape as they drift across it in about two weeks.</p>
+<p>Inara circles the Sun once in 400 days at an average distance of about 159 million km, on a slightly stretched path that carries it from about 151 million km at its nearest to about 167 million km at its farthest. From there the Sun is about half a degree wide, between 0.48 and 0.53 of a degree over the year, and the sunlight that reaches the world is weaker than it might be, so that the thick air of Inara has to do much of the work of keeping the world warm. At present the world is nearest to the Sun in the southern summer, which is why the south has short, fierce summers and long cold winters. Because Inara moves faster when it is near the Sun, the equinoxes do not cut the year into even halves: the half that holds the southern summer runs about 187 days, and the half that holds the northern summer about 213 (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>). The Sun itself turns once in about 25 days at its equator. Dark spots now and then mark its face, changing shape as they drift across it in about two weeks.</p>
 
-<p>Twice a year, half a year apart, a small black disc crosses the face of the Sun. It is <a href="Dorcas" class="internal-link">Dorcas</a>, a giant world that circles the Sun far inside the path of the Globus, and each of its seasons lasts about three weeks. It can be seen with the bare eye whenever the Sun is dim enough to look at, at sunrise and sunset or through haze. <a href="Thecla" class="internal-link">Thecla</a> crosses in the same seasons at the very edge of sight, and <a href="Severil" class="internal-link">Severil</a>, if it exists, only through a telescope.</p>
+<p>Twice a year, half a year apart, a small black disc crosses the face of the Sun. It is <a href="Dorcas" class="internal-link">Dorcas</a>, a giant world that circles the Sun far inside the path of Inara, and each of its seasons lasts about three weeks. It can be seen with the bare eye whenever the Sun is dim enough to look at, at sunrise and sunset or through haze. <a href="Thecla" class="internal-link">Thecla</a> crosses in the same seasons at the very edge of sight, and <a href="Severil" class="internal-link">Severil</a>, if it exists, only through a telescope.</p>
 <p>Luna Major is smaller than the Sun in the sky, about two thirds of its width, and so it can never cover it. The world knows annular eclipses only, in which a bright ring is left around the dark moon. The Sun also hides the stars that stand near it. The brightest of them, <a href="Sarhen" class="internal-link">Sarhen</a>, is lost in the Sun's glare for about forty days of every year, and its return at dawn marks the turn of the year, while the North Star <a href="Malham" class="internal-link">Malham</a> is never lost.</p>
 
 <h2>In Culture</h2>

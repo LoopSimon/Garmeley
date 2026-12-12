@@ -436,7 +436,7 @@
             <div class="timeline-item" data-date="324PA">Arester betrays Kerlaes and lays siege to Gullspire</div>
             <div class="timeline-item" data-date="325PA">The comets of the Tis return and are seen over the following years, the years in which Ralzig writes the Ordered Heavens; <br>Tar-Rugin unites the Northern Opmani and begins the construction of Proske, first mention of the united Ruginë Principality</div>
             <div class="timeline-item" data-date="327PA">The United Forces of Arester and Urland conquer Kerlaes, Kerlan nobility and resistance flees into the southern  Wilderness</div>
-            <div class="timeline-item" data-date="328PA">Ralzig, a Gethric Minister, writes the Ordered Heavens, the Globus-centred Cosmology that will hold the schools of the west for nearly six centuries</div>
+            <div class="timeline-item" data-date="328PA">Ralzig, a Gethric Minister, writes the Ordered Heavens, Inara-centred Cosmology that will hold the schools of the west for nearly six centuries</div>
             <div class="timeline-item" data-date="329PA">Sultan Lizun declares the Doctrine of Elbae Exceptionalism</div>
             <div class="timeline-item" data-date="330PA">Berngrader Peace: Thorsten I of Korsfall ends the rising of the Ralfantites in the Drakeshills, and their leader, the wizard Kanman Goldbeard, becomes the first Court Magus of Korsfall;<br>The first All-Crowns horse race is held under Thorsten I near Lake Rog, east of Korsfall</div>
             <div class="timeline-item" data-date="331PA">Karajal founds the School of Insight at Alparak</div>
@@ -539,7 +539,7 @@
             <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends</div>
             <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos</div>
             <div class="timeline-item" data-date="496PA">Red Pestilence spreads throughout Ilrakhan;<br>Ras Martis III refuses to quarantine the cities of southern Vihr</div>
-            <div class="timeline-item" data-date="497PA">Gahenna of Jiravid writes On the Wheeling of the Globus, the first known account of a Globus that circles the Sun, which finds no following;<br>The Thuni Narzoi of Bethun begin crossing the Heroes Grave and make first contact with the Senso of southern Peadyr</div>
+            <div class="timeline-item" data-date="497PA">Gahenna of Jiravid writes On the Wheeling of the Globus, the first known account of a world that circles the Sun, which finds no following;<br>The Thuni Narzoi of Bethun begin crossing the Heroes Grave and make first contact with the Senso of southern Peadyr</div>
 			<div class="timeline-item" data-date="498PA">After a period of instability, Versil of Rassel is declared new King of Urland </div>
             <div class="timeline-item" data-date="499PA">Ogrelords splinter;<br>The royal court of Weadland moves to Grisden, where it stays until the Baeling conquest;<br>Death of Valund Baeling, his son Erik I becomes King of the Bay</div>
             <div class="timeline-item" data-date="501PA">Death of Ras Martis III "the Unlucky", whose four heirs had died of the Red Pestilence, End of the House of Zav in Vihr;<br>Kasimir I "the Elder", Var of Szievek, becomes the first Ras of the House of Szinmo and is crowned with the Sapphire Band</div>

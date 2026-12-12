@@ -44,7 +44,7 @@
 <p>Jiravid literally translates to "Glorious Jir" and was named after the founder of the first great elven Dynasty, Jir. Before Jirs conquests and union of the elven Tomb Cities it was known as Farzirash.</p>  
   
 
-<p>The astronomer <a href="Gahenna" class="internal-link">Gahenna</a> lived and worked in the city in the 5th and 6th centuries PA, among the old temple records of Farzirash, and wrote there the first known account of a Globus that travels around the Sun (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>).</p>
+<p>The astronomer <a href="Gahenna" class="internal-link">Gahenna</a> lived and worked in the city in the 5th and 6th centuries PA, among the old temple records of Farzirash, and wrote there the first known account of a world that travels around the Sun (see <a href="History of Astronomy" class="internal-link">History of Astronomy</a>).</p>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="jiravid.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 <small><i>Jiravid at Night</i></small>
 </div>

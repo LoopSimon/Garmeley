@@ -2,13 +2,13 @@
 [[Ilrakhan]]
 [[Behera]]
 [[Nirydia]]
-[[Globus]]
+[[Inara]]
 [[The New World]]
 [[Ziflis Trade]]
 [[Mistspires]]
 [[Trinmo]]
 %%
-<p>Nirakhera, more commonly called the Old World, is the largest continental landmass on <a href="Globus" class="internal-link">Inara</a>. It is made up of the continents of <a href="Ilrakhan" class="internal-link">Ilrakhan</a>, <a href="Nirydia" class="internal-link">Nirydia</a> and <a href="Behera" class="internal-link">Behera</a>, together with the great northern island of <a href="Trykkerog" class="internal-link">Trykkerog</a>, which is generally counted as part of Ilrakhan. The large islands of Durennis and <a href="Il Haena" class="internal-link">Il-Haena</a> are sometimes counted as subcontinents of their own, though Il-Haena traditionally belongs to Behera.</p>
+<p>Nirakhera, more commonly called the Old World, is the largest continental landmass on <a href="Inara" class="internal-link">Inara</a>. It is made up of the continents of <a href="Ilrakhan" class="internal-link">Ilrakhan</a>, <a href="Nirydia" class="internal-link">Nirydia</a> and <a href="Behera" class="internal-link">Behera</a>, together with the great northern island of <a href="Trykkerog" class="internal-link">Trykkerog</a>, which is generally counted as part of Ilrakhan. The large islands of Durennis and <a href="Il Haena" class="internal-link">Il-Haena</a> are sometimes counted as subcontinents of their own, though Il-Haena traditionally belongs to Behera.</p>
 
 <h2>Name</h2>
 <p>Nirakhera is the oldest known name for the landmass as a whole. It was first used by the sailors of the <a href="Ziflis Trade" class="internal-link">Ziflis</a> route, whose lanes bind Behera and Nirydia to Ilrakhan, and it joins parts of the names of all three lands into one. In scholarly circles the landmass is also called Behero-Ilrakhnir, a more recent coinage of the geographers.</p>

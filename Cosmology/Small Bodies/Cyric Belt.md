@@ -18,7 +18,7 @@
  </div>
  <div class="wiki-row">
  <strong>Lies Between</strong>
- <span><a href="Globus" class="internal-link">Inara</a> and <a href="Palam" class="internal-link">Palam</a></span>
+ <span><a href="Inara" class="internal-link">Inara</a> and <a href="Palam" class="internal-link">Palam</a></span>
  </div>
  <div class="wiki-row">
  <strong>Bodies</strong>
@@ -38,7 +38,7 @@
  </div>
 </div>
 
-<p>The Cyric Belt is a broad ring of stony and metal bodies that circles <a href="The Sun" class="internal-link">the Sun</a> between <a href="Globus" class="internal-link">Inara</a> and <a href="Palam" class="internal-link">Palam</a>, about two to three and a half times as far from the Sun as Inara. It holds countless bodies, from grains of dust to a single small world about 350 km across, yet all of them together weigh only about a fiftieth of <a href="Luna Major" class="internal-link">Luna Major</a>. None of them can be seen with the bare eye, and in 927PA no one on Inara knows that the belt exists. Its pieces are familiar to everyone all the same. Most of the shooting stars seen outside the yearly Nights of the Fallen come from it, as do nearly all the stones and iron that fall from the sky.</p>
+<p>The Cyric Belt is a broad ring of stony and metal bodies that circles <a href="The Sun" class="internal-link">the Sun</a> between <a href="Inara" class="internal-link">Inara</a> and <a href="Palam" class="internal-link">Palam</a>, about two to three and a half times as far from the Sun as Inara. It holds countless bodies, from grains of dust to a single small world about 350 km across, yet all of them together weigh only about a fiftieth of <a href="Luna Major" class="internal-link">Luna Major</a>. None of them can be seen with the bare eye, and in 927PA no one on Inara knows that the belt exists. Its pieces are familiar to everyone all the same. Most of the shooting stars seen outside the yearly Nights of the Fallen come from it, as do nearly all the stones and iron that fall from the sky.</p>
 
 <h2>Formation</h2>
 <p>The Cyric Belt is what remains of a world that never formed. When the <a href="Inaran System" class="internal-link">Inaran System</a> was young, the stony bodies in this part of the disc around the Sun should have gathered into a planet. Instead <a href="Vodal" class="internal-link">Vodal</a> drifted outward through the region early in its life and stirred them, so that they struck one another too fast to merge and broke apart. Most of the original material was thrown out of the belt altogether. Some of it fell on Inara and its moon during the Great Bombardment, about 3.9 billion years ago, while the rest was lost to the outer system.</p>

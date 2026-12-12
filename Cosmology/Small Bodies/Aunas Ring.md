@@ -41,7 +41,7 @@
  </div>
 </div>
 
-<p>The Aunas Ring is a broad belt of icy bodies that circles <a href="The Sun" class="internal-link">the Sun</a> at the edge of the <a href="Inaran System" class="internal-link">Inaran System</a>, around and beyond <a href="Vodal" class="internal-link">Vodal</a>, between about 4.5 and 8 billion km from the Sun. It is far larger than the <a href="Cyric Belt" class="internal-link">Cyric Belt</a> and holds far more. Thousands of frozen bodies over 100 km across circle in it beside countless smaller ones, while the greatest of them all is <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>
+<p>The Aunas Ring is a broad belt of icy bodies that circles <a href="The Sun" class="internal-link">the Sun</a> at the edge of the <a href="Inaran System" class="internal-link">Inaran System</a>, around and beyond <a href="Vodal" class="internal-link">Vodal</a>, between about 4.5 and 8 billion km from the Sun. It is far larger than the <a href="Cyric Belt" class="internal-link">Cyric Belt</a> and holds far more. Thousands of frozen bodies over 100 km across circle in it beside countless smaller ones, while the greatest of them all is <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. In 927PA no one on <a href="Inara" class="internal-link">Inara</a> knows of it.</p>
 
 <h2>Nature</h2>
 <p>The bodies of the ring are mixtures of rock and ice. Their water ice is as hard as stone in that cold. Frosts of nitrogen, methane and carbon monoxide cover their surfaces, darkened and reddened over the ages by the faint sunlight. Out here the Sun is no more than a very bright star, and its warmth is almost nothing.</p>

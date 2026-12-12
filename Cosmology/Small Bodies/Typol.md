@@ -31,7 +31,7 @@
  <img src="Typol.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
-<p>Typol is a small, rust-red body about 1,000 km across that circles <a href="The Sun" class="internal-link">the Sun</a> on the loneliest path of any known body of the <a href="Inaran System" class="internal-link">Inaran System</a>. It is round like a world, though far too small to be counted among the seven worlds, and its path carries it farther out than any of them. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>
+<p>Typol is a small, rust-red body about 1,000 km across that circles <a href="The Sun" class="internal-link">the Sun</a> on the loneliest path of any known body of the <a href="Inaran System" class="internal-link">Inaran System</a>. It is round like a world, though far too small to be counted among the seven worlds, and its path carries it farther out than any of them. In 927PA no one on <a href="Inara" class="internal-link">Inara</a> knows of it.</p>
 
 <h2>Path</h2>
 <p>The path of Typol is stretched far beyond that of any world. At its nearest it comes within about 9.7 billion km of the Sun, more than twice as far out as <a href="Vodal" class="internal-link">Vodal</a>, and at its farthest it swings out to about 142 billion km, and Typol receives only about a four-thousandth of the light that falls on Inara.</p> One round takes about 10,500 years. In 927PA it is drifting slowly inward, toward the nearest part of its path. Even from there the Sun is only a brilliant star, and Typol receives a few thousandths of the light that falls on Inara.</p>
