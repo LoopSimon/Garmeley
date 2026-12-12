@@ -1,4 +1,4 @@
-<p>2026-12-12T1554 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
+<p>2026-12-12T1555 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
 <p>2026-12-12T1518 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
 <p>2026-12-12T1518 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-12T1517 · <a href="Medlan" class="internal-link">Medlan</a></p>
