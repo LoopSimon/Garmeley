@@ -221,6 +221,45 @@ body {
   border-radius: 4px;
 }
 
+// Skip to content: the first Tab stop on every page (put first in <body> by the wiki-theme plugin, src/a11y.ts).
+// Off screen, but still read out, until it has the focus; then a pill at the top left, over the phone's top bar.
+.wiki-skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: role(surface-container-highest);
+  color: role(on-surface);
+  box-shadow: var(--elev-2);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transform: translateY(calc(-100% - 16px));
+  &:focus,
+  &:focus-visible {
+    transform: none;
+    border-radius: 999px; // the focus ring follows the pill, not the 4 px above
+  }
+  &:hover {
+    color: role(on-surface);
+    text-decoration: underline;
+  }
+}
+// What it moves the focus to: the article column (tabindex -1, so not a Tab stop). It is not a control, so no ring,
+// and on phones it lands below the 56 px top bar.
+main[tabindex="-1"] {
+  scroll-margin-top: 64px;
+  &:focus {
+    outline: none;
+  }
+}
+
 article {
   font-size: 17px;
   line-height: 1.6;
@@ -375,6 +414,7 @@ hr {
 
 // ------------------------------------------------------------
 // 4. Toolbar: search bar, sun/moon, colour theme, reader mode
+//    (their titles and pressed states: the wiki-theme plugin's src/a11y.ts)
 // ------------------------------------------------------------
 // One row the width of the drawer: the search bar takes what the 40 px icon buttons leave, 4 px apart, so the row
 // never runs past the drawer's edge (Quartz's own 8 px gaps and a fixed-width bar did: 261 px in 240).
@@ -447,10 +487,51 @@ button.readermode {
     background: color-mix(in srgb, #{role(on-surface)} 8%, transparent);
   }
 }
-// Reader mode on: a pressed toggle.
-:root[reader-mode="on"] button.readermode {
+// Reader mode on: a pressed toggle, with a tick as well as the fill (never colour alone). aria-pressed is set by the
+// wiki-theme plugin (src/a11y.ts); the root attribute keeps the look right before its script has run.
+:root[reader-mode="on"] button.readermode,
+button.readermode[aria-pressed="true"] {
+  position: relative;
   background: role(secondary-container);
   & svg { fill: role(on-secondary-container); }
+  &::after {
+    content: "✓";
+    position: absolute;
+    right: 1px;
+    bottom: 1px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: role(on-secondary-container);
+    color: role(secondary-container);
+    font-family: var(--bodyFont);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 14px;
+    text-align: center;
+  }
+}
+// Reader mode fades the drawer and the rail out (Quartz shows them again on hover). Show them while the keyboard focus
+// is in them too, so a focused control, Reader mode's own button included, is never invisible.
+:root[reader-mode="on"] .sidebar:focus-within {
+  opacity: 1;
+}
+
+// Touch: every toolbar control gets a 44 px hit area (the colour theme and Find buttons do in the plugin's CSS).
+@media (pointer: coarse) {
+  button.darkmode,
+  button.readermode {
+    width: 44px;
+    height: 44px;
+  }
+  .search > .search-button {
+    height: 44px;
+  }
+  .explorer button.mobile-explorer {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+  }
 }
 
 // Search dialog
@@ -1160,6 +1241,12 @@ article::after {
   }
   .explorer .mobile-explorer svg {
     stroke: role(on-surface);
+  }
+  // Quartz reserves 34px even for the 44px menu button. Keep its hit area clear of Search.
+  @media (pointer: coarse) {
+    .sidebar.left .explorer {
+      flex: 0 0 44px;
+    }
   }
   .explorer .explorer-content {
     background: role(surface-container-low);
