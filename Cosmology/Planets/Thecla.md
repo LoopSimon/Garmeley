@@ -25,10 +25,10 @@
  </div>
  <div class="wiki-row">
  <strong>Mass</strong>
- <span>About 19 times the Globus</span>
+ <span>About 19 times Inara</span>
  </div>
  <div class="wiki-row">
- <strong>Seen from the Globus</strong>
+ <strong>Seen from Inara</strong>
  <span>A tiny dark dot crossing the Sun,<br>at the edge of sight</span>
  </div>
  <div class="wiki-row">
@@ -44,9 +44,9 @@
 	<img src="Thecla.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 
-<p>Thecla is a world that circles <a href="The Sun" class="internal-link">the Sun</a> just outside the path of <a href="Dorcas" class="internal-link">Dorcas</a>. It is the second of the Sun's worlds that can be seen from the <a href="Globus" class="internal-link">Globus</a>, but only barely, and for most of history it was not certain that it could be seen at all. Its name is Cyracli, given to a smaller dot beside Dorcas that a few watchers of <a href="Cyraclion" class="internal-link">Cyraclion</a> claimed to see. The astronomers of <a href="Reanport" class="internal-link">Reanport</a> confirmed it as a body in 893PA.</p>
+<p>Thecla is a world that circles <a href="The Sun" class="internal-link">the Sun</a> just outside the path of <a href="Dorcas" class="internal-link">Dorcas</a>. It is the second of the Sun's worlds that can be seen from <a href="Inara" class="internal-link">Inara</a>, but only barely, and for most of history it was not certain that it could be seen at all. Its name is Cyracli, given to a smaller dot beside Dorcas that a few watchers of <a href="Cyraclion" class="internal-link">Cyraclion</a> claimed to see. The astronomers of <a href="Reanport" class="internal-link">Reanport</a> confirmed it as a body in 893PA.</p>
 
-<p>Thecla lies about 7.2 million km from the Sun and completes its year in a little under four days. It is about 43,000 km across, nearly three times the width of the Globus, and about nineteen times its mass. It is the bare core of a giant world. Whatever air it once had was stripped away by the Sun, leaving a ball of rock and metal whose day side glows with heat.</p>
+<p>Thecla lies about 7.2 million km from the Sun and completes its year in a little under four days. It is about 43,000 km across, nearly three times the width of Inara, and about nineteen times its mass. It is the bare core of a giant world. Whatever air it once had was stripped away by the Sun, leaving a ball of rock and metal whose day side glows with heat.</p>
 
 <h2>In the Sky</h2>
 <p>Thecla circles in the same plane as Dorcas and <a href="Severil" class="internal-link">Severil</a>, so it crosses the Sun in the same two seasons, centred on the same days. Its seasons are shorter, about twelve days each, and bring about three crossings, one every four days, each lasting up to three hours. On the Sun it is a dot about a thirtieth of the Sun's width and a fifth of the width of Dorcas, right at the limit of what the bare eye can make out. In the middle days of a season, at a dim sunrise or sunset, a sharp-eyed watcher may now and then see it beside Dorcas or alone on the Sun.</p>

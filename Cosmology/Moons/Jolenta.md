@@ -37,7 +37,7 @@
  </div>
 </div>
 
-<p>Jolenta is the companion of <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. At about 2,000 km across it is two fifths of Agia's width, so large beside it that the two circle a point in the empty space between them, and they are better called a double world than a world and its moon. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>
+<p>Jolenta is the companion of <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. At about 2,000 km across it is two fifths of Agia's width, so large beside it that the two circle a point in the empty space between them, and they are better called a double world than a world and its moon. In 927PA no one on <a href="Inara" class="internal-link">Inara</a> knows of it.</p>
 
 <p>The two circle each other at about 50,000 km, once in about nine days. Each always turns the same face to the other, so that Jolenta hangs still in the sky of one side of Agia, never rising or setting, while from the other side of Agia it is never seen at all.</p>
 

@@ -200,36 +200,52 @@ https://github.com/rose-pine/rose-pine-theme
 
 
 /* =========================================
-   1. MAIN GRID SYSTEM
+   0. LAYOUT TOKENS (Garmeley blocks)
+   Mirrors quartz/styles/custom.scss, section 12 ("Layout blocks").
+   On the Quartz wiki the --md-sys-color-* roles exist and win. In Obsidian
+   and Obsidian Publish they do not, so each token falls back to the
+   Minimal Rose Pine variables defined above. Declared on body so that
+   --bg1, --ui1 and the rest, which Minimal sets on body / .theme-dark,
+   are visible here in both light and dark.
    ========================================= */
-.grid-2x2 {
-    display: grid !important;
-    grid-template-columns: 1fr 1fr !important;
-    gap: 1rem 1rem !important;
-    grid-auto-rows: minmax(100px, auto) !important;
+body {
+    --gl-card-bg: var(--md-sys-color-surface-container-low, var(--bg1));
+    --gl-box-bg: var(--md-sys-color-surface-container-high, var(--ui1));
+    --gl-line: var(--md-sys-color-outline-variant, var(--ui3));
+    --gl-marker: var(--md-sys-color-outline, var(--tx3));
+    --gl-text: var(--md-sys-color-on-surface, var(--text-normal));
+    --gl-text-muted: var(--md-sys-color-on-surface-variant, var(--tx1));
+    --gl-accent: var(--md-sys-color-primary, var(--tx1));
+    --gl-r-card: var(--r-card, 16px);
+    --gl-r-box: var(--r-box, 12px);
 }
 
-.grid-item {
-    background-color: var(--bg1);
-    border: 1px solid var(--tx3);
-    border-radius: 8px;
-    padding: 1rem;
+/* =========================================
+   1. MAIN GRID SYSTEM
+   ========================================= */
+.grid-2x2,
+.grid-2x4 {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 16px !important;
+    grid-auto-rows: minmax(100px, auto) !important;
+    margin: 1.5em 0;
+}
+
+.grid-item,
+.grid-item-uncentered {
+    background-color: var(--gl-card-bg);
+    border: 1px solid var(--gl-line);
+    border-radius: var(--gl-r-card);
+    padding: 16px;
     height: 100%;
-    
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
 .grid-item-uncentered {
-    background-color: var(--bg1);
-    border: 1px solid var(--tx3);
-    border-radius: 8px;
-    padding: 1rem;
-    height: 100%;
-    
-    display: flex;
-    flex-direction: column;
     justify-content: flex-start;
 }
 
@@ -242,12 +258,12 @@ https://github.com/rose-pine/rose-pine-theme
 
 .span-col-2-single-block {
     grid-column: span 2;
-    display: flex !important; 
+    display: flex !important;
     flex-direction: column !important;
     justify-content: start !important;
     align-items: stretch !important;
     margin-top: 0 !important;
-    padding: 1.5rem !important;
+    padding: 20px 24px !important;
     height: auto !important;
 }
 
@@ -261,7 +277,7 @@ https://github.com/rose-pine/rose-pine-theme
 .dual-column-grid {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 1rem 1rem !important;
+    gap: 16px !important;
     position: relative;
     align-items: stretch;
     width: 100%;
@@ -274,26 +290,35 @@ https://github.com/rose-pine/rose-pine-theme
     top: 0;
     bottom: 0;
     width: 1px;
-    background-color: var(--tx3);
+    background-color: var(--gl-line);
     transform: translateX(-50%);
 }
 
 .dual-column-grid > div:first-child {
-    padding-right: 1rem;
-    margin-right: 1rem;
+    padding-right: 16px;
+    margin-right: 16px;
 }
 
 .dual-column-grid > div:last-child {
-    padding-left: 1rem !important;
+    padding-left: 16px !important;
 }
 
-/* Helper to remove top margin from first headers in columns */
+/* Helper to remove top margin from first headers in cards and columns */
 .dual-column-grid h3:first-child,
 .dual-column-grid h4:first-child,
+.grid-item h2:first-child,
+.grid-item-uncentered h2:first-child,
 .grid-item h3:first-child,
-.grid-item h4:first-child {
+.grid-item h4:first-child,
+.grid-item-uncentered h3:first-child,
+.grid-item-uncentered h4:first-child {
     margin-top: 0 !important;
     padding-top: 0 !important;
+}
+
+.grid-item h3,
+.grid-item-uncentered h3 {
+    font-size: 16px;
 }
 
 .v-center {
@@ -304,8 +329,8 @@ https://github.com/rose-pine/rose-pine-theme
 }
 
 /* Prevent print/pdf breaks inside elements */
-.dual-column-grid p, 
-.dual-column-grid h2, 
+.dual-column-grid p,
+.dual-column-grid h2,
 .dual-column-grid h3 {
     break-inside: avoid;
     page-break-inside: avoid;
@@ -316,98 +341,117 @@ https://github.com/rose-pine/rose-pine-theme
    ========================================= */
 .wiki-infobox {
     float: right;
-    clear: right; 
+    clear: right;
     width: 300px;
-    margin: 0 0 1rem 1.5rem;
-    background-color: var(--bg1);
-    border: 1px solid var(--tx3);
-    padding: 1rem;
-    border-radius: 6px;
-    font-size: 0.9em;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+    margin: 0 0 16px 24px;
+    background-color: var(--gl-card-bg);
+    border: 1px solid var(--gl-line);
+    border-radius: var(--gl-r-card);
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.45;
+    box-shadow: none;
 }
 
 .wiki-infobox h4 {
     margin-top: 0 !important;
-    font-size: 1.1em;
+    font-size: 16px;
     text-align: center;
 }
 
+.wiki-infobox img {
+    max-width: 100%;
+    margin: 4px 0 12px;
+    border-radius: var(--gl-r-box);
+}
+
+.wiki-infobox p {
+    margin: 4px 0;
+}
+
 .wiki-header {
-    margin-top: 0 !important;
-    margin-bottom: 0.75rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid var(--tx3);
+    margin: 0 0 12px !important;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gl-line);
     text-align: center;
-    font-size: 1.1em;
-    font-weight: bold;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--gl-text);
 }
 
 .wiki-row {
     display: flex;
     justify-content: space-between;
-	align-items: flex-start;
-	gap: 1rem;
-    margin-bottom: 0.4rem;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 6px;
+    padding-bottom: 0;
     border-bottom: none !important;
-    padding-bottom: 0.2rem;
 }
 
 .wiki-row:last-child {
-    border-bottom: none;
     margin-bottom: 0;
 }
 
 .wiki-row strong {
     flex: 0 0 auto;
-    white-space: nowrap; 
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gl-text-muted);
 }
 
 /* The Value (Right Side) */
-.wiki-row span, 
+.wiki-row span,
 .wiki-row a {
     flex: 1;
     text-align: right;
     overflow-wrap: break-word;
 }
 
+hr.wiki-hr,
 .wiki-hr {
     border: 0;
     height: 1px;
-    background: var(--tx3);
-    margin: 0.5rem 0;
-    opacity: 0.5;
+    background: var(--gl-line);
+    margin: 10px 0;
+    opacity: 1;
 }
 
-.grid-item img, 
+.grid-item img,
+.grid-item-uncentered img,
 .wiki-image {
     width: 100%;
     height: auto;
     object-fit: cover;
     display: block;
-    margin: 0 !important;
-    border-radius: 8px;
-    margin-bottom: 0.75rem;
+    margin: 0 0 12px !important;
+    border-radius: var(--gl-r-box);
 }
 
 /* =========================================
    4. GENERAL CONTENT & LISTS
    ========================================= */
+.grid-item p,
+.grid-item-uncentered p {
+    margin: 4px 0;
+}
+
 /* Default list styling for non-timeline lists */
 .grid-item ul:not(.timeline-list) {
-    margin-left: -1rem;
-    padding-left: 0;
-    margin-top: 0.5rem;
+    padding-left: 1.2em;
+    margin: 8px 0 0;
 }
 
 .grid-item li {
-    margin-bottom: 0.25rem;
-    color: var(--text-normal);
+    margin-bottom: 4px;
+    color: var(--gl-text);
 }
 
 /* Default marker color for normal lists */
 .grid-item li::marker {
-    color: var(--tx3);
+    color: var(--gl-marker);
 }
 
 /* =========================================
@@ -418,28 +462,29 @@ https://github.com/rose-pine/rose-pine-theme
 .timeline-list {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;      /* Space between rows */
-    margin-top: 1rem;
+    gap: 8px;         /* Space between rows */
+    margin-top: 16px;
 }
 
 /* The row (formerly <li>) */
 .timeline-item {
     display: grid;
     grid-template-columns: 80px 1fr; /* 80px for date, rest for text */
-    gap: 1rem;        /* Gap between date and text */
+    gap: 16px;        /* Gap between date and text */
     align-items: baseline; /* Aligns text with the date properly */
-    
+
     /* Text Styling */
-    color: var(--text-normal);
-    line-height: 1.4;
+    color: var(--gl-text);
+    line-height: 1.45;
 }
 
 /* The Date (Generated from the attribute) */
 .timeline-item::before {
     content: attr(data-date);
     text-align: right;
-    font-weight: bold;
-    color: var(--color-orange, #d4af37);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--gl-accent);
     white-space: nowrap;
 }
 
@@ -466,71 +511,84 @@ h1, h2 {
     display: grid !important;
     grid-template-columns: 1fr 1fr !important; /* Forces 2 equal columns */
     width: 100%;
-    border-top: 1px solid var(--tx3);
-    margin-top: 0.5rem;
+    border: 1px solid var(--gl-line);
+    border-radius: var(--gl-r-box);
+    overflow: hidden;
+    margin-top: 8px;
 }
 
 /* The headers (Belligerents, Commanders, etc.) */
 .battle-header {
     grid-column: 1 / -1 !important; /* Spans ALL columns */
-    background-color: var(--bg2); /* Use a darker/lighter bg or a specific hex like #b0c4de for wiki-blue */
-    font-weight: bold;
+    background-color: var(--gl-box-bg);
+    color: var(--gl-text);
+    font-weight: 600;
     text-align: center;
-    padding: 4px 0;
-    border-bottom: 1px solid var(--tx3);
-    font-size: 0.9em;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--gl-line);
+    font-size: 13px;
 }
 
 /* The Left Side (e.g., Allies) */
 .battle-col-left {
-    border-right: 1px solid var(--tx3); /* Vertical divider line */
-    padding: 8px;
-    font-size: 0.85em;
-    vertical-align: top;
+    border-right: 1px solid var(--gl-line); /* Vertical divider line */
+    padding: 8px 10px;
+    font-size: 13px;
 }
 
 /* The Right Side (e.g., Enemies) */
 .battle-col-right {
-    padding: 8px;
-    font-size: 0.85em;
-    vertical-align: top;
+    padding: 8px 10px;
+    font-size: 13px;
 }
 
 /* Fix for lists/links inside the box */
 .battle-col-left ul, .battle-col-right ul {
-    margin: 0; 
-    padding-left: 0; 
+    margin: 0;
+    padding-left: 0;
     list-style: none;
 }
 
 /* =========================================
    8. RESPONSIVE / MOBILE
    ========================================= */
-@media (max-width: 900px){
-    .grid-2x2 {
+@media (max-width: 900px) {
+    .grid-2x2,
+    .grid-2x4 {
         grid-template-columns: 1fr !important;
-        gap: 0.5rem !important;
+        gap: 12px !important;
         grid-auto-rows: auto !important;
     }
 
-    .grid-item {
+    .grid-item,
+    .grid-item-uncentered {
         height: auto !important;
-        padding: 0.5rem !important;
+        padding: 12px !important;
     }
 
     .dual-column-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr !important;
         align-items: start;
     }
-    
+
+    .dual-column-grid::after {
+        display: none;
+    }
+
     .dual-column-grid > div:first-child {
         border-right: none;
         padding-right: 0;
-        border-bottom: 1px solid var(--tx3);
-        padding-bottom: 1rem;
+        margin-right: 0;
+        border-bottom: 1px solid var(--gl-line);
+        padding-bottom: 16px;
+    }
+
+    .dual-column-grid > div:last-child {
+        padding-left: 0 !important;
     }
 
     .span-col-2,
+    .span-col-2-single-block,
     .span-row-2 {
         grid-column: auto / auto !important;
         grid-row: auto / auto !important;
@@ -539,6 +597,6 @@ h1, h2 {
     .wiki-infobox {
         float: none;
         width: 100%;
-        margin: 1rem 0;
+        margin: 16px 0;
     }
 }

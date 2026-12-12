@@ -1,5 +1,5 @@
 %%
-[[Globus]]
+[[Inara]]
 [[Luna Major]]
 [[Luna Minor]]
 [[The Sun]]
@@ -9,7 +9,7 @@
  <h4 class="wiki-header">Luna Obscura</h4>
  <div class="wiki-row">
  <strong>Orbits</strong>
- <span><a href="The Sun" class="internal-link">The Sun</a>, in step with <a href="Globus" class="internal-link">Inara</a></span>
+ <span><a href="The Sun" class="internal-link">The Sun</a>, in step with <a href="Inara" class="internal-link">Inara</a></span>
  </div>
  <div class="wiki-row">
  <strong>Distance</strong>
@@ -29,7 +29,7 @@
  </div>
 </div>
 
-<p>Luna Obscura is a small rock that shares the path of <a href="Globus" class="internal-link">Inara</a> around <a href="The Sun" class="internal-link">the Sun</a> and seems to circle the world, although it is no true moon. It is only about 150 m across, and in 927PA no one on Inara knows of it.</p>
+<p>Luna Obscura is a small rock that shares the path of <a href="Inara" class="internal-link">Inara</a> around <a href="The Sun" class="internal-link">the Sun</a> and seems to circle the world, although it is no true moon. It is only about 150 m across, and in 927PA no one on Inara knows of it.</p>
 
 <h2>Path</h2>
 <p>Luna Obscura goes round the Sun in the same 400 days as Inara, on a path a little more stretched and slightly tilted. For part of the year it runs a little ahead of the world and closer to the Sun, for the rest a little behind and farther out. Seen from Inara, it therefore traces a wide loop around the world once a year, never closer than about 6 million km, ten times the distance of <a href="Luna Major" class="internal-link">Luna Major</a>, and never farther than about 15 million km. At that distance the pull of Inara is far too weak to hold it. It is the Sun that steers it, while Inara only keeps it near.</p>

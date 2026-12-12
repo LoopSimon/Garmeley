@@ -7,11 +7,11 @@
         <div class="timeline-list">
 	        <div class="timeline-item" data-date="4.6B BA">The Sun forms from a cloud of gas and dust, ringed by a disc whose inner part is tilted steeply and rich in carbon;<br>Dorcas and the giant that will become Thecla drift inward through the tilted inner disc, while Severil forms from the carbon dust nearest the Sun</div>
 	        <div class="timeline-item" data-date="4.57B BA">A sister star of the Sun's birth cluster passes close to the young system and lifts the frozen body Typol onto a vast, lonely path far beyond the Aunas Ring</div>
-	        <div class="timeline-item" data-date="4.55B BA">The Planet Inara forms in the outerdisc, and Palam beyond it</div>
+	        <div class="timeline-item" data-date="4.55B BA">The Planet Inara forms in the outer disc</div>
 	        <div class="timeline-item" data-date="4.5B BA">Another young world strikes Inara a glancing blow, and Luna Major gathers from the rock thrown out</div>
 	        <div class="timeline-item" data-date="4.45B BA">The crust of Inara cools, and its first seas condense from the steam of the young world, swelled by water from icy bodies falling in from the outer disc</div>
 	        <div class="timeline-item" data-date="4.4B BA">The heat of the Sun strips Thecla of its air, leaving the bare core of a giant</div>
-	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it</div>
+	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it; behind it, Palam gathers from the icy bodies flung back in its wake</div>
 	        <div class="timeline-item" data-date="4.2B BA">Luna Major, born close above Inara, draws slowly outward, while the day of Inara, only a few hours long at first, lengthens as the moon recedes</div>
 	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons, of which only Piar survives; Guasa and the inner Abdiesi later gather from the debris, and Guasa drifts outward until it falls into step with Piar</div>
 	        <div class="timeline-item" data-date="3.9B BA">The Great Bombardment: bodies thrown loose from both belts by the drift of Vodal pound Inara and Luna Major for some hundred million years, leaving great basins on the face of the moon</div>
@@ -44,7 +44,7 @@
 	        <div class="timeline-item" data-date="100000BA">Earliest evidence for upright Bihra in southern Nirydia</div>
 	        <div class="timeline-item" data-date="75000BA">The Tis, a comet, breaks apart as it nears the world and its main body strikes the far side of Luna Major; the Tisrock hits in Aisligos, The Age of Roil ends in Aisligos and the land rests</div>
 	        <div class="timeline-item" data-date="50000BA">Birth of the Alder in Aisligos, start of the Aldercycle</div>
-	        <div class="timeline-item" data-date="40000BA">Humans can be found everywhere in Inara, colonization of the Hykmar, Zefellis and Sirenna.</div>
+	        <div class="timeline-item" data-date="40000BA">Humans can be found everywhere in Nirakhera, colonization of the Hykmar, Zefellis and Sirenna.</div>
 	        <div class="timeline-item" data-date="35000BA">Approximate dating for the murals on the Spire of On</div>
 		    <div class="timeline-item" data-date="33000BA">Trogg cultures begin settling around the Terem Zal, entering Torpor</div>
 			<div class="timeline-item" data-date="32000BA">First Evidence of Proto-Mogyri Shroombondage in the Drizan Jungle </div>
@@ -436,7 +436,7 @@
             <div class="timeline-item" data-date="324PA">Arester betrays Kerlaes and lays siege to Gullspire</div>
             <div class="timeline-item" data-date="325PA">The comets of the Tis return and are seen over the following years, the years in which Ralzig writes the Ordered Heavens; <br>Tar-Rugin unites the Northern Opmani and begins the construction of Proske, first mention of the united Ruginë Principality</div>
             <div class="timeline-item" data-date="327PA">The United Forces of Arester and Urland conquer Kerlaes, Kerlan nobility and resistance flees into the southern  Wilderness</div>
-            <div class="timeline-item" data-date="328PA">Ralzig, a Gethric Minister, writes the Ordered Heavens, the Globus-centred Cosmology that will hold the schools of the west for nearly six centuries</div>
+            <div class="timeline-item" data-date="328PA">Ralzig, a Gethric Minister, writes the Ordered Heavens, Inara-centred Cosmology that will hold the schools of the west for nearly six centuries</div>
             <div class="timeline-item" data-date="329PA">Sultan Lizun declares the Doctrine of Elbae Exceptionalism</div>
             <div class="timeline-item" data-date="330PA">Berngrader Peace: Thorsten I of Korsfall ends the rising of the Ralfantites in the Drakeshills, and their leader, the wizard Kanman Goldbeard, becomes the first Court Magus of Korsfall;<br>The first All-Crowns horse race is held under Thorsten I near Lake Rog, east of Korsfall</div>
             <div class="timeline-item" data-date="331PA">Karajal founds the School of Insight at Alparak</div>
@@ -470,6 +470,7 @@
             <div class="timeline-item" data-date="383PA">The Fellows of the Dancing Flame propagate Gethricism militarily in Cevolis</div>
             <div class="timeline-item" data-date="384PA">League of Lords becomes the Honoured Assembly</div>
             <div class="timeline-item" data-date="385PA">The Alliance of the Old Moon, now lead by Kamer of the New Fire, attack Timoq and reconquer it from elven rule,as the Sultanate is unable to effectively respond due to the Crisis of the Golden Throne.</div>
+            <div class="timeline-item" data-date="387PA">Barons War in Korsfall, put down by the regent Dagrin "Longhand"; Castle Eisfal is given to a Vogt of the Crown</div>
             <div class="timeline-item" data-date="388PA">Wrath of Isara hits Sertovis & Othirdon, <br>Begin of the Age of Disgrace for the Empire of Aerlan;<br>Death of Ras Zervind II, his son Boris I "the Pious" becomes Ras of Vihr at the age of fifteen</div>
 			<div class="timeline-item" data-date="390PA">The majority of Korsfall is now Gethric, as is Gisvale; <br>the kings of Korsfall soon take Gethric oaths after their coronations and cathedrals to the Candleflame are built</div>
             <div class="timeline-item" data-date="392PA">Approximate first Inamid Council of the Zreni Vannsi in north-eastern Trykkerog</div>
@@ -480,20 +481,22 @@
 			<div class="timeline-item" data-date="402PA">First Leveli-Shirin War ends in stalemate on the Mondi River;<br>Natan X "Irontail" begins the Natani military reforms</div>  
             <div class="timeline-item" data-date="403PA">Crisis of the Golden Throne ends</div>
             <div class="timeline-item" data-date="404PA">First Korre of Vignasoya is declared;<br>The arcanist Fasimir the Great enters the service of the Lords of Medlan and raises the river bridge of Wormill Keep</div>
-            <div class="timeline-item" data-date="407PA">Death of Ras Boris I "the Pious", his son Jasper III becomes Ras of Vihr</div>  
+            <div class="timeline-item" data-date="405PA">Death of Dagrin "Longhand", Marshal of the Crown and founder of the House von Suld</div>
+            <div class="timeline-item" data-date="407PA">Death of Ras Boris I "the Pious", his son Jasper III becomes Ras of Vihr;<br>Death of Torvald II "the Small" of Korsfall, his son Siegmund I becomes King</div>
 			<div class="timeline-item" data-date="410PA">The Conclave of 410 canonises Melmer of Uhl & Tronos of the Veil</div>
             <div class="timeline-item" data-date="411PA">The Town of Jallbreg is founded at the Hagshorn by bykmali and vihri merchants and adventurers, among them Sir Espir of the Oathhills;<br>Karrod, the red Omen Star, flares in the night sky above Qa; the Qahori later remember it as the beginning of Zolra's whispering</div>
+            <div class="timeline-item" data-date="412PA">Siegmund I of Korsfall rides into the Trinwood with the Pale Fellows to "break the Woods" and dies there on the twentieth day, his brother Thorsten II becomes King;<br>Thorsten II becomes the first King of Korsfall to be baptised, together with his household and much of the Rhilmer nobility</div>
             <div class="timeline-item" data-date="413PA">Wars of Qahori Subjugation begin;<br>Second Leveli-Shirin War begins, the Twintail crosses the Mondi at the Tiachen Bridge</div>  
             <div class="timeline-item" data-date="414PA">Fall of the Onari Empire;<br>Battle of the Rimagna Valley</div>  
-            <div class="timeline-item" data-date="415PA">Rise of Khan Odovo in Nirydia;<br>Battle of the Hazen River</div>  
+            <div class="timeline-item" data-date="415PA">Rise of Khan Odovo in Nirydia;<br>Battle of the Hazen River;<br>Red Mill War between Medlan and Gisvale begins over the lands west of the Alb River</div>
 			<div class="timeline-item" data-date="416PA">Second Leveli-Shirin War ends, the southern armies of Levelix surrender and General Hinseou presents his Iril to Natan X "Irontail"</div>  
-			<div class="timeline-item" data-date="417PA">Construction of Fort Nutun on the Hazen River begins</div>  
+			<div class="timeline-item" data-date="417PA">Construction of Fort Nutun on the Hazen River begins;<br>Third battle of Red Mill: Barella Gutslag of Medlan slays Eolter "the Fox", Medlan holds the lands west of the Alb and the Red Mill War ends</div>
             <div class="timeline-item" data-date="418PA">The Hold of Fogor-Kol begins to rapidly expand in the beheri underlands</div>
             <div class="timeline-item" data-date="419PA">The Beast of Errel emerges as the first recorded member of the Zuzka</div>
             <div class="timeline-item" data-date="422PA">Fogor-Kol and Avdan-Kol ally and divide the central beheri underlands between them;<br>Death of Natan X "Irontail", Late Natani Decline begins in the Twintail Imperium</div>  
             <div class="timeline-item" data-date="423PA">Despot Hargio takes leadership of the beheri ocean Krestasi after the fall of the Onari Empire</div>
-            <div class="timeline-item" data-date="427PA">Following nearly 3 decades of death, the Empire of Vanpur collapses under the plague, splintering into numerous island kingdoms and city states</div>
-            <div class="timeline-item" data-date="428PA">Ralond of Erbil defeats Vulg</div>
+            <div class="timeline-item" data-date="427PA">Following nearly 3 decades of death, the Empire of Vanpur collapses under the plague, splintering into numerous island kingdoms and city states;<br>Proclamation of 427: Thorsten II binds Korsfall and its vassals to the rites of the Church, the du Jera of Dirneux refuse to honour it</div>
+            <div class="timeline-item" data-date="428PA">Ralond of Erbil defeats Vulg;<br>Thorsten II of Korsfall dies in a hunting accident, his son Siegmar IV "the Silver" becomes King</div>
             <div class="timeline-item" data-date="429PA">Ardol V "the Blessed" von Gismar becomes the first Gethric born King of Gisvale;<br>Augurism and turvik paganism are dwindling as Gethricism is now the predominant religion in Meadland</div>
             <div class="timeline-item" data-date="430PA">1st Vihri-Leoki War breaks out</div>
             <div class="timeline-item" data-date="431PA">Dwarven warriors attack drow settlements and threaten connecting caves between Fogor and Elbae underland territory</div>
@@ -501,16 +504,16 @@
             <div class="timeline-item" data-date="433PA">The Omna of Ekkam retakes the Ganoa Valley from Azuvke and founds Jink on Lake Ganoa</div>
             <div class="timeline-item" data-date="434PA">Battle of the Dim Shades, Stanisław zi Usily, Var of Opuzna and called the Rambreaker, defeats the Leoki host;<br>1st Vihri-Leoki War ends in Leoki defeat, <br>Conquest of Volazc and the northern lands of Leok</div>
             <div class="timeline-item" data-date="438PA">Death of Ras Jasper III, his son Martis I becomes Ras of Vihr</div>  
-			<div class="timeline-item" data-date="439PA">Sultan Irater I organizes the Golden Dusk as the official guardians of the Paragon Tombs amidst the 1st underwar</div>
+			<div class="timeline-item" data-date="439PA">Sultan Irater I organizes the Golden Dusk as the official guardians of the Paragon Tombs amidst the 1st underwar;<br>Ardol V "the Blessed" of Gisvale makes the pilgrimage to Holy Iztaw by the Pilgrims Path</div>
             <div class="timeline-item" data-date="441PA">Vihr declares the remnants of Wermia de jure under her protection, establishing Nuv Werm</div>
-            <div class="timeline-item" data-date="445PA">The Church of Faigin is officially created from the Motherly Priesthood in Richelet</div>
+            <div class="timeline-item" data-date="445PA">The Church of Faigin is officially created from the Motherly Priesthood in Richelet;<br>Silver is found at Drakesfall in the Drakeshills and struck into the pfennigs of Siegmar IV</div>
             <div class="timeline-item" data-date="446PA">The Conclave of 446 canonises Ralond the Scaleslayer & Berengar Starknife</div>
             <div class="timeline-item" data-date="450PA">Death of Ras Martis I, his son Martis II becomes Ras of Vihr</div>  
 			<div class="timeline-item" data-date="451PA">The Kingdom of Tur Filash is almost destroyed in the Crisis of the 4th Period;<br>Siegmar IV of Korsfall almost drowns in Lake Rog, and the Stagshelm of the von Weide is lost</div>
             <div class="timeline-item" data-date="454PA">Arester is defeated and conquered at the end of the Unification Wars, <br>Golden Age of Urland begins</div>
             <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr</div>
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
-            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova</div>
+            <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova;<br>Siegmar IV "the Silver" of Korsfall dies of the Gilded Sickness, his son Siegmar V becomes King</div>
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
             <div class="timeline-item" data-date="465PA">Valund Baeling defeats King Sweyn of Grelm at the Battle of Assafurd, unites the Lords of Melmers Bay and declares himself King of the Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>
             <div class="timeline-item" data-date="466PA">The Seventeen Sons of Gav raise the Eye of Zuhur on Gavivag Isle, only the youngest, Miodas, survives the casting</div>
@@ -536,7 +539,7 @@
             <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends</div>
             <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos</div>
             <div class="timeline-item" data-date="496PA">Red Pestilence spreads throughout Ilrakhan;<br>Ras Martis III refuses to quarantine the cities of southern Vihr</div>
-            <div class="timeline-item" data-date="497PA">Gahenna of Jiravid writes On the Wheeling of the Globus, the first known account of a Globus that circles the Sun, which finds no following;<br>The Thuni Narzoi of Bethun begin crossing the Heroes Grave and make first contact with the Senso of southern Peadyr</div>
+            <div class="timeline-item" data-date="497PA">Gahenna of Jiravid writes On the Wheeling of the Globus, the first known account of a world that circles the Sun, which finds no following;<br>The Thuni Narzoi of Bethun begin crossing the Heroes Grave and make first contact with the Senso of southern Peadyr</div>
 			<div class="timeline-item" data-date="498PA">After a period of instability, Versil of Rassel is declared new King of Urland </div>
             <div class="timeline-item" data-date="499PA">Ogrelords splinter;<br>The royal court of Weadland moves to Grisden, where it stays until the Baeling conquest;<br>Death of Valund Baeling, his son Erik I becomes King of the Bay</div>
             <div class="timeline-item" data-date="501PA">Death of Ras Martis III "the Unlucky", whose four heirs had died of the Red Pestilence, End of the House of Zav in Vihr;<br>Kasimir I "the Elder", Var of Szievek, becomes the first Ras of the House of Szinmo and is crowned with the Sapphire Band</div>

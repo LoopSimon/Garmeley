@@ -2,8 +2,12 @@
 // embeds. Runs once per full page load; Quartz's "nav" event fires after every page change, the first one included.
 import { DEFAULT_SEED, ROLES, schemeFromSeed } from "./hct";
 import { CACHE_KEY, MODE_KEY, applyVars, modeShowing, readCache, type Cache, type Vars } from "./shared";
+import { installA11y } from "./a11y";
 import "./find";
 import "./lightbox";
+
+// Skip to content, named landmarks, Reader mode's and sun/moon's pressed state (a11y.ts).
+installA11y(document);
 
 /** The globe editor's presets (src/shared/theme-prefs.ts), in its order. */
 const PRESETS: { name: string; seed: string }[] = [
@@ -211,7 +215,8 @@ const buildMenu = (root: HTMLElement): void => {
 };
 
 // ── Embeds: send the wiki's theme to globe and timeline embeds (message format: the editor's
-//    docs/obsidian-theme.md). Only colours are sent; each embed checks them and keeps what its URL pins. ──
+//    docs/wiki-theme.md, Flanz1/world-globe-embed). Only colours are sent; each embed checks them and keeps what its
+//    URL pins. ──
 const themeMessage = () => {
   const cs = getComputedStyle(document.documentElement);
   const role = (name: string) => cs.getPropertyValue(`--md-sys-color-${name}`).trim();

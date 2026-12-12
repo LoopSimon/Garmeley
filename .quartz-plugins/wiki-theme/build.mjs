@@ -1,5 +1,6 @@
 // Builds dist/ from src/: the two browser scripts are bundled (esbuild) into strings on the component, the way
-// Quartz's own components carry theirs. Run with `node build.mjs` from a folder where esbuild resolves.
+// Quartz's own components carry theirs. Run with `node build.mjs` from a folder where esbuild resolves, then
+// `node --test test/` (the tests check that dist/ was built from the current src/ too).
 import { build } from "esbuild"
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
@@ -67,6 +68,8 @@ const findParts = [
         class: "wiki-find-input",
         placeholder: "Find on this page",
         "aria-label": "Find on this page",
+        // Also its accessible description: how to reach the browser's own find (src/find-keys.ts).
+        title: "Press Ctrl+F (⌘F) again for your browser's own find",
         autocomplete: "off",
         autocapitalize: "off",
         spellcheck: false,

@@ -34,7 +34,7 @@
  <img src="Guasa.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
-<p>Guasa is a moon of <a href="Vodal" class="internal-link">Vodal</a> and the most restless body in the <a href="Inaran System" class="internal-link">Inaran System</a>, a world of rock about 2,500 km across whose volcanoes never fall silent. Its surface is painted purple, pink and green by what they throw out. In 927PA no one on <a href="Globus" class="internal-link">Inara</a> knows of it.</p>
+<p>Guasa is a moon of <a href="Vodal" class="internal-link">Vodal</a> and the most restless body in the <a href="Inaran System" class="internal-link">Inaran System</a>, a world of rock about 2,500 km across whose volcanoes never fall silent. Its surface is painted purple, pink and green by what they throw out. In 927PA no one on <a href="Inara" class="internal-link">Inara</a> knows of it.</p>
 
 <h2>Orbit</h2>
 <p>Guasa circles Vodal at about 285,000 km, once in about a day, between the small inner moons of the Abdiesi and the path of <a href="Piar" class="internal-link">Piar</a>. It goes round exactly twice for every round of Piar. Because the two meet again and again at the same points of their paths, their pulls on each other add up instead of cancelling out, and they keep both paths slightly stretched. Like Piar, Guasa always turns the same face toward Vodal.</p>

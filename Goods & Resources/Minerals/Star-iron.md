@@ -5,7 +5,7 @@
 [[Arvid Svaryxa]]
 %%
 
-<p>Star-iron is iron that falls from the sky. It reaches <a href="Globus" class="internal-link">Inara</a> in meteorites, lumps of metal that survive their fiery fall through the air, and it is nearly pure iron mixed with nickel. Since it needs no smelting and can be worked by hammering alone, it was the first iron that any people used. It is rare, and through all of history it has been prized above common iron and often above gold.</p>
+<p>Star-iron is iron that falls from the sky. It reaches <a href="Inara" class="internal-link">Inara</a> in meteorites, lumps of metal that survive their fiery fall through the air, and it is nearly pure iron mixed with nickel. Since it needs no smelting and can be worked by hammering alone, it was the first iron that any people used. It is rare, and through all of history it has been prized above common iron and often above gold.</p>
 
 <h2>Origin</h2>
 <p>Star-iron comes from the <a href="Cyric Belt" class="internal-link">Cyric Belt</a>, the ring of stony and metal bodies between Inara and <a href="Palam" class="internal-link">Palam</a>. In the first ages of the <a href="Inaran System" class="internal-link">Inaran System</a> some bodies there grew large enough to melt, so that their iron sank to their hearts while stone gathered around it. Later collisions broke them apart and scattered their iron hearts as fragments, some of which, after ages of circling the Sun, fall to Inara.</p>

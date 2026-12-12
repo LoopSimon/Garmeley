@@ -1,0 +1,40 @@
+name: Wiki design checks
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/design.yml"
+      - ".docs/design-guide.md"
+      - ".quartz-plugins/wiki-theme/**"
+      - ".obsidian/snippets/grid.css"
+      - "publish.css"
+      - "quartz/styles/custom.scss"
+
+permissions:
+  contents: read
+
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .docs/design-guide.md
+            .obsidian/snippets/grid.css
+            publish.css
+            .quartz-plugins/wiki-theme/
+            quartz/styles/custom.scss
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Check the theme plugin used by Pages
+        working-directory: .quartz-plugins/wiki-theme
+        run: |
+          npm install --no-save --no-audit --no-fund --ignore-scripts esbuild@0.28.2 preact@10.29.8
+          node build.mjs
+          git diff --exit-code -- dist/
+          npm test
