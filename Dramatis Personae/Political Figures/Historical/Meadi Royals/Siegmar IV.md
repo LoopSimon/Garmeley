@@ -6,7 +6,7 @@
 
 <h2>Early Life and Accession</h2>
 
-<p>Siegmar was born around 409PA, the son of Thorsten II, and was baptised with his father around 412PA, when he was only three years old. He was the first King of Korsfall to be raised in the Gethric faith from childhood. He came to the throne in 428PA at about nineteen years of age, after his father was killed in a hunting accident, and with it he inherited his father's quarrel with the entrenched lords of the High Meadi, above all the du Jera of <a href="Dirneux" class="internal-link">Dirneux</a>.</p>
+<p>Siegmar was born around 409PA, the son of Thorsten II, and was baptised with his father around 412PA, when he was only three years old. He was the first King of Korsfall to be raised in the Gethric faith from childhood. When Siegmar came to the throne in 428PA at about nineteen years of age, after his father was killed in a hunting accident, he inherited his father's quarrel with the entrenched lords of the High Meadi, above all the powerful du Jera of <a href="Dirneux" class="internal-link">Dirneux</a>.</p>
 
 <h2>The Mints of Siegmar</h2>
 
