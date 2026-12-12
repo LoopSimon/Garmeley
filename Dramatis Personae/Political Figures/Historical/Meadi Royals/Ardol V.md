@@ -22,4 +22,4 @@
 
 <p>Ardol died in 451PA and was followed by Gisling III. His cathedral, his gifts to the Church and his pilgrimage made him the model of a Gethric king in Gisvale, while the Candleblade Honour is still remembered among the Gismer.</p>
 
-<p>The Rhilmer historian Martin Venar judged him in the third tome of his <i>Historiae Meadiae</i>: "Ardol gave the Church his silver, his roads and his own feet as far as Iztaw. To the Candleblades he gave something less easily counted: a door out of the hangman's reach, and through it walked saints and scoundrels in roughly equal number."</p>
+<p>The Rhilmer historian Martin Venar judged him in the third tome of his <i>Historiae Meadiae</i>: "Ardol gave the Church his silver, his roads and his own feet as far as Iztaw. He made the Candleblades a door out of the hangman's reach, and through it walked saints and scoundrels in roughly equal number."</p>
