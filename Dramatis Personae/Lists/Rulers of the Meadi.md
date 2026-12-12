@@ -27,7 +27,7 @@
 <p>Gisdol I von Gismar, 410PA - 429PA</p>
 <p><a href="Ardol V" class="internal-link">Ardol V "the Blessed" von Gismar</a>, 429PA - 451PA</p>
 <p>Gisling III von Gismar, 451PA - 460PA </p>
-<p>Tibor I "Strongarm" von Gismar, 460PA - 475PA</p>
+<p><a href="Tibor I" class="internal-link">Tibor I "Strongarm" von Gismar</a>, 460PA - 475PA</p>
 <p><a href="Marlina I" class="internal-link">Marlina I "the White Lady" von Gismar</a>, 475 - 504PA</p>
 <p>Ardol VI von Gismar, 504PA - 520PA</p>
 <p>Gisdol II  "Steelfinger" von Gismar, 520PA - 558PA</p>
@@ -39,7 +39,7 @@
 
 <p><i>The House von Gismar, descended from the hero <a href="Gismar" class="internal-link">Gismar</a>, held the throne until Diedrik of Medlan usurped it in 589PA. The von Medlan ruled until Liara I restored the line in 660PA. Ardol V "the Blessed" was the first Gethric born King of Gisvale, built the Cathedral of Giselstatt and instituted the Candleblade Honour.</i></p>
 
-<p><i>Hildegunde I, the daughter of Ardol I, was the first queen of Gisvale. Gisling I "Silverwing" took his name from a flying banner or a winged helm, and there was no magic in it. Ardol III earned the name Ogre Hammer in the wars against the ogres of the eastern foothills of the Kortopis, where he broke the Ogrelord Odyrzek Ironbelly. He was the fifth of the Warrior Kings, the first six rulers of Gisvale, and all three of his sons rose against him. Tibor I "Strongarm" was a warrior king. Gisdol II "Steelfinger" was known for an iron-fingered gauntlet or prosthetic. Marlina I "the White Lady" took no husband, was beloved for her devotion to her people and was known for her white garb, and her younger sister's son succeeded her as Ardol VI. Diedrik I and Ringil I were Lords of <a href="Medlan" class="internal-link">Medlan</a> who held the throne of Gisvale between 589PA and 660PA.</i></p>
+<p><i>Hildegunde I, the daughter of Ardol I, was the first queen of Gisvale. Gisling I "Silverwing" took his name from a flying banner or a winged helm, and there was no magic in it. Ardol III earned the name Ogre Hammer in the wars against the ogres of the eastern foothills of the Kortopis, where he broke the Ogrelord Odyrzek Ironbelly. He was the fifth of the Warrior Kings, the first six rulers of Gisvale, and all three of his sons rose against him. Tibor I "Strongarm" was a warrior king and, by the tales, an accursed mage, whose red left arm gave him his name. He won the <a href="War of the Bulls" class="internal-link">War of the Bulls</a> in Weadland for Queen Zoete van Dir in 472PA and died of the curse later called the Red Bane. Gisdol II "Steelfinger" was known for an iron-fingered gauntlet or prosthetic. Marlina I "the White Lady" took no husband, was beloved for her devotion to her people and was known for her white garb, and her younger sister's son succeeded her as Ardol VI. Diedrik I and Ringil I were Lords of <a href="Medlan" class="internal-link">Medlan</a> who held the throne of Gisvale between 589PA and 660PA.</i></p>
 
 <h3>Lords of Medlan, from the founding of the realm.</h3>
 <small>339PA - 660PA</small>
