@@ -517,13 +517,13 @@
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
             <div class="timeline-item" data-date="465PA">Valund Baeling defeats King Sweyn of Grelm at the Battle of Assafurd, unites the Lords of Melmers Bay and declares himself King of the Bay;<br>Natan XII prohibits Bigronism in Jorvistan</div>
             <div class="timeline-item" data-date="466PA">The Seventeen Sons of Gav raise the Eye of Zuhur on Gavivag Isle, only the youngest, Miodas, survives the casting</div>
-			<div class="timeline-item" data-date="467PA">Jorvi Freedom War begins</div>  
+			<div class="timeline-item" data-date="467PA">Jorvi Freedom War begins;<br>Floris II, the last King of Weadland of the main van Raal line, dies, and the War of the Bulls breaks out between the van Dir and the van Wout;<br>Tibor I "Strongarm" of Gisvale defeats Medlan at the Battle of Olmentree, takes Hadmar II hostage and wins his Lupine Cloak</div>
 			<div class="timeline-item" data-date="469PA">Death of Siegmar V "the last Tree", the last of the House von Weide; <br>Gernot I von Kor takes the throne of Korsfall</div>
             <div class="timeline-item" data-date="470PA">Empire of Pravazik is formed around the Bay of Arishi on the ruins of the Great Rite of Pra and the Diacor Empire</div>
-            <div class="timeline-item" data-date="471PA">Second Council of Volazc, <br>Kherova declares independence from Iztaw, <br>Archbishop Adzul becomes Patriarch Adzul I as the Kethric Schism is completed</div>
-            <div class="timeline-item" data-date="472PA">Kastock and the jarls of the eastern shore of Melmers Bay swear to Valund Baeling</div>
+            <div class="timeline-item" data-date="471PA">Second Council of Volazc, <br>Kherova declares independence from Iztaw, <br>Archbishop Adzul becomes Patriarch Adzul I as the Kethric Schism is completed;<br>Tibor I "Strongarm" of Gisvale allies with Zoete van Dir, betrothing his daughter Sabina to her son Gjisbrecht</div>
+            <div class="timeline-item" data-date="472PA">Kastock and the jarls of the eastern shore of Melmers Bay swear to Valund Baeling;<br>Tibor I "Strongarm" relieves Laakburg and defeats the van Wout at Sorfeld and Grisden Fields, where Gerrit van Wout falls;<br>Zoete van Dir is confirmed as the first Queen of Weadland</div>
             <div class="timeline-item" data-date="473PA">Siege of Sulbra-Kol begins</div>
-			<div class="timeline-item" data-date="475PA">Marlina I "the White Lady" becomes Queen of Gisvale</div>
+			<div class="timeline-item" data-date="475PA">Tibor I "Strongarm" of Gisvale dies, consumed by the curse later known as the Red Bane;<br>Marlina I "the White Lady" becomes Queen of Gisvale</div>
             <div class="timeline-item" data-date="476PA">Elbae conquest of Southern Rean</div>
              <div class="timeline-item" data-date="479PA">King Morac of Zepria is assassinated at a feast, his daughter Suzana takes the throne</div>  
 			<div class="timeline-item" data-date="481PA">Brother Holmgeir of Rillberg founds the Brothers of the Candle Way at Skrivaholm Abbey</div>
@@ -537,11 +537,11 @@
             <div class="timeline-item" data-date="492PA">Drow make contact with geoli and spurshey sailors on the island of Runsby;<br>The Kingdom of Naigan is declared by Lord Aung Shant of Naigan, who no longer recognises the Golden Rule;<br>Ras Martis III raises the Statue of the Firespear on an island in Lake Zav in honour of Viago I;<br>Valund Baeling brings Jallbreg and the Hagshorn under the Kingdom of the Bay</div>
             <div class="timeline-item" data-date="493PA">The Kingdom of Cimfon is formed following the Battle of Wightswound;<br>King Karl I von Kor disbands the Brethren of the Sword by force</div>
             <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends</div>
-            <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos</div>
+            <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos;<br>Death of Zoete van Dir, Queen of Weadland, her son Gjisbrecht becomes King</div>
             <div class="timeline-item" data-date="496PA">Red Pestilence spreads throughout Ilrakhan;<br>Ras Martis III refuses to quarantine the cities of southern Vihr</div>
             <div class="timeline-item" data-date="497PA">Gahenna of Jiravid writes On the Wheeling of the Globus, the first known account of a world that circles the Sun, which finds no following;<br>The Thuni Narzoi of Bethun begin crossing the Heroes Grave and make first contact with the Senso of southern Peadyr</div>
 			<div class="timeline-item" data-date="498PA">After a period of instability, Versil of Rassel is declared new King of Urland </div>
-            <div class="timeline-item" data-date="499PA">Ogrelords splinter;<br>The royal court of Weadland moves to Grisden, where it stays until the Baeling conquest;<br>Death of Valund Baeling, his son Erik I becomes King of the Bay</div>
+            <div class="timeline-item" data-date="499PA">Ogrelords splinter;<br>King Gjisbrecht moves the royal court of Weadland and the Golden Chair to Grisden, where they stay until the Baeling conquest<br>Death of Valund Baeling, his son Erik I becomes King of the Bay</div>
             <div class="timeline-item" data-date="501PA">Death of Ras Martis III "the Unlucky", whose four heirs had died of the Red Pestilence, End of the House of Zav in Vihr;<br>Kasimir I "the Elder", Var of Szievek, becomes the first Ras of the House of Szinmo and is crowned with the Sapphire Band</div>
 			<div class="timeline-item" data-date="503PA">Boris Uprising in Vihr, Kasimir I breaks the rebellion of his son Boris, the zi Brediv lose Breza to House Dibrevi</div>  
 			<div class="timeline-item" data-date="504PA">Death of Marlina I; <br>her younger sister's son becomes King Ardol VI of Gisvale</div>

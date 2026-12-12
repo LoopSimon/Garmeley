@@ -1,3 +1,7 @@
+<p>2026-12-12T1517 · <a href="Medlan" class="internal-link">Medlan</a></p>
+<p>2026-12-12T1517 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
+<p>2026-12-12T1517 · <a href="Weadland" class="internal-link">Weadland</a></p>
+<p>2026-12-12T1517 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-12T1515 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
 <p>2026-12-12T1515 · <a href="Tibor I" class="internal-link">Tibor I</a></p>
 <p>2026-12-12T1514 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
@@ -7,7 +11,6 @@
 <p>2026-12-12T1313 · <a href="Luna Major" class="internal-link">Luna Major</a></p>
 <p>2026-12-12T1312 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-12T1310 · <a href="Winds and Currents" class="internal-link">Winds and Currents</a></p>
-<p>2026-12-12T1310 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-12T1310 · <a href="Nirakhera" class="internal-link">Nirakhera</a></p>
 <p>2026-12-12T1310 · <a href="Behera" class="internal-link">Behera</a></p>
 <p>2026-12-12T1310 · <a href="Starworship" class="internal-link">Starworship</a></p>
@@ -50,8 +53,6 @@
 <p>2026-12-12T0107 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
 <p>2026-12-12T0044 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-12T0044 · <a href="Wargel" class="internal-link">Wargel</a></p>
-<p>2026-12-12T0044 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
-<p>2026-12-12T0043 · <a href="Medlan" class="internal-link">Medlan</a></p>
 <p>2026-12-12T0043 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-12T0042 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-12T0041 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
@@ -372,7 +373,6 @@
 <p>2026-12-11T1847 · <a href="Az" class="internal-link">Az</a></p>
 <p>2026-12-11T1847 · <a href="Amurez" class="internal-link">Amurez</a></p>
 <p>2026-12-11T1847 · <a href="Wermia" class="internal-link">Wermia</a></p>
-<p>2026-12-11T1847 · <a href="Weadland" class="internal-link">Weadland</a></p>
 <p>2026-12-11T1847 · <a href="Urland" class="internal-link">Urland</a></p>
 <p>2026-12-11T1847 · <a href="Thirdonis" class="internal-link">Thirdonis</a></p>
 <p>2026-12-11T1847 · <a href="Roygviil" class="internal-link">Roygviil</a></p>
