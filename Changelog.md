@@ -1,5 +1,5 @@
+<p>2026-12-12T0109 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
 <p>2026-12-12T0108 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
-<p>2026-12-12T0108 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
 <p>2026-12-12T0107 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
 <p>2026-12-12T0107 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
 <p>2026-12-12T0044 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
