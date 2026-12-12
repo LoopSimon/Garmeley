@@ -14,6 +14,7 @@ configuration:
     - .quartz-plugins
     - publish.css
     - publish.js
+    - AGENTS.md
   theme:
     # The system UI font, as on the globe editor and the timeline (.docs/design-guide.md).
     fontOrigin: local
