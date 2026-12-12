@@ -1,3 +1,6 @@
+<p>2026-12-12T1515 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
+<p>2026-12-12T1515 · <a href="Tibor I" class="internal-link">Tibor I</a></p>
+<p>2026-12-12T1514 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
 <p>2026-12-12T1314 · <a href="Inara" class="internal-link">Inara</a></p>
 <p>2026-12-12T1314 · <a href="Luna Obscura" class="internal-link">Luna Obscura</a></p>
 <p>2026-12-12T1314 · <a href="Luna Minor" class="internal-link">Luna Minor</a></p>
@@ -395,6 +398,3 @@
 <p>2026-12-11T1847 · <a href="Golden Empire" class="internal-link">Golden Empire</a></p>
 <p>2026-12-11T1847 · <a href="Geol" class="internal-link">Geol</a></p>
 <p>2026-12-11T1847 · <a href="Cyraclion" class="internal-link">Cyraclion</a></p>
-<p>2026-12-11T1847 · <a href="Ogre" class="internal-link">Ogre</a></p>
-<p>2026-12-11T1847 · <a href="Sphinx" class="internal-link">Sphinx</a></p>
-<p>2026-12-11T1847 · <a href="Shirin" class="internal-link">Shirin</a></p>
