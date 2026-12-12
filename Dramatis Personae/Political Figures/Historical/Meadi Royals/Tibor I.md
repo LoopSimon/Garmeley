@@ -4,17 +4,17 @@
 
 <p>Tibor I "Strongarm" (426PA to 475PA) was King of <a href="Gisvale" class="internal-link">Gisvale</a> from 460PA until his death in 475PA. He is remembered as one of the most legendary kings of his age, a heroic warrior and an accursed mage all at once. Tales hold that he bargained with the Hag of the Hills for a strength beyond that of mortal men, and his left arm, grown red and terrible in battle, gave him his name. He defeated <a href="Medlan" class="internal-link">Medlan</a> at the Battle of Olmentree in 467PA and decided the <a href="War of the Bulls" class="internal-link">War of the Bulls</a> in Weadland in 472PA, before the same power that had made him consumed him.</p>
 
-<h2>Early Life and the Duel with Gustav the Glib</h2>
+<h2>Early Life</h2>
 
-<p>Tibor was born in 426PA, a prince of the House of Gismar. He showed a magical inclination from a young age, and the stories of his strange gifts began long before he came to the throne. In 444PA, at the age of merely eighteen, he fought Sir Gustav the Glib in single combat. Gustav broke Tibor's shield and took his sword from him. Tibor then struck with his bare left hand, which had grown into a red and terrifying weapon of its own, driving it through Gustav's chestplate, mail and torso in a single motion.</p>
+<p>Tibor was born in 426PA, a prince of the House of Gismar. He showed a magical inclination from a young age, and the stories of his strange gifts began long before he came to the throne, although later historians have infamously taken much liberty in altering contemporary sources on Tibor. In 444PA, at the age of merely eighteen, he fought Sir Gustav the Glib in single combat in what is theorized to have been a dispute over fidelity. Gustav broke Tibor's shield and took his sword from him, seemingly victorious, only for Tibor to then strike with his bare left hand, which had grown into a red and terrifying weapon of its own, driving it through Gustav's chestplate, mail and torso in a single motion, as retold by Bishop Albrich I of Giselstatt in what has survived of his memoirs.</p>
 
-<p>The duel gave him his byname, Strongarm, and it made him a figure of great controversy from that day on. The clergy in particular condemned him, and his name was spoken in the churches of Gisvale as often in warning as in praise.</p>
+<p>The duel likely gave him his byname, Strongarm, and it made him a figure of great controversy from that day on. The clergy in particular condemned him, and his name was spoken in the churches of Gisvale as often in warning as in praise.</p>
 
 <h2>The Curse</h2>
 
 <p>According to the tales, Tibor made a pact with the Hag of the Hills, a mythical figure about whom almost nothing is known. The curse he took on in return is said to have given him superhuman strength, together with the power to grow in size and might in combat. Every use of it, however, slowly consumed him and his life, leaving visible marks on his body that never faded. Its later name, the Red Bane, comes from the colour of the arm that it left him.</p>
 
-<p>It is unknown whether any of the stories of his bargain are true. Modern arcanists have pointed out that Tibor shows remarkable similarities with a trueborn mage, especially if credence is given to the reports of his gift of prophecy and of healing powers attributed to him. These reports were largely suppressed by later generations of clerical historians, who preferred an accursed king to a gifted one.</p>
+<p>In truth, It is unknown whether any of the stories of his bargain are accurate at all. Modern arcanists have pointed out that Tibor shows remarkable similarities with a trueborn mage, especially if credence is given to the reports of his gift of prophecy and of healing powers attributed to him. These reports were largely suppressed by later generations of clerical historians, who preferred an accursed king to a gifted one.</p>
 
 <h2>Reign</h2>
 
