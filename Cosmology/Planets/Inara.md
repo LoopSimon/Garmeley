@@ -73,7 +73,9 @@
 <h2>Year, Day and Seasons</h2>
 <p>A day on Inara lasts 24 hours and a year 400 days, which the Common Calendar divides into ten months of 40 days (see <a href="Calendars" class="internal-link">Calendars</a>). The world circles the Sun at an average distance of about 159 million km, on a slightly stretched path, and its axis is tilted by 30 degrees, so that the seasons are strongly marked, though the thick air softens them.</p>
 <p>Because the path is stretched, the world is nearer to the Sun at one time of the year than at another. At present it is closest in the southern summer, which gives the south short, fierce summers and long cold winters, and the north the gentler year. Over tens of thousands of years the hemispheres trade places. The axis also wobbles slowly in a great cycle, the precession of Inara, which <a href="Tripparch" class="internal-link">Tripparch</a> of Nyleikos was the first to measure.</p>
-
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="InaraMoons.png" alt="The Inaran System" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+</div>
+<small><i>Inara and its moons</i></small>
 <h2>Air and Climate</h2>
 <p>The air of Inara is thick, about 1.8 atmospheres at the surface, and is made up of 86 percent nitrogen, 13 percent oxygen and 1 percent argon, with a trace of carbon dioxide. This heavy blanket warms the world to an average of about 15 degrees Celsius in spite of the Sun's weaker light. It also changes how the air behaves: water boils at about 117 degrees, and a wind of a given speed pushes harder than it would in thinner air. In the mountains altitude sickness begins at about 2.5 to 3 km.</p>
 
