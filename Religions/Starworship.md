@@ -8,6 +8,7 @@
 <p>The Star <a href="Malham" class="internal-link">Malham</a> is worshipped as the Deity Xanring and associated with cosmic order and governance, and is viewed as a symbol of earthly power and hierarchical power.</p>
 <p>The Star <a href="Urden" class="internal-link">Urden</a> is worshipped as the Deity Shoyal and associated with the elements and magic.</p>
 <p>The ability to align the celestial forces of Malham and Urden is seen as essential to the legitimacy of the First Seer and the Oracle.</p>
+<p>Once a year Urden crosses the line from north to south across the sky at midnight on the same great arc as Malham, so that the two powers stand on one line through the pole at a right angle to each other. The cults keep that night as the Perpendicularity of Reality (see <a href="Urden" class="internal-link">Urden</a>).</p>
 <h2>The Lesser Powers</h2>
 <p>Beside the two strongest forces stand four lesser powers.</p>
 <p><a href="Sarhen" class="internal-link">Sarhen</a>, the brightest star in the sky, is worshipped as Vessal, God of Time, Seasons and Harvest, and the calendar of the League was kept by his rising.</p>
