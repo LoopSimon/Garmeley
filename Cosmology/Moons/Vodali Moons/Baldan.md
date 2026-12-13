@@ -49,3 +49,6 @@
 
 <h2>In the Sky</h2>
 <p>From Inara, Baldan would be a faint speck that never strays far from Vodal, which outshines it more than a thousandfold. No telescope of the age could pick it out, and since Vodal itself is not yet known for what it is, no one has looked.</p>
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="VodalMoons.png" alt="The Inaran System" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+</div>
+<small><i>Vodal and its many Moons</i></small>

@@ -47,3 +47,6 @@
 
 <h2>In the Sky</h2>
 <p>From Inara, Guasa would be a faint speck that never stands more than about thirteen seconds of arc from Vodal, which outshines it more than a thousandfold. No telescope of the age could find it.</p>
+<div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="VodalMoons.png" alt="The Inaran System" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
+</div>
+<small><i>Vodal and its many Moons</i></small>
