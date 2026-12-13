@@ -176,6 +176,7 @@
             <div class="timeline-item" data-date="1030BA">The Yari Focozal is killed and absorbed by a mortal, creating the first Yarimanji</div>
             <div class="timeline-item" data-date="1021BA">The City Walls of Aleikos are built by the pilreani traders of Pilvis</div>
             <div class="timeline-item" data-date="1013BA">Drow refugees from Tur Enzal emerge in the far northern lands of ice eternal, Promise of Resar</div>
+            <div class="timeline-item" data-date="1010BA">Elven priest-astronomers of the Tomb Cities find that Sarhen returns later against the seasons than in the records of Merenkhar; the quarrel of the Keepers and the Reckoners over the Elven Calendar begins</div>
             <div class="timeline-item" data-date="1004BA">First Mention of Spurshey swamp settlements in Danbry from Vahri records </div>
             <div class="timeline-item" data-date="1000BA">The Lands of Ur are dominated by what would later become the tribes of Garm, Gim, Turv, Urna and Ares</div>
             <div class="timeline-item" data-date="996BA">Cyracli - Palmuni Wars</div>
@@ -192,7 +193,7 @@
              <div class="timeline-item" data-date="862BA">The Pharang are now the most populous species on Aisligos, present in almost all of the continent</div>
             <div class="timeline-item" data-date="850BA">The Old Addacian Empire forms in modern day Hainach after Addac the Mighty conquers various cities on the Iza River</div>
             <div class="timeline-item" data-date="845BA">The Diacor Union is declared as the Empire of Diacor under Zenzetan VI</div>
-            <div class="timeline-item" data-date="780BA">First Records of the Walled City of Ikara</div>
+            <div class="timeline-item" data-date="780BA">First Records of the Walled City of Ikara;<br>Tazmerel of Alparak traces the slipping of the Elven year to a slow turning of the pole of the sky</div>
             <div class="timeline-item" data-date="712BA">Samyri Marival is established and gains control over the Asefi City States in northern Behera</div>
             <div class="timeline-item" data-date="710BA">Neyadastes compiles the Codex Kynosis</div>
             <div class="timeline-item" data-date="705BA">The first Priesthood of Untizin establishes the Oracle of Untizin in modern day Tizin-Kol</div>
@@ -203,6 +204,7 @@
             <div class="timeline-item" data-date="670BA">The Vahri town Lyde becomes an important trading hub for beheran goods with cyracli and palmunian traders,</div>
             <div class="timeline-item" data-date="662BA">Vengeance of Mitimgar: the great goblin Warlord Opronik leads his people in a genocidal campaign against the splintered drow cities of Tur Vuron and annihilates their civilization</div>
             <div class="timeline-item" data-date="650BA">Spurshey and Vahri settlers encounter Vinjiri Safir, cultural exchange begins across the mountains</div>
+            <div class="timeline-item" data-date="645BA">A guest star blazes up in the sky, brighter than Sarhen, and fades over some months; Tripparch of Nyleikos, unable to tell from the older records whether a star had ever stood there, resolves to chart every star he can see</div>
 	        <div class="timeline-item" data-date="644BA">Earliest known record of Sunborn settlements in the Durenni Desert</div>
 	        <div class="timeline-item" data-date="643BA">Alparid dynasty enslaves the beheri drow population </div>
             <div class="timeline-item" data-date="640BA">Genevi finds the Keystar north of the Ronra</div>
@@ -219,6 +221,7 @@
 	        <div class="timeline-item" data-date="610BA">Nursili I "the Conqueror" becomes rakhi Lord of Cities</div>
             <div class="timeline-item" data-date="605BA">The City of Geol is built by the Vahri</div>
             <div class="timeline-item" data-date="600BA">Rohu Culture dominates western Nirydia</div>
+            <div class="timeline-item" data-date="596BA">The Reckoning of Rahaz fixes the Elven new year to the seasons and orders it moved one day earlier against the return of Sarhen every 140 years</div>
             <div class="timeline-item" data-date="590BA">The League of Orestis is formed in Cevolia</div>
             <div class="timeline-item" data-date="585BA">End of Cyracli Age of Cities as more and more city states unite under religious authorities and against threats from the east</div>
             <div class="timeline-item" data-date="575BA">Arzum Cults spread across Dandry and Geol</div>
