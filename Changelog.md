@@ -1,3 +1,4 @@
+<p>2026-12-14T0045 · <a href="Lurgak" class="internal-link">Lurgak</a></p>
 <p>2026-12-14T0004 · <a href="Wormill" class="internal-link">Wormill</a></p>
 <p>2026-12-14T0003 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-14T0003 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Leok" class="internal-link">Leok</a></p>
 <p>2026-12-11T1847 · <a href="Kerlaes" class="internal-link">Kerlaes</a></p>
 <p>2026-12-11T1847 · <a href="Halgrach" class="internal-link">Halgrach</a></p>
-<p>2026-12-11T1847 · <a href="Cevolis" class="internal-link">Cevolis</a></p>
