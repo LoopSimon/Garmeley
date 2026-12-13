@@ -1,10 +1,17 @@
+<p>2026-12-14T0003 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2026-12-14T0003 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
+<p>2026-12-14T0003 · <a href="Ginz" class="internal-link">Ginz</a></p>
+<p>2026-12-14T0002 · <a href="Trinmo" class="internal-link">Trinmo</a></p>
+<p>2026-12-14T0001 · <a href="Wormill" class="internal-link">Wormill</a></p>
+<p>2026-12-14T0001 · <a href="Wargel" class="internal-link">Wargel</a></p>
+<p>2026-12-14T0001 · <a href="Medlan" class="internal-link">Medlan</a></p>
+<p>2026-12-13T2054 · <a href="Fasimir the Great" class="internal-link">Fasimir the Great</a></p>
 <p>2026-12-13T2043 · <a href="Piar" class="internal-link">Piar</a></p>
 <p>2026-12-13T2043 · <a href="Guasa" class="internal-link">Guasa</a></p>
 <p>2026-12-13T2043 · <a href="Baldan" class="internal-link">Baldan</a></p>
 <p>2026-12-13T2043 · <a href="Vodal" class="internal-link">Vodal</a></p>
 <p>2026-12-13T2043 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-13T2041 · <a href="Constellations" class="internal-link">Constellations</a></p>
-<p>2026-12-13T1348 · <a href="Medlan" class="internal-link">Medlan</a></p>
 <p>2026-12-13T1235 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-13T1235 · <a href="Starworship" class="internal-link">Starworship</a></p>
 <p>2026-12-13T1235 · <a href="Tripparch" class="internal-link">Tripparch</a></p>
@@ -19,7 +26,6 @@
 <p>2026-12-12T1604 · <a href="Tibor I" class="internal-link">Tibor I</a></p>
 <p>2026-12-12T1600 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
 <p>2026-12-12T1518 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
-<p>2026-12-12T1518 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-12T1517 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-12T1517 · <a href="Weadland" class="internal-link">Weadland</a></p>
 <p>2026-12-12T1515 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
@@ -62,7 +68,6 @@
 <p>2026-12-12T0108 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
 <p>2026-12-12T0107 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
 <p>2026-12-12T0107 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
-<p>2026-12-12T0044 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-12T0043 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-12T0042 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-12T0041 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
@@ -89,7 +94,6 @@
 <p>2026-12-11T1954 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-11T1953 · <a href="Mistspires" class="internal-link">Mistspires</a></p>
 <p>2026-12-11T1953 · <a href="Ilrakhan" class="internal-link">Ilrakhan</a></p>
-<p>2026-12-11T1953 · <a href="Trinmo" class="internal-link">Trinmo</a></p>
 <p>2026-12-11T1849 · <a href="The Deck of the Dragon" class="internal-link">The Deck of the Dragon</a></p>
 <p>2026-12-11T1848 · <a href="Nirydia" class="internal-link">Nirydia</a></p>
 <p>2026-12-11T1847 · <a href="Ziflis Trade" class="internal-link">Ziflis Trade</a></p>
@@ -317,7 +321,6 @@
 <p>2026-12-11T1847 · <a href="Morelle" class="internal-link">Morelle</a></p>
 <p>2026-12-11T1847 · <a href="Mear" class="internal-link">Mear</a></p>
 <p>2026-12-11T1847 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
-<p>2026-12-11T1847 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-11T1847 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-11T1847 · <a href="Blijgrat" class="internal-link">Blijgrat</a></p>
 <p>2026-12-11T1847 · <a href="Altfeeld" class="internal-link">Altfeeld</a></p>
@@ -395,6 +398,3 @@
 <p>2026-12-11T1847 · <a href="Kerlaes" class="internal-link">Kerlaes</a></p>
 <p>2026-12-11T1847 · <a href="Halgrach" class="internal-link">Halgrach</a></p>
 <p>2026-12-11T1847 · <a href="Cevolis" class="internal-link">Cevolis</a></p>
-<p>2026-12-11T1847 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
-<p>2026-12-11T1847 · <a href="Auguri Dominion" class="internal-link">Auguri Dominion</a></p>
-<p>2026-12-11T1847 · <a href="Arester" class="internal-link">Arester</a></p>
