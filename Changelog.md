@@ -1,8 +1,10 @@
+<p>2026-12-14T1620 · <a href="Gnome" class="internal-link">Gnome</a></p>
+<p>2026-12-14T1620 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-14T1619 · <a href="Trog" class="internal-link">Trog</a></p>
+<p>2026-12-14T1618 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-14T1616 · <a href="Wormill" class="internal-link">Wormill</a></p>
-<p>2026-12-14T1615 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-14T1615 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-14T1615 · <a href="Nahr" class="internal-link">Nahr</a></p>
-<p>2026-12-14T1354 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-14T1353 · <a href="Willow Affair" class="internal-link">Willow Affair</a></p>
 <p>2026-12-14T1342 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-14T1338 · <a href="Period of the Bleeding Heron" class="internal-link">Period of the Bleeding Heron</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Greater Aatar" class="internal-link">Greater Aatar</a></p>
 <p>2026-12-11T1847 · <a href="Ekkam" class="internal-link">Ekkam</a></p>
 <p>2026-12-11T1847 · <a href="Az" class="internal-link">Az</a></p>
-<p>2026-12-11T1847 · <a href="Amurez" class="internal-link">Amurez</a></p>
-<p>2026-12-11T1847 · <a href="Wermia" class="internal-link">Wermia</a></p>

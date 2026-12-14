@@ -64,6 +64,7 @@
 	        <div class="timeline-item" data-date="14450BA">Zamiili Event, The period of temperature change ends rapidly, with dramatic warming over five decades, the impact crater at Sirenna known as the Giolad is dated to this period</div>
 	        <div class="timeline-item" data-date="13400BA">Earliest temple and sacrifice grounds of the Krag Civilization, the ogres of Itharia and the Kragi Mountains</div>
 	        <div class="timeline-item" data-date="11230BA">End of the Krag Civilization, the Krag of Itharia begin to change into the Cyclopi</div>
+	        <div class="timeline-item" data-date="11100BA">Approximate emergence of the Halflings from Trog ancestors in western Sertova</div>
 	        <div class="timeline-item" data-date="11000BA">Approximate Beginning of the Diastic Reversal in Hykmar</div>
 	        <div class="timeline-item" data-date="10600BA">Era of Drow Migrations ends, large settlements in the beheri and northern underlands</div>
 	        <div class="timeline-item" data-date="10500BA">Diastic Reversal and Hykmari Collapse</div>
@@ -107,6 +108,7 @@
 	        <div class="timeline-item" data-date="2550BA">Empire of the Horad dominates northern Behera</div>
 	        <div class="timeline-item" data-date="2510BA">The Aeld is first worshiped by the humans of Nostroya</div>
 	        <div class="timeline-item" data-date="2500BA">Birth of the modern Dwarf, marked by drow records in Tur-Enzal, that hint at biologically altered trogg colonies emerging from the Terem-Zal awakening sites,</div>
+	        <div class="timeline-item" data-date="2480BA">Approximate raising of the Gach Wen monolith west of Dirdale, likely a halfling sacrificial site dedicated to Uchur</div>
 	        <div class="timeline-item" data-date="2450BA">Earliest supposed date for the domestication of the horse</div>
 	        <div class="timeline-item" data-date="2430BA">Era of Civil Wars in Tur Enzal begins</div>
 	        <div class="timeline-item" data-date="2420BA">The great drow city Tur Ajk is founded in the ruins of Murajk</div>
