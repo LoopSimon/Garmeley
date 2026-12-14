@@ -22,6 +22,6 @@
 
 <h2>Death, Succession and Legacy</h2>
 
-<p>Siegmar died in 458PA of the Gilded Sickness, the illness of Meadi kings and lords that is commonly blamed on the sweet <a href="Munsmahl" class="internal-link">Munsmahl</a>, at about forty-nine years of age. He was followed by his son Siegmar V, who would be the last of the House von Weide. His mints outlived his dynasty, and the pfennigs of Siegmar are still found in hoards across the Meadi lands. In his own time he was called "the Keen" for his sharp mind in matters of coin and law, but posterity has come to know him almost only as "the Silver".</p>
+<p>Siegmar died in 458PA of the Gilded Sickness, the illness of Meadi kings and lords that is commonly blamed on the sweet <a href="Munsmahl" class="internal-link">Munsmahl</a>, at about forty-nine years of age. He was followed by his son <a href="Siegmar V" class="internal-link">Siegmar V</a>, who would be the last of the House von Weide. His mints outlived his dynasty, and the pfennigs of Siegmar are still found in hoards across the Meadi lands. In his own time he was called "the Keen" for his sharp mind in matters of coin and law, but posterity has come to know him almost only as "the Silver".</p>
 
 <p>The Rhilmer historian Martin Venar called him the most underrated of the von Weide in the third tome of his <i>Historiae Meadiae</i>: "The poets have no songs for a king who counted coin, and so they remember Siegmar for the helm he lost. Yet the helm was a single piece of iron, and the mints he left behind numbered a hundred and fifty."</p>
