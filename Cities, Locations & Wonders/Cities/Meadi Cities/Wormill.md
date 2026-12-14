@@ -10,7 +10,7 @@
 
 <p>Wormill stands where the river road of the Trinmo meets the roads of the Meadi Highlands. To the west a road runs through the Highlands by the Free City of <a href="Ginz" class="internal-link">Ginz</a> towards Praum, while to the south the way leads past the Allwund towards the <a href="Ott" class="internal-link">Ottian</a> Pass and the <a href="Kortopis" class="internal-link">Kortopi</a> Mountains. Whoever holds the city holds both the river and the gate to the Highlands, which is why it was fought over more than any other place in the south of Meadland.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Wormill.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> <small><i>Wormill Keep seen across Fasimir's Bridge</i></small> </div>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="FasimirsBridge.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> <small><i>Wormill Keep seen across Fasimir's Bridge</i></small> </div>
 
 <h2>Wormill Keep and Fasimir's Bridge</h2>
 

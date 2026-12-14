@@ -1,6 +1,7 @@
 %%
 [[Aerlan]]
 [[Gnome]]
+[[Halfling]]
 [[Nyrkalbinism]]
 %%
 <div class="wiki-infobox">
@@ -28,7 +29,7 @@
     </div>
     <div class="wiki-row">
         <strong>Primary Culture</strong>
-        <span>Sertovi <a href="Human" class="internal-link">Human</a>, Sertovi <a href="Gnome" class="internal-link">Gnome</a></span>
+        <span>Sertovi <a href="Human" class="internal-link">Human</a>, Sertovi <a href="Halfling" class="internal-link">Halfling</a>, Sertovi <a href="Gnome" class="internal-link">Gnome</a></span>
     </div>
     <div class="wiki-row">
         <strong>Official Language</strong>
