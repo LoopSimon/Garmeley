@@ -10,7 +10,7 @@
 	        <div class="timeline-item" data-date="4.55B BA">The Planet Inara forms in the outer disc</div>
 	        <div class="timeline-item" data-date="4.5B BA">Another young world strikes Inara a glancing blow, and Luna Major gathers from the rock thrown out</div>
 	        <div class="timeline-item" data-date="4.45B BA">The crust of Inara cools, and its first seas condense from the steam of the young world, swelled by water from icy bodies falling in from the outer disc</div>
-	        <div class="timeline-item" data-date="4.4B BA">The heat of the Sun strips Thecla of its air, leaving the bare core of a giant</div>
+	        <div class="timeline-item" data-date="4.4B BA">Thrown onto a stretched path that dips close to the fierce young Sun, the light giant Thecla is stripped of its air, leaving a bare core whose path the Sun slowly rounds off</div>
 	        <div class="timeline-item" data-date="4.3B BA">Vodal begins to drift outward, stirring the Cyric Belt so that no world can form there, and sweeps icy bodies ahead of it into the Aunas Ring, where Agia is caught in step with it; behind it, Palam gathers from the icy bodies flung back in its wake</div>
 	        <div class="timeline-item" data-date="4.2B BA">Luna Major, born close above Inara, draws slowly outward, while the day of Inara, only a few hours long at first, lengthens as the moon recedes</div>
 	        <div class="timeline-item" data-date="4.1B BA">Vodal captures Baldan from the Aunas Ring, wrecking its first family of moons, of which only Piar survives; Guasa and the inner Abdiesi later gather from the debris, and Guasa drifts outward until it falls into step with Piar</div>
