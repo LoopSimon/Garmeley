@@ -1,7 +1,9 @@
+<p>2026-12-14T0127 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
+<p>2026-12-14T0126 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2026-12-14T0126 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-14T0125 · <a href="SIegmar V" class="internal-link">SIegmar V</a></p>
 <p>2026-12-14T0045 · <a href="Lurgak" class="internal-link">Lurgak</a></p>
 <p>2026-12-14T0004 · <a href="Wormill" class="internal-link">Wormill</a></p>
-<p>2026-12-14T0003 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-14T0003 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-14T0003 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-14T0002 · <a href="Trinmo" class="internal-link">Trinmo</a></p>
@@ -14,7 +16,6 @@
 <p>2026-12-13T2043 · <a href="Vodal" class="internal-link">Vodal</a></p>
 <p>2026-12-13T2043 · <a href="Inaran System" class="internal-link">Inaran System</a></p>
 <p>2026-12-13T2041 · <a href="Constellations" class="internal-link">Constellations</a></p>
-<p>2026-12-13T1235 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-13T1235 · <a href="Starworship" class="internal-link">Starworship</a></p>
 <p>2026-12-13T1235 · <a href="Tripparch" class="internal-link">Tripparch</a></p>
 <p>2026-12-13T1235 · <a href="Calendars" class="internal-link">Calendars</a></p>
@@ -66,7 +67,6 @@
 <p>2026-12-12T1310 · <a href="Conflux" class="internal-link">Conflux</a></p>
 <p>2026-12-12T1310 · <a href="Material Realm" class="internal-link">Material Realm</a></p>
 <p>2026-12-12T1310 · <a href="Leygrid Theory" class="internal-link">Leygrid Theory</a></p>
-<p>2026-12-12T0110 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
 <p>2026-12-12T0108 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
 <p>2026-12-12T0107 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
 <p>2026-12-12T0107 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
