@@ -607,7 +607,7 @@
             <div class="timeline-item" data-date="582PA">Bihra form Rha-Gis in the Limsul Peaks; <br>Precursors to the Kherovan Inquisition judge and kill the Witch Yezofia following her three decade establishment of a witches court in the Yellow Moor</div>
             <div class="timeline-item" data-date="584PA">A school of scholars emerges within Riarang, studying the remnants of the Alder civilisation</div>
             <div class="timeline-item" data-date="585PA">Founding of the Kherovan Inquisition;<br>The comets of the Tis return and are seen over the following years</div>
-            <div class="timeline-item" data-date="586PA">Meadi reconquest of Dirdale, the old Diralais, from Tintarol</div>
+            <div class="timeline-item" data-date="586PA">Meadi reconquest of Dirdale, the old Diralais, from Tintarol, undertaken by the Archduke of Morelle "in loving remembrance of great King Siegmar"</div>
             <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik</div>
             <div class="timeline-item" data-date="588PA">A young Cearic begins his work under Archduke Pippin du Bregelle of Morelle;<br>Accession of Emperor Jožek, end of the Zeprian Golden Age</div>
             <div class="timeline-item" data-date="589PA">Diedrik of Medlan becomes King of Gisvale</div>
