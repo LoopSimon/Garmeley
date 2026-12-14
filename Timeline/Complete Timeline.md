@@ -558,7 +558,7 @@
             <div class="timeline-item" data-date="513PA">The Duel of the Great Khans, <br>End of the Odovo & Genbela Khaganates</div>
             <div class="timeline-item" data-date="514PA">Yppori make contact with the drow of Tur Filash</div>
             <div class="timeline-item" data-date="515PA">King Tormas I forbids the Candle Oath in the royal domain of Korsfall, but the ban is never enforced</div>
-            <div class="timeline-item" data-date="516PA">Great Raalbrug Fire</div>
+            <div class="timeline-item" data-date="516PA">Great Raalbrug Fire, in which the exiled Meadi pretender Siegher du Jera dies</div>
             <div class="timeline-item" data-date="517PA">Baeling Empire is declared, Erik I is crowned Emperor by the Archbishop at Tversby;<br>The conversion of Trykkerog outside Vignasoya is completed</div>
             <div class="timeline-item" data-date="518PA">Siege of Sulbra-Kol ends</div>
             <div class="timeline-item" data-date="519PA">Antigor of Kisnau declares Grevennen Independence</div>

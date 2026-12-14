@@ -71,4 +71,7 @@
 
 <p>Without the Brethren the cause of the Sapling had neither sword nor silver. In 494PA Siegher du Jera renounced his claim before the King and took vows at Rogsee Abbey, which his grandfather had founded in memory of the drowned princes. The du Jera made their peace with the Crown in name only. The prominent part played by the du Bahr, whom the du Jera had despised as turncoats since 381PA, cemented the rift between the two houses, while the old tie between the Crown and the Great Two of Morelle and Dirneux had come to an end.</p>
 
+
+<p>Siegher did not remain at Rogsee. Around 500PA he left the abbey and crossed into <a href="Weadland" class="internal-link">Weadland</a>, where he settled at Raalbrug in the Frijlands. He was a pretender without any real hope of the crown, yet still a man of high birth and of the old royal line. Both King Gjisbrecht of Weadland and Tormas I of Korsfall chose to tolerate him, expecting him to live out his life without stirring attention, vows or not. Siegher died in the Great Raalbrug Fire of 516PA at about forty-seven years of age, and with him the last claim of the Willows came to an end.</p>
+
 <p>Famous and influential historian Martin Venar judges the affair in the fourth tome of his <i>Historiae Meadiae</i>: "Not one King fell and hardly a field was fought, yet the realm was never quite the same. The von Kor won it with ink and patience and one woudl be hard pressed to not find convenience in the extinction of the Brethren as well."</p>
