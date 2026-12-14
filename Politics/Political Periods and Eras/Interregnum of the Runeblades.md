@@ -10,7 +10,7 @@
 [[Wars of Baeling Succession]]
 [[Sivdil the Tall]]
 %%
-<p>The Interregnum of the Runeblades is the name given in <a href="Baeling" class="internal-link">Baeling</a> to the period between the fall of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> in 590PA and the founding of the Kingdom of Baeling by Sivdil the Tall in 684PA. For almost a century no single ruler held Melmers Bay, and its towns were ruled by petty lords, by the warders the Empire had left behind and by the captains of mercenary companies, the most famous of which, the Runeblade Mercenary Company, gave the period its name.</p>
+<p>The Interregnum of the Runeblades is the name given in <a href="Baeling" class="internal-link">Baeling</a> to the period between the fall of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a> in 590PA and the founding of the Kingdom of Baeling by Sivdil the Tall in 684PA. For almost a century no single ruler held Melmers Bay as its towns were ruled by petty lords, many of whom the warders the Empire had left behind as well as by the captains of mercenary companies, the most famous of which, the Runeblade Mercenary Company, gave the period its name.</p>
 
 <h2>Background</h2>
 <p>The direct line of Valund Baeling died out with the last Emperor, Erik II, in 590PA. The Empire had no institution that could outlive its ruling house, and its lands broke apart at once. The Skori of <a href="Vignasoya" class="internal-link">Vignasoya</a> had already won back their coast, the warders of <a href="Weadland" class="internal-link">Weadland</a> and the other overseas lands made themselves lords in their own right or were driven out, and on Trykkerog itself the great lords of the Empire turned on one another.</p>
