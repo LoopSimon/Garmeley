@@ -1,9 +1,9 @@
+<p>2026-12-14T1651 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-14T1620 · <a href="Gnome" class="internal-link">Gnome</a></p>
 <p>2026-12-14T1620 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-14T1619 · <a href="Trog" class="internal-link">Trog</a></p>
 <p>2026-12-14T1618 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-14T1616 · <a href="Wormill" class="internal-link">Wormill</a></p>
-<p>2026-12-14T1615 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-14T1615 · <a href="Nahr" class="internal-link">Nahr</a></p>
 <p>2026-12-14T1353 · <a href="Willow Affair" class="internal-link">Willow Affair</a></p>
 <p>2026-12-14T1342 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
