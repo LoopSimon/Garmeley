@@ -528,7 +528,8 @@
             <div class="timeline-item" data-date="473PA">Siege of Sulbra-Kol begins</div>
 			<div class="timeline-item" data-date="475PA">Tibor I "Strongarm" of Gisvale dies, consumed by the curse later known as the Red Bane;<br>Marlina I "the White Lady" becomes Queen of Gisvale</div>
             <div class="timeline-item" data-date="476PA">Elbae conquest of Southern Rean</div>
-             <div class="timeline-item" data-date="479PA">King Morac of Zepria is assassinated at a feast, his daughter Suzana takes the throne</div>  
+            <div class="timeline-item" data-date="479PA">King Morac of Zepria is assassinated at a feast, his daughter Suzana takes the throne</div>
+            <div class="timeline-item" data-date="480PA">Death of Gernot I von Kor at the age of seventy-nine, his son Karl I becomes King of Korsfall</div> 
 			<div class="timeline-item" data-date="481PA">Brother Holmgeir of Rillberg founds the Brothers of the Candle Way at Skrivaholm Abbey</div>
 			<div class="timeline-item" data-date="485PA">The unrelenting Qahori of the Kamerzin sail east from the Qahori Archipelago and settle on Durennis</div>
             <div class="timeline-item" data-date="486PA">Death of Ras Viago V "the Merry", his son Martis III "the Unlucky" becomes Ras of Vihr</div>  
@@ -538,15 +539,15 @@
             <div class="timeline-item" data-date="490PA">Medlan gains Bellhome under Trebor I</div>
             <div class="timeline-item" data-date="491PA">Suzana "the Cruel" is crowned Sun Empress by the Oracle of the Organius in Aviv and forms the Zeprian Empire;<br>Queen Marlina I builds Castle Gis in Giselstatt</div>
             <div class="timeline-item" data-date="492PA">Drow make contact with geoli and spurshey sailors on the island of Runsby;<br>The Kingdom of Naigan is declared by Lord Aung Shant of Naigan, who no longer recognises the Golden Rule;<br>Ras Martis III raises the Statue of the Firespear on an island in Lake Zav in honour of Viago I;<br>Valund Baeling brings Jallbreg and the Hagshorn under the Kingdom of the Bay</div>
-            <div class="timeline-item" data-date="493PA">The Kingdom of Cimfon is formed following the Battle of Wightswound;<br>King Karl I von Kor disbands the Brethren of the Sword by force</div>
-            <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends</div>
+            <div class="timeline-item" data-date="493PA">The Kingdom of Cimfon is formed following the Battle of Wightswound;<br>Siege of Winschaft Castle: King Karl I von Kor breaks the Brethren of the Sword by force, and Ecksgram is lost</div>
+            <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends;<br>Siegher du Jera, the Willow pretender, renounces his claim to Korsfall and takes vows at Rogsee Abbey</div>
             <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos;<br>Death of Zoete van Dir, Queen of Weadland, her son Gjisbrecht becomes King</div>
             <div class="timeline-item" data-date="496PA">Red Pestilence spreads throughout Ilrakhan;<br>Ras Martis III refuses to quarantine the cities of southern Vihr</div>
             <div class="timeline-item" data-date="497PA">Gahenna of Jiravid writes On the Wheeling of the Globus, the first known account of a world that circles the Sun, which finds no following;<br>The Thuni Narzoi of Bethun begin crossing the Heroes Grave and make first contact with the Senso of southern Peadyr</div>
-			<div class="timeline-item" data-date="498PA">After a period of instability, Versil of Rassel is declared new King of Urland </div>
+			<div class="timeline-item" data-date="498PA">After a period of instability, Versil of Rassel is declared new King of Urland;<br>Death of Karl I von Kor, his son Tormas I "the Just" becomes King of Korsfall</div>
             <div class="timeline-item" data-date="499PA">Ogrelords splinter;<br>King Gjisbrecht moves the royal court of Weadland and the Golden Chair to Grisden, where they stay until the Baeling conquest<br>Death of Valund Baeling, his son Erik I becomes King of the Bay</div>
-            <div class="timeline-item" data-date="501PA">Death of Ras Martis III "the Unlucky", whose four heirs had died of the Red Pestilence, End of the House of Zav in Vihr;<br>Kasimir I "the Elder", Var of Szievek, becomes the first Ras of the House of Szinmo and is crowned with the Sapphire Band</div>
-			<div class="timeline-item" data-date="503PA">Boris Uprising in Vihr, Kasimir I breaks the rebellion of his son Boris, the zi Brediv lose Breza to House Dibrevi</div>  
+            <div class="timeline-item" data-date="501PA">Death of Ras Martis III "the Unlucky", whose four heirs had died of the Red Pestilence, End of the House of Zav in Vihr;<br>Kasimir I "the Elder", Var of Szievek, becomes the first Ras of the House of Szinmo and is crowned with the Sapphire Band;<br>King Tormas Iof Korsfall sends the first royal inquirers into his domains</div>
+			<div class="timeline-item" data-date="503PA">Boris Uprising in Vihr, Kasimir I breaks the rebellion of his son Boris, the zi Brediv lose Breza to House Dibrevi;<br>The Great Ordinance of Tormas I sets the first written rules for royal officers in Korsfall</div>
 			<div class="timeline-item" data-date="504PA">Death of Marlina I; <br>her younger sister's son becomes King Ardol VI of Gisvale</div>
 			<div class="timeline-item" data-date="505PA">The Tyrant Oxiter becomes the Ruler of the One Order in the central Mistspires;<br>Kisras Boris Szinmo is stabbed in a tavern brawl in Zavlech</div>
             <div class="timeline-item" data-date="508PA">Roygviil concedes and cedes vast stretches of Land to Halgrach;<br>Death of Ras Kasimir I "the Elder", his son Kasimir II "the Younger" becomes Ras of Vihr</div>
@@ -556,14 +557,16 @@
             <div class="timeline-item" data-date="512PA">Last sighting of Rasmur at Farsen Peak</div>
             <div class="timeline-item" data-date="513PA">The Duel of the Great Khans, <br>End of the Odovo & Genbela Khaganates</div>
             <div class="timeline-item" data-date="514PA">Yppori make contact with the drow of Tur Filash</div>
+            <div class="timeline-item" data-date="515PA">King Tormas I forbids the Candle Oath in the royal domain of Korsfall, but the ban is never enforced</div>
             <div class="timeline-item" data-date="516PA">Great Raalbrug Fire</div>
             <div class="timeline-item" data-date="517PA">Baeling Empire is declared, Erik I is crowned Emperor by the Archbishop at Tversby;<br>The conversion of Trykkerog outside Vignasoya is completed</div>
             <div class="timeline-item" data-date="518PA">Siege of Sulbra-Kol ends</div>
-            <div class="timeline-item" data-date="519PA">Antigor of Kisnau declares Grevennen Independence;<br>Karl II "the Seer King" becomes King of Korsfall</div>
+            <div class="timeline-item" data-date="519PA">Antigor of Kisnau declares Grevennen Independence</div>
             <div class="timeline-item" data-date="520PA">The Duke of Battvia declares himself Prince, formation of modern day Battvia as a Kingdom;<br>Death of Suzana "the Cruel", her daughter Morana succeeds her</div>
             <div class="timeline-item" data-date="521PA">Edict of the Sultan elevates the School of Karajal</div>
             <div class="timeline-item" data-date="522PA">The Dukes of Turpador and Jeledo declare independence and reject Battvian Hegemony</div>
             <div class="timeline-item" data-date="524PA">The Vanpuri successor state of Faarmish fully loses its hold on Ynkal, falling to various local warlords, <br>Era of warring Hordes begins on Ynkal</div>
+            <div class="timeline-item" data-date="526PA">Death of Tormas I "the Just", his son Karl II "the Seer King" becomes King of Korsfall</div>
             <div class="timeline-item" data-date="527PA">Palus Aergestes creates the first Waxborn</div>
 	        <div class="timeline-item" data-date="528PA">Lissvalley Rebellions against Aerlan, <br>Lissean Kingdom forms</div>
             <div class="timeline-item" data-date="529PA">The Conclave of 529 canonises Igor the Humble; <br>Sarloni Uprising is put down;<br>Conquest of Praum: Wartas II of Medlan takes Praum and its lands</div>

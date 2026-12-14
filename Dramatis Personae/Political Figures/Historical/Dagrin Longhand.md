@@ -12,7 +12,7 @@
 
 <h2>Master of the Brethren</h2>
 
-<p>Around 370PA the Master of the Brethren of the Sword named Dagrin as his successor, as was the custom of the order, and he became the youngest Master in its history. The Brethren had guarded Ecksgram since the death of <a href="Torvald I" class="internal-link">Torvald I</a>, and under the von Weide they had grown into a paramilitary order with men at arms of their own, whose Master was counted among the great men of the realm. With the office Dagrin took up Ecksgram itself.</p>
+<p>Around 370PA the Master of the <a href="Brethren of the Sword" class="internal-link">Brethren of the Sword</a> named Dagrinas his successor, as was the custom of the order, and he became the youngest Master in its history. The Brethren had guarded Ecksgram since the death of <a href="Torvald I" class="internal-link">Torvald I</a>, and under the von Weide they had grown into a paramilitary order with men at arms of their own, whose Master was counted among the great men of the realm. With the office Dagrin took up Ecksgram itself.</p>
 
 <p>Dagrin was also tutor at arms to Prince Konrad von Weide, the son and heir of <a href="Siegmar III" class="internal-link">Siegmar III</a>, and became his sworn companion. Konrad was the first of the von Weide to swear a Gethric oath, and the two were rarely apart in the years before the war.</p>
 
