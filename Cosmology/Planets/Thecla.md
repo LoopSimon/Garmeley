@@ -48,6 +48,10 @@
 
 <p>Thecla lies about 7.2 million km from the Sun and completes its year in a little under four days. It is about 43,000 km across, nearly three times the width of Inara, and about nineteen times its mass. It is the bare core of a giant world. Whatever air it once had was stripped away by the Sun, leaving a ball of rock and metal whose day side glows with heat.</p>
 
+<h2>Origin</h2>
+<p>Thecla formed far out in the young system as a giant of gas around a heavy core, much lighter and more loosely bound than <a href="Dorcas" class="internal-link">Dorcas</a>, with perhaps a sixth of its weight. Soon after the worlds formed it was thrown onto a long, stretched path, probably by a close pass with Dorcas, which carried it far closer to the Sun at its nearest point than it lies today. The young Sun burned far more fiercely than it does now, and at every close pass its heat swelled the giant while its pull tore gas away from it. A lighter world loses its air more easily, and the more Thecla lost, the faster it lost the rest. Within some hundred million years only the core remained, while the pull of the Sun slowly rounded its path into the one it keeps today.</p>
+<p>Dorcas escaped the same fate because it is far heavier, which lets it hold its air even this close to the Sun, as well as because it drifted inward gently and later, after the Sun had calmed.</p>
+
 <h2>In the Sky</h2>
 <p>Thecla circles in the same plane as Dorcas and <a href="Severil" class="internal-link">Severil</a>, so it crosses the Sun in the same two seasons, centred on the same days. Its seasons are shorter, about twelve days each, and bring about three crossings, one every four days, each lasting up to three hours. On the Sun it is a dot about a thirtieth of the Sun's width and a fifth of the width of Dorcas, right at the limit of what the bare eye can make out. In the middle days of a season, at a dim sunrise or sunset, a sharp-eyed watcher may now and then see it beside Dorcas or alone on the Sun.</p>
 
