@@ -7,6 +7,7 @@
 [[Viagoris]]
 [[Andre]]
 [[Meadi]]
+[[Abelard von Fulmer]]
 %%
 <div class="wiki-infobox">
     <h4 class="wiki-header">Muriel von Gloss</h4>
@@ -41,7 +42,7 @@
     </div>
     <div class="wiki-row">
         <strong>Known Students</strong>
-        <span>Abelard von Fulmer, <br>Hannah Verick</span>
+        <span><a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a>, <br>Hannah Verick</span>
     </div>
     <hr class="wiki-hr">
     <img src="Gloss.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 

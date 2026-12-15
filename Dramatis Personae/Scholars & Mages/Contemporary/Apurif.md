@@ -3,6 +3,7 @@
 [[Magisters Ring]]
 [[Children of Dust]]
 [[Karajal School of Insight]]
+[[Thalia Maroe]]
 %%
 <div class="wiki-infobox">
     <h4 class="wiki-header">Phal Apurif</h4>
@@ -34,6 +35,10 @@
     <div class="wiki-row">
         <strong>Known Teachers</strong>
         <span>Piara of Baisan</span>
+    </div>
+    <div class="wiki-row">
+        <strong>Known Students</strong>
+        <span><a href="Thalia Maroe" class="internal-link">Thalia Maroe</a></span>
     </div>
     <hr class="wiki-hr">
     <img src="Apurif.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 

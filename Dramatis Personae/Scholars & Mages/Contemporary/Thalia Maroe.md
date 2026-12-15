@@ -3,7 +3,6 @@
 [[Abelard von Fulmer]]
 [[Apurif]]
 [[Patomas Theory]]
-[[Karajal School of Insight]]
 %%
 <div class="wiki-infobox">
  <h4 class="wiki-header">Thalia Maroe</h4>
@@ -18,10 +17,6 @@
  <div class="wiki-row">
  <strong>Born</strong>
  <span>891PA, <a href="Niedrest" class="internal-link">Niedrest</a></span>
- </div>
- <div class="wiki-row">
- <strong>Died</strong>
- <span>alive</span>
  </div>
  <div class="wiki-row">
  <strong>Age</strong>

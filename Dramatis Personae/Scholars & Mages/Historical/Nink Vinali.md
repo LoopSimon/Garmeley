@@ -1,6 +1,6 @@
 %%
 [[Ott]]
-[[Artificery]]
+[[Gnome]]
 [[Cilenax Principle]]
 [[Patomas Theory]]
 [[Law of the Settled Ledger]]
