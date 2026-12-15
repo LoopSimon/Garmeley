@@ -6,7 +6,7 @@
 [[Pixos]]
 %%
 <div class="wiki-infobox">
-    <h4 class="wiki-header">Neydastes</h4>
+    <h4 class="wiki-header">Neyadastes</h4>
     <div class="wiki-row">
         <strong>Epiteth</strong>
         <span>The Father of Alchemy</span>
