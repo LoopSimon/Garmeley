@@ -38,7 +38,7 @@
     </div>
     <div class="wiki-row">
         <strong>Known Students</strong>
-        <span><a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a></span>
+        <span><a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a>,<br>Piara of Baisan</span>
     </div>
     <hr class="wiki-hr">
     <img src="Izrafur.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 

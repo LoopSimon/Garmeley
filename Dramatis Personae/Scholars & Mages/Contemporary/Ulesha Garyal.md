@@ -2,6 +2,7 @@
 [[Elbae]]
 [[Elf]]
 [[Karajal School of Insight]]
+[[Farrouk Nalar]]
 %%
 <div class="wiki-infobox">
     <h4 class="wiki-header">Ulesha Ezir Garyal</h4>
@@ -36,7 +37,7 @@
     </div>
     <div class="wiki-row">
         <strong>Known Students</strong>
-        <span>N/A</span>
+        <span><a href="Farrouk Nalar" class="internal-link">Farrouk Nalar</a></span>
     </div>
     <hr class="wiki-hr">
     <img src="Ulesha.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
