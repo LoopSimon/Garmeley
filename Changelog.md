@@ -1,3 +1,4 @@
+<p>2026-12-16T0044 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-16T0043 · <a href="Nink Vinali" class="internal-link">Nink Vinali</a></p>
 <p>2026-12-16T0042 · <a href="Thalia Maroe" class="internal-link">Thalia Maroe</a></p>
 <p>2026-12-16T0042 · <a href="Apurif" class="internal-link">Apurif</a></p>
@@ -17,7 +18,6 @@
 <p>2026-12-14T1730 · <a href="Gach Wen" class="internal-link">Gach Wen</a></p>
 <p>2026-12-14T1651 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-14T1620 · <a href="Gnome" class="internal-link">Gnome</a></p>
-<p>2026-12-14T1620 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-14T1619 · <a href="Trog" class="internal-link">Trog</a></p>
 <p>2026-12-14T1618 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-14T1616 · <a href="Wormill" class="internal-link">Wormill</a></p>
