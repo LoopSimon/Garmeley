@@ -1,3 +1,5 @@
 %%
 [[Rean]]
+[[Addacia]]
+[[Stormy Sea]]
 %%
