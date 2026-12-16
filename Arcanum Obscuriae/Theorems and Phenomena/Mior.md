@@ -1,7 +1,6 @@
 %%
 [[Nirydia]]
 [[Hyran Li]]
-[[Durbihra]]
 %%
 <p>The Mior, also known as the Mior Disease, is a curious phenomenon occurring in various parts of the Niryd Sea and eastern <a href="Nirydia" class="internal-link">Nirydia</a>. It infects living things and slowly transforms them into a uniform matter, also commonly called the Mior, that resembles a thick unguent not too dissimilar from magma. Left to itself, the unguent cools and hardens into a dull grey stone.</p>
 <h2>The Melessi Islands</h2>
