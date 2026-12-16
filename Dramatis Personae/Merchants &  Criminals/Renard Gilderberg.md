@@ -33,4 +33,4 @@
 	<img src="Gilderberg.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
-<p>Renard Philip Gilderberg is the third son of Arnold Gilderberg, the Patriarch of the Gilderberg Clan and owner of Gilderberg Shipping and Logistics, a rich and flourishing company of meadi origins. He is currently the companies representative in the Stormy Sea and overseas the safe passage of its Caravans to greater or lesser success.</p>
+<p>Renard Philip Gilderberg is the third son of Arnold Gilderberg, the Patriarch of the Gilderberg Clan and owner of Gilderberg Shipping and Logistics, a rich and flourishing company of meadi origins. He is currently the companies representative in the <a href="Stormy Sea" class="internal-link">Stormy Sea</a> and overseas the safe passage of its Caravans to greater or lesser success.</p>

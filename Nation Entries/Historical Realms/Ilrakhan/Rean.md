@@ -1,5 +1,5 @@
 %%
-[[Reanport]] [[Hainach]] [[Grevenna]]
+[[Reanport]] [[Hainach]] [[Grevenna]] [[Stormy Sea]]
 %%
 <div class="wiki-infobox">
     <h4 class="wiki-header">Kingdom of Rean</h4>
@@ -47,4 +47,4 @@
     </div>
     <img src="Rean_flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
-<p>Organized over various regional vassals, known as Princes, Rean held control over the lands surrounding the Stormy Sea, notably with the exception of the Gladewoods. In the <a href="Vihri-Reani War" class="internal-link">Vihri-Reani War</a> of 291PA to 306PA it lost the Pilv Valley to the young kingdom of <a href="Vihr" class="internal-link">Vihr</a>. The Kingdom ended in the early 7th century after a period of longwinded downfall with the last of the line of du Rean dying during the Reanport uprising of 622PA. Its traditions are alive within the <a href="Hainach" class="internal-link">Princedom of Hainach</a> and to a lesser extend the <a href="Grevenna" class="internal-link">Lordship of Grevenna</a>, which are both direct successor states of the fallen Kingdom.</p>
+<p>Organized over various regional vassals, known as Princes, Rean held control over the lands surrounding the <a href="Stormy Sea" class="internal-link">Stormy Sea</a>, notably with the exception of the Gladewoods. In the <a href="Vihri-Reani War" class="internal-link">Vihri-Reani War</a> of 291PA to 306PA it lost the Pilv Valley to the young kingdom of <a href="Vihr" class="internal-link">Vihr</a>. The Kingdom ended in the early 7th century after a period of longwinded downfall with the last of the line of du Rean dying during the Reanport uprising of 622PA. Its traditions are alive within the <a href="Hainach" class="internal-link">Princedom of Hainach</a> and to a lesser extend the <a href="Grevenna" class="internal-link">Lordship of Grevenna</a>, which are both direct successor states of the fallen Kingdom.</p>
