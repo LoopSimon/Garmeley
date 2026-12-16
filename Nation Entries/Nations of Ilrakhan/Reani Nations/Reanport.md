@@ -1,6 +1,7 @@
 %%
 [[Gethricism]]
 [[Kindly Lords]]
+[[Stormy Sea]]
 %%
 <div class="wiki-infobox">
     <h4 class="wiki-header">Reanport Republic</h4>
@@ -51,7 +52,7 @@
 <div class="grid-item" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Pilvia1.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 </div>
 <small><i>A map of Pilvia including Reanport and Grevenna, dated 927PA</i></small>
-<p>Reanport was officially granted control over the town of Rozbarg under the obligation to never raise tolls within the Stormy Sea and the passage through the Sunny Sea itself as a consequence of the Danipol Treaty. Rozbarg has retained a reputation of a "safe harbour" of sorts but in reality is a place untouched by law and order where smugglers, wanted men and worse have found a place to hide and conduct their business. </p>
+<p>Reanport was officially granted control over the town of Rozbarg under the obligation to never raise tolls within the <a href="Stormy Sea" class="internal-link">Stormy Sea</a>and the passage through the Sunny Sea itself as a consequence of the Danipol Treaty. Rozbarg has retained a reputation of a "safe harbour" of sorts but in reality is a place untouched by law and order where smugglers, wanted men and worse have found a place to hide and conduct their business. </p>
 <h2>People of Interest</h2>
 
 Nikisa Sorgo

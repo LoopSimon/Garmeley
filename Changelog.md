@@ -1,3 +1,8 @@
+<p>2026-12-16T1308 · <a href="Reanport" class="internal-link">Reanport</a></p>
+<p>2026-12-16T1307 · <a href="Grand Ziflis Company" class="internal-link">Grand Ziflis Company</a></p>
+<p>2026-12-16T1307 · <a href="Apurif" class="internal-link">Apurif</a></p>
+<p>2026-12-16T1307 · <a href="First War of Elbae Aggression" class="internal-link">First War of Elbae Aggression</a></p>
+<p>2026-12-16T1307 · <a href="Rakh" class="internal-link">Rakh</a></p>
 <p>2026-12-16T1307 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2026-12-16T1307 · <a href="Hainach" class="internal-link">Hainach</a></p>
 <p>2026-12-16T1307 · <a href="Second War of Elbae Aggression" class="internal-link">Second War of Elbae Aggression</a></p>
@@ -17,7 +22,6 @@
 <p>2026-12-16T0049 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-16T0043 · <a href="Nink Vinali" class="internal-link">Nink Vinali</a></p>
 <p>2026-12-16T0042 · <a href="Thalia Maroe" class="internal-link">Thalia Maroe</a></p>
-<p>2026-12-16T0042 · <a href="Apurif" class="internal-link">Apurif</a></p>
 <p>2026-12-16T0041 · <a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></p>
 <p>2026-12-16T0040 · <a href="Patomas Theory" class="internal-link">Patomas Theory</a></p>
 <p>2026-12-16T0040 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
@@ -234,7 +238,6 @@
 <p>2026-12-11T1847 · <a href="Yellow War" class="internal-link">Yellow War</a></p>
 <p>2026-12-11T1847 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
 <p>2026-12-11T1847 · <a href="Wars of Qahori Subjugation" class="internal-link">Wars of Qahori Subjugation</a></p>
-<p>2026-12-11T1847 · <a href="First War of Elbae Aggression" class="internal-link">First War of Elbae Aggression</a></p>
 <p>2026-12-11T1847 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
 <p>2026-12-11T1847 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-11T1847 · <a href="Hobgoblin Invasion" class="internal-link">Hobgoblin Invasion</a></p>
@@ -264,7 +267,6 @@
 <p>2026-12-11T1847 · <a href="Trazlov Consortium" class="internal-link">Trazlov Consortium</a></p>
 <p>2026-12-11T1847 · <a href="The Ottian Syndicate" class="internal-link">The Ottian Syndicate</a></p>
 <p>2026-12-11T1847 · <a href="The Alchemists Guild" class="internal-link">The Alchemists Guild</a></p>
-<p>2026-12-11T1847 · <a href="Grand Ziflis Company" class="internal-link">Grand Ziflis Company</a></p>
 <p>2026-12-11T1847 · <a href="Gesellschaft für Westmeadischen Handel" class="internal-link">Gesellschaft für Westmeadischen Handel</a></p>
 <p>2026-12-11T1847 · <a href="Geldfield Unie van Vrijhandel" class="internal-link">Geldfield Unie van Vrijhandel</a></p>
 <p>2026-12-11T1847 · <a href="Excavators Guild of Butera" class="internal-link">Excavators Guild of Butera</a></p>
@@ -341,7 +343,6 @@
 <p>2026-12-11T1847 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-11T1847 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-11T1847 · <a href="Baeling" class="internal-link">Baeling</a></p>
-<p>2026-12-11T1847 · <a href="Reanport" class="internal-link">Reanport</a></p>
 <p>2026-12-11T1847 · <a href="Grivil" class="internal-link">Grivil</a></p>
 <p>2026-12-11T1847 · <a href="Tintarol" class="internal-link">Tintarol</a></p>
 <p>2026-12-11T1847 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Ahrzin" class="internal-link">Ahrzin</a></p>
 <p>2026-12-11T1847 · <a href="Enleidis" class="internal-link">Enleidis</a></p>
 <p>2026-12-11T1847 · <a href="Tusul" class="internal-link">Tusul</a></p>
-<p>2026-12-11T1847 · <a href="Kar Inor" class="internal-link">Kar Inor</a></p>
