@@ -1,3 +1,12 @@
+<p>2026-12-16T1307 · <a href="Ur" class="internal-link">Ur</a></p>
+<p>2026-12-16T1307 · <a href="Hainach" class="internal-link">Hainach</a></p>
+<p>2026-12-16T1307 · <a href="Second War of Elbae Aggression" class="internal-link">Second War of Elbae Aggression</a></p>
+<p>2026-12-16T1306 · <a href="Garmeley" class="internal-link">Garmeley</a></p>
+<p>2026-12-16T1306 · <a href="Third War of Elbae Aggression" class="internal-link">Third War of Elbae Aggression</a></p>
+<p>2026-12-16T1306 · <a href="Mesovo Border" class="internal-link">Mesovo Border</a></p>
+<p>2026-12-16T1306 · <a href="Wars of Elbae Aggression" class="internal-link">Wars of Elbae Aggression</a></p>
+<p>2026-12-16T1306 · <a href="Strait of Horad" class="internal-link">Strait of Horad</a></p>
+<p>2026-12-16T1306 · <a href="Knights of the Spring" class="internal-link">Knights of the Spring</a></p>
 <p>2026-12-16T1305 · <a href="Mereskis" class="internal-link">Mereskis</a></p>
 <p>2026-12-16T1305 · <a href="Zavro Firelle" class="internal-link">Zavro Firelle</a></p>
 <p>2026-12-16T1305 · <a href="Grevenna" class="internal-link">Grevenna</a></p>
@@ -142,7 +151,6 @@
 <p>2026-12-11T1847 · <a href="Ganoa Valley" class="internal-link">Ganoa Valley</a></p>
 <p>2026-12-11T1847 · <a href="Wasteland of Rakh" class="internal-link">Wasteland of Rakh</a></p>
 <p>2026-12-11T1847 · <a href="Nostroya" class="internal-link">Nostroya</a></p>
-<p>2026-12-11T1847 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2026-12-11T1847 · <a href="The New World" class="internal-link">The New World</a></p>
 <p>2026-12-11T1847 · <a href="Zuhurism" class="internal-link">Zuhurism</a></p>
 <p>2026-12-11T1847 · <a href="Yari" class="internal-link">Yari</a></p>
@@ -225,9 +233,7 @@
 <p>2026-12-11T1847 · <a href="Dagger of Discord" class="internal-link">Dagger of Discord</a></p>
 <p>2026-12-11T1847 · <a href="Yellow War" class="internal-link">Yellow War</a></p>
 <p>2026-12-11T1847 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
-<p>2026-12-11T1847 · <a href="Third War of Elbae Aggression" class="internal-link">Third War of Elbae Aggression</a></p>
 <p>2026-12-11T1847 · <a href="Wars of Qahori Subjugation" class="internal-link">Wars of Qahori Subjugation</a></p>
-<p>2026-12-11T1847 · <a href="Second War of Elbae Aggression" class="internal-link">Second War of Elbae Aggression</a></p>
 <p>2026-12-11T1847 · <a href="First War of Elbae Aggression" class="internal-link">First War of Elbae Aggression</a></p>
 <p>2026-12-11T1847 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
 <p>2026-12-11T1847 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
@@ -323,7 +329,6 @@
 <p>2026-12-11T1847 · <a href="Trinvale" class="internal-link">Trinvale</a></p>
 <p>2026-12-11T1847 · <a href="Trifflands" class="internal-link">Trifflands</a></p>
 <p>2026-12-11T1847 · <a href="Gelmsburg" class="internal-link">Gelmsburg</a></p>
-<p>2026-12-11T1847 · <a href="Garmeley" class="internal-link">Garmeley</a></p>
 <p>2026-12-11T1847 · <a href="Eldmar" class="internal-link">Eldmar</a></p>
 <p>2026-12-11T1847 · <a href="Ak-Saray" class="internal-link">Ak-Saray</a></p>
 <p>2026-12-11T1847 · <a href="Sallesand" class="internal-link">Sallesand</a></p>
@@ -336,7 +341,6 @@
 <p>2026-12-11T1847 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-11T1847 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-11T1847 · <a href="Baeling" class="internal-link">Baeling</a></p>
-<p>2026-12-11T1847 · <a href="Hainach" class="internal-link">Hainach</a></p>
 <p>2026-12-11T1847 · <a href="Reanport" class="internal-link">Reanport</a></p>
 <p>2026-12-11T1847 · <a href="Grivil" class="internal-link">Grivil</a></p>
 <p>2026-12-11T1847 · <a href="Tintarol" class="internal-link">Tintarol</a></p>
@@ -394,7 +398,3 @@
 <p>2026-12-11T1847 · <a href="Enleidis" class="internal-link">Enleidis</a></p>
 <p>2026-12-11T1847 · <a href="Tusul" class="internal-link">Tusul</a></p>
 <p>2026-12-11T1847 · <a href="Kar Inor" class="internal-link">Kar Inor</a></p>
-<p>2026-12-11T1847 · <a href="Iz-Almadus" class="internal-link">Iz-Almadus</a></p>
-<p>2026-12-11T1847 · <a href="Yorgos" class="internal-link">Yorgos</a></p>
-<p>2026-12-11T1847 · <a href="Vaggerport" class="internal-link">Vaggerport</a></p>
-<p>2026-12-11T1847 · <a href="Ulbreek" class="internal-link">Ulbreek</a></p>
