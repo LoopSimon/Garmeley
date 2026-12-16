@@ -37,7 +37,7 @@
  <span><a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="Fernando Belaquez.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Fernando.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Fernando Belaquez is a Cevoli arcanist and the foremost living authority on <a href="Pearls of Power" class="internal-link">Pearls of Power</a>. A student of <a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a>, he left the towers of Cevolia for <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a> in 916PA, and he has lived and worked beside the pearl beds of the Strait of Ithar ever since. Wizards across Ilrakhan and northern Behera who want to know anything about the pearls write to him first.</p>
 <h2>Early Life</h2>

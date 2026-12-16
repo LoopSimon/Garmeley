@@ -36,7 +36,7 @@
  <span><a href="Pastelliora" class="internal-link">Pastelliora</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="Iago Jovedo.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Iago.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Iago Jovedo is a Cevoli merchant and a member of the <a href="Pastelliora" class="internal-link">Pastelliora</a> who has made an immense fortune in the trade of <a href="Pearls of Power" class="internal-link">Pearls of Power</a>. From his house in <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a> he buys a greater share of the pearls that leave the Strait of Ithar than any other single trader, and he is the driving force behind the efforts of the Pastelliora to bring the whole trade under its control.</p>
 <h2>Rise</h2>

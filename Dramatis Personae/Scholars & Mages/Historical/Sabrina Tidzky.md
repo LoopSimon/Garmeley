@@ -36,7 +36,7 @@
  <span><a href="Valenty Sykes" class="internal-link">Valenty Tytus Sykes</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="Sabrina Tidzky.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Sabrina.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Sabrina Tidzky was a Vihri alchemist of <a href="The Alchemists Guild" class="internal-link">the Alchemists Guild</a> and the first scholar to study <a href="Pearls of Power" class="internal-link">Pearls of Power</a> in depth. Her work in the last decades of the 9th century turned the pearls from a jeweller's curiosity into a subject of serious learning, and two of her conclusions are still accepted by nearly every scholar who has followed her. She is also remembered as the mentor of <a href="Valenty Sykes" class="internal-link">Valenty Tytus Sykes</a>, the present Grandmaster of the Guild.</p>
 <h2>Life</h2>

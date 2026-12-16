@@ -33,7 +33,7 @@
  <span>History of <a href="Cyraclion" class="internal-link">Cyraclion</a>,<br><a href="Itharia" class="internal-link">Itharia</a>,<br><a href="Pearls of Power" class="internal-link">Pearls of Power</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="Bianca di Mindano.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Bianca.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>Bianca di Mindano is a Cevoli historian and a member of the <a href="Excavators Guild of Butera" class="internal-link">Excavators Guild of Butera</a>, known for her lifelong study of the Fall of <a href="Cyraclion" class="internal-link">Cyraclion</a> and the lands of <a href="Itharia" class="internal-link">Itharia</a>. In a guild whose fortunes have always rested on the ruins of <a href="Rakh" class="internal-link">Rakh</a>, she has spent more than thirty years looking the other way. She is best known for reading <a href="Pearls of Power" class="internal-link">Pearls of Power</a> as a record of the past, a method that has made her the leading authority on what became of Itharia after the Fall.</p>
 <h2>Early Life</h2>
