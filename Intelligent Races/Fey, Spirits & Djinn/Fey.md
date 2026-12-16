@@ -24,7 +24,7 @@
 <h6><a href="Loomman" class="internal-link">The Loomman</a></h6>  
 <p>Primarily associated with Trykkerog and Nostroya.</p>  
 <h6><a href="Parniva" class="internal-link">Parniva</a></h6>  
-<p>Parniva is "native" to the lands of the Stormy Sea and old Rean, having been seen in modern day Hainach, Garmeley & Grevenna.</p>  
+<p>Parniva is "native" to the lands of the <a href="Stormy Sea" class="internal-link">Stormy Sea</a> and old Rean, having been seen in modern day Hainach, Garmeley & Grevenna.</p>  
   
 <h6><a href="Plysfir" class="internal-link">Plysfir</a></h6>  
 <p>With a preference to similar regions, Plysfir is the immortal rival of Parniva.</p>  

@@ -1,3 +1,12 @@
+<p>2026-12-16T1311 · <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a></p>
+<p>2026-12-16T1310 · <a href="Elbae" class="internal-link">Elbae</a></p>
+<p>2026-12-16T1310 · <a href="Ikara" class="internal-link">Ikara</a></p>
+<p>2026-12-16T1310 · <a href="Vihr" class="internal-link">Vihr</a></p>
+<p>2026-12-16T1310 · <a href="Fey" class="internal-link">Fey</a></p>
+<p>2026-12-16T1310 · <a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a></p>
+<p>2026-12-16T1309 · <a href="Mikael Bivaldi" class="internal-link">Mikael Bivaldi</a></p>
+<p>2026-12-16T1309 · <a href="Vihri-Reani War" class="internal-link">Vihri-Reani War</a></p>
+<p>2026-12-16T1309 · <a href="Treaty of Danipol" class="internal-link">Treaty of Danipol</a></p>
 <p>2026-12-16T1309 · <a href="The Merry Three" class="internal-link">The Merry Three</a></p>
 <p>2026-12-16T1309 · <a href="Urien" class="internal-link">Urien</a></p>
 <p>2026-12-16T1309 · <a href="Taggazan" class="internal-link">Taggazan</a></p>
@@ -36,7 +45,6 @@
 <p>2026-12-16T0040 · <a href="Hyran Li" class="internal-link">Hyran Li</a></p>
 <p>2026-12-15T1713 · <a href="Ulesha Garyal" class="internal-link">Ulesha Garyal</a></p>
 <p>2026-12-15T1712 · <a href="Izrafur" class="internal-link">Izrafur</a></p>
-<p>2026-12-15T1711 · <a href="Carassa al-Kael" class="internal-link">Carassa al-Kael</a></p>
 <p>2026-12-15T1704 · <a href="Neyadastes" class="internal-link">Neyadastes</a></p>
 <p>2026-12-15T1618 · <a href="Trinmo" class="internal-link">Trinmo</a></p>
 <p>2026-12-15T1618 · <a href="Stormy Sea" class="internal-link">Stormy Sea</a></p>
@@ -134,7 +142,6 @@
 <p>2026-12-12T0043 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-12T0042 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-12T0040 · <a href="Red Mill War" class="internal-link">Red Mill War</a></p>
-<p>2026-12-11T2139 · <a href="Elbae" class="internal-link">Elbae</a></p>
 <p>2026-12-11T2139 · <a href="Vorellan War" class="internal-link">Vorellan War</a></p>
 <p>2026-12-11T2139 · <a href="Battvia" class="internal-link">Battvia</a></p>
 <p>2026-12-11T2138 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
@@ -250,7 +257,6 @@
 <p>2026-12-11T1847 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-11T1847 · <a href="Hobgoblin Invasion" class="internal-link">Hobgoblin Invasion</a></p>
 <p>2026-12-11T1847 · <a href="Great Quarrel" class="internal-link">Great Quarrel</a></p>
-<p>2026-12-11T1847 · <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a></p>
 <p>2026-12-11T1847 · <a href="Brothers War" class="internal-link">Brothers War</a></p>
 <p>2026-12-11T1847 · <a href="Battvian Civil War" class="internal-link">Battvian Civil War</a></p>
 <p>2026-12-11T1847 · <a href="League of the Gryphon" class="internal-link">League of the Gryphon</a></p>
@@ -318,7 +324,6 @@
 <p>2026-12-11T1847 · <a href="Raximan" class="internal-link">Raximan</a></p>
 <p>2026-12-11T1847 · <a href="Pervantes" class="internal-link">Pervantes</a></p>
 <p>2026-12-11T1847 · <a href="Lisava" class="internal-link">Lisava</a></p>
-<p>2026-12-11T1847 · <a href="Vihr" class="internal-link">Vihr</a></p>
 <p>2026-12-11T1847 · <a href="Trazlova" class="internal-link">Trazlova</a></p>
 <p>2026-12-11T1847 · <a href="Torry" class="internal-link">Torry</a></p>
 <p>2026-12-11T1847 · <a href="Tloky" class="internal-link">Tloky</a></p>
@@ -393,8 +398,3 @@
 <p>2026-12-11T1847 · <a href="Landerly" class="internal-link">Landerly</a></p>
 <p>2026-12-11T1847 · <a href="Tah" class="internal-link">Tah</a></p>
 <p>2026-12-11T1847 · <a href="Runsby" class="internal-link">Runsby</a></p>
-<p>2026-12-11T1847 · <a href="Bilsworth" class="internal-link">Bilsworth</a></p>
-<p>2026-12-11T1847 · <a href="Zirom" class="internal-link">Zirom</a></p>
-<p>2026-12-11T1847 · <a href="Yokosch" class="internal-link">Yokosch</a></p>
-<p>2026-12-11T1847 · <a href="Yar-Oleia" class="internal-link">Yar-Oleia</a></p>
-<p>2026-12-11T1847 · <a href="Tzalur" class="internal-link">Tzalur</a></p>
