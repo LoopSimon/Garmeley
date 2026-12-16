@@ -1,3 +1,6 @@
+<p>2026-12-16T1401 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
+<p>2026-12-16T1356 · <a href="Samson Dilas" class="internal-link">Samson Dilas</a></p>
+<p>2026-12-16T1355 · <a href="Benedict Dilas" class="internal-link">Benedict Dilas</a></p>
 <p>2026-12-16T1311 · <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a></p>
 <p>2026-12-16T1310 · <a href="Elbae" class="internal-link">Elbae</a></p>
 <p>2026-12-16T1310 · <a href="Ikara" class="internal-link">Ikara</a></p>
@@ -271,7 +274,6 @@
 <p>2026-12-11T1847 · <a href="Mørbrig" class="internal-link">Mørbrig</a></p>
 <p>2026-12-11T1847 · <a href="Magisters Ring" class="internal-link">Magisters Ring</a></p>
 <p>2026-12-11T1847 · <a href="Order of the Silver Wheel" class="internal-link">Order of the Silver Wheel</a></p>
-<p>2026-12-11T1847 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
 <p>2026-12-11T1847 · <a href="Knights of the Unicorn" class="internal-link">Knights of the Unicorn</a></p>
 <p>2026-12-11T1847 · <a href="Knights of the Gryphon" class="internal-link">Knights of the Gryphon</a></p>
 <p>2026-12-11T1847 · <a href="Knights of the Trident" class="internal-link">Knights of the Trident</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Marzun" class="internal-link">Marzun</a></p>
 <p>2026-12-11T1847 · <a href="Nir Hadast" class="internal-link">Nir Hadast</a></p>
 <p>2026-12-11T1847 · <a href="Landerly" class="internal-link">Landerly</a></p>
-<p>2026-12-11T1847 · <a href="Tah" class="internal-link">Tah</a></p>
-<p>2026-12-11T1847 · <a href="Runsby" class="internal-link">Runsby</a></p>
