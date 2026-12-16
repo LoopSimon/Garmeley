@@ -1,10 +1,13 @@
+<p>2026-12-16T2014 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-16T2013 · <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a></p>
+<p>2026-12-16T2013 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
+<p>2026-12-16T2012 · <a href="Valenty Sykes" class="internal-link">Valenty Sykes</a></p>
 <p>2026-12-16T2011 · <a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a></p>
 <p>2026-12-16T2011 · <a href="Iago Jovedo" class="internal-link">Iago Jovedo</a></p>
 <p>2026-12-16T2011 · <a href="Fernando Belaquez" class="internal-link">Fernando Belaquez</a></p>
 <p>2026-12-16T2011 · <a href="Bianca di Mindano" class="internal-link">Bianca di Mindano</a></p>
 <p>2026-12-16T2010 · <a href="Sabrina Tidzky" class="internal-link">Sabrina Tidzky</a></p>
 <p>2026-12-16T2010 · <a href="Pearls of Power" class="internal-link">Pearls of Power</a></p>
-<p>2026-12-16T1942 · <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a></p>
 <p>2026-12-16T1403 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
 <p>2026-12-16T1356 · <a href="Samson Dilas" class="internal-link">Samson Dilas</a></p>
 <p>2026-12-16T1355 · <a href="Benedict Dilas" class="internal-link">Benedict Dilas</a></p>
@@ -46,7 +49,6 @@
 <p>2026-12-16T1304 · <a href="Ziflis Trade" class="internal-link">Ziflis Trade</a></p>
 <p>2026-12-16T1202 · <a href="Mior" class="internal-link">Mior</a></p>
 <p>2026-12-16T1202 · <a href="Giolad" class="internal-link">Giolad</a></p>
-<p>2026-12-16T0049 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-16T0043 · <a href="Nink Vinali" class="internal-link">Nink Vinali</a></p>
 <p>2026-12-16T0042 · <a href="Thalia Maroe" class="internal-link">Thalia Maroe</a></p>
 <p>2026-12-16T0041 · <a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Butera" class="internal-link">Butera</a></p>
 <p>2026-12-11T1847 · <a href="Bassira" class="internal-link">Bassira</a></p>
 <p>2026-12-11T1847 · <a href="Albesan" class="internal-link">Albesan</a></p>
-<p>2026-12-11T1847 · <a href="Rikarma" class="internal-link">Rikarma</a></p>
-<p>2026-12-11T1847 · <a href="Soren Vin" class="internal-link">Soren Vin</a></p>
