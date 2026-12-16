@@ -1,3 +1,8 @@
+<p>2026-12-16T2011 · <a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a></p>
+<p>2026-12-16T2011 · <a href="Iago Jovedo" class="internal-link">Iago Jovedo</a></p>
+<p>2026-12-16T2011 · <a href="Fernando Belaquez" class="internal-link">Fernando Belaquez</a></p>
+<p>2026-12-16T2011 · <a href="Bianca di Mindano" class="internal-link">Bianca di Mindano</a></p>
+<p>2026-12-16T2010 · <a href="Sabrina Tidzky" class="internal-link">Sabrina Tidzky</a></p>
 <p>2026-12-16T2010 · <a href="Pearls of Power" class="internal-link">Pearls of Power</a></p>
 <p>2026-12-16T1942 · <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a></p>
 <p>2026-12-16T1403 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
@@ -393,8 +398,3 @@
 <p>2026-12-11T1847 · <a href="Albesan" class="internal-link">Albesan</a></p>
 <p>2026-12-11T1847 · <a href="Rikarma" class="internal-link">Rikarma</a></p>
 <p>2026-12-11T1847 · <a href="Soren Vin" class="internal-link">Soren Vin</a></p>
-<p>2026-12-11T1847 · <a href="Byamon" class="internal-link">Byamon</a></p>
-<p>2026-12-11T1847 · <a href="Chezin" class="internal-link">Chezin</a></p>
-<p>2026-12-11T1847 · <a href="Hanshi" class="internal-link">Hanshi</a></p>
-<p>2026-12-11T1847 · <a href="Tarqin" class="internal-link">Tarqin</a></p>
-<p>2026-12-11T1847 · <a href="Nir Hadast" class="internal-link">Nir Hadast</a></p>
