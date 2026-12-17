@@ -76,7 +76,7 @@
 <p><a href="Gernot I" class="internal-link">Gernot I von Kor</a>, 469PA - 480PA</p>
 <p>Karl I von Kor, 480PA - 498PA</p>
 <p><a href="Tormas I" class="internal-link">Tormas I "the Just" von Kor</a>, 498PA - 526PA</p>
-<p>Karl II "The Seer King" von Kor, 526PA - 531PA</p>
+<p><a href="Karl II" class="internal-link">Karl II "The Seer King" von Kor</a>, 526PA - 531PA</p>
 <p><a href="Ulrike I" class="internal-link">Ulrike I "The Hazel Queen" von Kor</a>, 531PA - 550PA</p>
 <p>Gunther I von Kor, 550PA - 578PA</p>
 <p>Karl III von Kor, 578PA - 602PA</p>
