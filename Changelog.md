@@ -1,3 +1,5 @@
+<p>2026-12-17T2021 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
+<p>2026-12-17T2021 · <a href="Karl II" class="internal-link">Karl II</a></p>
 <p>2026-12-17T1655 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-17T1644 · <a href="Ogre" class="internal-link">Ogre</a></p>
 <p>2026-12-17T1641 · <a href="Rovgi" class="internal-link">Rovgi</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Teggio" class="internal-link">Teggio</a></p>
 <p>2026-12-11T1847 · <a href="Martella" class="internal-link">Martella</a></p>
 <p>2026-12-11T1847 · <a href="Mindano" class="internal-link">Mindano</a></p>
-<p>2026-12-11T1847 · <a href="Jeledo" class="internal-link">Jeledo</a></p>
-<p>2026-12-11T1847 · <a href="Ligoggia" class="internal-link">Ligoggia</a></p>
