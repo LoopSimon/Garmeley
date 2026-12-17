@@ -1,3 +1,6 @@
+<p>2026-12-17T1642 · <a href="Ogre" class="internal-link">Ogre</a></p>
+<p>2026-12-17T1641 · <a href="Rovgi" class="internal-link">Rovgi</a></p>
+<p>2026-12-17T1641 · <a href="Garmeley" class="internal-link">Garmeley</a></p>
 <p>2026-12-17T1641 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-17T1640 · <a href="Xer-Kol" class="internal-link">Xer-Kol</a></p>
 <p>2026-12-17T1635 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
@@ -45,7 +48,6 @@
 <p>2026-12-16T1307 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2026-12-16T1307 · <a href="Hainach" class="internal-link">Hainach</a></p>
 <p>2026-12-16T1307 · <a href="Second War of Elbae Aggression" class="internal-link">Second War of Elbae Aggression</a></p>
-<p>2026-12-16T1306 · <a href="Garmeley" class="internal-link">Garmeley</a></p>
 <p>2026-12-16T1306 · <a href="Third War of Elbae Aggression" class="internal-link">Third War of Elbae Aggression</a></p>
 <p>2026-12-16T1306 · <a href="Mesovo Border" class="internal-link">Mesovo Border</a></p>
 <p>2026-12-16T1306 · <a href="Wars of Elbae Aggression" class="internal-link">Wars of Elbae Aggression</a></p>
@@ -346,7 +348,6 @@
 <p>2026-12-11T1847 · <a href="Taar" class="internal-link">Taar</a></p>
 <p>2026-12-11T1847 · <a href="Szievek" class="internal-link">Szievek</a></p>
 <p>2026-12-11T1847 · <a href="Selbia" class="internal-link">Selbia</a></p>
-<p>2026-12-11T1847 · <a href="Rovgi" class="internal-link">Rovgi</a></p>
 <p>2026-12-11T1847 · <a href="Opuzna" class="internal-link">Opuzna</a></p>
 <p>2026-12-11T1847 · <a href="Dalniz" class="internal-link">Dalniz</a></p>
 <p>2026-12-11T1847 · <a href="Levazci" class="internal-link">Levazci</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Mindano" class="internal-link">Mindano</a></p>
 <p>2026-12-11T1847 · <a href="Jeledo" class="internal-link">Jeledo</a></p>
 <p>2026-12-11T1847 · <a href="Ligoggia" class="internal-link">Ligoggia</a></p>
-<p>2026-12-11T1847 · <a href="Firocco" class="internal-link">Firocco</a></p>
