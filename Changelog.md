@@ -1,7 +1,7 @@
+<p>2026-12-17T2035 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-17T2033 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-17T2033 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-17T2032 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
-<p>2026-12-17T2027 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-17T2026 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
 <p>2026-12-17T2026 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-17T2025 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
