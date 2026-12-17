@@ -1,7 +1,7 @@
 %%
 [[Cinderstone Temple]]
 [[Ikara]]
-[[Manymirror]]
+[[Manymirrors]]
 [[Inive]]
 [[The Pillars of Myan]]
 [[The Golden Gambit]]

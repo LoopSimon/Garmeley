@@ -5,13 +5,7 @@
 [[Nirydia]]
 [[Trykkerog]]
 [[Mørbrig]]
-[[Vannsi]]
-[[Hobgoblin]]
 [[Mistspires]]
-[[Bykmåli]]
-[[Wars of Baeling Succession]]
-[[Baeling]]
-[[Varald I]]
 %%
 <div class="wiki-infobox">
  <h4 class="wiki-header">Henmars Passage</h4>
