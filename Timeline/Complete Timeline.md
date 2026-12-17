@@ -569,13 +569,14 @@
             <div class="timeline-item" data-date="522PA">The Dukes of Turpador and Jeledo declare independence and reject Battvian Hegemony</div>
             <div class="timeline-item" data-date="524PA">The Vanpuri successor state of Faarmish fully loses its hold on Ynkal, falling to various local warlords, <br>Era of warring Hordes begins on Ynkal</div>
             <div class="timeline-item" data-date="526PA">Death of Tormas I "the Just", his son Karl II "the Seer King" becomes King of Korsfall</div>
-            <div class="timeline-item" data-date="527PA">Palus Aergestes creates the first Waxborn</div>
+            <div class="timeline-item" data-date="527PA">Palus Aergestes creates the first Waxborn;<br>Martas, the fifteen year old heir of Karl II of Korsfall, dies in a fall from his horse on the All-Crowns course at Lake Rog</div>
 	        <div class="timeline-item" data-date="528PA">Lissvalley Rebellions against Aerlan, <br>Lissean Kingdom forms</div>
             <div class="timeline-item" data-date="529PA">The Conclave of 529 canonises Igor the Humble; <br>Sarloni Uprising is put down;<br>Conquest of Praum: Wartas II of Medlan takes Praum and its lands</div>
             <div class="timeline-item" data-date="530PA">Sachmon du Rean dies at Sea, Grevennen Rebellion ends;<br>Natan XVI grants Jorvistan effective autonomy;<br>Death of Ras Kasimir II, his grandson Viago VI "the Boy King" becomes Ras of Vihr under the regency of his aunt Katerina</div>  
-			<div class="timeline-item" data-date="531PA">Ulrike I "the Hazel Queen" becomes Queen of Korsfall;<br>The regency of Katerina orders that ill tidings among the Sarloni be carried by Wyt envoys, and among the Wyt by Sarloni ones;<br>A royal charter raises the Selbia Brigade as a standing force to hold the south</div>
+			<div class="timeline-item" data-date="531PA">Death of Karl II "the Seer King" on the day he had foretold, his nine year old daughter Ulrike I "the Hazel Queen" becomes Queen of Korsfall under the regency of her mother Ysolde du Bahr;<br>The Drost Gérard du Mirleux is found dead in his locked chambers at Korsfall Keep;<br>The regency of Katerina orders that ill tidings among the Sarloni be carried by Wyt envoys, and among the Wyt by Sarloni ones;<br>A royal charter raises the Selbia Brigade as a standing force to hold the south</div>
 			<div class="timeline-item" data-date="532PA">Naigan takes Fiyang and the last Golden Emperor is killed, the ancient city of Char is razed on purpose, end of the Golden Rule;<br>Death of Viago VI "the Boy King", Katerina I becomes the first woman to rule Vihr in her own right</div>
             <div class="timeline-item" data-date="536PA">The Wermian Accords are signed at Morael, hosted by Katerina I of Vihr; <br>Khan Luchun rises in Nirydia</div>
+            <div class="timeline-item" data-date="538PA">Queen-Regent Ysolde du Bahr lays down the regency of Korsfall on the seventeenth birthday of Ulrike I</div>
             <div class="timeline-item" data-date="540PA">2nd Great Underwar begins</div>
             <div class="timeline-item" data-date="544PA">Urland conquers lands east of Lake Dim from Garmeley in the War of the Lake</div>
             <div class="timeline-item" data-date="545PA">Tytus defeats the Lich Mendizaba, the Skullbringer, at Xurugam, ending the undead occupation of Xer-Kol</div>
@@ -596,7 +597,7 @@
             <div class="timeline-item" data-date="563PA">Baeling Conquest of Droil and northern Tintarol</div>
             <div class="timeline-item" data-date="564PA">Rox defeats the Azuvken army near Alkon and kills Nitol the Good;<br>Revolution of Rox ends;<br>Principality of Roxeria is founded as Azuvke loses its hold on the eastern Bay</div>
             <div class="timeline-item" data-date="565PA">The ottian Arcanist Xarelius codifies the Cilenax Principle</div>
-	        <div class="timeline-item" data-date="572PA">End of the Leveli Civil War, Foundation of Richelet;<br>End of the Silent War, Grand Vizier Lisil I becomes Imperator of the Twintail,<br>Lisil Period begins in the Twintail Imperium;<br>The Hessefi Daemonologist Visham is assassinated on Ziflis Island</div>
+	        <div class="timeline-item" data-date="572PA">End of the Leveli Civil War, Foundation of Richelet;<br>End of the Silent War, Grand Vizier Lisil I becomes Imperator of the Twintail,<br>Lisil Period begins in the Twintail Imperium;<br>The Hessefi Daemonologist Visham is assassinated on Ziflis Island;<br>Death of Ysolde du Bahr, Queen-Mother of Korsfall</div>
             <div class="timeline-item" data-date="573PA">Rebellion of Tur Filash ends; <br>Union of Tur Filash succeeds the Kingdom of Tur Filash</div>
             <div class="timeline-item" data-date="574PA">Bykmåli begin integrating into the Vannsi society of Zren in north-eastern Trykkerog</div>
             <div class="timeline-item" data-date="577PA">End of the Geoli Republic, The Conclave of 577 canonises Palus Aergestes</div>

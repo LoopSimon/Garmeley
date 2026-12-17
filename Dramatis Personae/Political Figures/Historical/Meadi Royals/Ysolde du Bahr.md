@@ -32,7 +32,7 @@
 
 <h3>The Eyes of Ysolde</h3>
 
-<p>In her years as Queen-Mother Ysolde gathered a group of loyal agents, who came to be known as the Eyes of Ysolde. She sent them out across the realm to take note of individuals who showed potent abilities in the arcane arts. In some cases they bought infants born with the gift from their families, so that they could be raised under the eye of the Crown, and in others they slew sorcerers who could no longer be controlled. The Eyes were never an officially mandated body, and little of their work was ever written down. When <a href="Korsfall College" class="internal-link">Korsfall College</a> was founded under Gunther I in 556PA, what remained of them was most likely folded into the College as an early body of oversight, and historians count them as a forerunner of the Ichor Choir of the later College.</p>
+<p>In her years as Queen-Mother Ysolde gathered a group of loyal agents, who came to be known as the Eyes of Ysolde. She sent them out across the realm to take note of individuals who showed potent abilities in the arcane arts. In some cases they bought infants born with the gift from their families, so that they could be raised under the eye of the Crown, and in others they slew sorcerers who could no longer be controlled. The Eyes were never an officially mandated body, and little of their work was ever written down. When <a href="Korsfall College" class="internal-link">Korsfall College</a> was founded under Gunther I in 556PA, what remained of them was most likely folded into the College as an early body of oversight, and historians count them as a forerunner of the Ichori Choir and its Ichorhand agents.</p>
 
 <h3>Kimon von Hol</h3>
 
