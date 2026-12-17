@@ -1,7 +1,7 @@
+<p>2026-12-17T1655 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-17T1644 · <a href="Ogre" class="internal-link">Ogre</a></p>
 <p>2026-12-17T1641 · <a href="Rovgi" class="internal-link">Rovgi</a></p>
 <p>2026-12-17T1641 · <a href="Garmeley" class="internal-link">Garmeley</a></p>
-<p>2026-12-17T1641 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-17T1640 · <a href="Xer-Kol" class="internal-link">Xer-Kol</a></p>
 <p>2026-12-17T1635 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-17T1553 · <a href="Red Monk" class="internal-link">Red Monk</a></p>

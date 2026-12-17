@@ -3,6 +3,7 @@
 [[Ur]]
 [[Vihr]]
 [[Xer-Kol]]
+[[Ogre]]
 [[Eight Years War]]
 %%
 <div class="wiki-infobox">
@@ -46,7 +47,12 @@
 
 <h3>Passes</h3>
 <p>Many paths cross the Trollbacks, most of them known only to shepherds, hunters, smugglers and dwarves. Four great passes, however, carry the bulk of the traffic between Ur and Vihr, all of them crossing at between 1,200 and 1,500 metres. From north to south they are the Knightsway Pass, the Redfur Pass, Gelians Pass and the Fellpass.</p>
-<p>The Knightsway Pass crosses the Northern Trollbacks close to the Ruby Valley, which makes it the most dangerous of the four. The Redfur Pass and Gelians Pass cross the High Trollbacks in the vicinity of Xer-Kol, whose dwarves guard and toll them as well as the tunnel of Xer-Kol, which passes beneath the mountains entirely. The Fellpass, the southernmost of the four, is the lowest, broadest and most heavily fortified crossing of the range. It is watched over from the west by Fellpass Castle, and it carries most of the trade between Garmeley and the south of Vihr.</p>
+<p>The Knightsway Pass crosses the Northern Trollbacks close to the Ruby Valley, which makes it the most dangerous of the four. In places its road narrows to a ledge cut into the cliff face, so thin that riders can only pass in single file. The Redfur Pass and Gelians Pass cross the High Trollbacks in the vicinity of Xer-Kol, whose dwarves guard and toll them as well as the tunnel of Xer-Kol, which passes beneath the mountains entirely. The Fellpass, the southernmost of the four, is the lowest, broadest and most heavily fortified crossing of the range. It is watched over from the west by Fellpass Castle, and it carries most of the trade between Garmeley and the south of Vihr.</p>
+
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="TrollbackPass.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+<small><i>Riders on the Knightsway Pass</i></small>  
+</div>
 
 <h3>High Valleys</h3>
 <p>Between the ridges lie a great number of high valleys, many of them cut off by snow for months each year. The best known is the Ruby Valley in the Northern Trollbacks, once the richest ruby field of Wermia and now the stronghold of the ogres. Eyeless Rest, a deep basin of caves, sinkholes and black tarns in the heart of the central range, has been ruled by ogres for as long as anyone remembers. The Hollowfold, a long upland valley on the eastern side of the High Trollbacks, is the largest of the valleys settled by the Genfolk.</p>
