@@ -1,7 +1,6 @@
 %%
 [[Meadrath]]
 [[Meadland]]
-[[Korsfall College]]
 [[Trinicism]]
 [[Rulers of the Meadi]]
 [[Meadi]]
