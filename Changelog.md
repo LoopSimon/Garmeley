@@ -1,3 +1,5 @@
+<p>2026-12-17T1640 · <a href="Xer-Kol" class="internal-link">Xer-Kol</a></p>
+<p>2026-12-17T1640 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-17T1635 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-17T1553 · <a href="Red Monk" class="internal-link">Red Monk</a></p>
 <p>2026-12-17T1553 · <a href="Manymirrors" class="internal-link">Manymirrors</a></p>
@@ -172,7 +174,6 @@
 <p>2026-12-11T1954 · <a href="Peadyr" class="internal-link">Peadyr</a></p>
 <p>2026-12-11T1954 · <a href="Kortopis" class="internal-link">Kortopis</a></p>
 <p>2026-12-11T1954 · <a href="Cloudscratchers" class="internal-link">Cloudscratchers</a></p>
-<p>2026-12-11T1954 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-11T1953 · <a href="Mistspires" class="internal-link">Mistspires</a></p>
 <p>2026-12-11T1953 · <a href="Ilrakhan" class="internal-link">Ilrakhan</a></p>
 <p>2026-12-11T1849 · <a href="The Deck of the Dragon" class="internal-link">The Deck of the Dragon</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Jeledo" class="internal-link">Jeledo</a></p>
 <p>2026-12-11T1847 · <a href="Ligoggia" class="internal-link">Ligoggia</a></p>
 <p>2026-12-11T1847 · <a href="Firocco" class="internal-link">Firocco</a></p>
-<p>2026-12-11T1847 · <a href="Calmona" class="internal-link">Calmona</a></p>
