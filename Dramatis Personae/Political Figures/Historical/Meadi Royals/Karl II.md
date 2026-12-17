@@ -22,8 +22,6 @@
 
 <p>Around 521PA Ysolde gave birth to a daughter, Ulrike. The birth was followed by a rift between husband and wife that never closed. What caused it is not recorded, and the chroniclers only say that the prince withdrew from the queen's company and from her household. It was at this time that Karl, still heir to the throne, sought out the treatments that would mark the rest of his life. He asked for them himself. Physicians of the court bled him and set him to long fasts, while clerics prescribed cold baths, iron worn against the skin and nights of vigil before the relics of the royal chapel. None of it stilled the visions, although it slowly wore down his body, and those who saw him in his last years described a thin, pale man who looked far older than his age.</p>
 
-<h2>Reign</h2>
-
 <p>Tormas I died of a fever in 526PA, and Karl succeeded him without dispute. He was thirty-two years old.</p>
 
 <h3>The Death of Martas</h3>
@@ -50,4 +48,4 @@
 
 <p>Karl II is remembered as the Seer King. In his lifetime he was rumoured to be an oracle able to foretell the future to a limited degree, and later scholars believe it true, seeing in him one of the clearest cases of a born gift turned against itself by the faith of its bearer. His reign is otherwise counted among the weakest of the von Kor. The neglect of the royal offices had to be undone in the reigns that followed, and Praum stayed with Medlan. He was succeeded by Ulrike I "the Hazel Queen", who ruled under her mother's regency until 538PA, and is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 
-<p>Martin Venar, the Rhilmer historian, judges him gently: "He was a good man, and he saw further than any king of his line, but he would not look. Under him the realm grew like the garden of a lazy gardener, whose wild grass grows rampant, and the men who flourished in it were not the ones his father would have chosen."</p>
+<p>Famous 10th century historian Martin Venar judges him firmly but somewhat forgivingly: "Under him the realm grew like the greens of a lazy gardener, whose wild grass runs rampant, and the men who flourished in it were not the ones his father would have chosen."</p>

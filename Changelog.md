@@ -1,3 +1,4 @@
+<p>2026-12-17T2036 · <a href="Karl II" class="internal-link">Karl II</a></p>
 <p>2026-12-17T2035 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-17T2033 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-17T2033 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
@@ -8,7 +9,6 @@
 <p>2026-12-17T2025 · <a href="Ulrike I" class="internal-link">Ulrike I</a></p>
 <p>2026-12-17T2025 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-17T2024 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
-<p>2026-12-17T2021 · <a href="Karl II" class="internal-link">Karl II</a></p>
 <p>2026-12-17T1655 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
 <p>2026-12-17T1644 · <a href="Ogre" class="internal-link">Ogre</a></p>
 <p>2026-12-17T1641 · <a href="Rovgi" class="internal-link">Rovgi</a></p>
