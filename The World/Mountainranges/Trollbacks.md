@@ -3,7 +3,6 @@
 [[Ur]]
 [[Vihr]]
 [[Xer-Kol]]
-[[Ogre]]
 [[Eight Years War]]
 %%
 <div class="wiki-infobox">
