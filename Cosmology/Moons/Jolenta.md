@@ -35,6 +35,8 @@
  <strong>Cyracli</strong>
  <span>Jolenta</span>
  </div>
+ <hr class="wiki-hr">
+	<img src="Jolenta.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Jolenta is the companion of <a href="Agia" class="internal-link">Agia</a>, the farthest of the Sun's worlds. At about 2,000 km across it is two fifths of Agia's width, so large beside it that the two circle a point in the empty space between them, and they are better called a double world than a world and its moon. In 927PA no one on <a href="Inara" class="internal-link">Inara</a> knows of it.</p>
