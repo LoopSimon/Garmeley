@@ -42,7 +42,7 @@
 
 <h3>Pieter's Hoard</h3>
 
-<p>According to legend, Pieter did not spend all of his silver. Part of it he is said to have buried beneath Raalbrug, in vaults below Pieters Keep that only the lords of the house knew how to find, as a treasure against the day when the house should need it. No king of Weadland is known to have opened it, and when Raalbrug burned in 516PA the knowledge of the vaults, if it ever existed, was lost with the keep. Treasure hunters have dug among the ruins of Raalbrug ever since, and Pieter's Hoard has never been found.</p>
+<p>According to legend, Pieter spend far from al of his silver. Part of it he is said to have buried beneath Raalbrug, in vaults below Pieters Keep that only the lords of the house knew how to find, as a treasure against the day when the house should need it. No king of Weadland is known to have opened it, and when Raalbrug burned in 516PA the knowledge of the vaults, if it ever existed, was lost with the keep. Treasure hunters have dug among the ruins of Raalbrug ever since, yet Pieter's legendary Hoard has never been found to this day.</p>
 
 <h2>Death, Succession and Legacy</h2>
 
