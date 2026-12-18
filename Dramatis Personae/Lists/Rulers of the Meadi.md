@@ -108,7 +108,7 @@
 <p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver. Gisela I died in childbirth in 682PA, and her child with her, after only two years on the throne.</i></p>
 <h3>Rulers of Weadland, from the first Highlord to the Baeling Conquest.</h3>
 <small>296PA - 549PA</small>
-<p>Pieter "the Rich" van Raal, Highlord, 296PA - 318PA</p>
+<p><a href="Pieter the Rich" class="internal-link">Pieter "the Rich" van Raal</a>, Highlord, 296PA - 318PA</p>
 <p>Hendrik van Raal, Highlord, 318PA - 340PA</p>
 <p>Joost I van Raal, 340PA - 360PA</p>
 <p>Dirk I van Raal, 360PA - 363PA</p>

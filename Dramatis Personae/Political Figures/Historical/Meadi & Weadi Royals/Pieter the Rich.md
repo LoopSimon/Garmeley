@@ -1,4 +1,4 @@
-%% [[Weadland]] [[Rulers of the Meadi]] [[Blijgrat]] [[Gethricism]] [[Zoete van Dir]] %%
+%% [[Weadland]] [[Rulers of the Meadi]] [[Meadi]] [[Zoete van Dir]] %%
 
 <div class="wiki-infobox"> <h4 class="wiki-header">Pieter the Rich</h4> <div class="wiki-row"> <strong>Epithet</strong> <span>the Rich</span> </div> <div class="wiki-row"> <strong>Occupation</strong> <span>Lord of Raalbrug,<br>Highlord of Weadland</span> </div> <div class="wiki-row"> <strong>Predecessor</strong> <span>N/A</span> </div> <div class="wiki-row"> <strong>Successor</strong> <span>Hendrik</span> </div> <div class="wiki-row"> <strong>Culture</strong> <span><a href="Meadi" class="internal-link">Weadi</a> <a href="Human" class="internal-link">Human</a></span> </div> <div class="wiki-row"> <strong>Born</strong> <span>c. 258PA, Raalbrug</span> </div> <div class="wiki-row"> <strong>Died</strong> <span>318PA, Raalbrug</span> </div> <hr class="wiki-hr"> <div class="wiki-row"> <strong>Issue</strong> <span>Hendrik</span> </div> <div class="wiki-row"> <strong>Dynasty</strong> <span>van Raal</span> </div> <div class="wiki-row"> <strong>Allegiance</strong> <span><a href="Weadland" class="internal-link">Weadland</a></span> </div> <hr class="wiki-hr"> <img src="Pieter.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> </div>
 
@@ -32,7 +32,7 @@
 
 <p>Pieter's wealth became a byword among the Weadi, and it was said of him that he was so rich he pissed gold and shat silver. Many of the other tales told of him are hardly less fantastic.</p>
 
-<h3>The Golden Bull</h3>
+
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="PieterBull.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>The Golden Bull of Pieter the Rich</i></small>
@@ -48,4 +48,4 @@
 
 <p>Pieter died at Raalbrug in 318PA, at about sixty years of age, and was succeeded as Highlord by his son Hendrik. Around 340PA his grandson Joost I was crowned at Schipwig as King of the Four Tribes, and the line Pieter founded ruled Weadland until the death of Floris II in 467PA, while its cadet houses held the crown until the Baeling Conquest of 549PA. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 
-<p>Martin Venar gives him a short chapter in the first tome of his <i>Historiae Meadiae</i>: "The Weadi say that Pieter was so rich he could buy a king, and in the end he did better than that, for he bought a dozen lords and made a king of his grandson. Yet it was not the gold that made him. A lord who can keep the sea out of his fields will soon find that other lords come to stand on them."</p>
+<p>Martin Venar gives him a short chapter in the first tome of his <i>Historiae Meadiae</i>: "The Weadi say that Pieter was so rich he could buy a king, and in the end he did better than that, for he bought a dozen lords and made a king of his grandson. Yet it was not the gold that made him, as the weadi learned a lord who can keep the sea out of his fields will soon find that other lords come to stand on them and rise sword and shield in his name."</p>
