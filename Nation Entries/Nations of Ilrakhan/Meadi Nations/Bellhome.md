@@ -18,15 +18,15 @@
 
 <h3>Medlan and the Bishopric</h3>
 
-<p>In 490PA Trebor I of <a href="Medlan" class="internal-link">Medlan</a> came to Bellhome with an army. He took it without bloodshed, marching into the town as a show of force and dining with its abbot and elders while his soldiers camped outside the walls. Bellhome paid homage to Wormill. Trebor then built guarded roads with outposts from Wormill south to Sidgel and on to Bellhome, binding the town to the Highlands of his house. In return for its homage the Lords of Medlan granted the abbey lordship over its own lands, and when Bellhome was raised to a bishopric around 502PA its bishops received that lordship with it. Bellhome thus became the first bishopric in all of Meadland to rule in its own right, a lord among lords as much as a shepherd of the faithful.</p>
+<p>In 490PA Lord Trebor I of <a href="Medlan" class="internal-link">Medlan</a> came to Bellhome with an army of knights and men at arms. He took it without bloodshed, marching into the town as a show of force and dining with its abbot and elders while his soldiers camped outside the walls. Bellhome paid homage to Wormill and in turn Trebor then built guarded roads with outposts from Wormill south to Sidgel and on to Bellhome, binding the town to the Highlands of his house. In return for its homage the Lords of Medlan granted the abbey lordship over its own lands, and when Bellhome was raised to a bishopric around 502PA its bishops received that lordship over the city and surrounding lands with it. Bellhome thus became the first bishopric in all of Meadland to rule in its own right, a lord among lords as much as a shepherd of the faithful.</p>
 
 <p>The see grew in wealth and standing through the 6th century, and its bishops were heard in Iztaw. Gerian Essel, Bishop of Bellhome, was elected High-Bisop in 566PA and ruled the Church as Tichomir III until 575PA.</p>
 
 <h3>The Rising of Bellhome</h3>
 
-<p>In 618PA the burghers of Bellhome rose against Bishop Helmwin von Burre. The militia of the bishop and his guard of knights, some of whom were capable in the arcane arts, proved no match for the townsmen, and the city fell into chaos. The burghers held parts of the walls, while the clergy held the cathedral and Acorn Keep, the great fortress complex in which the bishop resided, and every attempt to take them failed. Before long the position of the burghers became desperate, since riders from Praum were only days away and would relieve the city, which for the leaders of the rising most likely meant the gallows.</p>
+<p>In 618PA the burghers of Bellhome rose against Bishop Helmwin von Burre. The militia of the bishop and his guard of knights, some of whom were expertly capable in the arcane and divine arts, proved no match for the townsmen so the city fell into chaos. The burghers occupied parts of the walls and the town proper, while the clergy held the cathedral and Acorn Keep, the great fortress complex in which the bishop resided, with every attempt to take them by the burghers ending in failure. Before long the position of the burghers became desperate, since riders from Praum were only days away and would relieve the city, which for the leaders of the rising most likely meant the gallows.</p>
 
-<p>At this point the leaders of the rising and the bishop came to terms. The treaty that ended the rising granted the burghers a town council of their own, although it acted largely in an advisory role, while the bishop remained the sovereign ruler of the city and the Stift. Helmwin von Burre was praised for the "divine mercy and wisdom" with which he had kept the situation from escalating further. There is, however, a second side to the story. The bishop is likely to have known that a rising put down by soldiers from outside would show that he no longer had control over his own city, and that other authorities might then be set over it in his place.</p>
+<p>At this point the heads of the burghers and the bishop came to terms, only days before armed reinforcements would have arrived from the road west. The treaty that ended the rising granted the burghers a town council of their own, although it acted largely in an advisory role, while the bishop remained the sovereign ruler of the city and the Stift, with Helmwin von Burre being praised for the "divine mercy and wisdom" with which he had kept the situation from escalating further. There is, however, a second side to the story as the bishop is likely to have known that a rising put down by soldiers from outside would show that he no longer had control over his own city, and that other authorities might then be set over it in his place.</p>
 
 <h3>The Archbishopric of Meadland</h3>
 
@@ -34,27 +34,26 @@
 
 <h3>The Great Schism</h3>
 
-<p>In 764PA the Archbishop of Bellhome, Albrecht von Sind, was one of the leading supporters of the Conclave of Trinfurt and its break with Iztaw. His reasons were largely political. As the greatest clerical lord of rich Meadland he resented his dependence on a distant High-Bisop and a church that many in the west had come to see as a Vihri state church. His ally Adelbert von Beuer, Bishop of Trinfurt, hosted the Conclave, and Albrecht's support carried much of the Meadi clergy with it.</p>
+<p>In 764PA the Archbishop of Bellhome, Albrecht von Sind, was one of the leading supporters of the Conclave of Trinfurt and its break with Iztaw with his reasons being largely political. As the greatest clerical lord of rich Meadland he resented his dependence on a distant High-Bisop and an institution that many in the west had come to see as a Vihri state church. His ally Adelbert von Beuer, Bishop of Trinfurt, hosted the Conclave, and Albrecht's support carried much of the Meadi clergy with it.</p>
 
 <p>The Trinfurt Articles placed the archbishop in a difficult position. They forbade any bishop to name or confirm worldly lords, a point of great importance to Queen <a href="Gisela II" class="internal-link">Gisela II</a>, and they denied the bishops a clerical militia of their own, while Albrecht was himself a worldly lord. He renounced his titles as Archbishop and as elector at Iztaw and styled himself simply the "Bishop of the Meadi at Bellhome", a distinctive wording that leaves just enough room for interpretation. In return the Crown left him his Stift, which the bishops of Bellhome have since held as vassals of the Crown in the same manner as any other lord, and the old guard of knights became the lay household of the Stift. The anointing of the monarchs remained with Bellhome as a rite of blessing rather than a confirmation.</p>
 
-<p>The Church of Iztaw never accepted the loss of its archbishoprics, and it came to call the bishops of the lost sees Primati, a later and only semi-official wording that allows it to maintain face. To Iztaw the Bishop of Bellhome is therefore the Primat of Meadland, while among the Trinicists he is often called the informal Archbishop of all Meadland. The Trinicist church knows no hierarchy between its bishops, so the old title carries honour and not command.</p>
+<p>The Church of Iztaw never accepted the loss of its archbishoprics, and it came to call the bishops of the lost sees Primati, a later and only semi-official wording that allows it to maintain face. To Iztaw the Bishop of Bellhome is therefore the Primat of Meadland, while among the Trinicists he is often called the informal Archbishop of all Meadland. The Trinicist church knows no hierarchy between its bishops, so the old title carries merely honour and not command.</p>
 
-<h2>Government</h2>
 
-<p>The Prince-Bishop is elected by the cathedral chapter of Bellhome, a body of canons drawn from noble families of the realm, and the election is confirmed by the Crown. He rules the city and the Stift as their sovereign lord, holds a seat of the first rank in the <a href="Royal Congress" class="internal-link">Royal Congress</a> and anoints each new monarch of Meadrath. The town council granted after the Rising of Bellhome still meets in the lower town, and although it remains largely advisory, no bishop of recent centuries has governed against its wishes for long.</p>
+
 
 <h2>The City</h2>
 
-<p>Bellhome Cathedral stands on the summit of the hill beside Acorn Keep, and it is the largest house of Trinicist worship in Meadrath. The lower town spreads down the slopes to the Lind and its bridges. The city lies on the road from the Highlands to the passes of the south, and much of the trade with the southern Cevoli and the Ottians passes through it. Silk came to Bellhome in the late 9th century, together with Praum and Jera, and is made there to this day.</p>
+<p>The Prince-Bishop is elected by the cathedral chapter of Bellhome, a body of canons drawn from noble families of the realm, with their election being confirmed by the Crown itself. He rules the city and the Stift as their sovereign lord, holds a seat of the first rank in the <a href="Royal Congress" class="internal-link">Royal Congress</a> and anoints each new monarch of Meadrath. The town council granted after the Rising of Bellhome still meets in the lower town, and although it remains largely advisory no bishop of recent centuries has governed against its wishes for long for they represent the commercial might of the City and the Prince-Bishop relies on their taxes as much as they on his protection and political power.</p>
+
+<p>Bellhome Cathedral stands on the summit of the hill beside Acorn Keep as the single largest house of Trinicist worship in Meadrath. The lower town spreads down the slopes to the Lind and its bridges. The city lies on the road from the Highlands to the passes of the south and much of the trade with the southern Cevoli and the Ottians passes through it. Silk came to Bellhome in the late 9th century, together with Praum and Jera, and is made there to this day, bringing the merchants of Bellhome and the Kontors along the Lind much wealth in trade.</p>
 
 <p>The present Bishop of Bellhome is Philip Dedrik Varascgone, a conservative who looks with suspicion on the new teachings of <a href="Diarism" class="internal-link">Diarism</a>, which were first preached at the university of Jera in 894PA.</p>
 
 <h2>People of Interest</h2>
 
 <p>Philip Dedrik Varascgone<br>Prince-Bishop of Bellhome</p>
-
-<h3>Historic</h3>
 
 <p>Tichomir III<br>High-Bisop of Iztaw 566PA to 575PA, born Gerian Essel, formerly Bishop of Bellhome</p>
 
