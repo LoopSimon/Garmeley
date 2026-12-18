@@ -7,7 +7,9 @@
 <h2>Geography</h2>
 
 <p>The city stands on a hill above the Lind, which rises at the lake of Drakesbleed and flows west through the Highlands towards Lenjolais and the Mead. The lands of the Stift, as the domain of the bishop is called, form an enclave within the Duchy of <a href="Risfalt" class="internal-link">Risfalt</a>, reaching from the river valley south into the hills below the <a href="Kortopis" class="internal-link">Kortopi</a> Mountains. It is larger than the lands of the free cities of <a href="Ginz" class="internal-link">Ginz</a>, <a href="Altfeeld" class="internal-link">Altfeeld</a> or <a href="Sanbur" class="internal-link">Sanbur</a>, yet smaller than the County of <a href="Roiberg" class="internal-link">Roiberg</a>. Praum lies to the north, Sidgel and the border of <a href="Wargel" class="internal-link">Wargel</a> to the east.</p>
-
+<iframe src="https://editor.garmeley.com/v/inara/?region=bellhome&amp;view=globe&amp;label=0"
+        width="100%" height="480" style="border:0;border-radius:12px;background:#14120f"
+        loading="lazy" allow="fullscreen" title="Bellhome (Inara)"></iframe>
 <h2>History</h2>
 
 <h3>The Abbey and the Reclamation</h3>
