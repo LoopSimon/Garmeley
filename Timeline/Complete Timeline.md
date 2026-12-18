@@ -516,7 +516,7 @@
             <div class="timeline-item" data-date="450PA">Death of Ras Martis I, his son Martis II becomes Ras of Vihr</div>  
 			<div class="timeline-item" data-date="451PA">The Kingdom of Tur Filash is almost destroyed in the Crisis of the 4th Period;<br>Siegmar IV of Korsfall almost drowns in Lake Rog, and the Stagshelm of the von Weide is lost</div>
             <div class="timeline-item" data-date="454PA">Arester is defeated and conquered at the end of the Unification Wars, <br>Golden Age of Urland begins</div>
-            <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr</div>
+            <div class="timeline-item" data-date="456PA">Invention of Gunpowder, called Huling, by alchemists of Lian in Bardrab;<br>Ras Martis II is killed fighting the Zuzka, his brother Viago V "the Merry" becomes Ras of Vihr, Holbrind becomes his Kar-Zavr;<br>Bellhome Abbey is founded on a hill above the Lind in the Southern Reclamation</div>
             <div class="timeline-item" data-date="457PA">Destruction of Qa, <br>Successful end of Qahori Subjugation</div>
             <div class="timeline-item" data-date="458PA">First Council of Opuzna confirms the Doctrine of Dualism under Archbishop Adzul of Kherova;<br>Siegmar IV "the Silver" of Korsfall dies of the Gilded Sickness, his son Siegmar V becomes King</div>
             <div class="timeline-item" data-date="460PA">The Qahori Federation is founded under the House of Tihiok on the Qahori Archipelago</div>
@@ -549,6 +549,7 @@
 			<div class="timeline-item" data-date="498PA">After a period of instability, Versil of Rassel is declared new King of Urland;<br>Death of Karl I von Kor, his son Tormas I "the Just" becomes King of Korsfall</div>
             <div class="timeline-item" data-date="499PA">Ogrelords splinter;<br>King Gjisbrecht moves the royal court of Weadland and the Golden Chair to Grisden, where they stay until the Baeling conquest<br>Death of Valund Baeling, his son Erik I becomes King of the Bay</div>
             <div class="timeline-item" data-date="501PA">Death of Ras Martis III "the Unlucky", whose four heirs had died of the Red Pestilence, End of the House of Zav in Vihr;<br>Kasimir I "the Elder", Var of Szievek, becomes the first Ras of the House of Szinmo and is crowned with the Sapphire Band;<br>King Tormas I of Korsfall sends the first royal inquirers into his domains</div>
+            <div class="timeline-item" data-date="502PA">Bellhome is raised to a bishopric and its bishops are granted lordship over its lands by Trebor I of Medlan, the first bishopric in Meadland to rule in its own right</div>
 			<div class="timeline-item" data-date="503PA">Boris Uprising in Vihr, Kasimir I breaks the rebellion of his son Boris, the zi Brediv lose Breza to House Dibrevi;<br>The Great Ordinance of Tormas I sets the first written rules for royal officers in Korsfall</div>
 			<div class="timeline-item" data-date="504PA">Death of Marlina I; <br>her younger sister's son becomes King Ardol VI of Gisvale</div>
 			<div class="timeline-item" data-date="505PA">The Tyrant Oxiter becomes the Ruler of the One Order in the central Mistspires;<br>Kisras Boris Szinmo is stabbed in a tavern brawl in Zavlech</div>
@@ -597,6 +598,7 @@
             <div class="timeline-item" data-date="563PA">Baeling Conquest of Droil and northern Tintarol</div>
             <div class="timeline-item" data-date="564PA">Rox defeats the Azuvken army near Alkon and kills Nitol the Good;<br>Revolution of Rox ends;<br>Principality of Roxeria is founded as Azuvke loses its hold on the eastern Bay</div>
             <div class="timeline-item" data-date="565PA">The ottian Arcanist Xarelius codifies the Cilenax Principle</div>
+            <div class="timeline-item" data-date="566PA">Gerian Essel, Bishop of Bellhome, is elected High-Bisop as Tichomir III</div>
 	        <div class="timeline-item" data-date="572PA">End of the Leveli Civil War, Foundation of Richelet;<br>End of the Silent War, Grand Vizier Lisil I becomes Imperator of the Twintail,<br>Lisil Period begins in the Twintail Imperium;<br>The Hessefi Daemonologist Visham is assassinated on Ziflis Island;<br>Death of Ysolde du Bahr, Queen-Mother of Korsfall</div>
             <div class="timeline-item" data-date="573PA">Rebellion of Tur Filash ends; <br>Union of Tur Filash succeeds the Kingdom of Tur Filash</div>
             <div class="timeline-item" data-date="574PA">Bykmåli begin integrating into the Vannsi society of Zren in north-eastern Trykkerog</div>
@@ -640,7 +642,7 @@
             <div class="timeline-item" data-date="615PA">Eokil seals the City and declares himself High-Priest of Untizin, assuming similar powers to Oxiter</div>
             <div class="timeline-item" data-date="616PA">Ivo Tetivić kills the imperial reeve of Tirata; <br>The Oath of Zorište, five valleys of the Limsul Peaks swear to stand together against the Zeprian Empire</div>
             <div class="timeline-item" data-date="617PA">Rossgi I of House Udry founds the Kingdom of Juelfluk;<br>Battle of the Ledena Gorge, the valleys of Tirata rout an imperial army of Zižka II</div>
-            <div class="timeline-item" data-date="618PA">Larkomas writes the "Essence of Rakh";<br>Emperor Zižka II of Zepria withdraws his reeves from the valleys, the League of Tirata wins its independence from the Zeprian Empire</div>
+            <div class="timeline-item" data-date="618PA">Larkomas writes the "Essence of Rakh";<br>Emperor Zižka II of Zepria withdraws his reeves from the valleys, the League of Tirata wins its independence from the Zeprian Empire;<br>Rising of Bellhome, the burghers win a town council from Bishop Helmwin von Burre</div>
             <div class="timeline-item" data-date="619PA">2nd Vihri-Leoki War breaks out</div>
             <div class="timeline-item" data-date="620PA">First Zuhuri Holy War begins</div>
             <div class="timeline-item" data-date="621PA">Reanport Uprising</div>
@@ -675,7 +677,7 @@
             <div class="timeline-item" data-date="660PA">Yellow War begins;<br>Death of Ringil I of Medlan, Liara I von Gismar is restored as Queen of Gisvale;<br>Andelmar von Breyer surrenders Wormill Keep after five years of siege and is made Lord of the Wall</div>
             <div class="timeline-item" data-date="661PA">The Great Spring Fever kills thousands in western Ilrakhan;<br>Era of the Empty Seat ends in Kherova as the Heriod Dynasty emerges;<br>Wulfrick the Elder dies of the Spring Fever; the Wulfrick Observatorium is raised at Korsfall College in his memory in the years after</div>
 			<div class="timeline-item" data-date="662PA">Post Rebellion Reforms at their height under Imperator Yoroy II;<br>Henmar of Juelrup is the first to cross Henmars Passage</div>
-            <div class="timeline-item" data-date="664PA">Wars of Trout and Drake ends;<br>Liara I of Gisvale and Gunther III of Korsfall are crowned together at Giselstatt, the Union of Meadrath is proclaimed;<br>Diago di Locci publishes "The Great Index"</div>
+            <div class="timeline-item" data-date="664PA">Wars of Trout and Drake ends;<br>Liara I of Gisvale and Gunther III of Korsfall are crowned together at Giselstatt, the Union of Meadrath is proclaimed;<br>Jakob Hinger, Bishop of Bellhome, is elected High-Bisop as Jarnas II and raises Bellhome to the Archbishopric of Meadland;<br>Diago di Locci publishes "The Great Index"</div>
             <div class="timeline-item" data-date="665PA">Dorians Travels; <br>Naigan conquers the Safiri cities of the western Antulun Bay;<br>Death of the skald Olaf the Old, author of the Song of Leifr, at Levangr</div>
             <div class="timeline-item" data-date="666PA">The Necromancer Morfeld is captured by Lyandra of Fairriver, later tried and burned alive in Uhl</div>
              <div class="timeline-item" data-date="667PA">Cirinzel takes Trilom and the Eye of Zuhur from the Zeprian Empire;<br>Death of Haddr the Great, the Great Kingdom of Skorland breaks apart and Rensköldsvik regains its independence</div>
@@ -758,7 +760,7 @@
 			 <div class="timeline-item" data-date="761PA">Plague and strife in the Empire of Naigan, the Imperial City of Kiamar seals itself away for a decade;<br>The 4th War of Baeling Succession ends in a white peace</div>
             <div class="timeline-item" data-date="762PA">2nd Battle of Danipol, <br>1st War of Elbae Aggression ends</div>
              <div class="timeline-item" data-date="763PA">Conclave of 763 under High-Bisop Manral I, Canonisation of Fredric and begin of the Gethric Pogroms;<br>Rivid Tepor publishes "Between Fang and Finger: My Journeys with the Ral"</div>
-            <div class="timeline-item" data-date="764PA">Conclave at Trinfurt and the Great Schism;<br>Feud between the houses of Rizev and Ohodrev breaks out again, Crown Prince Matjar of Zepria fails to restore the peace;<br>A great comet crosses the sky during the Conclave and both sides read it as a sign for their cause</div>
+            <div class="timeline-item" data-date="764PA">Conclave at Trinfurt and the Great Schism;<br>Albrecht von Sind renounces the Archbishopric of Meadland and becomes the Bishop of the Meadi at Bellhome;<br>Feud between the houses of Rizev and Ohodrev breaks out again, Crown Prince Matjar of Zepria fails to restore the peace;<br>A great comet crosses the sky during the Conclave and both sides read it as a sign for their cause</div>
             <div class="timeline-item" data-date="766PA">Remillion usurps the Trifflands;<br>Signe I of Juelfluk wins back northern Seldrland by marrying her kin into its families</div>
             <div class="timeline-item" data-date="767PA">Radov the Silver turns himself and his court into silver in a failed invocation, dissolution of the Zeprian Empire;<br>Remillion slaughters the ducal Host and slays Duke Ingemar of Triff</div>
              <div class="timeline-item" data-date="768PA">Wealsworth Incident in Niedrest, Revolution against the Duke of Nied begins;<br>Rivid Tepor is killed by a werewolf in the Blodrise Dark</div>

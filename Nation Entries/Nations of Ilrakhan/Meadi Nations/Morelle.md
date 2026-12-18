@@ -26,7 +26,7 @@
  </div>
  <div class="wiki-row">
  <strong>Heraldic Symbol</strong>
- <span>Meadi Wolf on Red & Gold</span>
+ <span>Morelle Rose on Gold</span>
  </div>
  <hr class="wiki-hr">
  <div class="wiki-row">
@@ -50,13 +50,16 @@
  <strong>Formed</strong>
  <span>as Kingdom: 262PA<br>as Archduchy: 361PA<br>as Duchy: 833PA</span>
  </div>
- <img src="Morelle_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Morelle_Flag_2.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 <p>The Duchy of Morelle is a vassal of the Kingdom of <a href="Meadrath" class="internal-link">Meadrath</a>, located between the Westerlands and the Whisperhills along the Mead River and ruled by the Dukes du Bregelle from its ancient capital of Morelle. It is the successor of the ancient petty Kingdom of Morelle, which claimed dominance over north-western <a href="Meadland" class="internal-link">Meadland</a> and which, alongside Rulais and Korsfall, rose from the fallen <a href="Auguri Dominion" class="internal-link">Auguri Dominion</a> at the so called Breaking of the Circle around 260PA. Its people are the Low Meadmer, and for centuries its lords were counted closer to the royal house than to the rest of the nobility.</p>
 <h2>Land</h2>
 <p>Morelle spreads along the Mead from the Meadi Lowlands in the south, where the capital stands, north past Schrak to the County of <a href="Roiberg" class="internal-link">Roiberg</a> and the border with <a href="Mear" class="internal-link">Mear</a>, where the Silverwoods stand. East of the river lies the town of Fiseux, and the fields there rise through Tomsmin to the Dale and the Whisperhills, the great wall of hills in which the <a href="Trinmo" class="internal-link">Trinmo</a> has its spring. West of the river the Lutewoods lie between the duchy and the Westerlands, and above them the Lowsteps climb to the lands of the <a href="Freelands" class="internal-link">Halfling Freelands</a>. To the north-east the duchy reaches towards Weisch and Lake Eisig.</p>
 <h2>Gold and Marble</h2>
 <p>The true treasure of Morelle lies in the Whisperhills, where the duchy mines gold and marble. The Hundi who live there, a peaceful and largely isolationist people, are the de jure vassals of the du Bregelle but dwell deep within the hills. The valley whispers that they are the servants of great trolls who wake only once a year, whom they polish and care for in their sleep, and only a fool would willingly march an army into those hills to demand tribute. The duchy has drawn the wealth of the whispermines for centuries by the simple means of respecting the locals. The marble has made the name of the duchy among masons, and none is remembered better than <a href="Cearic" class="internal-link">Reynar Cearic</a>, who worked under Archduke Pippin du Bregelle in the 6th century. The river brings the rest, the grain of the lowlands and the trade of the Mead.</p>
+<iframe src="https://editor.garmeley.com/v/inara/?region=morelle&amp;view=globe&amp;label=0"
+        width="100%" height="480" style="border:0;border-radius:12px;background:#14120f"
+        loading="lazy" allow="fullscreen" title="Morelle (Inara)"></iframe>
 <h2>The House du Bregelle</h2>
 <p>The Dukes du Bregelle descend from the line of the petty kings of Morelle. Morelle was held in high regard from the day of its submission as the most premier vassal of Korsfall, and alongside <a href="Dirneux" class="internal-link">Dirneux</a> and later <a href="Gisvale" class="internal-link">Gisvale</a> it was one of only three realms granted the title of Archduchy. For more than four centuries the du Bregelle bore it, until one of them threw it away.</p>
 <p>Since the Fiseux Uprising the house has been dishonoured by history. The du Bregelle are still hailed as Oathbreakers behind their backs almost a century later, and "Platis" has become synonymous with traitor in the Meadi tongue.</p>

@@ -4,6 +4,9 @@
 <p>The County is ruled by the House du Benez, who were vassals of the Archdukes of Morelle until the Fiseux Uprising and have held their land directly from the Crown since 833PA. Roiberg is famed across the Kingdom for its forges, and Roiberg steel is counted the finest blade steel of the Meadi lands. It is also the town of Meadrath most open to the halflings, with closer ties to the Freelands than any other realm of the Crown.</p>
 <h2>Roiberg Steel</h2>
 <p>The forges of Roiberg stand along the Mead below the town, where the river turns their hammers and bellows. Their iron comes down from the mines of the Lowsteps and the foothills of the Urdfall, much of it dug by halfling miners of the Freelands, and the charcoal for the furnaces from the Silverwoods across the river. The smiths of Roiberg guard the secrets of their craft jealously, and a blade marked with the saltire of the town is prized by knights and officers across the Kingdom and beyond it. The guild of the smiths is the richest in the county and has the ear of its counts.</p>
+<iframe src="https://editor.garmeley.com/v/inara/?region=roiberg&amp;view=globe&amp;label=0"
+        width="100%" height="480" style="border:0;border-radius:12px;background:#14120f"
+        loading="lazy" allow="fullscreen" title="Roiberg (Inara)"></iframe>
 <h2>The Halflings of Roiberg</h2>
 <p>The trade in ore has brought the halflings of the Lowsteps down to Roiberg for centuries, and a large halfling quarter has grown up within its walls. The du Benez have long protected them, and in 821PA, when civil war broke out in the Freelands, the men of Roiberg rode into the Lowsteps in support of the vales that stood with the Crown. The halflings of the Freelands have not forgotten it, and Roiberg is still the first Meadi town a halfling of the Lowsteps visits and the one where they are most welcome.</p>
 <h2>History</h2>

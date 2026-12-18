@@ -5,6 +5,9 @@
 <h2>The City</h2>
 <p>Sanbur is built on the Lot and on the canals that its burghers have dug from the river into every quarter of the city, so that barges can unload at the doors of the warehouses. Its cloth halls, the grand belfry and its exchange stand around the great market square, while the castle of the burgrave rises above the river on the northern side. In the exchange, the Beurs, merchants of both peoples trade in grain, wool, cloth and timber, and the money changers of Sanbur write the bills by which a merchant of Korsfall can pay a merchant of Geldfields without a coin changing hands on the road.</p>
 <p>The city holds the right to strike coin under the Crown, and its mint is the busiest in the north of the Kingdom. Sanbur silver is accepted in the League as readily as in the Crownlands, and much of the money that passes between the two is struck, weighed or changed in the city. Weadi and Meadi are both spoken in its streets, and its burghers are expected to know both.</p>
+<iframe src="https://editor.garmeley.com/v/inara/?region=sanburg&amp;view=globe&amp;label=0"
+        width="100%" height="480" style="border:0;border-radius:12px;background:#14120f"
+        loading="lazy" allow="fullscreen" title="Sanburg (Inara)"></iframe>
 <h2>Government</h2>
 <p>The city is governed by its Town Council, chosen from the guilds and the great merchant families, which keeps the markets, the canals, the mint and the courts of the city and taxes the villages of the Ommeland. The Crown is represented by the Burgrave of Sanbur, an officer appointed by the King or Queen, who keeps the castle, commands its garrison and receives the dues the city owes the Crown. The rights of the city and the office of the burgrave were both set down in its charter of 778PA, and the two have quarrelled over the line between them ever since.</p>
 <h2>History</h2>

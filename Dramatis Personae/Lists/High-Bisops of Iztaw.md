@@ -105,7 +105,7 @@
 *The Conclave of 555PA canonised <a href="Tytus" class="internal-link">Tytus the Unbound</a>, fixed the text of the <a href="White Book" class="internal-link">White Book</a> and set the obscure works of Tronos apart as the Apocryphae.*
 
 <p>35. Nevzor II, 562PA - 566PA</p>
-<p>36. Tichomir III, 566PA - 575PA</p>
+<p>48. Jarnas II, 664PA - 670PA, formerly Jakob Hinger, Bishop of <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>37. Lubomir III, 575PA - 579PA</p>
 
 *The Conclave of 577PA canonised <a href="Palus" class="internal-link">Palus Aergestes</a>.*
@@ -135,7 +135,7 @@
 *Born Sigurd Ormsson in Tversby, a former Archbishop of Trykkerog and the first High-Bisop of Bykmåli descent (see <a href="Gethricism in Trykkerog" class="internal-link">Gethricism in Trykkerog</a>).*
 
 <p>47. Mestvan IV, 659PA - 664PA</p>
-<p>48. Jarnas II, 664PA - 670PA</p>
+<p>48. Jarnas II, 664PA - 670PA, formerly Jakob Hinger, Bishop of <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>49. Vratislav II, 670PA - 679PA</p>
 <p>50. Tichomir IV, 679PA - 685PA</p>
 
