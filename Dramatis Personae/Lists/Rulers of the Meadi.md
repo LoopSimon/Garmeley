@@ -13,7 +13,7 @@
 [[Siegmar III]]
 %%
 
-<p>This article lists the Rulers of Gisvale, Medlan and Korsfall in chronological order, and following the Union of Meadrath in 664PA the Monarchs of Meadrath there after, scroll through to see Rulers of Gisvale, Rulers of Medlan, Rulers of Korsfall and Rulers of Meadrath.</p>
+<p>This article lists the Rulers of Gisvale, Medlan and Korsfall in chronological order, and following the Union of Meadrath in 664PA the Monarchs of Meadrath there after, scroll through to see Rulers of Gisvale, Rulers of Medlan, Rulers of Korsfall and Rulers of Meadrath. The list closes with the Rulers of Weadland, the old kingdom of the Weadi in the north, from 296PA until the Baeling Conquest of 549PA.</p>
 
 <h3>Rulers of the Gisvale, following the dissolution of the Augur.</h3>
 <small>273PA - 664PA</small>
@@ -106,3 +106,25 @@
 
 <p><i>Liara I married Gunther III at Korsfall in 646PA. The union of Korsfall and Gisvale was proclaimed on the eve of Fall in 664PA, when the two were crowned together at Giselstatt, and they ruled the united realms together until Gunther died in 674PA and their firstborn son Gildher I, born in 647PA, was crowned King of Meadrath.The crown passes to the eldest child regardless of sex. Margaret II was followed in 829PA by her younger brother Giselher I, who had fought the Meadi Othiri War of 824PA to 827PA as Prince Giselher. The <a href="Royal Congress" class="internal-link">Royal Congress</a> was founded under Gisela III in 898PA.</i></p>
 <p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver. Gisela I died in childbirth in 682PA, and her child with her, after only two years on the throne.</i></p>
+<h3>Rulers of Weadland, from the first Highlord to the Baeling Conquest.</h3>
+<small>296PA - 549PA</small>
+<p>Pieter "the Rich" van Raal, Highlord, 296PA - 318PA</p>
+<p>Hendrik van Raal, Highlord, 318PA - 340PA</p>
+<p>Joost I van Raal, 340PA - 360PA</p>
+<p>Dirk I van Raal, 360PA - 363PA</p>
+<p>Maarten I van Raal, 363PA - 374PA</p>
+<p>Aart I "the Martyr" van Raal, 374PA - 381PA</p>
+<p>Floris I "the Great" van Raal, 381PA - 404PA</p>
+<p>Joost II van Raal, 404PA - 419PA</p>
+<p>Willem I van Raal, 419PA - 438PA</p>
+<p>Coenrad I van Raal, 438PA - 455PA</p>
+<p>Floris II van Raal, 455PA - 467PA</p>
+<p><i>War of the Bulls, the crown contested between Zoete van Dir and Gerrit van Wout, 467PA - 472PA</i></p>
+<p><a href="Zoete van Dir" class="internal-link">Zoete van Dir</a>, 472PA - 495PA</p>
+<p>Gjisbrecht van Dir, 495PA - 524PA</p>
+<p>Floris III "the Unready" van Dir, 524PA - 549PA</p>
+<p><i>The Four Tribes of <a href="Weadland" class="internal-link">Weadland</a>, the Lotmer, Frijmer, Osmer and Kranmer, each had petty kings of their own after the fall of the Auguri. The Highlord was the first among them, an overlord whose power rested on his wealth rather than on any crown. Pieter the Rich, the Lord of Raalbrug, became Highlord in 296PA, and around 340PA his grandson Joost I was crowned at Schipwig as King of the Four Tribes, the style that every later King of Weadland bore. The title claimed more than the crown ever held. Many of the Kranmer of the southern moors never followed the thrones and crowns of the rich central Weadi, since they were always the hardiest, most warlike and fiercely independent of the tribes. Dirk I fell in a war against the Kranmer in 363PA, after only three years on the throne.</i></p>
+<p><i>The Weadi were among the earliest Gethric peoples of Meadland. By the 270s most of them had converted, above all along the coast, where they traded with the Urien and Vihri merchants of the Torn Sea, and Pieter the Rich was already Gethric when he became Highlord. Every King of Weadland was crowned as a Gethric king.</i></p>
+<p><i>The kings were chosen from the house of van Raal by the Hillmoot, the great council of the hill-lords, which did not always pass the crown from father to son. Aart I "the Martyr" was slain by his own magnates at the Hillmoot of 381PA and was venerated as a martyr in Raalbrug. His brother Floris I "the Great" held the coasts against the sea raiders of Trykkerog and raised fortified burgs on the hills and dikes of the realm. Every later king was measured against him. In 419PA the Hillmoot passed over the infant son of Joost II and chose his cousin Willem I.</i></p>
+<p><i>The main line of the van Raal ended with Floris II in 467PA. His father Coenrad I had two younger brothers, Dirak and Wouter, whose houses, the van Dir and the van Wout of Hevn, fought over the crown in the <a href="War of the Bulls" class="internal-link">War of the Bulls</a>. Zoete van Dir, the eldest daughter of Dirak, won it with the help of <a href="Tibor I" class="internal-link">Tibor I</a> "Strongarm" of Gisvale and became the first ruling queen of the Weadi.</i></p>
+<p><i>Her son Gjisbrecht moved the court and the Golden Chair of Blue Wouter to Grisden in 499PA. He was married first to Sabina, a daughter of Tibor I, and after her death to Margriet van Wout, the daughter of Hubrecht van Wout, which ended the rivalry of the two cadet houses. Their son Floris III, in whom the van Dir and the van Wout were joined, was the last King of Weadland. Ill-advised and unable to command his barons, he paid the Baeling in silver to keep away from his coasts until they came anyway, and the kingdom ended with the Baeling Conquest of 549PA.</i></p>
