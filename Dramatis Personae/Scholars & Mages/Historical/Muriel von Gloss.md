@@ -42,7 +42,7 @@
     </div>
     <div class="wiki-row">
         <strong>Known Students</strong>
-        <span><a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a>, <br>Hannah Verick</span>
+        <span><a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a>, <br><a href="Hannah Verick" class="internal-link">Hannah Verick</a></span>
     </div>
     <hr class="wiki-hr">
     <img src="Gloss.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
