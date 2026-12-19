@@ -103,7 +103,7 @@
 
 <p>Ragnvald I "the Conqueror", 536PA - 557PA</p>
 
-*Conquered the southern coast of Vignasoya, among it Faersfur, Wogni, Mannelik and Forik. Baeling Conquest of Weadland 549PA.*
+*Conquered the southern coast of Vignasoya, among it Faersfur, Wogni, Mannelik and Forik. <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a> 549PA.*
 
 <p>Håkan II, 557PA - 574PA</p>
 

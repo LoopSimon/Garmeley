@@ -46,6 +46,6 @@
 
 <h2>Death, Succession and Legacy</h2>
 
-<p>Pieter died at Raalbrug in 318PA, at about sixty years of age, and was succeeded as Highlord by his son Hendrik. Around 340PA his grandson Joost I was crowned at Schipwig as King of the Four Tribes, and the line Pieter founded ruled Weadland until the death of Floris II in 467PA, while its cadet houses held the crown until the Baeling Conquest of 549PA. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
+<p>Pieter died at Raalbrug in 318PA, at about sixty years of age, and was succeeded as Highlord by his son Hendrik. Around 340PA his grandson Joost I was crowned at Schipwig as King of the Four Tribes, and the line Pieter founded ruled Weadland until the death of Floris II in 467PA, while its cadet houses held the crown until the <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a> in 549PA. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 
 <p>Martin Venar gives him a short chapter in the first tome of his <i>Historiae Meadiae</i>: "The Weadi say that Pieter was so rich he could buy a king, and in the end he did better than that, for he bought a dozen lords and made a king of his grandson. Yet it was not the gold that made him, as the weadi learned a lord who can keep the sea out of his fields will soon find that other lords come to stand on them and rise sword and shield in his name."</p>
