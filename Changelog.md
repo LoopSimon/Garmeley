@@ -1,3 +1,4 @@
+<p>2026-12-19T2313 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-19T2311 · <a href="Sigil" class="internal-link">Sigil</a></p>
 <p>2026-12-19T2311 · <a href="Peruxa" class="internal-link">Peruxa</a></p>
 <p>2026-12-19T2310 · <a href="Morfeld" class="internal-link">Morfeld</a></p>
@@ -8,7 +9,6 @@
 <p>2026-12-19T2308 · <a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></p>
 <p>2026-12-19T2303 · <a href="Hannah Verick" class="internal-link">Hannah Verick</a></p>
 <p>2026-12-19T2258 · <a href="Transmogrification" class="internal-link">Transmogrification</a></p>
-<p>2026-12-19T1808 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-19T1808 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
 <p>2026-12-19T1808 · <a href="Levangr" class="internal-link">Levangr</a></p>
 <p>2026-12-19T1808 · <a href="Zeeport" class="internal-link">Zeeport</a></p>
