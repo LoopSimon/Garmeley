@@ -64,6 +64,11 @@
  <strong>On the Binding of Form</strong>
  <span>Published 878PA</span>
  </div>
+  <hr class=wiki-hr>
+ <div class=wiki-row>
+ <strong>Diminishing Returns: A treaty on inlaid Prism Structures</strong>
+ <span>Published 891PA</span>
+ </div>
  <hr class=wiki-hr>
  <div class=wiki-row>
  <strong>Recasting and Release</strong>
