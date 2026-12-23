@@ -1,3 +1,9 @@
+<p>2026-12-23T1235 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
+<p>2026-12-23T1235 · <a href="Medlan" class="internal-link">Medlan</a></p>
+<p>2026-12-23T1234 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2026-12-23T1233 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
+<p>2026-12-23T1233 · <a href="Alberich II" class="internal-link">Alberich II</a></p>
+<p>2026-12-23T1233 · <a href="Wartas II" class="internal-link">Wartas II</a></p>
 <p>2026-12-23T0039 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-23T0037 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
 <p>2026-12-23T0037 · <a href="Floris I" class="internal-link">Floris I</a></p>
@@ -8,7 +14,6 @@
 <p>2026-12-23T0033 · <a href="Floris III" class="internal-link">Floris III</a></p>
 <p>2026-12-21T1517 · <a href="Vanvarius" class="internal-link">Vanvarius</a></p>
 <p>2026-12-21T1514 · <a href="Guest Right" class="internal-link">Guest Right</a></p>
-<p>2026-12-20T1347 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-20T1346 · <a href="Kara Gos" class="internal-link">Kara Gos</a></p>
 <p>2026-12-19T2311 · <a href="Sigil" class="internal-link">Sigil</a></p>
 <p>2026-12-19T2311 · <a href="Peruxa" class="internal-link">Peruxa</a></p>
@@ -37,9 +42,7 @@
 <p>2026-12-18T1601 · <a href="The Great Schism" class="internal-link">The Great Schism</a></p>
 <p>2026-12-18T1601 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2026-12-18T1600 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
-<p>2026-12-18T1600 · <a href="Medlan" class="internal-link">Medlan</a></p>
 <p>2026-12-18T1600 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
-<p>2026-12-18T1600 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-18T1559 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-18T1523 · <a href="Morelle" class="internal-link">Morelle</a></p>
 <p>2026-12-18T1514 · <a href="Zmalig" class="internal-link">Zmalig</a></p>
@@ -395,6 +398,3 @@
 <p>2026-12-11T1847 · <a href="Trifflands" class="internal-link">Trifflands</a></p>
 <p>2026-12-11T1847 · <a href="Trinvale" class="internal-link">Trinvale</a></p>
 <p>2026-12-11T1847 · <a href="Gelmsburg" class="internal-link">Gelmsburg</a></p>
-<p>2026-12-11T1847 · <a href="Ak-Saray" class="internal-link">Ak-Saray</a></p>
-<p>2026-12-11T1847 · <a href="Eldmar" class="internal-link">Eldmar</a></p>
-<p>2026-12-11T1847 · <a href="Sallesand" class="internal-link">Sallesand</a></p>
