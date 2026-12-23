@@ -1,3 +1,4 @@
+<p>2026-12-23T1441 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T1441 · <a href="Gernot I" class="internal-link">Gernot I</a></p>
 <p>2026-12-23T1440 · <a href="Ogre" class="internal-link">Ogre</a></p>
 <p>2026-12-23T1440 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
@@ -12,7 +13,6 @@
 <p>2026-12-23T1314 · <a href="Wartas II" class="internal-link">Wartas II</a></p>
 <p>2026-12-23T1309 · <a href="Alberich II" class="internal-link">Alberich II</a></p>
 <p>2026-12-23T1257 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
-<p>2026-12-23T1238 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T1237 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-23T1237 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-23T1236 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
