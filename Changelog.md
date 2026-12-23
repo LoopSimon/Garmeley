@@ -1,7 +1,7 @@
+<p>2026-12-23T1845 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-23T1844 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2026-12-23T1844 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-23T1844 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
-<p>2026-12-23T1844 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-23T1819 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
 <p>2026-12-23T1819 · <a href="Floris I" class="internal-link">Floris I</a></p>
 <p>2026-12-23T1818 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
