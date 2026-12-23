@@ -1,3 +1,4 @@
+<p>2026-12-23T1257 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
 <p>2026-12-23T1238 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T1237 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-23T1237 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
@@ -8,7 +9,6 @@
 <p>2026-12-23T1235 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-23T1235 · <a href="Medlan" class="internal-link">Medlan</a></p>
 <p>2026-12-23T1234 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-23T1233 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
 <p>2026-12-23T1233 · <a href="Alberich II" class="internal-link">Alberich II</a></p>
 <p>2026-12-23T1233 · <a href="Wartas II" class="internal-link">Wartas II</a></p>
 <p>2026-12-23T0039 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
