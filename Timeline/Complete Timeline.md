@@ -634,7 +634,7 @@
             <div class="timeline-item" data-date="597PA">Death of Gunther I "the Honest" of Korsfall, his son Karl III becomes King;<br>Following their Civil Conflicts and the breakaway of Richelet, Levelix declares itself a theocratic Ervocas</div>
             <div class="timeline-item" data-date="598PA">End of the Jorvi Freedom War, Jorvistan gains Independence</div>
             <div class="timeline-item" data-date="599PA">The Buteran Guild is founded;<br> Approximate opening of the Iron Hole on Sydrow by Manus Orsaw, first Sekretar of the Vaergriff</div>
-            <div class="timeline-item" data-date="600PA">Rox the Chosen steps into the Pillar of the One and disintegrates; Crisis of Dihil Peak between Ott and Ogul-Vosko;<br> Fenhir proclaims the Chosen Realm of Roxeria</div>
+            <div class="timeline-item" data-date="600PA">Rox the Chosen steps into the Pillar of the One and disintegrates; Crisis of Dihil Peak between Ott and Ogul-Vosko;<br>Fenhir proclaims the Chosen Realm of Roxeria;<br>Five cities of the Weadi coast found the Kingdom of Aaland, Arvid Snöskägg, the former Warder of Schipwig, becomes its first king</div>
             <div class="timeline-item" data-date="601PA">Roymer-Grachi war breaks out again following the Day of the Elk</div>
             <div class="timeline-item" data-date="602PA">Itharian Expedition returns</div>
             <div class="timeline-item" data-date="603PA">The Hiqae found their realm of Lazatec in Bulug, southern Aisligos;<br>The Archbishop of Trykkerog founds the Knights of the Trident at Tversby</div>
@@ -663,7 +663,8 @@
             <div class="timeline-item" data-date="632PA">Insurrection of Tizin-Kol begins</div>
             <div class="timeline-item" data-date="633PA">The Goblins of Pintrixaz come to the aid of the Tizin-Kol insurrectionists; <br>Fall of the Great Order, Dwarves establish the Serene Republic of Tizin-Kol in the wake of Oxiter & Eokils Tyranny</div>
             <div class="timeline-item" data-date="637PA">Hilcarax becomes Great Sage of Koshtir</div>
-            <div class="timeline-item" data-date="639PA">The Var of Trazlova founds the Table of Trazlov, the Table of the 19, forerunner of the Trazlov Consortium</div>
+            <div class="timeline-item" data-date="639PA">The Var of Trazlova founds the Table of Trazlov,the Table of the 19, forerunner of the Trazlov Consortium</div>
+			<div class="timeline-item" data-date="640PA">End of the House of Snöskägg and of the Kingdom of Aaland</div>
             <div class="timeline-item" data-date="641PA">Battle of Nuckheim, Death of Giselher of Gis;<br>Death of Karl IV, Gunther III becomes King of Korsfall;<br>Haddr the Great, Korre of Vignasoya, proclaims the Great Kingdom of Skorland</div>
             <div class="timeline-item" data-date="643PA">Tihir Szuan theories the Myan-Bond between Elemental and Spiritual Will.</div>
             <div class="timeline-item" data-date="644PA">Vihr Invasion of Garmeley begins the Eight Years War</div>
