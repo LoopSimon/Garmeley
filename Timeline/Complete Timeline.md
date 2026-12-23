@@ -602,7 +602,7 @@
             <div class="timeline-item" data-date="564PA">Rox defeats the Azuvken army near Alkon and kills Nitol the Good;<br>Revolution of Rox ends;<br>Principality of Roxeria is founded as Azuvke loses its hold on the eastern Bay</div>
             <div class="timeline-item" data-date="565PA">The ottian Arcanist Xarelius codifies the Cilenax Principle</div>
             <div class="timeline-item" data-date="566PA">Gerian Essel, Bishop of Bellhome, is elected High-Bisop as Tichomir III</div>
-            <div class="timeline-item" data-date="569PA">Battle of Darkwater Falls, the Drost Lucien du Jera and many of his knights are ambushed and slain by the ogres of the Nightbrush Clan in south-western Meadland</div>
+            <div class="timeline-item" data-date="569PA">Battle of Darkwater Falls, the Drost Lucien du Jera and many of his knights are ambushed and slain by the ogres of the Nightbrush Clan in south-western Meadland;<br>Death of Hildegunde II of Gisvale, her son Tibor II becomes King at the age of seven under the regency of his grandmother Johanna</div>
             <div class="timeline-item" data-date="570PA">Gunther I of Korsfall destroys the Nightbrush Clan at the Darkwater Falls and has the records of the battle expunged;<br>The Elaxi, gnomish exiles from Ott, are given refuge in Korsfall and gift the Ruby of Sulan to the king</div>
 	        <div class="timeline-item" data-date="572PA">End of the Leveli Civil War, Foundation of Richelet;<br>End of the Silent War, Grand Vizier Lisil I becomes Imperator of the Twintail,<br>Lisil Period begins in the Twintail Imperium;<br>The Hessefi Daemonologist Visham is assassinated on Ziflis Island;<br>Death of Ysolde du Bahr, Queen-Mother of Korsfall</div>
             <div class="timeline-item" data-date="573PA">Rebellion of Tur Filash ends; <br>Union of Tur Filash succeeds the Kingdom of Tur Filash</div>
@@ -618,13 +618,13 @@
             <div class="timeline-item" data-date="580PA">Great Expedition</div>
             <div class="timeline-item" data-date="581PA">Saint Luca resolves the Crisis of Parsa;<br>The Baeling conquest of Halgrach fails</div>
             <div class="timeline-item" data-date="582PA">Bihra form Rha-Gis in the Limsul Peaks; <br>Precursors to the Kherovan Inquisition judge and kill the Witch Yezofia following her three decade establishment of a witches court in the Yellow Moor</div>
-            <div class="timeline-item" data-date="584PA">A school of scholars emerges within Riarang, studying the remnants of the Alder civilisation</div>
+            <div class="timeline-item" data-date="584PA">A school of scholars emerges within Riarang, studying the remnants of the Alder civilisation;<br>Death of Johanna, daughter of Floris III and longtime regent of Gisvale</div>
             <div class="timeline-item" data-date="585PA">Founding of the Kherovan Inquisition;<br>The comets of the Tis return and are seen over the following years</div>
             <div class="timeline-item" data-date="586PA">Meadi reconquest of Dirdale, the old Diralais, from Tintarol, undertaken by the Archduke of Morelle "in loving remembrance of great King Siegmar"</div>
-            <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik</div>
+            <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik;<br>Diedrik of Medlan is named Protector of the Realm in Gisvale</div>
             <div class="timeline-item" data-date="588PA">A young Cearic begins his work under Archduke Pippin du Bregelle of Morelle;<br>Accession of Emperor Jožek, end of the Zeprian Golden Age</div>
-            <div class="timeline-item" data-date="589PA">Diedrik of Medlan becomes King of Gisvale;<br>The children of Tibor II are turned away by the Warder of Schipwig and find refuge at Korsfall under Gunther I</div>
-            <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong, who is slain in turn by the huscarl Arvid Svaryxa; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast</div>
+            <div class="timeline-item" data-date="589PA">Night of the Fish, Diedrik of Medlan takes Giselstatt and Tibor II of Gisvale prisoner and becomes King of Gisvale;<br>The children of Tibor II are turned away by the Warder of Schipwig and find refuge at Korsfall under Gunther I</div>
+            <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong, who is slain in turn by the huscarl Arvid Svaryxa; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast;<br>The Duke of Turfield retakes Barbridge for John III of Urland;<br>Battle of Merigold Bridge, Fabian von Trinfurt "the Loyal" falls against Diedrik of Medlan</div>
             <div class="timeline-item" data-date="591PA">Ras Miskomir I grants the Silver Charter to the Silver Towns of Gleamig;<br> Free from baeling influence, the von Kran dynasty lays claim to greater Lesmere;<br> Following the Death of Oxiter, Eokil assumes control within the One Order of Tizin-Kol and promises reform;<br>The Nighmilk Plague breaks out in Gorat</div>
             <div class="timeline-item" data-date="592PA">Conclave of 592 canonises Luca Cadente of Cefran, Patron Saint of Cevolia</div>
             <div class="timeline-item" data-date="593PA">End of the Khari Dynasty in Kherova, Era of the Empty Seat begins.</div>
@@ -642,7 +642,7 @@
             <div class="timeline-item" data-date="606PA">The Conclave of 606 canonises Kasimir the Martyr</div>
             <div class="timeline-item" data-date="609PA">Dolm Catastrophe</div>
             <div class="timeline-item" data-date="610PA">Galiatar's elven translations</div>
-			<div class="timeline-item" data-date="611PA">Imperator Lisil III's Decree of Divinity</div>  
+			<div class="timeline-item" data-date="611PA">Imperator Lisil III's Decree of Divinity;<br>Tibor II, the former King of Gisvale, dies as a hostage at Wormill</div>
 			<div class="timeline-item" data-date="612PA">Death of Karl III of Korsfall without children, his younger brother Gunther II becomes King;<br>Khulki begins the Great Rebellion against the Twintail and Lakal</div>  
             <div class="timeline-item" data-date="615PA">Eokil seals the City and declares himself High-Priest of Untizin, assuming similar powers to Oxiter</div>
             <div class="timeline-item" data-date="616PA">Ivo Tetivić kills the imperial reeve of Tirata; <br>The Oath of Zorište, five valleys of the Limsul Peaks swear to stand together against the Zeprian Empire</div>

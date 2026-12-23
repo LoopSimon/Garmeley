@@ -24,7 +24,7 @@
 
 <p>King Gisdol returned to his army in the following year. The last battle of the war was the siege of Barburg, the great fortress above the crossing at Barbridge, which was stormed in 535PA. The ever fearsome and battle ready Prince Giselfing is said to have been amongst the first to breach its walls. With Barbridge the lands south of Trinfurt fell to Gisvale, and Uther I, who had little reason to mourn the defeat of Duke Kilian, let the conquest stand. It is remembered as the first conquest of Barbridge, since the city did not stay with Gisvale for long. When Gisvale fell to Medlan half a century later, the Urien nobility took it back and successfully held it against Ringil I.</p>
 
-<p>In thanks for his life the king gave Cederic the famed Amulet of the Vale, which the kings of his house had worn since Ardol III as the sign of their righteous rule. No vassal had ever received such a gift and the House of Trist repaid it with a loyalty that outlived the king. Its members were instrumental in escorting the children of Tibor II "the Feeble" into exile in 589PA, and they returned the Amulet to them.</p>
+<p>In thanks for his life the king gave Cederic the famed Amulet of the Vale, which the kings of his house had worn since Ardol III as the sign of their righteous rule. No vassal had ever received such a gift and the House of Trist repaid it with a loyalty that outlived the king. Its members were instrumental in escorting the children of <a href="Tibor II" class="internal-link">Tibor II "the Feeble"</a> into exile in 589PA, and they returned the Amulet to them.</p>
 
 <h2>The Steel Hand</h2>
 

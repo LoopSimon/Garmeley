@@ -1,28 +1,29 @@
+<p>2026-12-23T2023 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
+<p>2026-12-23T2023 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
+<p>2026-12-23T2022 · <a href="Floris III" class="internal-link">Floris III</a></p>
+<p>2026-12-23T2022 · <a href="Weadland" class="internal-link">Weadland</a></p>
+<p>2026-12-23T2022 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
+<p>2026-12-23T2022 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
+<p>2026-12-23T2021 · <a href="Medlan" class="internal-link">Medlan</a></p>
+<p>2026-12-23T2020 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
+<p>2026-12-23T2020 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
+<p>2026-12-23T2020 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-23T2019 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-23T2018 · <a href="Tibor II" class="internal-link">Tibor II</a></p>
-<p>2026-12-23T1845 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-23T1844 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2026-12-23T1844 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-23T1844 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-23T1819 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
 <p>2026-12-23T1819 · <a href="Floris I" class="internal-link">Floris I</a></p>
 <p>2026-12-23T1818 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
-<p>2026-12-23T1818 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
 <p>2026-12-23T1818 · <a href="Alberich II" class="internal-link">Alberich II</a></p>
 <p>2026-12-23T1818 · <a href="Wartas II" class="internal-link">Wartas II</a></p>
-<p>2026-12-23T1815 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
-<p>2026-12-23T1658 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
-<p>2026-12-23T1657 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
 <p>2026-12-23T1656 · <a href="Ulrike I" class="internal-link">Ulrike I</a></p>
 <p>2026-12-23T1655 · <a href="Rulers of Urland" class="internal-link">Rulers of Urland</a></p>
-<p>2026-12-23T1655 · <a href="Medlan" class="internal-link">Medlan</a></p>
 <p>2026-12-23T1655 · <a href="Ardol III" class="internal-link">Ardol III</a></p>
 <p>2026-12-23T1654 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
-<p>2026-12-23T1654 · <a href="Floris III" class="internal-link">Floris III</a></p>
-<p>2026-12-23T1653 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
-<p>2026-12-23T1630 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-23T1545 · <a href="Munsmahl" class="internal-link">Munsmahl</a></p>
 <p>2026-12-23T1545 · <a href="Meadland" class="internal-link">Meadland</a></p>
-<p>2026-12-23T1545 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-23T1544 · <a href="Morelle" class="internal-link">Morelle</a></p>
 <p>2026-12-23T1544 · <a href="Gnome" class="internal-link">Gnome</a></p>
 <p>2026-12-23T1544 · <a href="Muxul" class="internal-link">Muxul</a></p>
@@ -56,7 +57,6 @@
 <p>2026-12-19T1808 · <a href="Levangr" class="internal-link">Levangr</a></p>
 <p>2026-12-19T1808 · <a href="Zeeport" class="internal-link">Zeeport</a></p>
 <p>2026-12-19T1808 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
-<p>2026-12-19T1808 · <a href="Weadland" class="internal-link">Weadland</a></p>
 <p>2026-12-19T1808 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-19T1808 · <a href="Rulers of Trykkerog" class="internal-link">Rulers of Trykkerog</a></p>
 <p>2026-12-19T1808 · <a href="Karelya Modriv" class="internal-link">Karelya Modriv</a></p>
