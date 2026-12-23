@@ -24,6 +24,9 @@
 
 
 <p>Around 560PA Gunther married Odile du Bregelle, a daughter of the Archducal house of <a href="Morelle" class="internal-link">Morelle</a>. She gave him two sons, Karl around 562PA and Gunther around 566PA. Odile knew of Helena von Bisel and her child, as he had told her himself before the betrothal, however Karrel was never in true consideration as heir to the crown.</p>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lucien.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Lucien du Jera, Father of Gunther I</i></small>
+</div>
 
 <h2>The Darkwater Falls</h2>
 
