@@ -1,4 +1,4 @@
-<p>2026-12-23T1650 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
+<p>2026-12-23T1652 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
 <p>2026-12-23T1649 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-23T1648 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
 <p>2026-12-23T1630 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
