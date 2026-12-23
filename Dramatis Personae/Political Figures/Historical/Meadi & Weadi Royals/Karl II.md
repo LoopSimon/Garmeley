@@ -26,7 +26,7 @@
 
 <h3>The Death of Martas</h3>
 
-<p>Martas was fifteen in 527PA and was to ride in the All-Crowns at Rogsee that summer. Karl is said to have seen his son's death in a vision and forbade him to ride. Martas trained in secret regardless and was thrown from his horse on the course at Lake Rog, dying of his injuries soon after. The death of the heir broke what was left of the king. He gave himself over to the treatments even more than before, kept to his chapel and his chambers for weeks at a time and left the business of the realm to his officers. The court mourned Martas as a prince of great promise, and the memory of him would follow his sister through her entire reign.</p>
+<p>Martas was fifteen in 527PA and was to ride in the All-Crowns at Rogsee that summer. Karl is said to have seen his son's death in a vision and forbade him to ride. Martas trained in secret regardless and was thrown from his horse on the course at Lake Rog, dying of his injuries soon after. The death of the heir broke what was left of the king. He gave himself over to the treatments even more than before, kept to his chapel and his chambers for weeks at a time and left the business of the realm to his officers. The court mourned Martas, whom some had called the Hazel Prince for the hair he shared with his sister, as a prince of great promise, and the memory of him would follow his sister through her entire reign.</p>
 
 <h3>The Lazy Gardener</h3>
 
