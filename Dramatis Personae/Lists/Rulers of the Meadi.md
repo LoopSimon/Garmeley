@@ -33,7 +33,7 @@
 <p><a href="Gisdol II" class="internal-link">Gisdol II "Steelfinger" von Gismar</a>, 520PA - 558PA</p>
 <p>Hildegunde II von Gismar, 558PA - 569PA</p>
 <p><a href="Tibor II" class="internal-link">Tibor II "the Feeble" von Gismar</a>, 569PA - 589PA</p>
-<p>Diedrik I "the Usurper" von Medlan, 589PA - 622PA</p>
+<p><a href="Diedrik I" class="internal-link">Diedrik I "the Usurper" von Medlan</a>, 589PA - 622PA</p>
 <p>Ringil I  von Medlan, 622PA - 660PA </p>
 <p>Liara I von Gismar, 660PA - 664PA</p>
 
@@ -55,12 +55,12 @@
 <p><a href="Alberich II" class="internal-link">Alberich II "the Younger" von Medlan</a>, 531PA - 539PA</p>
 <p>Ortwin II von Medlan, 539PA - 556PA</p>
 <p>Adalmar I von Medlan, 556PA - 579PA</p>
-<p>Diedrik I "the Usurper" von Medlan, 579PA - 622PA</p>
+<p><a href="Diedrik I" class="internal-link">Diedrik I "the Usurper" von Medlan</a>, 579PA - 622PA</p>
 <p>Ringil I von Medlan, 622PA - 660PA</p>
 
 <p><i>Toskar, born Toskar Eisel, broke with Gisvale in 339PA and took the title Lord of the Highlands, which the throne of <a href="Korsfall" class="internal-link">Korsfall</a> held to be within his right since he did not call himself a king. His sons took the name of the realm as their own, and the house ruled the Highlands from Wormill Keep for over three centuries. Wartas I was named for his great uncle Wartas, who fell at the Battle of Unger Fields in 345PA, and earned the name "the Builder" for the work on <a href="Wormill" class="internal-link">Wormill Keep</a> that the arcanist <a href="Fasimir the Great" class="internal-link">Fasimir the Great</a> carried out in his service between 404PA and 425PA, and he won the <a href="Red Mill War" class="internal-link">Red Mill War</a> against Gisvale in 417PA. Trebor I bore the name of Toskar's father, the Highland lord Trebor Eisel, and brought Bellhome under Medlan in 490PA. His younger son Wartas II "Crowbeard" took the lordship in 512PA after the death of his brother Alberich I on a hunt, widely held to have been a murder, and shut the rightful heir Alberich II away in the Silver Tower until 528PA. In 529PA Wartas II conquered Praum and its lands, the old capital of the Auguri Dominion, and the realm reached its greatest extent in the west.</i></p>
 
-<p><i>Diedrik I, the Lord of Wormill, supplanted Tibor II of <a href="Gisvale" class="internal-link">Gisvale</a> in 589PA. He and his son Ringil I were the only Lords of Medlan to wear a crown, and they are remembered as the Trout Kings after the trout in the arms of their house. Ringil I died in 660PA without a credible successor, and the line of Toskar died with him. The lands of <a href="Medlan" class="internal-link">Medlan</a> passed to the Crown with the union of 664PA and were broken up into the Duchies of Risfalt and Wargel in 682PA.</i></p>
+<p><i>Diedrik I, the Lord of Wormill, supplanted Tibor II of <a href="Gisvale" class="internal-link">Gisvale</a> in 589PA. He and his son Ringil I were the only Lords of Medlan to wear a crown, as Kings of Medlan and Gisvale, and they are remembered as the Trout Kings after the trout in the arms of their house. Ringil I died in 660PA without a credible successor, and the line of Toskar died with him. The lands of <a href="Medlan" class="internal-link">Medlan</a> passed to the Crown with the union of 664PA and were broken up into the Duchies of Risfalt and Wargel in 682PA.</i></p>
 
 <h3>Rulers of Korsfall, following the dissolution of the Augur.</h3>
 <small>262PA - 664PA</small>
