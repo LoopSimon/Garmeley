@@ -69,7 +69,7 @@
 
 <h3>Battle of Grisden</h3>
 
-<p>Floris gathered what remained of his army before his capital at Grisden, by the shore of Lake Parin, where Ragnvald defeated him a second time. After the second charge, Prince Halewijn, the king's son and heir, fell in the battle at the hands of one of Ragnvald's huscarls. Floris escaped south with a small following and found refuge in <a href="Gisvale" class="internal-link">Gisvale</a>, where his daughter Johanna had married Prince Giselfing, the younger brother of King Gisdol II, years prior. The Baeling took Grisden and carried off the Golden Chair of Blue Wouter, which Ragnvald brought home to Alsebyn as a trophy.</p>
+<p>Floris gathered what remained of his army before his capital at Grisden, by the shore of Lake Parin, where Ragnvald defeated him a second time. After the second charge, Prince Halewijn, the king's son and heir, fell in the battle at the hands of one of Ragnvald's huscarls. Floris escaped south with a small following and found refuge in <a href="Gisvale" class="internal-link">Gisvale</a>, where his daughter Johanna had married Prince Giselfing, the younger brother of King <a href="Gisdol II" class="internal-link">Gisdol II</a>, years prior. The Baeling took Grisden and carried off the Golden Chair of Blue Wouter, which Ragnvald brought home to Alsebyn as a trophy.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Ragnvald.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Ragnvald I "the Conqueror", Emperor of the Baeling</i></small>
@@ -83,7 +83,7 @@
 
 <h2>The Last Bulls Ride</h2>
 
-<p>In 555PA the exiled Floris III set out from Gisvale to win back his kingdom. His host was led by Prince Giselfing and his personal retinue, around which gathered errant knights and would-be heroes, as well as men-at-arms who were paid with little more than promises. A few minor Gismer lords gave the venture their vague support, though the crown of Gisvale did not. The host slowly ventured through the Kranmoor north and had barely crossed the southern Dell River when it was met by Folkar Svensson, the Warder of Birka, and tragedy ensued.</p>
+<p>In 555PA the exiled Floris III set out from Gisvale to win back his kingdom. His host was led by Prince Giselfing and his personal retinue, around which gathered errant knights and would-be heroes, as well as men-at-arms who were paid with little more than promises. A few minor Gismer lords gave the venture their vague support, though the crown of Gisvale did not, and King Gisdol II had expressly forbidden his vassals to take part. The host slowly ventured through the Kranmoor north and had barely crossed the southern Dell River when it was met by Folkar Svensson, the Warder of Birka, and tragedy ensued.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Mender.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>The þagnarmakar, Mender of Mørbrig in the service of the Empire</i></small>

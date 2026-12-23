@@ -66,6 +66,9 @@
 
 <p>Versil IV (born Wilhelm of Rassel), 498PA - 520PA</p>
 <p>Uther I, 520PA - 540PA</p>
+
+*Uther inherited a realm still divided over the rise of his house. The lords of Turfield and other nobles opposed to the Rassel lost the lands of the Bend around Barbridge to Gisdol II of Gisvale between 532PA and 535PA, without any help from the king.*
+
 <p>Berengar II, 540PA - 554PA</p>
 <p>Thelion I "the Cruel", 554PA - 563PA</p>
 
