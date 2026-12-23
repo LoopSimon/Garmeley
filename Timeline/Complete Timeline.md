@@ -605,7 +605,7 @@
             <div class="timeline-item" data-date="573PA">Rebellion of Tur Filash ends; <br>Union of Tur Filash succeeds the Kingdom of Tur Filash</div>
             <div class="timeline-item" data-date="574PA">Bykmåli begin integrating into the Vannsi society of Zren in north-eastern Trykkerog</div>
             <div class="timeline-item" data-date="577PA">End of the Geoli Republic, The Conclave of 577 canonises Palus Aergestes</div>
-            <div class="timeline-item" data-date="578PA">Battle of Shaltrees, the Luchun Khaganate subjugates the Omna of Az;<br>The Skori lords of the Wolfsbay coast begin their risings against Baeling rule</div>
+            <div class="timeline-item" data-date="578PA">Battle of Shaltrees, the Luchun Khaganate subjugates the Omna of Az in southern Nirydia;<br>The Skori lords of the Wolfsbay coast begin their risings against Baeling rule</div>
             <div class="timeline-item" data-date="579PA">Emperor Ottar I of Baeling attempts the conquest of Halgrach</div>
         </div>
     </div>
