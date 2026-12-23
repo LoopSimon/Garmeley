@@ -529,7 +529,7 @@
             <div class="timeline-item" data-date="472PA">Kastock and the jarls of the eastern shore of Melmers Bay swear to Valund Baeling;<br>Tibor I "Strongarm" relieves Laakburg and defeats the van Wout at Sorfeld and Grisden Fields, where Gerrit van Wout falls;<br>Zoete van Dir is confirmed as the first Queen of Weadland</div>
             <div class="timeline-item" data-date="473PA">Siege of Sulbra-Kol begins</div>
 			<div class="timeline-item" data-date="475PA">Tibor I "Strongarm" of Gisvale dies, consumed by the curse later known as the Red Bane;<br>Marlina I "the White Lady" becomes Queen of Gisvale and swears at his deathbed to wear white for the rest of her life</div>
-            <div class="timeline-item" data-date="476PA">Elbae conquest of Southern Rean;<br>The wizard Redemor foretells that the children of Queen Marlina of Gisvale wbe cursed and leaves Giselstatt for Ur</div>
+            <div class="timeline-item" data-date="476PA">Elbae conquest of Southern Rean;<br>The wizard Redemor foretells that the children of Queen Marlina of Gisvale will be cursed and leaves Giselstatt for Ur</div>
             <div class="timeline-item" data-date="479PA">King Morac of Zepria is assassinated at a feast, his daughter Suzana takes the throne</div>
             <div class="timeline-item" data-date="480PA">Death of Gernot I von Kor at the age of seventy-nine, his son Karl I becomes King of Korsfall</div> 
 			<div class="timeline-item" data-date="481PA">Brother Holmgeir of Rillberg founds the Brothers of the Candle Way at Skrivaholm Abbey</div>

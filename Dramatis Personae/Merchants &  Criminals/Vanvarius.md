@@ -34,7 +34,7 @@
  <span>Lenka, his assistant</span>  
  </div>  
  <hr class="wiki-hr">  
- <img src="Vanvarius.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
+ <img src="Vanvarius.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 </div>  
 <p>The Great Vanvarius is a travelling enchanter who works the roads, fairs and crossroads of southern <a href="Grachy" class="internal-link">Grachy</a>, selling blessings, wards and charms to merchants, drovers and anyone else who will stop to listen. He introduces himself as the Great Vanvarius, Avant-garde Arcanist, Master of the Elder Powers, Charmer of Fae and Bane of Demons, Enchanter extraordinaire, a title he has been known to lengthen when the crowd is large. No one has ever seen him perform an act of genuine magic, and most who have met him take him for a charlatan, albeit a charming one.</p>  
 
