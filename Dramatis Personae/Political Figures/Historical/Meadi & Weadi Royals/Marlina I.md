@@ -16,7 +16,7 @@
 
 <h2>The White Vow</h2>
 
-<p>King <a href="Tibor I" class="internal-link">Tibor I</a> died in 475PA, consumed by the curse later known as the Red Bane, which had left one of his arms the colour of blood. Marlina sat with him as he died and at his deathbed she swore in gethric oath, to wear white for the rest of her days, white against the red of the curse that had taken him. The Queen would keep the vow to the end of her life and her white garbs gave her the name by which she is remembered to this day. Her people saw in it a sign of mourning as well as purity, while her enemies called it a show of piety and meekness.</p>
+<p>King <a href="Tibor I" class="internal-link">Tibor I</a> died in 475PA, consumed by the curse later known as the Red Bane, which had left one of his arms the colour of blood. Marlina sat with him as he died and at his deathbed she swore a Gethric oath to wear white for the rest of her days, white against the red of the curse that had taken him. The Queen would keep the vow to the end of her life and her white garbs gave her the name by which she is remembered to this day. Her people saw in it a sign of mourning as well as purity, while her enemies called it a show of piety and meekness.</p>
 
 <p>What she had seen of her father's end more than likely shaped her reign and convictions.The new Queen had watched a gift turn into a sickness and she never again took lightly the words of those who claimed to see what was to come, giving great credence to prophecy and omen.</p>
 
