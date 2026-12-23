@@ -1,3 +1,4 @@
+<p>2026-12-23T1238 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T1237 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-23T1237 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-23T1237 · <a href="Karl II" class="internal-link">Karl II</a></p>
@@ -15,7 +16,6 @@
 <p>2026-12-23T0037 · <a href="Floris I" class="internal-link">Floris I</a></p>
 <p>2026-12-23T0036 · <a href="Pieter the Rich" class="internal-link">Pieter the Rich</a></p>
 <p>2026-12-23T0036 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
-<p>2026-12-23T0034 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T0033 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-23T0033 · <a href="Floris III" class="internal-link">Floris III</a></p>
 <p>2026-12-21T1517 · <a href="Vanvarius" class="internal-link">Vanvarius</a></p>

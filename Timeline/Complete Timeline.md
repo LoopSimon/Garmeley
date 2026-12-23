@@ -557,28 +557,28 @@
             <div class="timeline-item" data-date="509PA">Royal Line of Molina ends, fall of the Kings of Cevolis;<br>Death of the Great Mage Holbrind at Featherlight Tower</div>
             <div class="timeline-item" data-date="510PA">Kulum is founded by pilvian and Kherovan Settlers;<br>Erik I of the Bay wars on the Malksbay, the Lords of Juelrup submit to him;<br>Night of Laughs, Saint Igor slays a hundred and one ogres in the camp of the Ogre Makkar in Halgrach</div>
             <div class="timeline-item" data-date="511PA">Merzigal's Curse is seen for the first time</div>
-            <div class="timeline-item" data-date="512PA">Last sighting of Rasmur at Farsen Peak</div>
+            <div class="timeline-item" data-date="512PA">Last sighting of Rasmur at Farsen Peak;<br>Alberich I of Medlan dies on a hunt in the Antlerwood, his brother Wartas II "Crowbeard" takes the lordship and confines his nephew Alberich the Younger in the Silver Tower</div>
             <div class="timeline-item" data-date="513PA">The Duel of the Great Khans, <br>End of the Odovo & Genbela Khaganates</div>
-            <div class="timeline-item" data-date="514PA">Yppori make contact with the drow of Tur Filash</div>
+            <div class="timeline-item" data-date="514PA">Yppori make contact with the drow of Tur Filash;<br>Siara von Medlan secretly gives birth to Ortwin, the son of the imprisoned Alberich the Younger</div>
             <div class="timeline-item" data-date="515PA">King Tormas I forbids the Candle Oath in the royal domain of Korsfall, but the ban is never enforced</div>
             <div class="timeline-item" data-date="516PA">Great Raalbrug Fire, in which the exiled Meadi pretender Siegher du Jera dies</div>
             <div class="timeline-item" data-date="517PA">Baeling Empire is declared, Erik I is crowned Emperor by the Archbishop at Tversby;<br>The conversion of Trykkerog outside Vignasoya is completed</div>
             <div class="timeline-item" data-date="518PA">Siege of Sulbra-Kol ends</div>
-            <div class="timeline-item" data-date="519PA">Antigor of Kisnau declares Grevennen Independence</div>
+            <div class="timeline-item" data-date="519PA">Antigor of Kisnau declares Grevennen Independence;<br>Around this year Alberich the Younger escapes the Silver Tower and is recaptured by Fionne Shallowstep, his sister Rianne dies by his own blade</div>
             <div class="timeline-item" data-date="520PA">The Duke of Battvia declares himself Prince, formation of modern day Battvia as a Kingdom;<br>Death of Suzana "the Cruel", her daughter Morana succeeds her</div>
             <div class="timeline-item" data-date="521PA">Edict of the Sultan elevates the School of Karajal</div>
             <div class="timeline-item" data-date="522PA">The Dukes of Turpador and Jeledo declare independence and reject Battvian Hegemony</div>
             <div class="timeline-item" data-date="524PA">The Vanpuri successor state of Faarmish fully loses its hold on Ynkal, falling to various local warlords, <br>Era of warring Hordes begins on Ynkal;<br>Death of Gjisbrecht, King of Weadland, his son Floris III becomes King</div>
             <div class="timeline-item" data-date="526PA">Death of Tormas I "the Just", his son Karl II "the Seer King" becomes King of Korsfall</div>
             <div class="timeline-item" data-date="527PA">Palus Aergestes creates the first Waxborn;<br>Martas, the fifteen year old heir of Karl II of Korsfall, dies in a fall from his horse on the All-Crowns course at Lake Rog</div>
-	        <div class="timeline-item" data-date="528PA">Lissvalley Rebellions against Aerlan, <br>Lissean Kingdom forms</div>
-            <div class="timeline-item" data-date="529PA">The Conclave of 529 canonises Igor the Humble; <br>Sarloni Uprising is put down;<br>Conquest of Praum: Wartas II of Medlan takes Praum and its lands</div>
+	        <div class="timeline-item" data-date="528PA">Lissvalley Rebellions against Aerlan, <br>Lissean Kingdom forms;<br>Wartas II of Medlan makes peace with his nephew Alberich, who marries his daughter Siara</div>
+            <div class="timeline-item" data-date="529PA">The Conclave of 529 canonises Igor the Humble; <br>Sarloni Uprising is put down;<br>Conquest of Praum: Wartas II of Medlan takes Praum and its lands after a siege led by his nephew Alberich, the Counts von Lesch die and their chamberlains, the von Praum, open the gates</div>
             <div class="timeline-item" data-date="530PA">Sachmon du Rean dies at Sea, Grevennen Rebellion ends;<br>Natan XVI grants Jorvistan effective autonomy;<br>Death of Ras Kasimir II, his grandson Viago VI "the Boy King" becomes Ras of Vihr under the regency of his aunt Katerina;<br>Around this year Floris III of Weadland begins to pay the Sea Silver, a yearly tribute to the Baeling Emperors</div>
-			<div class="timeline-item" data-date="531PA">Death of Karl II "the Seer King" on the day he had foretold, his nine year old daughter Ulrike I "the Hazel Queen" becomes Queen of Korsfall under the regency of her mother Ysolde du Bahr;<br>The Drost Gérard du Mirleux is found dead in his locked chambers at Korsfall Keep;<br>The regency of Katerina orders that ill tidings among the Sarloni be carried by Wyt envoys, and among the Wyt by Sarloni ones;<br>A royal charter raises the Selbia Brigade as a standing force to hold the south</div>
+			<div class="timeline-item" data-date="531PA">Death of Karl II "the Seer King" on the day he had foretold, his nine year old daughter Ulrike I "the Hazel Queen" becomes Queen of Korsfall under the regency of her mother Ysolde du Bahr;<br>The Drost Gérard du Mirleux is found dead in his locked chambers at Korsfall Keep;<br>The regency of Katerina orders that ill tidings among the Sarloni be carried by Wyt envoys, and among the Wyt by Sarloni ones;<br>A royal charter raises the Selbia Brigade as a standing force to hold the south;<br>Death of Wartas II "Crowbeard", Alberich II becomes Lord of Medlan</div>
 			<div class="timeline-item" data-date="532PA">Naigan takes Fiyang and the last Golden Emperor is killed, the ancient city of Char is razed on purpose, end of the Golden Rule;<br>Death of Viago VI "the Boy King", Katerina I becomes the first woman to rule Vihr in her own right</div>
             <div class="timeline-item" data-date="536PA">The Wermian Accords are signed at Morael, hosted by Katerina I of Vihr; <br>Khan Luchun rises in Nirydia</div>
             <div class="timeline-item" data-date="538PA">Queen-Regent Ysolde du Bahr lays down the regency of Korsfall on the seventeenth birthday of Ulrike I</div>
-            <div class="timeline-item" data-date="539PA">The magician Ophelia Nerille is slain by Sir Endir Musellard of the Order of the Gryphon at Willowpeak Rise</div>
+            <div class="timeline-item" data-date="539PA">The magician Ophelia Nerille is slain by Sir Endir Musellard of the Order of the Gryphon at Willowpeak Rise;<br>Death of Alberich II of Medlan, his son Ortwin II succeeds him</div>
             <div class="timeline-item" data-date="540PA">2nd Great Underwar begins</div>
             <div class="timeline-item" data-date="544PA">Urland conquers lands east of Lake Dim from Garmeley in the War of the Lake</div>
             <div class="timeline-item" data-date="545PA">Tytus defeats the Lich Mendizaba, the Skullbringer, at Xurugam, ending the undead occupation of Xer-Kol</div>
@@ -751,7 +751,7 @@
              <div class="timeline-item" data-date="748PA">Prince Anselmo I of Battvia grants the Great Privilege to the Cities of the Bay</div>
             <div class="timeline-item" data-date="750PA">1st War of Elbae Aggression begins</div>
             <div class="timeline-item" data-date="751PA">Fourth Zuhuri Holy War begins</div>
-            <div class="timeline-item" data-date="752PA">Kareli Hierarchy forms</div>
+            <div class="timeline-item" data-date="752PA">Kareli Hierarchy forms;<br>The play The Silver Tower by Jaques Eluvi is first staged at Jera</div>
             <div class="timeline-item" data-date="753PA">The Hobgoblin Tazdirt writes the Four Sayings</div>
             <div class="timeline-item" data-date="754PA">Grand Ziflis Company is founded by the Sultanate</div>
             <div class="timeline-item" data-date="757PA">4th War of Baeling Succession breaks out, the Baeling landing on the Malks Strand fails</div>
