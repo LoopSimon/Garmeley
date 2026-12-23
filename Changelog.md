@@ -1,3 +1,9 @@
+<p>2026-12-23T1237 · <a href="Jera" class="internal-link">Jera</a></p>
+<p>2026-12-23T1237 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
+<p>2026-12-23T1237 · <a href="Karl II" class="internal-link">Karl II</a></p>
+<p>2026-12-23T1236 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
+<p>2026-12-23T1236 · <a href="Wormill" class="internal-link">Wormill</a></p>
+<p>2026-12-23T1236 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-23T1235 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-23T1235 · <a href="Medlan" class="internal-link">Medlan</a></p>
 <p>2026-12-23T1234 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
@@ -35,7 +41,6 @@
 <p>2026-12-19T1808 · <a href="Rulers of Trykkerog" class="internal-link">Rulers of Trykkerog</a></p>
 <p>2026-12-19T1808 · <a href="Karelya Modriv" class="internal-link">Karelya Modriv</a></p>
 <p>2026-12-19T0038 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
-<p>2026-12-18T1628 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>2026-12-18T1602 · <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a></p>
 <p>2026-12-18T1601 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-18T1601 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
@@ -43,7 +48,6 @@
 <p>2026-12-18T1601 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2026-12-18T1600 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-18T1600 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
-<p>2026-12-18T1559 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-18T1523 · <a href="Morelle" class="internal-link">Morelle</a></p>
 <p>2026-12-18T1514 · <a href="Zmalig" class="internal-link">Zmalig</a></p>
 <p>2026-12-18T1513 · <a href="Weisch" class="internal-link">Weisch</a></p>
@@ -53,10 +57,8 @@
 <p>2026-12-18T1512 · <a href="Roiberg" class="internal-link">Roiberg</a></p>
 <p>2026-12-18T1511 · <a href="Mear" class="internal-link">Mear</a></p>
 <p>2026-12-18T1511 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
-<p>2026-12-18T1510 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-18T1510 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-18T1509 · <a href="Altfeeld" class="internal-link">Altfeeld</a></p>
-<p>2026-12-17T2036 · <a href="Karl II" class="internal-link">Karl II</a></p>
 <p>2026-12-17T2035 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-17T2032 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
 <p>2026-12-17T1655 · <a href="Trollbacks" class="internal-link">Trollbacks</a></p>
@@ -133,7 +135,6 @@
 <p>2026-12-15T1618 · <a href="Areanis" class="internal-link">Areanis</a></p>
 <p>2026-12-14T1620 · <a href="Gnome" class="internal-link">Gnome</a></p>
 <p>2026-12-14T1619 · <a href="Trog" class="internal-link">Trog</a></p>
-<p>2026-12-14T1616 · <a href="Wormill" class="internal-link">Wormill</a></p>
 <p>2026-12-14T1615 · <a href="Nahr" class="internal-link">Nahr</a></p>
 <p>2026-12-14T1353 · <a href="Willow Affair" class="internal-link">Willow Affair</a></p>
 <p>2026-12-14T1338 · <a href="Period of the Bleeding Heron" class="internal-link">Period of the Bleeding Heron</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Uhl" class="internal-link">Uhl</a></p>
 <p>2026-12-11T1847 · <a href="Trifflands" class="internal-link">Trifflands</a></p>
 <p>2026-12-11T1847 · <a href="Trinvale" class="internal-link">Trinvale</a></p>
-<p>2026-12-11T1847 · <a href="Gelmsburg" class="internal-link">Gelmsburg</a></p>

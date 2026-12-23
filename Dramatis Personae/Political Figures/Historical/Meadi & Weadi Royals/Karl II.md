@@ -36,7 +36,7 @@
 
 <p>Under Karl the offices that Gernot I had built and Tormas had bound to the law were left to whoever held them. The royal inquirers ceased to ride, the court of appeal sank further into corruption, and the revenues of the domains fell. Among those who prospered most was the Drost, Count Gérard du Mirleux, a rising noble from a house of old root east of <a href="Morelle" class="internal-link">Morelle</a>, who filled the household and the local offices of the Crown with his own kin and clients. In the later years of the reign he became the open enemy of Queen Ysolde, and the court divided between the two.</p>
 
-<p>The weakness of the Crown was also felt beyond its own domains. In 529PA Wartas II of <a href="Medlan" class="internal-link">Medlan</a> conquered Praum and its lands, the ancient seat of the <a href="Auguri Dominion" class="internal-link">Auguri Dominion</a>, and Korsfall did nothing to prevent it. For later historians the silence of the king over Praum became the very emblem of his reign.</p>
+<p>The weakness of the Crown was also felt beyond its own domains. In 529PA <a href="Wartas II" class="internal-link">Wartas II</a> of <a href="Medlan" class="internal-link">Medlan</a> conquered Praum and its lands, the ancient seat of the <a href="Auguri Dominion" class="internal-link">Auguri Dominion</a>, and Korsfall did nothing to prevent it, although the Counts von Lesch who held the city had long relied on its friendship. For later historians the silence of the king over Praum became the very emblem of his reign.</p>
 
 <h2>The Foretold Death</h2>
 
