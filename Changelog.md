@@ -1,3 +1,4 @@
+<p>2026-12-23T1658 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T1657 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
 <p>2026-12-23T1656 · <a href="Ulrike I" class="internal-link">Ulrike I</a></p>
 <p>2026-12-23T1655 · <a href="Rulers of Urland" class="internal-link">Rulers of Urland</a></p>
@@ -9,7 +10,6 @@
 <p>2026-12-23T1653 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-23T1652 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
 <p>2026-12-23T1630 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-23T1546 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-23T1545 · <a href="Munsmahl" class="internal-link">Munsmahl</a></p>
 <p>2026-12-23T1545 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-23T1545 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
