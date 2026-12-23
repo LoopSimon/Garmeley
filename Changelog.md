@@ -1,3 +1,4 @@
+<p>2026-12-23T2018 · <a href="Tibor II" class="internal-link">Tibor II</a></p>
 <p>2026-12-23T1845 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-23T1844 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2026-12-23T1844 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Selbia" class="internal-link">Selbia</a></p>
 <p>2026-12-11T1847 · <a href="Pretko" class="internal-link">Pretko</a></p>
 <p>2026-12-11T1847 · <a href="Opuzna" class="internal-link">Opuzna</a></p>
-<p>2026-12-11T1847 · <a href="Nuv Werm" class="internal-link">Nuv Werm</a></p>
