@@ -595,12 +595,13 @@
             <div class="timeline-item" data-date="559PA">Start of the Leveli Civil War in central Nirydia;<br> Dobrov Szinmo lays siege to Pretko, which holds out for five months</div>
             <div class="timeline-item" data-date="560PA">Revolution of Rox begins;<br>The Sons of the Flame tear down the Great Stones at Praum;<br>Natan XIX "Illseed" dies without a clear successor as the Silent War begins in the Imperial Palace</div>
             <div class="timeline-item" data-date="561PA">The Exodus of the Hiqae, one in a hundred survives as the Hiqae arcs cross from Eressa north through the Tempest and land in Bulug;<br>Siege of Furel begins</div>
-            <div class="timeline-item" data-date="562PA">End of Vihri War of Succession, Ascension of Zawis "Silverbeard" I of House Worocek;<br>Dobrov Szinmo and four of his sons are executed, the Vadcy of Szievek is cut down by two thirds and Pretko is made a free city of the crown;<br>Furel falls to the Roxanae and becomes the City of Spears</div>
+            <div class="timeline-item" data-date="562PA">Gunther I of Korsfall breaks up the Sons of the Flame after the movement arms itself as a militia;<br>End of Vihri War of Succession, Ascension of Zawis "Silverbeard" I of House Worocek;<br>Dobrov Szinmo and four of his sons are executed, the Vadcy of Szievek is cut down by two thirds and Pretko is made a free city of the crown;<br>Furel falls to the Roxanae and becomes the City of Spears</div>
             <div class="timeline-item" data-date="563PA">Baeling Conquest of Droil and northern Tintarol</div>
             <div class="timeline-item" data-date="564PA">Rox defeats the Azuvken army near Alkon and kills Nitol the Good;<br>Revolution of Rox ends;<br>Principality of Roxeria is founded as Azuvke loses its hold on the eastern Bay</div>
             <div class="timeline-item" data-date="565PA">The ottian Arcanist Xarelius codifies the Cilenax Principle</div>
             <div class="timeline-item" data-date="566PA">Gerian Essel, Bishop of Bellhome, is elected High-Bisop as Tichomir III</div>
             <div class="timeline-item" data-date="569PA">Battle of Darkwater Falls, the Drost Lucien du Jera and many of his knights are ambushed and slain by the ogres of the Nightbrush Clan in south-western Meadland</div>
+            <div class="timeline-item" data-date="570PA">Gunther I of Korsfall destroys the Nightbrush Clan at the Darkwater Falls and has the records of the battle expunged;<br>The Elaxi, gnomish exiles from Ott, are given refuge in Korsfall and gift the Ruby of Sulan to the king</div>
 	        <div class="timeline-item" data-date="572PA">End of the Leveli Civil War, Foundation of Richelet;<br>End of the Silent War, Grand Vizier Lisil I becomes Imperator of the Twintail,<br>Lisil Period begins in the Twintail Imperium;<br>The Hessefi Daemonologist Visham is assassinated on Ziflis Island;<br>Death of Ysolde du Bahr, Queen-Mother of Korsfall</div>
             <div class="timeline-item" data-date="573PA">Rebellion of Tur Filash ends; <br>Union of Tur Filash succeeds the Kingdom of Tur Filash</div>
             <div class="timeline-item" data-date="574PA">Bykmåli begin integrating into the Vannsi society of Zren in north-eastern Trykkerog</div>
@@ -620,15 +621,15 @@
             <div class="timeline-item" data-date="586PA">Meadi reconquest of Dirdale, the old Diralais, from Tintarol, undertaken by the Archduke of Morelle "in loving remembrance of great King Siegmar"</div>
             <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik</div>
             <div class="timeline-item" data-date="588PA">A young Cearic begins his work under Archduke Pippin du Bregelle of Morelle;<br>Accession of Emperor Jožek, end of the Zeprian Golden Age</div>
-            <div class="timeline-item" data-date="589PA">Diedrik of Medlan becomes King of Gisvale</div>
+            <div class="timeline-item" data-date="589PA">Diedrik of Medlan becomes King of Gisvale;<br>The children of Tibor II are turned away by the Warder of Schipwig and find refuge at Korsfall under Gunther I</div>
             <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong, who is slain in turn by the huscarl Arvid Svaryxa; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast</div>
             <div class="timeline-item" data-date="591PA">Ras Miskomir I grants the Silver Charter to the Silver Towns of Gleamig;<br> Free from baeling influence, the von Kran dynasty lays claim to greater Lesmere;<br> Following the Death of Oxiter, Eokil assumes control within the One Order of Tizin-Kol and promises reform;<br>The Nighmilk Plague breaks out in Gorat</div>
-            <div class="timeline-item" data-date="592PA">First mention of the Kingdom of Cimfon;<br> Conclave of 592 canonises Luca Cadente of Cefran, Patron Saint of Cevolia</div>
+            <div class="timeline-item" data-date="592PA">Conclave of 592 canonises Luca Cadente of Cefran, Patron Saint of Cevolia</div>
             <div class="timeline-item" data-date="593PA">End of the Khari Dynasty in Kherova, Era of the Empty Seat begins.</div>
             <div class="timeline-item" data-date="594PA">Vignasoya takes over governance in Droil;<br>The Nighmilk Plague ends in Gorat</div>
             <div class="timeline-item" data-date="595PA">Cearic creates his first Warden </div>
             <div class="timeline-item" data-date="596PA">Yelena of Dreva slays the Witch Bezelia</div>
-            <div class="timeline-item" data-date="597PA">Following their Civil Conflicts and the breakaway of Richelet, Levelix declares itself a theocratic Ervocas</div>
+            <div class="timeline-item" data-date="597PA">Death of Gunther I "the Honest" of Korsfall, his son Karl III becomes King;<br>Following their Civil Conflicts and the breakaway of Richelet, Levelix declares itself a theocratic Ervocas</div>
             <div class="timeline-item" data-date="598PA">End of the Jorvi Freedom War, Jorvistan gains Independence</div>
             <div class="timeline-item" data-date="599PA">The Buteran Guild is founded;<br> Approximate opening of the Iron Hole on Sydrow by Manus Orsaw, first Sekretar of the Vaergriff</div>
             <div class="timeline-item" data-date="600PA">Rox the Chosen steps into the Pillar of the One and disintegrates; Crisis of Dihil Peak between Ott and Ogul-Vosko;<br> Fenhir proclaims the Chosen Realm of Roxeria</div>
@@ -640,13 +641,13 @@
             <div class="timeline-item" data-date="609PA">Dolm Catastrophe</div>
             <div class="timeline-item" data-date="610PA">Galiatar's elven translations</div>
 			<div class="timeline-item" data-date="611PA">Imperator Lisil III's Decree of Divinity</div>  
-			<div class="timeline-item" data-date="612PA">Khulki begins the Great Rebellion against the Twintail and Lakal</div>  
+			<div class="timeline-item" data-date="612PA">Death of Karl III of Korsfall without children, his younger brother Gunther II becomes King;<br>Khulki begins the Great Rebellion against the Twintail and Lakal</div>  
             <div class="timeline-item" data-date="615PA">Eokil seals the City and declares himself High-Priest of Untizin, assuming similar powers to Oxiter</div>
             <div class="timeline-item" data-date="616PA">Ivo Tetivić kills the imperial reeve of Tirata; <br>The Oath of Zorište, five valleys of the Limsul Peaks swear to stand together against the Zeprian Empire</div>
             <div class="timeline-item" data-date="617PA">Rossgi I of House Udry founds the Kingdom of Juelfluk;<br>Battle of the Ledena Gorge, the valleys of Tirata rout an imperial army of Zižka II</div>
             <div class="timeline-item" data-date="618PA">Larkomas writes the "Essence of Rakh";<br>Emperor Zižka II of Zepria withdraws his reeves from the valleys, the League of Tirata wins its independence from the Zeprian Empire;<br>Rising of Bellhome, the burghers win a town council from Bishop Helmwin von Burre</div>
             <div class="timeline-item" data-date="619PA">2nd Vihri-Leoki War breaks out</div>
-            <div class="timeline-item" data-date="620PA">First Zuhuri Holy War begins</div>
+            <div class="timeline-item" data-date="620PA">First Zuhuri Holy War begins;<br>Death of Gunther II of Korsfall, his son Karl IV becomes King</div>
             <div class="timeline-item" data-date="621PA">Reanport Uprising</div>
             <div class="timeline-item" data-date="622PA">Fall of the House of du Rean & End of the Kingdom of Rean;<br>Death of Diedrik of Medlan, King of Gisvale, his son Ringil I succeeds him</div>
             <div class="timeline-item" data-date="624PA">Hilcarax kills the Yari Pnurzefec and ascends;<br>Empress Nataša is crowned in Aviv, the last Zeprian ruler to be crowned there</div>
