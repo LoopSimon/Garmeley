@@ -74,6 +74,9 @@
 
 <p>Uther II, 563PA - 584PA</p>
 <p>John III, 584PA - 599PA</p>
+
+*On his orders the Duke of Turfield retook Barbridge in 590PA, while Gisvale was falling to Diedrik of Medlan.*
+
 <p>Wilhelm I, 599PA - 619PA</p>
 <p>Kylian I "the False Gryphon", 619PA - 626PA</p>
 
