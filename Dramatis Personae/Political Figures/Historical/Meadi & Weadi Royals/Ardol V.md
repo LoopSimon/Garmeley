@@ -15,7 +15,7 @@
 
 <p>Ardol instituted the Candleblade Honour, a Gismer tradition that was widely observed in the 5th and 6th centuries and that has endured in some ways to the present day. A man who gave up all his worldly possessions and took up the sword in the name of the Prophet, in the elder days usually branded as a sign of his vow, was to be treated with the honours of a Father of the Church. Lord and serf alike were to give him way and home. On his death his family received a Statute of Gratification, usually a reasonable sum of silver or of food.</p>
 
-<p>In practice the Honour was open only to men of name and land, since only they had possessions worth giving up, and few but the most devout thought it a desirable path. It was considerably more attractive to men condemned as criminals, who found the Candleblade on the one hand and a noose on the other. Over the years the Candleblades became more and more associated with a band of "scoundrel knights", although there are also tales of truly devout and good warriors among them.</p>
+<p>In practice the Honour was open only to men of name and land, since only they had possessions worth giving up, and few but the most devout thought it a desirable path. It was considerably more attractive to men condemned as criminals, who found the Candleblade on the one hand and a noose on the other. Over the years the Candleblades became more and more associated with a band of "scoundrel knights",although there are also tales of truly devout and good warriors among them. In 590PA <a href="Diedrik I" class="internal-link">Diedrik I "the Usurper"</a> famously offered the oath to lords who had been captured at Merigold Bridge, while their heirs were allowed to inherit.</p>
 
 <h2>Death, Succession and Legacy</h2>
 

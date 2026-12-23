@@ -609,7 +609,7 @@
             <div class="timeline-item" data-date="574PA">Bykmåli begin integrating into the Vannsi society of Zren in north-eastern Trykkerog</div>
             <div class="timeline-item" data-date="577PA">End of the Geoli Republic, The Conclave of 577 canonises Palus Aergestes</div>
             <div class="timeline-item" data-date="578PA">Battle of Shaltrees, the Luchun Khaganate subjugates the Omna of Az in southern Nirydia;<br>The Skori lords of the Wolfsbay coast begin their risings against Baeling rule</div>
-            <div class="timeline-item" data-date="579PA">Emperor Ottar I of Baeling attempts the conquest of Halgrach</div>
+            <div class="timeline-item" data-date="579PA">Emperor Ottar I of Baeling attempts the conquest of Halgrach;<br>Death of Lord Adalmar I of Medlan, his son Diedrik becomes Lord of Medlan</div>
         </div>
     </div>
     <div class="grid-item span-col-2-single-block">
@@ -623,7 +623,7 @@
             <div class="timeline-item" data-date="586PA">Meadi reconquest of Dirdale, the old Diralais, from Tintarol, undertaken by the Archduke of Morelle "in loving remembrance of great King Siegmar"</div>
             <div class="timeline-item" data-date="587PA">Destruction of Alahmid;<br>Korre Ulfar II "the Wolf" wins back the Wolfsbay coast from Baeling and returns the seat of the Korre to Mannelik;<br>Diedrik of Medlan is named Protector of the Realm in Gisvale</div>
             <div class="timeline-item" data-date="588PA">A young Cearic begins his work under Archduke Pippin du Bregelle of Morelle;<br>Accession of Emperor Jožek, end of the Zeprian Golden Age</div>
-            <div class="timeline-item" data-date="589PA">Night of the Fish, Diedrik of Medlan takes Giselstatt and Tibor II of Gisvale prisoner and becomes King of Gisvale;<br>The children of Tibor II are turned away by the Warder of Schipwig and find refuge at Korsfall under Gunther I</div>
+            <div class="timeline-item" data-date="589PA">Night of the Fish, Diedrik of Medlan takes Giselstatt and Tibor II of Gisvale prisoner, later in the year he is crowned King of Medlan and Gisvale;<br>The children of Tibor II are turned away by the Warder of Schipwig and find refuge at Korsfall under Gunther I</div>
             <div class="timeline-item" data-date="590PA">Emperor Erik II falls aboard the Gyllehelm to the skald Leifr the Sundersong, who is slain in turn by the huscarl Arvid Svaryxa; Fall of the House of Baeling and end of the Baeling Empire; <br>Mindano emerges as self-governing city-state following the Collapse of Cevolis;<br>Weadland is not restored, and petty lords and warders rise along its coast;<br>The Duke of Turfield retakes Barbridge for John III of Urland;<br>Battle of Merigold Bridge, Fabian von Trinfurt "the Loyal" falls against Diedrik of Medlan</div>
             <div class="timeline-item" data-date="591PA">Ras Miskomir I grants the Silver Charter to the Silver Towns of Gleamig;<br> Free from baeling influence, the von Kran dynasty lays claim to greater Lesmere;<br> Following the Death of Oxiter, Eokil assumes control within the One Order of Tizin-Kol and promises reform;<br>The Nighmilk Plague breaks out in Gorat</div>
             <div class="timeline-item" data-date="592PA">Conclave of 592 canonises Luca Cadente of Cefran, Patron Saint of Cevolia</div>
@@ -651,7 +651,7 @@
             <div class="timeline-item" data-date="619PA">2nd Vihri-Leoki War breaks out</div>
             <div class="timeline-item" data-date="620PA">First Zuhuri Holy War begins;<br>Death of Gunther II of Korsfall, his son Karl IV becomes King</div>
             <div class="timeline-item" data-date="621PA">Reanport Uprising</div>
-            <div class="timeline-item" data-date="622PA">Fall of the House of du Rean & End of the Kingdom of Rean;<br>Death of Diedrik of Medlan, King of Gisvale, his son Ringil I succeeds him</div>
+            <div class="timeline-item" data-date="622PA">Fall of the House of du Rean & End of the Kingdom of Rean;<br>Death of Diedrik, King of Medlan and Gisvale, his son Ringil I succeeds him;<br>Giselher of Gisvale fails in his first attempt to take Giselstatt</div>
             <div class="timeline-item" data-date="624PA">Hilcarax kills the Yari Pnurzefec and ascends;<br>Empress Nataša is crowned in Aviv, the last Zeprian ruler to be crowned there</div>
             <div class="timeline-item" data-date="625PA">2nd Vihri-Leoki War ends;<br> Rascy zi Dalniz is formed by the Vihri lords who conquered Leok, end of the Rascy zi Leok</div>
             <div class="timeline-item" data-date="626PA">Demise of Fogor-Kol</div>

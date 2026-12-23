@@ -24,7 +24,7 @@
 
 <p>Around 476PA in the first year of her reign, the envious and scorned Redemor told the queen that her fruits would poison one in three and break the crown forever. Whether he spoke in prophecy or in spite, Marlina believed him and never took a husband nor mothered any children. Redemor left Giselstatt soon afterwards and never returned, leaving for the lands of Ur, where he served as advisor to several counts in the lands of Ares and he died in 487PA as one of an expedition sent to slay the witch Agatha of the Green Blade.</p>
 
-<p>The prophecy was remembered long after both of them were dead. When <a href="Tibor II" class="internal-link">Tibor II</a> lost the throne to Diedrik of <a href="Medlan" class="internal-link">Medlan</a> in 589PA, and again when the crown of Gisvale was joined to that of Korsfall in 664PA, many in the valley recalled the warning of Redemor and wondered whether the queen had been wise or merely frightened.</p>
+<p>The prophecy was remembered long after both of them were dead. When <a href="Tibor II" class="internal-link">Tibor II</a>lost the throne to <a href="Diedrik I" class="internal-link">Diedrik</a> of <a href="Medlan" class="internal-link">Medlan</a> in 589PA, and again when the crown of Gisvale was joined to that of Korsfall in 664PA, many in the valley recalled the warning of Redemor and wondered whether the queen had been wise or merely frightened.</p>
 
 <h2>Reign & Achievements</h2>
 
