@@ -665,7 +665,7 @@
             <div class="timeline-item" data-date="637PA">Hilcarax becomes Great Sage of Koshtir</div>
             <div class="timeline-item" data-date="639PA">The Var of Trazlova founds the Table of Trazlov,the Table of the 19, forerunner of the Trazlov Consortium</div>
 			<div class="timeline-item" data-date="640PA">End of the House of Snöskägg and of the Kingdom of Aaland</div>
-            <div class="timeline-item" data-date="641PA">Battle of Nuckheim, Death of Giselher of Gis;<br>Death of Karl IV, Gunther III becomes King of Korsfall;<br>Haddr the Great, Korre of Vignasoya, proclaims the Great Kingdom of Skorland</div>
+            <div class="timeline-item" data-date="641PA">Battle of Nuckheim, Death of Giselher of Gisvale;<br>Death of Karl IV, Gunther III becomes King of Korsfall;<br>Haddr the Great, Korre of Vignasoya, proclaims the Great Kingdom of Skorland</div>
             <div class="timeline-item" data-date="643PA">Tihir Szuan theories the Myan-Bond between Elemental and Spiritual Will.</div>
             <div class="timeline-item" data-date="644PA">Vihr Invasion of Garmeley begins the Eight Years War</div>
             <div class="timeline-item" data-date="645PA">Second Zuhuri Holy War begins;<br>Promulgation of the Timit Codex under Yoroy II "the Great"</div>

@@ -18,7 +18,7 @@
 
 <h2>Decline</h2>
 
-<p>The union rested on promises that its members were not willing to keep. Zeeport was held by the Skori of <a href="Vignasoya" class="internal-link">Vignasoya</a>, who had joined for the sake of its tolls and were the first to leave. Geldfields followed when it was asked to pay for a fleet that never sailed in its defence. Within a few years the King of Aaland ruled little more than the strip of coast between Hevn and Schipwig with Grisden in its middle, and even there the city councils decided most matters among themselves.</p>
+<p>The union rested on promises that its members were not willing to keep. Zeeport was held by the Skori of <a href="Vignasoya" class="internal-link">Vignasoya</a>, who had joined for the sake of its tolls and were the first to leave. Geldfields followed when it was asked to pay for a fleet that never sailed in its defence. Within a few years the King of Aaland ruled little more than the strip of coast between Hevn and Schipwig with Grisden in its middle, and even there the city councils decided most matters among themselves. When <a href="Giselher von Gismar" class="internal-link">Giselher "the uncrowned"</a> of Gisvale came to Schipwig around 612PA to ask for help against Medlan, Arvid had to refuse him, since a doubtful campaign abroad would have cost him what authority he had left.</p>
 
 <p>The kingdom was never conquered. Around 640PA the House of Snöskägg died out and nobody took the trouble to claim its crown, at a time when the Skori under Haddr the Great were about to proclaim the <a href="Great Kingdom of Skorland" class="internal-link">Great Kingdom of Skorland</a> across the strait. The cities went on as they had before.</p>
 
