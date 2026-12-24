@@ -676,7 +676,7 @@
             <div class="timeline-item" data-date="652PA">Theris I of Pikris unites the Princedom of Hainach; <br>The Eight Years War ends in a Garmish victory</div>
 			 <div class="timeline-item" data-date="653PA">Lyandra founds the Abbey of Fairriver</div>
 			 <div class="timeline-item" data-date="654PA">Ruination of Grelm: a duel between three arcanists destroys the town of Grelm</div>
-			 <div class="timeline-item" data-date="655PA">Battle of Wormill, the last two sons of Giselher of Gisvale fall, Count Heinrich von Lot storms the outer city of Wormill and lays siege to Wormill Keep</div>
+			 <div class="timeline-item" data-date="655PA">Battle of Wormill, the last two sons of Giselher of Gisvale fall, Count Heinrich von Lot storms the outer city of Wormill and lays siege to Wormill Keep, his army swears itself to Liara of Gismar</div>
             <div class="timeline-item" data-date="656PA">The Path of the Old Gods forms within Riarang, creating deep ideological tensions within the Empire</div>
             <div class="timeline-item" data-date="657PA">Battle of Brina during the Pagri Campaigns, Zeprian defeat against the undead of Zologos</div>
             <div class="timeline-item" data-date="658PA">Construction of the Vimgalab Monsis in Nessos is finished; <br> Bayratha of Naigan declares himself Emperor of the Purple Sea, the Kingdom of Naigan becomes the Empire of Naigan</div>
@@ -688,7 +688,7 @@
             <div class="timeline-item" data-date="665PA">Dorians Travels; <br>Naigan conquers the Safiri cities of the western Antulun Bay;<br>Death of the skald Olaf the Old, author of the Song of Leifr, at Levangr</div>
             <div class="timeline-item" data-date="666PA">The Necromancer Morfeld is captured by Lyandra of Fairriver, later tried and burned alive in Uhl</div>
              <div class="timeline-item" data-date="667PA">Cirinzel takes Trilom and the Eye of Zuhur from the Zeprian Empire;<br>Death of Haddr the Great, the Great Kingdom of Skorland breaks apart and Rensköldsvik regains its independence</div>
-            <div class="timeline-item" data-date="668PA">Yellow War ends after the Peace at Kulum</div>
+            <div class="timeline-item" data-date="668PA">Yellow War ends after the Peace at Kulum;<br>The Dogs Rising in Gisvale is put down, Count Ilbrecht von der Kling is quartered at Giselstatt</div>
             <div class="timeline-item" data-date="670PA">Opening of Ott;<br>Dorian founds the Shields of Summer Chapter within the Knights of the Gryphon</div>
             <div class="timeline-item" data-date="671PA"> Battle of Verivale and End of the Luchun Khaganate;<br>Jink regains its independence</div>
             <div class="timeline-item" data-date="672PA">Battvia invades Jeledo to reunify the region of Cevolia</div>
@@ -697,11 +697,10 @@
             <div class="timeline-item" data-date="677PA">Avero of the Eightfolds finishes “De venenis eorumque remediis”</div>
             <div class="timeline-item" data-date="678PA">Shroomfever breaks out in the Kortopis</div>
             <div class="timeline-item" data-date="679PA">The Battle at Zavix leads to the end of the battivan Conquest of Cevolia & Treaty of Ciravelli</div>
-            <div class="timeline-item" data-date="680PA">Death of Gildher I, Gisela I becomes Queen of Meadrath</div>
 			<div class="timeline-item" data-date="681PA">Death & Canonisation of Dorian the Kind;<br>Gyedo falls to the Empire of Naigan and is horrifically sacked, the Channeler Szuan dies during the storming of the city.</div>
-            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly created Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>Queen Gisela I dies in childbirth, Gildher II becomes King of Meadrath;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network<br>Sokol Venzur is born in Proske</div>
-            <div class="timeline-item" data-date="683PA">End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights</div>
-            <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling</div>
+            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly created Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network<br>Sokol Venzur is born in Proske</div>
+            <div class="timeline-item" data-date="683PA">End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights;<br>Death of Gildher I, Gisela I becomes Queen of Meadrath and dies in childbirth seven months later, her brother Gildher II becomes King of Meadrath</div>
+            <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling;<br>Death of Liara I, the last Queen of Gisvale, at Giselstatt</div>
             <div class="timeline-item" data-date="685PA">Rise of Khan Jigallor in Nirydia</div>
             <div class="timeline-item" data-date="686PA">Establishment of the Gaal Empire on Ynkal;<br>The Usily Plot against Zawis III is uncovered, House Terjan is raised to the Vadcy of Opuzna;<br>1st War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="687PA">The first Great Tazamosch of Yokosch leads his people against Pravazik</div>
