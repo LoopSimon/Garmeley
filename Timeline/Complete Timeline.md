@@ -663,7 +663,7 @@
             <div class="timeline-item" data-date="632PA">Insurrection of Tizin-Kol begins</div>
             <div class="timeline-item" data-date="633PA">The Goblins of Pintrixaz come to the aid of the Tizin-Kol insurrectionists; <br>Fall of the Great Order, Dwarves establish the Serene Republic of Tizin-Kol in the wake of Oxiter & Eokils Tyranny</div>
             <div class="timeline-item" data-date="637PA">Hilcarax becomes Great Sage of Koshtir</div>
-            <div class="timeline-item" data-date="639PA">The Var of Trazlova founds the Table of Trazlov,the Table of the 19, forerunner of the Trazlov Consortium</div>
+            <div class="timeline-item" data-date="639PA">The Var of Trazlova founds the Table of Trazlov, the Table of the 19, forerunner of the Trazlov Consortium</div>
 			<div class="timeline-item" data-date="640PA">End of the House of Snöskägg and of the Kingdom of Aaland</div>
             <div class="timeline-item" data-date="641PA">Battle of Nuckheim, Death of Giselher of Gisvale;<br>Death of Karl IV, Gunther III becomes King of Korsfall;<br>Haddr the Great, Korre of Vignasoya, proclaims the Great Kingdom of Skorland</div>
             <div class="timeline-item" data-date="643PA">Tihir Szuan theories the Myan-Bond between Elemental and Spiritual Will.</div>
