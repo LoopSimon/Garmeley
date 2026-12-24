@@ -651,10 +651,10 @@
             <div class="timeline-item" data-date="619PA">2nd Vihri-Leoki War breaks out</div>
             <div class="timeline-item" data-date="620PA">First Zuhuri Holy War begins;<br>Death of Gunther II of Korsfall, his son Karl IV becomes King</div>
             <div class="timeline-item" data-date="621PA">Reanport Uprising</div>
-            <div class="timeline-item" data-date="622PA">Fall of the House of du Rean & End of the Kingdom of Rean;<br>Death of Diedrik, King of Medlan and Gisvale, his son Ringil I succeeds him;<br>Giselher of Gisvale fails in his first attempt to take Giselstatt</div>
+            <div class="timeline-item" data-date="622PA">Fall of the House of du Rean & End of the Kingdom of Rean;<br>Death of Diedrik, King of Medlan and Gisvale, his son Ringil I succeeds him;<br>Giselher of Gisvale fails in his first attempt to take Giselstatt at the Battle of Gisbane Fields</div>
             <div class="timeline-item" data-date="624PA">Hilcarax kills the Yari Pnurzefec and ascends;<br>Empress Nataša is crowned in Aviv, the last Zeprian ruler to be crowned there</div>
             <div class="timeline-item" data-date="625PA">2nd Vihri-Leoki War ends;<br> Rascy zi Dalniz is formed by the Vihri lords who conquered Leok, end of the Rascy zi Leok</div>
-            <div class="timeline-item" data-date="626PA">Demise of Fogor-Kol</div>
+            <div class="timeline-item" data-date="626PA">Demise of Fogor-Kol;<br>Uther III settles the siege of Barbridge, Ringil I of Medlan marries Maria of Turfield</div>
 			<div class="timeline-item" data-date="627PA">Unut Gelzil breaks the Great Rebellion and becomes Imperator Yoroy I,<br>Early Yoroy Period begins in the Twintail Imperium</div>  
             <div class="timeline-item" data-date="628PA">Wulfrick the Elders finishes the “Theorem Arcanum”</div>
             <div class="timeline-item" data-date="629PA">Grachi Disaster, Fall of Thirdonis</div>
@@ -672,6 +672,7 @@
 			<div class="timeline-item" data-date="646PA">Liara of Gismar marries Gunther III of Korsfall at Korsfall</div>
             <div class="timeline-item" data-date="648PA">Battle of Greyfields, King Ahlef II of Garmeley dies and the line of Alfin ends</div>
             <div class="timeline-item" data-date="649PA">The former Lords of middle Aerlan form the Kingdom of Erlmondy</div>
+			 <div class="timeline-item" data-date="650PA">Death of Ecbert von Praum in the captivity of Ringil I, the House von Praum turns against Medlan</div>
             <div class="timeline-item" data-date="652PA">Theris I of Pikris unites the Princedom of Hainach; <br>The Eight Years War ends in a Garmish victory</div>
 			 <div class="timeline-item" data-date="653PA">Lyandra founds the Abbey of Fairriver</div>
 			 <div class="timeline-item" data-date="654PA">Ruination of Grelm: a duel between three arcanists destroys the town of Grelm</div>
@@ -679,11 +680,11 @@
             <div class="timeline-item" data-date="656PA">The Path of the Old Gods forms within Riarang, creating deep ideological tensions within the Empire</div>
             <div class="timeline-item" data-date="657PA">Battle of Brina during the Pagri Campaigns, Zeprian defeat against the undead of Zologos</div>
             <div class="timeline-item" data-date="658PA">Construction of the Vimgalab Monsis in Nessos is finished; <br> Bayratha of Naigan declares himself Emperor of the Purple Sea, the Kingdom of Naigan becomes the Empire of Naigan</div>
-            <div class="timeline-item" data-date="659PA">Dissolution of Levelix and Creation of Balerey and Sebera; <br>Battle of Summerlake, death of the Count of Mussling; decisive loyalist victory breaks the last Medlan field army;<br>The burghers of Ginz rise against their Medlan castellan and open the town to the loyalists</div>
-            <div class="timeline-item" data-date="660PA">Yellow War begins;<br>Death of Ringil I of Medlan, Liara I von Gismar is restored as Queen of Gisvale;<br>Andelmar von Breyer surrenders Wormill Keep after five years of siege and is made Lord of the Wall</div>
+            <div class="timeline-item" data-date="659PA">Dissolution of Levelix and Creation of Balerey and Sebera; <br>Battle of Summerlake, death of the Count of Mussling and of Adalmar, the only son of Ringil I; decisive loyalist victory breaks the last Medlan field army;<br>The burghers of Ginz rise against their Medlan castellan and open the town to the loyalists</div>
+            <div class="timeline-item" data-date="660PA">Yellow War begins</div>
             <div class="timeline-item" data-date="661PA">The Great Spring Fever kills thousands in western Ilrakhan;<br>Era of the Empty Seat ends in Kherova as the Heriod Dynasty emerges;<br>Wulfrick the Elder dies of the Spring Fever; the Wulfrick Observatorium is raised at Korsfall College in his memory in the years after</div>
-			<div class="timeline-item" data-date="662PA">Post Rebellion Reforms at their height under Imperator Yoroy II;<br>Henmar of Juelrup is the first to cross Henmars Passage</div>
-            <div class="timeline-item" data-date="664PA">Wars of Trout and Drake ends;<br>Liara I of Gisvale and Gunther III of Korsfall are crowned together at Giselstatt, the Union of Meadrath is proclaimed;<br>Jakob Hinger, Bishop of Bellhome, is elected High-Bisop as Jarnas II and raises Bellhome to the Archbishopric of Meadland;<br>Diago di Locci publishes "The Great Index"</div>
+			<div class="timeline-item" data-date="662PA">Post Rebellion Reforms at their height under Imperator Yoroy II;<br>Henmar of Juelrup is the first to cross Henmars Passage;<br>Death of Ringil I of Medlan, Liara I von Gismar is restored as Queen of Gisvale;<br>Andelmar von Breyer surrenders Wormill Keep after seven years of siege and is made Lord of the Wall</div>
+            <div class="timeline-item" data-date="664PA">Trinfurt surrenders, Wars of Trout and Drake ends;<br>Lotta von Medlan marries Gernot von Praum;r<br>Liara I of Gisvale and Gunther III of Korsfall are crowned together at Giselstatt, the Union of Meadrath is proclaimed;<br>Jakob Hinger, Bishop of Bellhome, is elected High-Bisop as Jarnas II and raises Bellhome to the Archbishopric of Meadland;<br>Diago di Locci publishes "The Great Index"</div>
             <div class="timeline-item" data-date="665PA">Dorians Travels; <br>Naigan conquers the Safiri cities of the western Antulun Bay;<br>Death of the skald Olaf the Old, author of the Song of Leifr, at Levangr</div>
             <div class="timeline-item" data-date="666PA">The Necromancer Morfeld is captured by Lyandra of Fairriver, later tried and burned alive in Uhl</div>
              <div class="timeline-item" data-date="667PA">Cirinzel takes Trilom and the Eye of Zuhur from the Zeprian Empire;<br>Death of Haddr the Great, the Great Kingdom of Skorland breaks apart and Rensköldsvik regains its independence</div>
