@@ -30,7 +30,7 @@
 
 <h3>The Archbishopric of Meadland</h3>
 
-<p>Jakob Hinger, Bishop of Bellhome, was elected High-Bisop in 664PA, the year of the Union of Meadrath, and took the name Jarnas II. Under him the see of Bellhome was raised to the Archbishopric of Meadland, and its archbishops became electors of the High-Bisop at Iztaw. The archbishop anointed the monarchs of the united realm at their coronation and held the first seat among the lords of the High Council, an honour that the Bishops of Korsfall at Brightstone, the bishops of the royal court, have resented ever since. After the Union the Stift was held directly from the Crown of Meadrath, no longer from the lords of the Highlands.</p>
+<p>Jakob Hinger, Bishop of Bellhome, was elected High-Bisop in 664PA, the year of the Union of Meadrath, and took the name Jarnas II. He had made his name a few months earlier, when he negotiated the surrender of Trinfurt that ended the <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a>.Under him the see of Bellhome was raised to the Archbishopric of Meadland, and its archbishops became electors of the High-Bisop at Iztaw. The archbishop anointed the monarchs of the united realm at their coronation and held the first seat among the lords of the High Council, an honour that the Bishops of Korsfall at Brightstone, the bishops of the royal court, have resented ever since. After the Union the Stift was held directly from the Crown of Meadrath, no longer from the lords of the Highlands.</p>
 
 <h3>The Great Schism</h3>
 
