@@ -90,7 +90,7 @@
 <h3>Monarchs following the Union of Meadrath in 664PA.</h3>
 <small>664PA - present</small>
 <p><a href="Liara I and Gunther III" class="internal-link">Gunther III von Kor and Liara I von Gismar, "the Meadi Monarchs"</a>, jointly, 664PA - 674PA</p>
-<p>Gildher I "Springbringer" von Kor, 674PA - 683PA </p>
+<p><a href="Gildher I" class="internal-link">Gildher I "Springbringer" von Kor</a>, 674PA - 683PA</p>
 <p>Gisela I von Kor, 683PA </p>
 <p>Gildher II "the Peaceful" von Kor, 683PA - 704PA</p>
 <p><a href="Gisela II" class="internal-link">Gisela II "the Good" von Kor</a>, 704PA - 772PA</p>
