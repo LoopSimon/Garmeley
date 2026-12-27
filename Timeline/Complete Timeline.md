@@ -107,13 +107,13 @@
 	        <div class="timeline-item" data-date="2580BA">The First Mitimgar is built near Timgar Lake in the northern Underlands by the Timgari Goblins</div>
 	        <div class="timeline-item" data-date="2550BA">Empire of the Horad dominates northern Behera</div>
 	        <div class="timeline-item" data-date="2510BA">The Aeld is first worshiped by the humans of Nostroya</div>
-	        <div class="timeline-item" data-date="2500BA">Birth of the modern Dwarf, marked by drow records in Tur-Enzal, that hint at biologically altered trogg colonies emerging from the Terem-Zal awakening sites,</div>
+	        <div class="timeline-item" data-date="2500BA">Approximate First Crossing of the Visian Sea by Men, known as the Lost Tribe, who later disappear from Sertova;<br>Birth of the modern Dwarfmarked by drow records in Tur-Enzal, that hint at biologically altered trogg colonies emerging from the Terem-Zal awakening sites,</div>
 	        <div class="timeline-item" data-date="2480BA">Approximate raising of the Gach Wen monolith west of Dirdale, likely a halfling sacrificial site dedicated to Uchur</div>
 	        <div class="timeline-item" data-date="2450BA">Earliest supposed date for the domestication of the horse</div>
 	        <div class="timeline-item" data-date="2430BA">Era of Civil Wars in Tur Enzal begins</div>
 	        <div class="timeline-item" data-date="2420BA">The great drow city Tur Ajk is founded in the ruins of Murajk</div>
 	        <div class="timeline-item" data-date="2415BA">The Catarmon, the Aldermur civilisation is destroyed</div>
-	        <div class="timeline-item" data-date="2410BA">Nangalith of Othir is constructed</div>
+	        <div class="timeline-item" data-date="2410BA">Nangalith of Othir is constructed by the ancient halflings</div>
 	        <div class="timeline-item" data-date="2390BA">Onar the Voice becomes the first Emperor of the Pry Krestasi</div>
 	        <div class="timeline-item" data-date="2370BA">Biadarkyr forms near the central Ajit River, the first Tomb City of Drow and High Elf in both surface and underland</div>
 	        <div class="timeline-item" data-date="2350BA">Earliest evidence for the city of Palmunis</div>
@@ -142,10 +142,12 @@
             <div class="timeline-item" data-date="1760BA">Jir unites the Tomb Cities of Behera, beginning of the modern Elven Calendar;<br>Merenkhar of Farzirash fixes the return of the star Sarhen to the day, and with it the year of 400 days and the forty hidden days of the Elven Calendar, in whose weeks the elves also record the spring crossings of Dorcas over the Sun</div>
             <div class="timeline-item" data-date="1680BA">Dilgrange is built in northern Urland</div>
             <div class="timeline-item" data-date="1655BA">High Vendili Golden Age</div>
+            <div class="timeline-item" data-date="1600BA">Approximate rise of Iles-Bil, kingdom of the halflings in the Borovi Mountains of Sertova</div>
             <div class="timeline-item" data-date="1550BA"> End of the early cyracli Period, Begin of the Age of Cities in Cyraclion</div>
             <div class="timeline-item" data-date="1540BA">The Drow Empire of Tur Vuron in the northern Underlands collapses for unknown reasons, few of its cities remain and isolate themselves.</div>
             <div class="timeline-item" data-date="1535BA">Drow Empire of Tur-Ajk blossoms in the beheran underlands around the city or Tur Ajk</div>
             <div class="timeline-item" data-date="1521BA">Aecelcor the Great unites the Leveli of the Steppes </div>
+            <div class="timeline-item" data-date="1500BA">Approximate Second Crossing of the Visian Sea, the ancestors of the Sertovi settle the eastern shore of Sertova</div>
             <div class="timeline-item" data-date="1430BA">Zalo emerges in southern Behera and forms the Great Dominion</div>
             <div class="timeline-item" data-date="1400BA">Timgar Goblins resettle the lands of Lake Timgar once more</div>
             <div class="timeline-item" data-date="1350BA">First recorded intentional channeling on the Haira Tablets in Palmunia</div>
@@ -205,7 +207,7 @@
             <div class="timeline-item" data-date="680BA">Meleandros of Hecvos measures the angle between the Sun and Luna Major at the half moon and reckons the Sun to be very much the greater and the farther</div>
             <div class="timeline-item" data-date="670BA">The Vahri town Lyde becomes an important trading hub for beheran goods with cyracli and palmunian traders,</div>
             <div class="timeline-item" data-date="662BA">Vengeance of Mitimgar: the great goblin Warlord Opronik leads his people in a genocidal campaign against the splintered drow cities of Tur Vuron and annihilates their civilization</div>
-            <div class="timeline-item" data-date="650BA">Spurshey and Vahri settlers encounter Vinjiri Safir, cultural exchange begins across the mountains</div>
+            <div class="timeline-item" data-date="650BA">The cult of Benui spreads among the human tribes of Sertova, approximate origin of Kalbinism;<br>Spurshey and Vahri settlers encounter Vinjiri Safir, cultural exchange begins across the mountains</div>
             <div class="timeline-item" data-date="645BA">A guest star blazes up in the sky, brighter than Sarhen, and fades over some months; Tripparch of Nyleikos, unable to tell from the older records whether a star had ever stood there, resolves to chart every star he can see</div>
 	        <div class="timeline-item" data-date="644BA">Earliest known record of Sunborn settlements in the Durenni Desert</div>
 	        <div class="timeline-item" data-date="643BA">Alparid dynasty enslaves the beheri drow population </div>
@@ -232,7 +234,7 @@
             <div class="timeline-item" data-date="520BA">Approximate completion of the Record of Eclipses by Tesimene of Lorqis at the Great Library of Lorqis</div>
             <div class="timeline-item" data-date="511BA">Rakhi Invasion of Cyraclion fails at the Battle of Milasam</div>
             <div class="timeline-item" data-date="503BA">The Muyra Dynasty begins when Muyra Enil is raised as "Lord of Lords" in southern Tal, following his defeat of the forces of the Melop, End of the Melop Dynasty</div>
-            <div class="timeline-item" data-date="489BA">Aessymia Palatea commits suicide by Tanlea</div>
+            <div class="timeline-item" data-date="489BA">Aessymia Palatea commits suicide by Tanlea;<br>The Aerli found the Kingdom of Aerlan in eastern Sertova</div>
 	        <div class="timeline-item" data-date="488BA">Rakhian Conquest of Sakra, modern day Hainach</div>
 	        <div class="timeline-item" data-date="468BA">The Dwarves of Untizin establish the Great Order around the Godsfall of modern day Tizin-Kol, following the proclamations of High-Priestess Neabascar</div>
             <div class="timeline-item" data-date="450BA">Earliest records of magical circles on Mørbrig;<br>Approximate departure of the third gnomish tribe, the Xan Il, from the island of Vokt, heading east to the Ilkiztis</div>
@@ -257,7 +259,7 @@
             <div class="timeline-item" data-date="322BA">Shimun of Hantepe compiles the Night Tables, joining the rakhi diaries of the sky to the models of the cyracli schools, but finds no trace of Tripparch's star Vodal and counts it a copyist's error</div>
             <div class="timeline-item" data-date="314BA">Garm and Ares become rakhi provinces</div>
             <div class="timeline-item" data-date="313BA">End of the Rahaz Dynasty</div>
-            <div class="timeline-item" data-date="310BA">Subjugation of the Tribes of Garm & Ares;<br>Collapse of the Voktator Civilization in modern day Geol & Dandry</div>
+            <div class="timeline-item" data-date="310BA">Subjugation of the Tribes of Garm & Ares;<br>The Maels of Aerlan adopt Kalbinism, beginning of the holy war against Iles-Bil;<br>Collapse of the Voktator Civilization in modern day Geol & Dandry</div>
             <div class="timeline-item" data-date="307BA">The gnomes of Ott leave the dwarven holds of Sulbra-Kol and Ogul-Vosko and settle around the ruins of Al-Kortop</div>
             <div class="timeline-item" data-date="303BA">Later Addacia Empire Golden Age Ends with the Death of Seneter the Great</div>
             <div class="timeline-item" data-date="302BA">Beginning of the Meter Dynasty</div>
@@ -287,13 +289,14 @@
             <div class="timeline-item" data-date="250BA">Approximate gathering of the Rahzalbis Scrolls by Sitamun al-Razhalbi at the Great Library of Rahzalbis, the largest body of dated observations in the world</div>
             <div class="timeline-item" data-date="245BA">Drow refugees in northern Jeturlund have now fully assimilated and turned into the northern Aelfs</div>
             <div class="timeline-item" data-date="240BA">"Birth of the End" Earthquake destroys large part of the western Ilrakhi underlands, <br>Age of Isolation begins in the Underlands as holds like Ogul-Vosko and Mitimgar are not able to contact anyone for hundreds of years, <br>Drow civilizations near the Sundered Coast are largely destroyed</div>
+            <div class="timeline-item" data-date="230BA">Fall of Iles-Bil, the last kingdom of the halflings, end of the Age of the Halfling in Sertova</div>
             <div class="timeline-item" data-date="229BA">The Muyra Dynasty falls in the lands of the Purple Sea, beginning the Era of Thunders</div>
             <div class="timeline-item" data-date="210BA">Beheran Campaigns begin, Rakh declares war on the Meter Dynasty, Fighting is centred around the southern Stormy Sea in the former lands of Addacia and Samyr</div>
             <div class="timeline-item" data-date="200BA"> Battle of Abfurt, Geoli Invasion of Danbry fails</div>
             <div class="timeline-item" data-date="190BA">Invocation of Uschtir</div>
             <div class="timeline-item" data-date="189BA">Battle of Alma-Nexis, End of Beheran Campaigns</div>
             <div class="timeline-item" data-date="185BA">Various Xolori towns and communities band together as the Xor-Ub</div>
-            <div class="timeline-item" data-date="182BA">Slaughter of the Firstborn in ancient Sertova</div>
+            <div class="timeline-item" data-date="182BA">Slaughter of the Firstborn, Aerlan answers a halfling rising in Sertova by murdering the eldest child of every family</div>
             <div class="timeline-item" data-date="177BA">League of Orestis disbands following the destruction of Oris</div>
             <div class="timeline-item" data-date="160BA">Dinrohl of Pilvia assaults rakhi settlers in southern Pilvia, Begin of Pilvian Wars</div>
             <div class="timeline-item" data-date="155BA">Ar of the Hills defeats the Wendigo of Dyra</div>
@@ -307,7 +310,7 @@
 			<div class="timeline-item" data-date="120BA">Rise of Lakalism as a philosophical tendency within Goarism</div>  
 	        <div class="timeline-item" data-date="109BA">Dissolution of the Ezilon of Tasch</div>
 	        <div class="timeline-item" data-date="108BA">Aelfs of the far north, for centuries organised in Clans begin unifying militarily</div>
-            <div class="timeline-item" data-date="99BA">Foundation of the Aerlian Empire</div>
+            <div class="timeline-item" data-date="99BA">The Mael of Aerlan is crowned as Ardmael, foundation of the Aerlian Empire</div>
             <div class="timeline-item" data-date="90BA">Gunrsbridge is finished by the great Giants of the North</div>
             <div class="timeline-item" data-date="88BA">Battle of Gisfurt</div>
             <div class="timeline-item" data-date="71BA">Height of the Rakhian Empire</div>
