@@ -2,7 +2,7 @@
 [[Trog]]
 [[Dwarf]]
 [[Gnome]]
-[[Sertova & Othirdon]]
+[[Visia]]
 [[Freelands]]
 [[Aerlan]]
 [[Nahr]]

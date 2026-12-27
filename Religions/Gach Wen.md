@@ -1,6 +1,6 @@
 %%
 [[Halfling]]
-[[Sertova & Othirdon]]
+[[Visia]]
 [[Freelands]]
 [[Mear]]
 %%
