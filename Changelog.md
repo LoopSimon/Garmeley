@@ -1,3 +1,5 @@
+<p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
+<p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
 <p>2026-12-27T1914 · <a href="Ballina" class="internal-link">Ballina</a></p>
 <p>2026-12-27T1913 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-27T1901 · <a href="Jera" class="internal-link">Jera</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Girdineux" class="internal-link">Girdineux</a></p>
 <p>2026-12-11T1847 · <a href="Herat" class="internal-link">Herat</a></p>
 <p>2026-12-11T1847 · <a href="Balerey" class="internal-link">Balerey</a></p>
-<p>2026-12-11T1847 · <a href="Kherova" class="internal-link">Kherova</a></p>
-<p>2026-12-11T1847 · <a href="Roxeria" class="internal-link">Roxeria</a></p>
