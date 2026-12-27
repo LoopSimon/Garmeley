@@ -377,7 +377,7 @@
             <div class="timeline-item" data-date="174PA">Azuvken Golden Age begins</div>
             <div class="timeline-item" data-date="176PA">Death of Heljad the Giantslayer</div>
             <div class="timeline-item" data-date="180PA">Re-Unification of Cevolis</div>
-            <div class="timeline-item" data-date="185PA">Auguri-Thirdoni Wars end;<br>Cevoli settlers in Sertova are granted royal blessings and form Martella</div>
+            <div class="timeline-item" data-date="185PA">Auguri-Thirdoni Wars end;<br>Cevoli settlers on the Lions Bay in Sertova are granted the royal blessing</div>
             <div class="timeline-item" data-date="201PA">The Fjorisjom Saga;<br>Ylva sings the wyrm Fagnir to sleep at the Menders Pass</div>
             <div class="timeline-item" data-date="215PA">1st Wermian Incursion</div>
             <div class="timeline-item" data-date="219PA">The 1st Wermian Incursion ends & the Kingdom of Wermia ceases to exist;<br>Massacre of the Dres-Ma Clan, Rise of the Ekazadi in Drizan</div>
@@ -417,6 +417,7 @@
              <div class="timeline-item" data-date="286PA">Founding of the Omna of Ekkam</div>
             <div class="timeline-item" data-date="287PA">Jateš is founded beneath a great comet with a bell-shaped tail, the Bell-Comet of its arms</div>
             <div class="timeline-item" data-date="288PA">Death of Torvald I, his son Siegmar I is crowned the first King of Korsfall at Korsfall Keep;<br>King Gautier du Bregelle of Morelle lays down his crown at the coronation and rises as Duke of Morelle</div>
+            <div class="timeline-item" data-date="289PA">Martella is raised to a Grand Duchy</div>
             <div class="timeline-item" data-date="291PA">Reani-Vihri War breaks out following King Salkon I du Reans declaration</div>
             <div class="timeline-item" data-date="293PA">Siegmar I of Korsfall and the levies of Morelle drive the Locni from the Arvale Pass and the larger vales of the Lowsteps</div>
             <div class="timeline-item" data-date="294PA">The Golden Empire defeats the Army of the Warlord Tien Jijichan and end the Era of Thunders</div>
@@ -476,7 +477,7 @@
             <div class="timeline-item" data-date="384PA">League of Lords becomes the Honoured Assembly</div>
             <div class="timeline-item" data-date="385PA">The Alliance of the Old Moon, now lead by Kamer of the New Fire, attack Timoq and reconquer it from elven rule,as the Sultanate is unable to effectively respond due to the Crisis of the Golden Throne.</div>
             <div class="timeline-item" data-date="387PA">Barons War in Korsfall, put down by the regent Dagrin "Longhand"; Castle Eisfal is given to a Vogt of the Crown</div>
-            <div class="timeline-item" data-date="388PA">Wrath of Isara hits Sertovis & Othirdon, <br>Begin of the Age of Disgrace for the Empire of Aerlan;<br>Death of Ras Zervind II, his son Boris I "the Pious" becomes Ras of Vihr at the age of fifteen</div>
+            <div class="timeline-item" data-date="388PA">Wrath of Isara hits Visia, <br>Begin of the Age of Disgrace for the Empire of Aerlan;<br>Death of Ras Zervind II, his son Boris I "the Pious" becomes Ras of Vihr at the age of fifteen</div>
 			<div class="timeline-item" data-date="390PA">The majority of Korsfall is now Gethric, as is Gisvale; <br>the kings of Korsfall soon take Gethric oaths after their coronations and cathedrals to the Candleflame are built;<br>Around this year Floris I of Weadland defeats the raiders of Trykkerog at the Battle of the Lot Mouth</div>
             <div class="timeline-item" data-date="392PA">Approximate first Inamid Council of the Zreni Vannsi in north-eastern Trykkerog</div>
             <div class="timeline-item" data-date="398PA">Order of the Silver Wheel is declared</div>
@@ -541,7 +542,7 @@
             <div class="timeline-item" data-date="490PA">Medlan gains Bellhome under Trebor I</div>
             <div class="timeline-item" data-date="491PA">Suzana "the Cruel" is crowned Sun Empress by the Oracle of the Organius in Aviv and forms the Zeprian Empire;<br>Queen Marlina I builds Castle Gis in Giselstatt</div>
             <div class="timeline-item" data-date="492PA">Drow make contact with geoli and spurshey sailors on the island of Runsby;<br>The Kingdom of Naigan is declared by Lord Aung Shant of Naigan, who no longer recognises the Golden Rule;<br>Ras Martis III raises the Statue of the Firespear on an island in Lake Zav in honour of Viago I;<br>Valund Baeling brings Jallbreg and the Hagshorn under the Kingdom of the Bay</div>
-            <div class="timeline-item" data-date="493PA">The Kingdom of Cimfon is formed following the Battle of Wightswound;<br>Siege of Winschaft Castle: King Karl I von Kor breaks the Brethren of the Sword by force, and Ecksgram is lost</div>
+            <div class="timeline-item" data-date="493PA">Fall of Thirdonis, the Maelzad of Cimfon is formed following the Battle of Wightswound;<br>Siege of Winschaft Castle: King Karl I von Kor breaks the Brethren of the Sword by force, and Ecksgram is lost</div>
             <div class="timeline-item" data-date="494PA">With the last recognised Dunling dying, the Royal line of Urland ends, Golden Age of Urland ends;<br>Siegher du Jera, the Willow pretender, renounces his claim to Korsfall and takes vows at Rogsee Abbey</div>
             <div class="timeline-item" data-date="495PA">Leveli conquest of central Amurez, Conclave of 495 canonises Vazena of Kairos;<br>Death of Zoete van Dir, Queen of Weadland, her son Gjisbrecht becomes King</div>
             <div class="timeline-item" data-date="496PA">Red Pestilence spreads throughout Ilrakhan;<br>Ras Martis III refuses to quarantine the cities of southern Vihr</div>
@@ -598,7 +599,7 @@
             <div class="timeline-item" data-date="560PA">Revolution of Rox begins;<br>The Sons of the Flame tear down the Great Stones at Praum;<br>Natan XIX "Illseed" dies without a clear successor as the Silent War begins in the Imperial Palace</div>
             <div class="timeline-item" data-date="561PA">The Exodus of the Hiqae, one in a hundred survives as the Hiqae arcs cross from Eressa north through the Tempest and land in Bulug;<br>Siege of Furel begins</div>
             <div class="timeline-item" data-date="562PA">Gunther I of Korsfall breaks up the Sons of the Flame after the movement arms itself as a militia;<br>End of Vihri War of Succession, Ascension of Zawis "Silverbeard" I of House Worocek;<br>Dobrov Szinmo and four of his sons are executed, the Vadcy of Szievek is cut down by two thirds and Pretko is made a free city of the crown;<br>Furel falls to the Roxanae and becomes the City of Spears</div>
-            <div class="timeline-item" data-date="563PA">Baeling Conquest of Droil and northern Tintarol</div>
+            <div class="timeline-item" data-date="563PA">Baeling Conquest of Droil, northern Tintarol is held by a Baeling warder for a short time</div>
             <div class="timeline-item" data-date="564PA">Rox defeats the Azuvken army near Alkon and kills Nitol the Good;<br>Revolution of Rox ends;<br>Principality of Roxeria is founded as Azuvke loses its hold on the eastern Bay</div>
             <div class="timeline-item" data-date="565PA">The ottian Arcanist Xarelius codifies the Cilenax Principle</div>
             <div class="timeline-item" data-date="566PA">Gerian Essel, Bishop of Bellhome, is elected High-Bisop as Tichomir III</div>
@@ -638,7 +639,7 @@
             <div class="timeline-item" data-date="601PA">Roymer-Grachi war breaks out again following the Day of the Elk</div>
             <div class="timeline-item" data-date="602PA">Itharian Expedition returns</div>
             <div class="timeline-item" data-date="603PA">The Hiqae found their realm of Lazatec in Bulug, southern Aisligos;<br>The Archbishop of Trykkerog founds the Knights of the Trident at Tversby</div>
-            <div class="timeline-item" data-date="605PA">Rebels seize the Capital of Aerlan and end of the Aerlian Empire;<br> Ravland is declared</div>
+            <div class="timeline-item" data-date="605PA">Rebels seize Mirkard, the Capital of Aerlan, the city is sacked and destroyed, ending the Aerlian Empire;;<br> Ravland is declared</div>
             <div class="timeline-item" data-date="606PA">The Conclave of 606 canonises Kasimir the Martyr</div>
             <div class="timeline-item" data-date="609PA">Dolm Catastrophe</div>
             <div class="timeline-item" data-date="610PA">Galiatar's elven translations</div>
@@ -657,7 +658,7 @@
             <div class="timeline-item" data-date="626PA">Demise of Fogor-Kol;<br>Uther III settles the siege of Barbridge, Ringil I of Medlan marries Maria of Turfield</div>
 			<div class="timeline-item" data-date="627PA">Unut Gelzil breaks the Great Rebellion and becomes Imperator Yoroy I,<br>Early Yoroy Period begins in the Twintail Imperium</div>  
             <div class="timeline-item" data-date="628PA">Wulfrick the Elders finishes the “Theorem Arcanum”</div>
-            <div class="timeline-item" data-date="629PA">Grachi Disaster, Fall of Thirdonis</div>
+            <div class="timeline-item" data-date="629PA">Grachi Disaster</div>
             <div class="timeline-item" data-date="630PA">The Conclave of 630 canonises Yelena of Dreva</div>
             <div class="timeline-item" data-date="631PA">Wars of Trout and Drake begins;<br>Timpo leads his people north and founds Vigzil</div>
             <div class="timeline-item" data-date="632PA">Insurrection of Tizin-Kol begins</div>
@@ -727,7 +728,7 @@
             <div class="timeline-item" data-date="709PA">Elven Colony of Almadin is granted formal autonomy, <br>Rise of the Tyrant Salvia in Firocco</div>
             <div class="timeline-item" data-date="710PA">The 4000 Faithful settle Zmalig</div>
             <div class="timeline-item" data-date="711PA">Anak Montener writes the Anak Codex</div>
-            <div class="timeline-item" data-date="712PA">Battle of Morfwen Plains</div>
+            <div class="timeline-item" data-date="712PA">The Elven Sorcerer Leye Ayinfal invades Lissean with a host of elves and is defeated at the Battle of Morfwen Plains, though he evades capture</div>
             <div class="timeline-item" data-date="713PA">The last King of Lissean gives up power, Lissvalley Federation forms</div>
             <div class="timeline-item" data-date="714PA">Prince Arno di Battivas great hunts and attempts to steal the holy book of names of the Elfrealm of Rogyn reach their zenith;<br>2nd War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="715PA">The inhabitants of Jurland vanish for reasons unknown;<br>The pirate called the Dead Shark sacks the Grachi port of Durilsk</div>
@@ -815,7 +816,7 @@
              <div class="timeline-item" data-date="813PA">Battle of Orzina;<br>The first currentbent signal-lines are laid in the Inos Mines of Tizin-Kol;<br>Ras Miskomir IV of Vihr dies in Gleamig after cockatrices attack his entourage, Viago VII becomes Ras</div>
             <div class="timeline-item" data-date="814PA">Jurahim al Biad destroys the Isthmus of Horad and the 3rd War of Elbae Aggression ends</div>
             <div class="timeline-item" data-date="815PA">Treaty of Danipol</div>
-            <div class="timeline-item" data-date="816PA">Barzin Laram ascends as the Lord of Marrow in Erlmondy</div>
+            <div class="timeline-item" data-date="816PA">Drogo Barzin ascends as the Lord of Marrow at Alzir in Erlmondy</div>
             <div class="timeline-item" data-date="817PA">Pact of Orenburg is declared by the original Orenburg Nine</div>
             <div class="timeline-item" data-date="818PA">Council of 818 in Pikris</div>
             <div class="timeline-item" data-date="820PA">Fall of Kulum;<br> Bykmali Explorers set foot on mainland Aisligos again, a plague quickly begins to spread in Grynborg and adjacent settlements in the tirean isles are quarantined;<br>Margaret II von Kor becomes Queen of Meadrath</div>
@@ -832,7 +833,7 @@
             <div class="timeline-item" data-date="832PA">Giselher I of Meadrath is almost killed in an assassination attempt known as the Fiseux Uprising</div>
             <div class="timeline-item" data-date="833PA">Morelle is stripped of its rights as Archduchy, creation of the Duchy of Mear and the County of Roiberg</div>
             <div class="timeline-item" data-date="834PA">Battle of White Bear Crag;<br> Death of Oleksandr IV of Stir, last Monarch of Halgrach, at Gorling Vale, all but confirmed to be the work of the Vaergriff;<br> The Weadi seafarer Jurim Eykszoon charts much of Peadyr's shores and the isles to its north and lands on Jurland Island, but never sets foot on Peadyr itself, forbidden to do so by his sponsor, the Archmage Teriador, who fears a plague;<br>7th War of Baeling Succession breaks out</div>
-            <div class="timeline-item" data-date="835PA">End of the Brothers War and Grachy is reorganized as a Republic; <br>A wave of discoveries and tales from the new world of Aisligos begins to spread in Othridon, Sertova, Cevolia and Meadland</div>
+            <div class="timeline-item" data-date="835PA">End of the Brothers War and Grachy is reorganized as a Republic; <br>A wave of discoveries and tales from the new world of Aisligos begins to spread in Othirdon, Sertova, Cevolia and Meadland</div>
             <div class="timeline-item" data-date="836PA">War of Kin ends;<br>Ingvald II of Baeling proclaims the Bishop of Kastock head of the Gethric church of Trykkerog</div>
             <div class="timeline-item" data-date="837PA">"Dance of Husks" first breaks out in Far Nirydia, blamed on the Xolori;<br> Meynar of Jorrenstead's "Historiae Uriorum" is published</div>
             <div class="timeline-item" data-date="838PA">The Malav kills Qezinas the Yari of Memory;<br>Magda Bazena Nib achieves the Taming of Strikestone;<br>The 7th War of Baeling Succession ends with Troese still in Baeling hands</div>
@@ -892,12 +893,12 @@
             <div class="timeline-item" data-date="891PA">Great Charter of 891 in Blijgrat;<br>Vaggerport is founded in the New World as a trading outpost of Nahr</div>
             <div class="timeline-item" data-date="892PA">Jallbreg Affair</div>
             <div class="timeline-item" data-date="893PA">Golomid-Elbae War ends inconclusively after the Peace at Algolom;<br>Riots break out in Majir and the Mystic Ulissa Verzo is killed, by winter war breaks out between Jink and Majir in the Ganoa Valley;<br>Esbjorn Halvardsson of Malksham is elected High-Bisop of Iztaw as Eskomir I "the Kind";<br>Pasko Vitalić of Reanport University confirms Thecla, a second body crossing the Sun beside Dorcas<br>Sabrina Tidzky publishes "The Memory of Nacre"</div>
-            <div class="timeline-item" data-date="894PA">Perrin Diar addresses the public at the University of Jera, birth of Diarism</div>
+            <div class="timeline-item" data-date="894PA">Perrin Diar addresses the public at the University of Jera, birth of Diarism;<br>War breaks out between Ravland and Erlmondy, Cimfon and Lissvalley support Erlmondy while Meadrath backs Ravland</div>
 	        <div class="timeline-item" data-date="895PA">Grand Tourney of Uhl;<br> Almersport is founded in the New World on the south-eastern coast of Peadyr;<br>A truce between Jink and Majir ends the war in the Ganoa Valley;<br>Håkan V of Baeling makes his favourite Karl Gurrison Master of the Bay</div>
 	        <div class="timeline-item" data-date="896PA">War of 896, Turv passes from Gelmsburg to Gisvale after a coup in the city, backed by the Archduke, and the march of his knights;<br>The Yadu Khaganate is the last of the great Khaganates to refuse the Duol service<br>Hannah Verick publishes "Recasting and Release"</div>
             <div class="timeline-item" data-date="897PA">Treaty of Paqor sees the city become autonomous from the Hierarchy under international pressure;<br>Reanport University, under Korman van Schipwig, takes up the treatise of Gahenna and teaches the Wheeling beside the Cosmology of Ralzig;<br>Hyran Li of Prankabur publishes "The Grey and the Green", her account of the Mior</div>
             <div class="timeline-item" data-date="898PA">Odrick von Fulmer is appointed High-Chancellor of Meadrath;<br>Gisela III founds the Royal Congress</div>
-            <div class="timeline-item" data-date="899PA">"Visian League" is formed as a defensive military cooperation between Lissvalley, Cimfon & Erlmondy;<br>The Eye of Kasimir is completed in Szievek;<br>Håkan V of Baeling proclaims the Sea Tax, beginning the independence movement of Jallbreg<br>Viccolo di Pora publishes "Arcane Divinity"</div>
+            <div class="timeline-item" data-date="899PA">End of the war between Ravland and Erlmondy;<br>In reaction Erlmondy joins the alliance of Cimfon and Lissvalley, forming the "Visian League" as a defensive military cooperation;<br>The Eye of Kasimir is completed in Szievek;<br>Håkan V of Baeling proclaims the Sea Tax, beginning the independence movement of Jallbreg<br>Viccolo di Pora publishes "Arcane Divinity"</div>
         </div>
     </div>
     <div class="grid-item span-col-2-single-block">
