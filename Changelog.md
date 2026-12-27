@@ -1,3 +1,7 @@
+<p>2026-12-27T1859 · <a href="Ballina" class="internal-link">Ballina</a></p>
+<p>2026-12-27T1858 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
+<p>2026-12-27T1829 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-27T1828 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
 <p>2026-12-27T1811 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
@@ -6,10 +10,7 @@
 <p>2026-12-27T1809 · <a href="Kalbinism" class="internal-link">Kalbinism</a></p>
 <p>2026-12-27T1809 · <a href="Martella" class="internal-link">Martella</a></p>
 <p>2026-12-27T1809 · <a href="Barzin" class="internal-link">Barzin</a></p>
-<p>2026-12-27T1809 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-27T1805 · <a href="Tintarol" class="internal-link">Tintarol</a></p>
-<p>2026-12-27T1805 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
-<p>2026-12-27T1758 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1758 · <a href="Ilrakhan" class="internal-link">Ilrakhan</a></p>
 <p>2026-12-27T1757 · <a href="Orsen" class="internal-link">Orsen</a></p>
 <p>2026-12-27T1755 · <a href="Lissean" class="internal-link">Lissean</a></p>
@@ -30,9 +31,14 @@
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-27T1415 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-27T1415 · <a href="Trinwood" class="internal-link">Trinwood</a></p>
+<p>2026-12-27T1415 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-27T1415 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-27T1415 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
+<p>2026-12-27T1415 · <a href="Ginz" class="internal-link">Ginz</a></p>
+<p>2026-12-27T1415 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
+<p>2026-12-27T1415 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>2026-12-27T1415 · <a href="Medlan" class="internal-link">Medlan</a></p>
+<p>2026-12-27T1415 · <a href="Aaland" class="internal-link">Aaland</a></p>
 <p>2026-12-27T1415 · <a href="Pearls of Power" class="internal-link">Pearls of Power</a></p>
 <p>2026-12-27T1415 · <a href="Galiatar Inkfingers" class="internal-link">Galiatar Inkfingers</a></p>
 <p>2026-12-27T1415 · <a href="Morfeld" class="internal-link">Morfeld</a></p>
@@ -40,26 +46,29 @@
 <p>2026-12-27T1415 · <a href="Tibor II" class="internal-link">Tibor II</a></p>
 <p>2026-12-27T1415 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-27T1415 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
+<p>2026-12-27T1415 · <a href="Ringil I" class="internal-link">Ringil I</a></p>
+<p>2026-12-27T1415 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
+<p>2026-12-27T1415 · <a href="Giselher von Gismar" class="internal-link">Giselher von Gismar</a></p>
+<p>2026-12-27T1415 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
+<p>2026-12-27T1415 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
+<p>2026-12-27T1415 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
+<p>2026-12-27T1415 · <a href="Diedrik I" class="internal-link">Diedrik I</a></p>
+<p>2026-12-27T1415 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2026-12-27T1415 · <a href="Roa" class="internal-link">Roa</a></p>
+<p>2026-12-27T1415 · <a href="Wormill" class="internal-link">Wormill</a></p>
 <p>2026-12-27T1415 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-27T1415 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-27T1415 · <a href="City of Husks" class="internal-link">City of Husks</a></p>
 <p>2026-12-23T2306 · <a href="Blijgrat" class="internal-link">Blijgrat</a></p>
 <p>2026-12-23T2306 · <a href="Zeeport" class="internal-link">Zeeport</a></p>
 <p>2026-12-23T2305 · <a href="Weadland" class="internal-link">Weadland</a></p>
-<p>2026-12-23T2304 · <a href="Aaland" class="internal-link">Aaland</a></p>
 <p>2026-12-23T2242 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2026-12-23T2241 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
 <p>2026-12-23T2240 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
-<p>2026-12-23T2240 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
-<p>2026-12-23T2240 · <a href="Gisdol II" class="internal-link">Gisdol II</a></p>
 <p>2026-12-23T2239 · <a href="Alberich II" class="internal-link">Alberich II</a></p>
 <p>2026-12-23T2239 · <a href="Ardol V" class="internal-link">Ardol V</a></p>
-<p>2026-12-23T2238 · <a href="Wormill" class="internal-link">Wormill</a></p>
-<p>2026-12-23T2234 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-23T2233 · <a href="Diedrik I" class="internal-link">Diedrik I</a></p>
 <p>2026-12-23T2024 · <a href="Rulers of Urland" class="internal-link">Rulers of Urland</a></p>
 <p>2026-12-23T2022 · <a href="Floris III" class="internal-link">Floris III</a></p>
-<p>2026-12-23T1844 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-23T1819 · <a href="Floris I" class="internal-link">Floris I</a></p>
 <p>2026-12-23T1818 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>
 <p>2026-12-23T1818 · <a href="Wartas II" class="internal-link">Wartas II</a></p>
@@ -69,7 +78,6 @@
 <p>2026-12-23T1544 · <a href="Gnome" class="internal-link">Gnome</a></p>
 <p>2026-12-23T1544 · <a href="Muxul" class="internal-link">Muxul</a></p>
 <p>2026-12-23T1544 · <a href="Ogre" class="internal-link">Ogre</a></p>
-<p>2026-12-23T1543 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-23T1542 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
 <p>2026-12-23T1541 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-23T1441 · <a href="Gernot I" class="internal-link">Gernot I</a></p>
@@ -77,8 +85,6 @@
 <p>2026-12-23T1439 · <a href="Karl II" class="internal-link">Karl II</a></p>
 <p>2026-12-23T1237 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-23T1237 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
-<p>2026-12-23T1236 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
-<p>2026-12-23T1236 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-23T0036 · <a href="Pieter the Rich" class="internal-link">Pieter the Rich</a></p>
 <p>2026-12-21T1517 · <a href="Vanvarius" class="internal-link">Vanvarius</a></p>
 <p>2026-12-21T1514 · <a href="Guest Right" class="internal-link">Guest Right</a></p>
@@ -392,9 +398,3 @@
 <p>2026-12-11T1847 · <a href="Kherova" class="internal-link">Kherova</a></p>
 <p>2026-12-11T1847 · <a href="Roxeria" class="internal-link">Roxeria</a></p>
 <p>2026-12-11T1847 · <a href="Yadu Khaganate" class="internal-link">Yadu Khaganate</a></p>
-<p>2026-12-11T1847 · <a href="Azuvke" class="internal-link">Azuvke</a></p>
-<p>2026-12-11T1847 · <a href="Gökol Khaganate" class="internal-link">Gökol Khaganate</a></p>
-<p>2026-12-11T1847 · <a href="Anatai Khaganate" class="internal-link">Anatai Khaganate</a></p>
-<p>2026-12-11T1847 · <a href="Duol Khaganate" class="internal-link">Duol Khaganate</a></p>
-<p>2026-12-11T1847 · <a href="Jorvistan" class="internal-link">Jorvistan</a></p>
-<p>2026-12-11T1847 · <a href="Tirata" class="internal-link">Tirata</a></p>

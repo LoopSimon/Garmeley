@@ -639,7 +639,7 @@
             <div class="timeline-item" data-date="601PA">Roymer-Grachi war breaks out again following the Day of the Elk</div>
             <div class="timeline-item" data-date="602PA">Itharian Expedition returns</div>
             <div class="timeline-item" data-date="603PA">The Hiqae found their realm of Lazatec in Bulug, southern Aisligos;<br>The Archbishop of Trykkerog founds the Knights of the Trident at Tversby</div>
-            <div class="timeline-item" data-date="605PA">Rebels seize Mirkard, the Capital of Aerlan, the city is sacked and destroyed, ending the Aerlian Empire;;<br> Ravland is declared</div>
+            <div class="timeline-item" data-date="605PA">Rebels seize Mirkard, the Capital of Aerlan, the city is sacked and destroyed, ending the Aerlian Empire;<br> Ravland is declared</div>
             <div class="timeline-item" data-date="606PA">The Conclave of 606 canonises Kasimir the Martyr</div>
             <div class="timeline-item" data-date="609PA">Dolm Catastrophe</div>
             <div class="timeline-item" data-date="610PA">Galiatar's elven translations</div>
