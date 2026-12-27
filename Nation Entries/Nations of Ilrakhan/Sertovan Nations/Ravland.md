@@ -12,7 +12,7 @@
     </div>
     <div class="wiki-row">
         <strong>Head of State</strong>
-        <span>King Lukian Mern I</span>
+        <span>Mael Lukian Mern I</span>
     </div>
     <div class="wiki-row">
         <strong>Capital</strong>
