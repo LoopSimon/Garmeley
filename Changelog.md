@@ -1,3 +1,9 @@
+<p>2026-12-27T1901 · <a href="Jera" class="internal-link">Jera</a></p>
+<p>2026-12-27T1901 · <a href="Diarism" class="internal-link">Diarism</a></p>
+<p>2026-12-27T1900 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
+<p>2026-12-27T1900 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
+<p>2026-12-27T1859 · <a href="Visia" class="internal-link">Visia</a></p>
+<p>2026-12-27T1859 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-27T1859 · <a href="Ballina" class="internal-link">Ballina</a></p>
 <p>2026-12-27T1858 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-27T1829 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
@@ -16,16 +22,12 @@
 <p>2026-12-27T1755 · <a href="Lissean" class="internal-link">Lissean</a></p>
 <p>2026-12-27T1754 · <a href="Thirdonis" class="internal-link">Thirdonis</a></p>
 <p>2026-12-27T1754 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
-<p>2026-12-27T1754 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-27T1753 · <a href="Revelle" class="internal-link">Revelle</a></p>
 <p>2026-12-27T1753 · <a href="Korwyn" class="internal-link">Korwyn</a></p>
-<p>2026-12-27T1753 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
 <p>2026-12-27T1753 · <a href="Droil" class="internal-link">Droil</a></p>
 <p>2026-12-27T1752 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-27T1752 · <a href="Ravland" class="internal-link">Ravland</a></p>
-<p>2026-12-27T1752 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-27T1752 · <a href="Sertova" class="internal-link">Sertova</a></p>
-<p>2026-12-27T1752 · <a href="Visia" class="internal-link">Visia</a></p>
 <p>2026-12-27T1415 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
@@ -83,7 +85,6 @@
 <p>2026-12-23T1441 · <a href="Gernot I" class="internal-link">Gernot I</a></p>
 <p>2026-12-23T1440 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
 <p>2026-12-23T1439 · <a href="Karl II" class="internal-link">Karl II</a></p>
-<p>2026-12-23T1237 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-23T1237 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-23T0036 · <a href="Pieter the Rich" class="internal-link">Pieter the Rich</a></p>
 <p>2026-12-21T1517 · <a href="Vanvarius" class="internal-link">Vanvarius</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Balerey" class="internal-link">Balerey</a></p>
 <p>2026-12-11T1847 · <a href="Kherova" class="internal-link">Kherova</a></p>
 <p>2026-12-11T1847 · <a href="Roxeria" class="internal-link">Roxeria</a></p>
-<p>2026-12-11T1847 · <a href="Yadu Khaganate" class="internal-link">Yadu Khaganate</a></p>
