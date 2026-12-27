@@ -2,17 +2,15 @@
 [[Trog]]
 [[Dwarf]]
 [[Gnome]]
-[[Visia]]
+[[Sertova]]
 [[Freelands]]
 [[Aerlan]]
 [[Nahr]]
 [[Revelle]]
 [[Nyrkalbinism]]
-[[Roiberg]]
-[[Aisligos]]
 %%
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Halflingexample.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> <small><i>A Halfling of Droil in traditional dress</i></small> </div>
-<p>The Halflings are a small folk of the surface world and descendants of the <a href="Trog" class="internal-link">Trogs</a>, which makes them kin to the <a href="Dwarf" class="internal-link">Dwarves</a> and close cousins of the <a href="Gnome" class="internal-link">Gnomes</a>. They first emerged in <a href="Sertova & Othirdon" class="internal-link">Sertova</a> more than twelve thousand years ago and have since spread across much of western <a href="Ilrakhan" class="internal-link">Ilrakhan</a>, where they mostly live among humans, dwarves and gnomes rather than in realms of their own. Of the common peoples of the world they are thought to be the least numerous, yet few have scattered as widely, and halfling communities can be found from the valleys of Sertova to the colonies of <a href="Aisligos" class="internal-link">Aisligos</a>.</p>
+<p>The Halflings are a small folk of the surface world and descendants of the <a href="Trog" class="internal-link">Trogs</a>, which makes them kin to the <a href="Dwarf" class="internal-link">Dwarves</a> and close cousins of the <a href="Gnome" class="internal-link">Gnomes</a>. They first emerged in <a href="Sertova" class="internal-link">Sertova</a> more than twelve thousand years ago and have since spread across much of western <a href="Ilrakhan" class="internal-link">Ilrakhan</a>, where they mostly live among humans, dwarves and gnomes rather than in realms of their own. Of the common peoples of the world they are thought to be the least numerous, yet few have scattered as widely, and halfling communities can be found from the valleys of Sertova to the colonies of <a href="Aisligos" class="internal-link">Aisligos</a>.</p>
 <h2>Origins</h2>
 <p>Unlike their dwarven cousins, who rose from Trog colonies deep in the underlands, the halflings are a people of the surface. They descend from an early branch of Trogs who left the caverns for life under the sun, a branch they share with the gnomes. While one part of it became the gnomes of Vokt in far Behera, another settled the hills of western Sertova, where it emerged as the halflings more than twelve thousand years ago. As a result they lack the traits that allow the dwarves to live far from daylight. Many halflings hold Sertova to be the ancestral home of their kind, a belief that most scholars of the region have come to share.</p>
 <p>Older works describe the halflings as the descendants of dwarves who left the mountains and settled the surface lands. This view has fallen out of favour, since the modern dwarf appeared only a few thousand years ago, long after the first halflings walked the hills of Sertova.</p>
@@ -28,7 +26,7 @@
 <h2>Lemel</h2>
 <p>Lemel is the ancient language of the Sertovan halflings and the root of every halfling dialect spoken today. As the halflings spread and settled among other peoples, most of them gave up their own speech for the tongues of their neighbours. Only the halflings of Sertova and the Lowsteps still speak their own forms of Lemel, known today as Sertovi Halfling, the official language of Revelle, and Meadi Halfling, which is spoken in the Freelands beside Meadi.</p>
 <h2>Faith</h2>
-<p>The ancient halflings of Sertova followed a polytheistic nature faith known today as the Gach Wen Pagan Cults, or simply the Gach Wen. It knew more than a hundred greater and lesser deities, among them Uchur the Great Sheep and Jaale the Rainmaker. The Gach Wen has all but died out in Sertova, but modern forms of it are still practised in the most isolated valleys of the Lowsteps.</p>
+<p>The ancient halflings of Sertova followed a polytheistic nature faith known today as the <a href="Gach Wen" class="internal-link">Gach Wen</a> Pagan Cults, or simply the Gach Wen. It knew more than a hundred greater and lesser deities, among them Uchur the Great Sheep and Jaale the Rainmaker. The Gach Wen has all but died out in Sertova, but modern forms of it are still practised in the most isolated valleys of the Lowsteps.</p>
 <p>Most halflings today follow the faiths of the lands they live in. In Sertova and Othirdon that is <a href="Kalbinism" class="internal-link">Kalbinism</a> in its various denominations, whereas <a href="Nyrkalbinism" class="internal-link">Nyrkalbinism</a> found its strongest following among the Sertovi halflings of Nahr and Revelle. The Freelands are largely <a href="Trinicism" class="internal-link">Trinicist</a>, while elsewhere halflings mostly share the faith of their human or dwarven neighbours.</p>
 <h2>History</h2>
 <p>The great migration of the halflings out of Sertova began thousands of years ago. From the west of the peninsula they spread into Othirdon and the <a href="Rogyn" class="internal-link">Rogyn</a> Forest, then east into the Lowsteps as well as Meadland, before others turned south along the <a href="Kortopis" class="internal-link">Kortopis</a> into Cevolia. Along the northern coasts they reached <a href="Weadland" class="internal-link">Weadland</a>, from where some crossed the Bloody Strait and the Gullsong Sea to Trykkerog, while others followed the Trinmo into Ur.</p>

@@ -1,3 +1,9 @@
+<p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
+<p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
+<p>2026-12-27T1811 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
+<p>2026-12-27T1811 · <a href="Gach Wen" class="internal-link">Gach Wen</a></p>
+<p>2026-12-27T1810 · <a href="Halfling" class="internal-link">Halfling</a></p>
+<p>2026-12-27T1809 · <a href="Kalbinism" class="internal-link">Kalbinism</a></p>
 <p>2026-12-27T1809 · <a href="Martella" class="internal-link">Martella</a></p>
 <p>2026-12-27T1809 · <a href="Barzin" class="internal-link">Barzin</a></p>
 <p>2026-12-27T1809 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
@@ -6,8 +12,6 @@
 <p>2026-12-27T1758 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1758 · <a href="Ilrakhan" class="internal-link">Ilrakhan</a></p>
 <p>2026-12-27T1757 · <a href="Orsen" class="internal-link">Orsen</a></p>
-<p>2026-12-27T1757 · <a href="Kalbinism" class="internal-link">Kalbinism</a></p>
-<p>2026-12-27T1756 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-27T1755 · <a href="Lissean" class="internal-link">Lissean</a></p>
 <p>2026-12-27T1754 · <a href="Thirdonis" class="internal-link">Thirdonis</a></p>
 <p>2026-12-27T1754 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
@@ -21,8 +25,6 @@
 <p>2026-12-27T1752 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-27T1752 · <a href="Sertova" class="internal-link">Sertova</a></p>
 <p>2026-12-27T1752 · <a href="Visia" class="internal-link">Visia</a></p>
-<p>2026-12-27T1752 · <a href="Gach Wen" class="internal-link">Gach Wen</a></p>
-<p>2026-12-27T1752 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-27T1415 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
@@ -122,7 +124,6 @@
 <p>2026-12-16T2045 · <a href="Iago Jovedo" class="internal-link">Iago Jovedo</a></p>
 <p>2026-12-16T2036 · <a href="Sabrina Tidzky" class="internal-link">Sabrina Tidzky</a></p>
 <p>2026-12-16T2013 · <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a></p>
-<p>2026-12-16T2013 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
 <p>2026-12-16T2012 · <a href="Valenty Sykes" class="internal-link">Valenty Sykes</a></p>
 <p>2026-12-16T2011 · <a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a></p>
 <p>2026-12-16T1403 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Duol Khaganate" class="internal-link">Duol Khaganate</a></p>
 <p>2026-12-11T1847 · <a href="Jorvistan" class="internal-link">Jorvistan</a></p>
 <p>2026-12-11T1847 · <a href="Tirata" class="internal-link">Tirata</a></p>
-<p>2026-12-11T1847 · <a href="Ruginë" class="internal-link">Ruginë</a></p>
