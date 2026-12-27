@@ -107,7 +107,7 @@
 	        <div class="timeline-item" data-date="2580BA">The First Mitimgar is built near Timgar Lake in the northern Underlands by the Timgari Goblins</div>
 	        <div class="timeline-item" data-date="2550BA">Empire of the Horad dominates northern Behera</div>
 	        <div class="timeline-item" data-date="2510BA">The Aeld is first worshiped by the humans of Nostroya</div>
-	        <div class="timeline-item" data-date="2500BA">Approximate First Crossing of the Visian Sea by Men, known as the Lost Tribe, who later disappear from Sertova;<br>Birth of the modern Dwarfmarked by drow records in Tur-Enzal, that hint at biologically altered trogg colonies emerging from the Terem-Zal awakening sites,</div>
+	        <div class="timeline-item" data-date="2500BA">Approximate First Crossing of the Visian Sea by Men, known as the Lost Tribe, who later disappear from Sertova;<br>Birth of the modern Dwarf is marked by drow records in Tur-Enzal, that hint at biologically altered trogg colonies emerging from the Terem-Zal awakening sites,</div>
 	        <div class="timeline-item" data-date="2480BA">Approximate raising of the Gach Wen monolith west of Dirdale, likely a halfling sacrificial site dedicated to Uchur</div>
 	        <div class="timeline-item" data-date="2450BA">Earliest supposed date for the domestication of the horse</div>
 	        <div class="timeline-item" data-date="2430BA">Era of Civil Wars in Tur Enzal begins</div>
@@ -259,7 +259,7 @@
             <div class="timeline-item" data-date="322BA">Shimun of Hantepe compiles the Night Tables, joining the rakhi diaries of the sky to the models of the cyracli schools, but finds no trace of Tripparch's star Vodal and counts it a copyist's error</div>
             <div class="timeline-item" data-date="314BA">Garm and Ares become rakhi provinces</div>
             <div class="timeline-item" data-date="313BA">End of the Rahaz Dynasty</div>
-            <div class="timeline-item" data-date="310BA">Subjugation of the Tribes of Garm & Ares;<br>The Maels of Aerlan adopt Kalbinism, beginning of the holy war against Iles-Bil;<br>Collapse of the Voktator Civilization in modern day Geol & Dandry</div>
+	        <div class="timeline-item" data-date="310BA">Subjugation of the Tribes of Garm & Ares;<br>The Maels of Aerlan adopt Kalbinism, beginning of the holy war against Iles-Bil;<br>Collapse of the Voktator Civilization in modern day Geol & Dandry</div>
             <div class="timeline-item" data-date="307BA">The gnomes of Ott leave the dwarven holds of Sulbra-Kol and Ogul-Vosko and settle around the ruins of Al-Kortop</div>
             <div class="timeline-item" data-date="303BA">Later Addacia Empire Golden Age Ends with the Death of Seneter the Great</div>
             <div class="timeline-item" data-date="302BA">Beginning of the Meter Dynasty</div>
