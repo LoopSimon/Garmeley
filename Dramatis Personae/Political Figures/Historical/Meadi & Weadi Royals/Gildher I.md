@@ -34,7 +34,7 @@
 
 <h2>Reign</h2>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="TorvaldI.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Torvaldstatue.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Torvald I, the first Lord of Korsfall, whose statue Gildher raised at Korsfall</i></small>
 </div>
 
@@ -55,6 +55,9 @@
 <p>The Partition is generally seen as the best work of his reign, and its borders have remained nearly unchanged to this day. Its weakness soon became apparent, however. Wargel lay across the Trinmo between the Crownlands and Gisvale, and whoever travelled from one half of the royal lands to the other had to pass through the country of the von Buhr. The new dukes were well aware of it. They moved into Wormill, the former seat of kings, made the honoured Lords of the Wall their vassals and began to conduct themselves less as servants of the Crown than as its neighbours. Gildher did not live long enough to put them in their place, and the pride of the great vassals was to trouble his children as well as his granddaughter.</p>
 
 <h3>The Counts von Tassing</h3>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="vonTassing.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>_Hugo "the Younger" von Tassing_</i></small>
+</div>
 
 <p>In the last two years of his life the melancholy of the king grew into breakdowns that kept him from his duties for weeks at a time. Euger carried on the business of the realm as best he could, but it was another man who had the ear of the king in these months. Count Hugo von Tassing, later known as "the Elder", held a county of lesser standing and had nothing to recommend him except that he agreed with every word Gildher said. This proved to be a surprisingly effective way to success. The Count made himself indispensable and soon called his young son of the same name to court, and both were showered with riches as well as positions.</p>
 
@@ -67,8 +70,11 @@
 <p>Gildher was thirty-six years old. His mother, who had survived her father, all of her brothers and her husband, now survived her eldest son as well. The crown passed to his daughter Gisela I, who died of a sudden illness after only seven months, and then to his fourteen-year-old son <a href="Gildher II" class="internal-link">Gildher II "the Peaceful"</a>, while the government fell into the hands of the von Tassings. As three monarchs had thus ruled the realm within a single year, 683PA became known as the "Three Crowns Year". Thomas Euger laid down the office of Drost before it was over and left the court for good. He settled at the edge of the Trinwood and is said to have gone into the wild every summer for years, looking for the remains of his two friends among peaks that no lord has ever tamed. He never found them.</p>
 
 <h3>Gishard the Green</h3>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GishardtheGreen.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Prince Gishard "the Green" von Kor</i></small>
+</div>
 
-<p>The youngest son of the king took a different path from his siblings. Gishard renounced every claim to any throne and entered the clergy, in which he rose to the rank of Deacon. He is the author of <i>Gishards Almanach</i>, a popular work that describes various methods of healing in great depth, together with his observations on plants and animals. His devotion to the study of nature earned him the name "Gishard the Green". When he was called to be Bishop of <a href="Jera" class="internal-link">Jera</a> he declined and went travelling instead, beyond the borders of Meadland and into the lowlands. He feasted in the halls and dens of the <a href="Halfling" class="internal-link">Halflings</a> and is said to have come as far as Sulbra-Kol, the dwarven hold beyond the Urdfall Peaks.</p>
+<p>The youngest son of the king took a different path from his siblings. <a href="Gishard the Green" class="internal-link">Gishard</a> renounced every claim to any throne and entered the clergy, in which he rose to the rank of Deacon. He is the author of <i>Gishards Almanach</i>, a popular work that describes various methods of healing in great depth, together with his observations on plants and animals. His devotion to the study of nature earned him the name "Gishard the Green". When he was called to be Bishop of <a href="Jera" class="internal-link">Jera</a> he declined and went travelling instead, beyond the borders of Meadland and into the lowlands. He feasted in the halls and dens of the <a href="Halfling" class="internal-link">Halflings</a> and is said to have come as far as Sulbra-Kol, the dwarven hold beyond the Urdfall Peaks.</p>
 
 <p>Gishard died at the remarkable age of eighty-five on his small estate at Mirrful Lake, a quiet water south of the town of Fulmer that drains slowly into the Bela. He had spent his last years there and lies buried by its shore. Near his grave his niece <a href="Gisela II" class="internal-link">Gisela II</a> founded the Mirrful Academy in his name, a school of medicine that still teaches to this day.</p>
 

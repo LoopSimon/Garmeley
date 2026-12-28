@@ -1,3 +1,7 @@
+<p>2026-12-28T2037 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
+<p>2026-12-28T2037 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
+<p>2026-12-28T2019 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
+<p>2026-12-28T2019 · <a href="Candle Oath" class="internal-link">Candle Oath</a></p>
 <p>2026-12-28T2018 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-28T2018 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-28T2018 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
@@ -7,10 +11,7 @@
 <p>2026-12-28T2018 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-28T2018 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
 <p>2026-12-28T2018 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
-<p>2026-12-28T2018 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
-<p>2026-12-28T2018 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
 <p>2026-12-28T2018 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-28T2018 · <a href="Candle Oath" class="internal-link">Candle Oath</a></p>
 <p>2026-12-28T2018 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2018 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-28T2017 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
@@ -59,7 +60,6 @@
 <p>2026-12-27T1415 · <a href="Ulrike I" class="internal-link">Ulrike I</a></p>
 <p>2026-12-27T1415 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
 <p>2026-12-27T1415 · <a href="Tibor II" class="internal-link">Tibor II</a></p>
-<p>2026-12-27T1415 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-27T1415 · <a href="Ringil I" class="internal-link">Ringil I</a></p>
 <p>2026-12-27T1415 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
 <p>2026-12-27T1415 · <a href="Giselher von Gismar" class="internal-link">Giselher von Gismar</a></p>
