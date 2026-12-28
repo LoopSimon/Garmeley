@@ -1,3 +1,4 @@
+<p>2026-12-28T2154 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
 <p>2026-12-28T2128 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-28T2126 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-28T2125 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
@@ -14,6 +15,15 @@
 <p>2026-12-28T2039 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-28T2019 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
 <p>2026-12-28T2019 · <a href="Candle Oath" class="internal-link">Candle Oath</a></p>
+<p>2026-12-28T2018 · <a href="Visia" class="internal-link">Visia</a></p>
+<p>2026-12-28T2018 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
+<p>2026-12-28T2018 · <a href="Sertova" class="internal-link">Sertova</a></p>
+<p>2026-12-28T2018 · <a href="Kalbinism" class="internal-link">Kalbinism</a></p>
+<p>2026-12-28T2018 · <a href="Gach Wen" class="internal-link">Gach Wen</a></p>
+<p>2026-12-28T2018 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
+<p>2026-12-28T2018 · <a href="Revelle" class="internal-link">Revelle</a></p>
+<p>2026-12-28T2018 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
+<p>2026-12-28T2018 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-28T2018 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-28T2018 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-28T2018 · <a href="Lissean" class="internal-link">Lissean</a></p>
@@ -26,28 +36,20 @@
 <p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
 <p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
 <p>2026-12-27T1914 · <a href="Ballina" class="internal-link">Ballina</a></p>
-<p>2026-12-27T1913 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-27T1901 · <a href="Diarism" class="internal-link">Diarism</a></p>
-<p>2026-12-27T1900 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-27T1900 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
-<p>2026-12-27T1859 · <a href="Visia" class="internal-link">Visia</a></p>
-<p>2026-12-27T1859 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-27T1828 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
 <p>2026-12-27T1811 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
-<p>2026-12-27T1811 · <a href="Gach Wen" class="internal-link">Gach Wen</a></p>
-<p>2026-12-27T1809 · <a href="Kalbinism" class="internal-link">Kalbinism</a></p>
 <p>2026-12-27T1809 · <a href="Martella" class="internal-link">Martella</a></p>
 <p>2026-12-27T1809 · <a href="Barzin" class="internal-link">Barzin</a></p>
 <p>2026-12-27T1805 · <a href="Tintarol" class="internal-link">Tintarol</a></p>
 <p>2026-12-27T1758 · <a href="Ilrakhan" class="internal-link">Ilrakhan</a></p>
 <p>2026-12-27T1757 · <a href="Orsen" class="internal-link">Orsen</a></p>
 <p>2026-12-27T1754 · <a href="Thirdonis" class="internal-link">Thirdonis</a></p>
-<p>2026-12-27T1753 · <a href="Revelle" class="internal-link">Revelle</a></p>
 <p>2026-12-27T1753 · <a href="Korwyn" class="internal-link">Korwyn</a></p>
 <p>2026-12-27T1753 · <a href="Droil" class="internal-link">Droil</a></p>
-<p>2026-12-27T1752 · <a href="Sertova" class="internal-link">Sertova</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-27T1415 · <a href="Wargel" class="internal-link">Wargel</a></p>
@@ -111,14 +113,12 @@
 <p>2026-12-19T2258 · <a href="Transmogrification" class="internal-link">Transmogrification</a></p>
 <p>2026-12-19T1808 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
 <p>2026-12-19T1808 · <a href="Levangr" class="internal-link">Levangr</a></p>
-<p>2026-12-19T1808 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
 <p>2026-12-19T1808 · <a href="Rulers of Trykkerog" class="internal-link">Rulers of Trykkerog</a></p>
 <p>2026-12-19T1808 · <a href="Karelya Modriv" class="internal-link">Karelya Modriv</a></p>
 <p>2026-12-19T0038 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
 <p>2026-12-18T1602 · <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a></p>
 <p>2026-12-18T1601 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
 <p>2026-12-18T1601 · <a href="The Great Schism" class="internal-link">The Great Schism</a></p>
-<p>2026-12-18T1601 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2026-12-18T1514 · <a href="Zmalig" class="internal-link">Zmalig</a></p>
 <p>2026-12-18T1513 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2026-12-18T1512 · <a href="Sanbur" class="internal-link">Sanbur</a></p>
