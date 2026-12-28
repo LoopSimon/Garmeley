@@ -1,3 +1,5 @@
+<p>2026-12-28T2319 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
+<p>2026-12-28T2319 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2211 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-28T2210 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-28T2210 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
@@ -6,13 +8,11 @@
 <p>2026-12-28T2209 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-28T2209 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
 <p>2026-12-28T2157 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
-<p>2026-12-28T2157 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2157 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-28T2157 · <a href="Sanbur" class="internal-link">Sanbur</a></p>
 <p>2026-12-28T2156 · <a href="Weadland" class="internal-link">Weadland</a></p>
 <p>2026-12-28T2156 · <a href="Great Kingdom of Skorland" class="internal-link">Great Kingdom of Skorland</a></p>
 <p>2026-12-28T2156 · <a href="Aaland" class="internal-link">Aaland</a></p>
-<p>2026-12-28T2154 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
 <p>2026-12-28T2126 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-28T2125 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-28T2125 · <a href="Cernela nu Bas" class="internal-link">Cernela nu Bas</a></p>

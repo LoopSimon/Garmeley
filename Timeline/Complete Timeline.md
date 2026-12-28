@@ -731,12 +731,13 @@
 			 <div class="timeline-item" data-date="705PA">With the help of Runsby, drow settle the caverns beneath western Itharia, founding the underland Nation of Kilvea;<br>The Ottian artificer Nink Vinali writes his treatise on the Floor of the world</div>
             <div class="timeline-item" data-date="706PA">Kaarmina brings the Mothers Word to her people;<br>Death of Gildher II in a hunting accident, his daughter Gisela II becomes Queen of Meadrath</div>
             <div class="timeline-item" data-date="707PA">Prince Arno di Battiva begins the great royal registrars making the goal of universal naming in di Loccas Image into real Battvian policy</div>
-            <div class="timeline-item" data-date="709PA">Elven Colony of Almadin is granted formal autonomy, <br>Rise of the Tyrant Salvia in Firocco</div>
+            <div class="timeline-item" data-date="708PA">Praum Affair, the lords gathered at Dellweid demand that Gisela II marry Duke Otto von Praum of Risfalt, who is arrested on his way to his own wedding and beheaded at Korsfall</div>
+			 <div class="timeline-item" data-date="709PA">The Grand Affirmation, the great vassals of Meadrath renew their oaths to Gisela II on new terms;<br>Elven Colony of Almadin is granted formal autonomy, <br>Rise of the Tyrant Salvia in Firocco</div>
             <div class="timeline-item" data-date="710PA">The 4000 Faithful settle Zmalig</div>
             <div class="timeline-item" data-date="711PA">Anak Montener writes the Anak Codex</div>
-            <div class="timeline-item" data-date="712PA">The Elven Sorcerer Leye Ayinfal invades Lissean with a host of elves and is defeated at the Battle of Morfwen Plains, though he evades capture;<br>Gishard the Green declines the Bishopric of Jera</div>
+            <div class="timeline-item" data-date="712PA">The Elven Sorcerer Leye Ayinfal invades Lissean with a host of elves and is defeated at the Battle of Morfwen Plains, though he evades capture;<br>Gishard the Green declines the Bishopric of Jera;<br>Gisela II marries Count Alberic von Lot</div>
             <div class="timeline-item" data-date="713PA">The last King of Lissean gives up power, Lissvalley Federation forms</div>
-            <div class="timeline-item" data-date="714PA">Prince Arno di Battivas great hunts and attempts to steal the holy book of names of the Elfrealm of Rogyn reach their zenith;<br>2nd War of Baeling Succession breaks out</div>
+            <div class="timeline-item" data-date="714PA">Birth of Margaret von Kor, the later Queen Margaret I of Meadrath;<br>Prince Arno di Battivas great hunts and attempts to steal the holy book of names of the Elfrealm of Rogyn reach their zenith;<br>2nd War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="715PA">The inhabitants of Jurland vanish for reasons unknown;<br>The pirate called the Dead Shark sacks the Grachi port of Durilsk</div>
              <div class="timeline-item" data-date="716PA">Fall of the witch king Zologos ends the Third Zuhuri Holy War, Umo is divided between the new realms of Uriston and Nessos;<br>Ras Vormil I renounces the twentieth seat at the Table of Trazlov and grants the Table rights that hold before the laws of the Vadcy, and builds the White Fleet with the proceeds</div>  
 			 <div class="timeline-item" data-date="717PA">The Table of Trazlov is renamed the Trazlov Consortium</div>
@@ -750,18 +751,20 @@
             <div class="timeline-item" data-date="735PA">Uhl accepts Vihr as her liege as Duke Kaspar I von Kran threatens to lay siege to its Walls, and Ras Vormil I leads the White Fleet into the Bay of Uhl</div>
             <div class="timeline-item" data-date="736PA">Knights of the Gryphon refound themselves at Urbridge Keep and create the Order of Urbridge in central Ur</div>
             <div class="timeline-item" data-date="737PA">Battle of Zeeport, <br>Canonization of Yahrwick</div>
-            <div class="timeline-item" data-date="738PA">Humbert of Altfeeld holds the bridge of Altfeeld against a Skori war band;<br>Crisis of 738, <br>Kur Pharabal slays Vezan the Great Other</div>
-            <div class="timeline-item" data-date="739PA">Queen Gisela II creates the Landgraviate of Weisch on the northern Coast of Meadland and charters Altfeeld as a free city;<br>3rd War of Baeling Succession breaks out</div>
+            <div class="timeline-item" data-date="738PA">Humbert of Altfeeld holds the bridge of Altfeeld against a Skori war band;<br>Prince Karil von Kor is killed fighting Skori raiders near Visdack;;<br>Crisis of 738 in Ur, <br>Kur Pharabal slays Vezan the Great Other</div>
+            <div class="timeline-item" data-date="739PA">Queen Gisela II creates the Landgraviate of Weisch on the northern Coast of Meadland under Reinhard von Borock and charters Altfeeld as a free city;<br>3rd War of Baeling Succession breaks out</div>
              <div class="timeline-item" data-date="740PA">The Treaty of 740 confirms the independence of Bassira</div>
             <div class="timeline-item" data-date="741PA">Radosław of Szievek completes the Speculum Regni, the codex of the laws of Vihr;<br>Jueli raiders burn the outer harbour of Jallbreg</div>
 			<div class="timeline-item" data-date="742PA">Ras Vormil I "Seaborn" is killed by an owlbear in the royal woods, Jerziv I becomes Ras of Vihr;<br>Battle of the Egillsbay, the Baeling fleet of Erik III is destroyed by Madeley II of Juelfluk</div> 
 			<div class="timeline-item" data-date="743PA">Death of Gaden and End of Mogyri Golden Age</div>
-            <div class="timeline-item" data-date="744PA">The 3rd War of Baeling Succession ends in a white peace</div>
+            <div class="timeline-item" data-date="743PA">Treaty of Ott, Gisela II opens the road to the Ottian Pass and ends the tolls of the von Buhr of Wargel</div>
+			 <div class="timeline-item" data-date="744PA">The 3rd War of Baeling Succession ends in a white peace</div>
             <div class="timeline-item" data-date="745PA">Collegiate Reforms under Gisela II; <br>Ichori Choir is created;<br>Siege of Borna, Ras Jerziv I of Vihr is killed fighting the Child of Winds, Jasper IV becomes Ras</div>
              <div class="timeline-item" data-date="746PA">Gisela II makes the Trinwood a royal forest and creates the office of the Trinvogt;<br>In Aisligos, the Followers of Duria emerge victorious from the fall of Riarang, birth of the Path of Duria</div>
             <div class="timeline-item" data-date="747PA">Spursley Disaster; <br>Belen Yun takes the throne of the Empire of Naigan at the age of 18</div>
              <div class="timeline-item" data-date="748PA">Prince Anselmo I of Battvia grants the Great Privilege to the Cities of the Bay</div>
-            <div class="timeline-item" data-date="750PA">1st War of Elbae Aggression begins</div>
+            <div class="timeline-item" data-date="749PA">After two failed harvests in the Meadi Highlands, Gisela II orders royal granaries to be built in the great cities of Meadrath</div>
+			 <div class="timeline-item" data-date="750PA">1st War of Elbae Aggression begins</div>
             <div class="timeline-item" data-date="751PA">Fourth Zuhuri Holy War begins</div>
             <div class="timeline-item" data-date="752PA">Kareli Hierarchy forms;<br>The play The Silver Tower by Jaques Eluvi is first staged at Jera</div>
             <div class="timeline-item" data-date="753PA">The Hobgoblin Tazdirt writes the Four Sayings</div>
@@ -890,7 +893,7 @@
              <div class="timeline-item" data-date="882PA">Kur Pharabal becomes the 9th Karnak of Gaal;<br>Lady Eleanor Grig leads a Spurshey expedition through the Spring Sea and discovers Grigs Landing and the Loreli Islands;<br>Mamus Rolim is assassinated, the Crisis of the Untouched ends</div>
             <div class="timeline-item" data-date="883PA">2nd War of the Gryphon Begins;<br> Battle at Garlin;<br>Gisela III the Kind becomes Queen of Meadrath</div>
              <div class="timeline-item" data-date="884PA">The Great Hanshi's Divine Edict outlaws the Pillars of Myan and founds the School of Chorol;<br>Abelard von Fulmer publishes the first of his "Tomes of the Blind"</div>
-            <div class="timeline-item" data-date="885PA">Bruša gains Independence from Dišela in the Emancipation, after five Duždi of Dišela are assassinated within a single year in the Bleeding of the Shark</div>
+            <div class="timeline-item" data-date="885PA">Bruša gains Independence from Dišela in the Emancipation, after five Duždi of Dišela are assassinated within a single year in the Bleeding of the Shark;<br>The House von Borock of Weisch dies out, Gisela III grants the Landgraviate to the von der Rend</div>
 			 <div class="timeline-item" data-date="886PA">The Gryphon League takes Merbridge;<br>Magda Bazena Nib becomes Chair of the Council of Tizin-Kol</div>
             <div class="timeline-item" data-date="887PA">Mikael Bivaldi slays the Troll of Tirbridge;<br> Battle of the Lost Crowns;<br>Gnomish Artificer Charatov Podlim unveils the first single core Automaton;<br>Håkan V becomes King of Baeling</div>
             <div class="timeline-item" data-date="888PA">Treaty of Nzhun;<br> Battle of Merbridge;<br> Zurgush of Ak-Saray ends the League's momentum with plague magic, the coalition falls apart;<br>End of the 2nd War of the Gryphon</div>
