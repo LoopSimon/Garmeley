@@ -1,10 +1,5 @@
-%%
-[[Meadrath]]
-[[Meadland]]
-[[Trinicism]]
-[[Rulers of the Meadi]]
-[[Meadi]]
-%%
+%% [[Meadrath]] [[Meadland]] [[Trinicism]] [[Gildher II]] [[Lesmere]] [[Weisch]] [[The Great Schism]] [[Blijgrat]] [[Praum Affair]] [[Rulers of the Meadi]] [[Meadi]] %%
+
 <div class="wiki-infobox">
  <h4 class="wiki-header">Gisela Rianna Bring von Kor</h4>
  <div class="wiki-row">
@@ -29,7 +24,7 @@
  </div>
  <div class="wiki-row">
  <strong>Born</strong>
- <span>688PA, Korsfall</span>
+ <span>688PA, <a href="Korsfall" class="internal-link">Korsfall</a></span>
  </div>
  <div class="wiki-row">
  <strong>Died</strong>
@@ -40,6 +35,10 @@
  <span>natural causes, <br> 84 years of age</span>
  </div>
  <hr class="wiki-hr">
+ <div class="wiki-row">
+ <strong>Spouse</strong>
+ <span>Alberic von Lot</span>
+ </div>
  <div class="wiki-row">
  <strong>Issue</strong>
  <span>Margaret Rianna von Kor</span>
@@ -56,18 +55,135 @@
  <img src="Gisela.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 
 </div>
-<p>Gisela II was a Queen of <a href="Meadrath" class="internal-link">Meadrath</a> and <a href="Gisvale" class="internal-link">Gisvale</a> from 706PA until her death in 772PA. She is to this date the longest reigning monarch in ilrakhi human history at 66 years of rule, her eventful reign, and its effects on modern day <a href="Meadland" class="internal-link">Meadland</a> and Ilrakhan often put her in contention as the "ideal Queen". She is famously remembered for the Giselan Reforms, her strong stance against Gethric Pogroms and support of the <a href="Trinicism" class="internal-link">Trinicism</a> cause, the expansion of the <a href="Korsfall College" class="internal-link">Korsfall College</a> as perhaps the single most important human institution for arcane research and the unification and centralization of the Realm itself.</p>
-<p>Gisela was the eldest surviving child of Gildher II and Margaret du Jera, and thusly the fourth crowned Monarch of Meadrath from the <a href="Rulers of the Meadi" class="internal-link">von Kor Dynasty</a> and the granddaughter of King Gildher I. Following the untimely death of her father during a hunting accident, Gisela was crowned as Queen of Meadrath, Korsfall and Gisvale in the tradition of her predecessors in the Moonlight Palace at Korsfall. Her younger brother, Prince Karil von Kor was only 2 years of age when she ascended the throne and he became heir-apparent himself.</p>
-<h3>Internal Conflicts</h3>
-<p>While Meadrath had been consolidated as the union of the Kingdoms of Korsfall and Gisvale and various Duchies and Counties decades earlier in 664PA, her father, aunt and grandfather had struggled to keep the realm as a unified force, specifically running into struggles with autonomous and rebellious vassals. The Court at Korsfall was weak in the years following Giselas Accession, and a faction of Dukes and Counts gathered at Dellweid in the Duchy of <a href="Lesmere" class="internal-link">Lesmere</a>, holding what could amount to essentially a second court and refusing to acknowledge Gisela's authority in large parts. This situation would culminate in the Lesmere demand, for Gisela to marry Duke Otto von <a href="Praum" class="internal-link">Praum</a> or essentially be deposed. What is now known as the Praum-Affair ended in the close avoidance of martial conflict, the arrest and execution of ringleaders like von Praum himself and the reorganization of old feudal vassal contracts in a more centralized fashion. Many historians agree that the Queen-Mother, Margaret du Jera, was instrumental in the decisive political victory and adept handling of the situation. Gisela would later marry Count Alberic von Lot in 712PA.</p>
-<p><small><i>for a detailed explanation of Giselas Creation of the <a href="Weisch" class="internal-link">Landgraviate of Weisch</a> in the late 730s see here.</i></small></p>
-<h3>Civil Reforms</h3>
-<p>Gisela instituted a vast array of economic, legal and military reforms during her almost seven decade long reign as monarch. While posterity often focuses on her civil reforms to end serfdoms most cruel practices, it would be false to paint her as champion of the commonfolk as most of her changes to the status of serfs in Meadrath were economically motivated, ensuring better living conditions and an overall healthier and more educated population and workforce.</p>
-<p>Gisela largely abolished most uses of judicial torture from the common courts and limited which crimes could be punished by death, banned trials by ordeal and reformed the judicial system of decentralized courts and judges following different legal codes making the system more efficient and beholden to not only a central authority at Korsfall but began works on unifying the legal codes, a work that would be finished soon after her death and can largely be attributed to the Queens efforts. Her initially most dangerous and controversial choice was the removal of special courts for special social classes, specifically the gethric code, in this way she pre-empted trinicist movements by a few decades and acted as a leading example of other states that disavowed Iztaws legal authority within their borders, following the Schism.</p>
-<p>Her close relationship and exclusive patronage of the College of Korsfall, including special commissions, exclusive independent grants, powerful advisory positions at court and within the judicial apparatus and legal authority over all occult and arcane practices of the country is often seen as the reason for the prolonged dominance of Korsfall as an Institution of arcane research, teaching and discovery on the world stage. Her direct involvement in the Ichori Choir and its founding is unknown, but it is almost certain that she was at least aware and tolerating of the practice, if not fully supportive.</p>
 
-<p>Around 760PA the Queen founded the Mirrful Academy south of Fulmer, a school of medicine that bears the memory of her uncle <a href="Gishard the Green" class="internal-link">Gishard the Green</a>, with whom she had exchanged letters for most of her life.</p>
+<p>Gisela II (688PA to 772PA), called "the Good", was Queen of <a href="Meadrath" class="internal-link">Meadrath</a> and <a href="Gisvale" class="internal-link">Gisvale</a> from 706PA until her death. She is to this date the longest reigning monarch in ilrakhi human history at 66 years of rule, and her eventful reign as well as its effects on modern day <a href="Meadland" class="internal-link">Meadland</a> and Ilrakhan often put her in contention as the "ideal Queen". She is famously remembered for the Giselan Reforms, her strong stance against the Gethric Pogroms and her support of the <a href="Trinicism" class="internal-link">Trinicist</a> cause, the expansion of the <a href="Korsfall College" class="internal-link">Korsfall College</a> into perhaps the single most important human institution for arcane research, as well as the unification and centralization of the Realm itself. She came to the throne as a girl of eighteen whom the great vassals hoped to marry off within a year, and she left it as the most powerful monarch the Meadi had ever known. Her long reign is commonly called the Giselan Age.</p>
 
-<h3>Gethric Schism</h3>
-<p>The Queen actively disavowed the Gethric Pogroms against elves of the High-Bisop of Iztaw as politically motivated barbarianism by a puppet Bisop under the Control over the Vihri Crown, joining a large faction of monarchs, clerics and scholars that were not at all involved in the east-ilrakhani power struggle between Vihr and the Sultanate. Following the attempt of the Silver Wheel to forcefully disband the Council of Trinfurt in 764PA, the Queen joined the Trinicist party, actively supporting local militias against gethric violence and enacted purges within the meadi clergy, branding many church officials as traitors to the faith and the crown, exiling or in some cases executing them. Giselas harsh stance for Trinicism signalled to neighbouring countries of lesser power and influence that disavowing Iztaw and Vihri dominance over the faith was not only possible but welcomed and, coupled with the ongoing military conflict occupying Urlander and Vihrmen nations, led to the political schism between Trinicist and Gethricists during the 2nd half of the 8th century PA.</p>
- <p>Her most important ally among the clergy was Albrecht von Sind, the Archbishop of <a href="Bellhome" class="internal-link">Bellhome</a>. The Trinfurt Articles forbade any bishop to name or confirm worldly lords, a point on which the Queen insisted, and they left the greatest clerical lord of the realm in an awkward position, since Albrecht ruled the Stift of Bellhome as a worldly lord himself. The two came to terms. The bishop renounced his archbishopric and his vote at Iztaw, while the Queen left him his lands, which the Bishops of Bellhome have held as vassals of the Crown ever since.</p>
+<h2>Early Life</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GiselaIIyoung.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Gisela II at the age of eighteen, in the year of her coronation</i></small>
+</div>
+
+<p>Gisela was born at <a href="Korsfall" class="internal-link">Korsfall</a> in 688PA as the eldest surviving child of <a href="Gildher II" class="internal-link">Gildher II</a> and Margaret du Jera, and she was thereby the granddaughter of King <a href="Gildher I" class="internal-link">Gildher I</a> as well as of Archduke Mortimer du Jera of <a href="Dirneux" class="internal-link">Dirneux</a>. She was born into a court that still belonged to the great vassals who had freed her father at the Winter Council four years earlier, and she spent much of her childhood beneath the table at which her parents went through the letters of the realm. When she grew too tall for the table she took to listening at doors instead. The servants of the Keep remembered her as a patient, dry and endlessly curious child, who could sit through an entire session of the High Council in a window seat without being noticed and then repeat to her father at supper what each lord had said, as well as what he had meant by it.</p>
+
+<p>Her favourite uncle was <a href="Gishard the Green" class="internal-link">Gishard the Green</a>, who had taught her to hold a toad and who wrote to her from his travels for the rest of his life. From him she learned that most things are less dangerous than they look, a lesson she later applied to dukes. For sixteen years she was the only child of the king, and when her brother Karil was born in 704PA she was already old enough to be called to the council table rather than to hide beneath it.</p>
+
+<h2>Accession</h2>
+
+<p>Following the untimely death of her father during a hunting accident near Inberg in 706PA, Gisela was crowned as Queen of Meadrath, Korsfall and Gisvale in the tradition of her predecessors in the Moonlight Palace at Korsfall. She was eighteen years old. Her younger brother, Prince Karil von Kor, was only two years of age and became heir-apparent himself. Her mother remained at her side as Queen-Mother, and for the first years of the reign it was widely assumed at court that Margaret du Jera ruled in all but name.</p>
+
+<p>The young queen did little to correct the impression. She was also considered a great beauty, and the court soon filled with admirers who hoped that the way to the Crown led through her chambers. Gisela is said to have entertained various favourites in these years, among them knights, poets and at least one ambassador, though none of them could ever hope to keep her will for long or to truly capture her heart. The great vassals watched the procession with some contempt and a good deal of relief, since a queen who spent her evenings with poets seemed unlikely to trouble them in the mornings.</p>
+
+<h2>The Praum Affair</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="DukevonPraumAffair.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Otto von Praum, Duke of Risfalt, who expected to become king and was beheaded instead</i></small>
+</div>
+
+<p>While Meadrath had been consolidated as the union of the Kingdoms of Korsfall and Gisvale with various Duchies and Counties decades earlier in 664PA, her father, her aunt as well as her grandfather had struggled to keep the realm together as a unified force, specifically running into struggles with autonomous, rebellious vassals. The Court at Korsfall was weak in the years following Gisela's accession, and in 708PA a faction of dukes and counts gathered at Dellweid in the Duchy of <a href="Lesmere" class="internal-link">Lesmere</a>. They chose the place with care. Lesmere had been a vassal of the Crown for barely thirty years, its Dukes had sworn their oath on terms of their own, and the old Duke Abelard I von Kran was not a man who feared Korsfall. At Dellweid the lords held what amounted to a second court and refused to acknowledge Gisela's authority in large parts of the realm.</p>
+
+<p>Their leader was Duke Otto von Praum of <a href="Risfalt" class="internal-link">Risfalt</a>, through whom the blood of Toskar of Medlan ran, and who considered himself quite as royal as the von Kor. What became known as the Lesmerey demand was simple. Gisela was to marry the Duke or be deposed, and the lords at Dellweid made it known that they had already sent a messenger to her uncle Gishard with the offer of her crown. Gishard returned a jar of ointment. The Queen is said to have laughed for the first time in weeks when she heard of it.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="MargaretduJera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Queen-Mother Margaret du Jera, whose journey to Dellweid ended the Praum Affair</i></small>
+</div>
+
+<p>Many historians agree that the Queen-Mother was instrumental in the decisive political victory that followed. Margaret du Jera travelled to Dellweid herself in the late summer, with a small escort and the original charter of 676PA, and spent three days alone with the Duke of Lesmere. When she left, Abelard I had been confirmed in every right his house had been granted by Gildher I, including the right never to kneel to a lord of Gisvale, and the faction at Dellweid had lost its host. The von Buhr of <a href="Wargel" class="internal-link">Wargel</a>, who had quarrelled with the von Praum over the old lands of Medlan for a generation, needed no persuasion to stay loyal.</p>
+
+<p>Otto von Praum did not seem to notice that he was alone. In the autumn Gisela wrote to him that she accepted his proposal, and she invited him to Korsfall for the wedding. The Duke rode north with his closest friends and an escort fit for a bridegroom, and he was arrested at the gate of the Keep in his wedding clothes. The ringleaders were tried for treason before the royal court, and von Praum as well as two of the counts of Dellweid were beheaded on the Reidssquare before the year was out. The Duchy of Risfalt was not taken from his house, but passed to his younger brother, Thorsten von Praum, who had kept away from Dellweid and was the first lord of the realm to renew his oath to the Queen. The <a href="Praum Affair" class="internal-link">Praum Affair</a> thus ended in the close avoidance of martial conflict, and with it ended most of the Queen's careless years. The favourites were sent from court, and the woman who returned to the council table took a more serious turn that lasted for the rest of her life.</p>
+
+<h3>The Grand Affirmation</h3>
+
+<p>In 709PA the Queen summoned the great vassals of the realm to Korsfall to swear their oaths anew, every one of them and on her terms. The bards called it the Grand Affirmation, a name that scholars and later historians have kept using. The old feudal vassal contracts, many of which went back to the kingdoms before the Union and some to the Auguri Dominion itself, were replaced by new ones written at Korsfall. They bound each vassal to the Crown of Meadrath instead of to the person of a king, fixed the levies each owed in war, forbade feuds between vassals without royal consent and gave every free subject of the realm the right of appeal to the royal court. Even the Archdukes of Morelle and Dirneux, the latter her own kinsman, knelt in the Moonlight Palace. Only the Duke of Lesmere swore his oath without kneeling, as his charter allowed, which the Queen accepted with every sign of goodwill, since she had been told about the jar of ointment. Historians commonly date the centralized realm of Meadrath to this year.</p>
+
+<h2>Marriage and Family</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gisela.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Gisela II in the years of her marriage to Alberic von Lot</i></small>
+</div>
+
+<p>In 712PA Gisela married Count Alberic von Lot, a descendant of Heinrich von Lot, the hero of the siege of Wormill in the <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a>. He was a quiet man of modest rank, and she chose him because he brought no party with him. The marriage was largely one of trust and convenience. The two certainly did not hate each other, but Alberic was never her equal and there is no evidence of any true love between them. He represented the Queen at <a href="Giselstatt" class="internal-link">Giselstatt</a>, where he kept her court in Gisvale for most of the year, so that the couple often spent months apart. He proved himself a competent diplomat and a great asset to her rule, as well as exceedingly loyal to her, and he was trusted with several of the most delicate negotiations of the reign. Their only child, Margaret, was born at Korsfall in 714PA.</p>
+
+<p>With the birth of his niece, Prince Karil ceased to be heir to the throne at the age of ten. He was raised to be a soldier instead and became one of the most capable commanders of the realm, much loved by the knights of the Crownlands and by his sister, who had few people left whom she could say the same of. The Queen-Mother Margaret du Jera died in 731PA, having advised her daughter until her last year.</p>
+
+<h2>The Eastern Coast</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="VormilI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Ras Vormil I of Vihr, whose White Fleet sailed into the Bay of Uhl in 735PA</i></small>
+</div>
+
+<p>Not every vassal had learned the lesson of 708PA as thoroughly as the Queen had hoped. In 719PA Duke Abelard II von Kran of Lesmere marched his armies to Hasterhall and across the Bow to "pacify and protect the poor souls of the land", a blatantly opportunistic conquest for which he had not asked the Crown. Gisela let the conquest stand, as Hasterhall had lost its last lord to the wars in Urland and the Duke had at least avoided any affront to a neighbour of consequence. In 735PA his son Kaspar I assembled troops to march even further east, against the city of <a href="Uhl" class="internal-link">Uhl</a> itself, and asked for the royal army to join him. The Queen refused, the Count of Uhl accepted the protection of Ras Vormil I of <a href="Vihr" class="internal-link">Vihr</a>, and the White Fleet sailed into the Bay of Uhl.</p>
+
+<p>Historians like to point to the loss of Uhl as the worst mistake of her reign, since it brought Vihr to the shores of the Gullsong Sea for over a century and set the stage for the <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a>. Others argue that the knights and men at arms whom Kaspar wanted for Uhl were already being levied for another purpose. Since 734PA the Royal Diplomatic Corps had reported that the Skori garrison of Zeeport was weak and the city restless, and the Queen had begun to gather an army of a size the realm had not seen since the Union. It could not march east and north at the same time.</p>
+
+<h2>The March North</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="BattleofZeeport.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Fighting breaks out in the streets of Zeeport, 737PA</i></small>
+</div>
+
+<p>In 737PA the city of <a href="Zeeport" class="internal-link">Zeeport</a> rose against the Skori who had held it since the fall of the Baeling Empire. The pirate <a href="Yahrwick" class="internal-link">Yahrwick</a> slipped through the blockade with food for the rebels, organised the resistance against the garrison in the Brod and died a martyr in the nights of fighting that freed the city. The Bishop of Korsfall canonised him in the same year, and he did it alone, without the sanction of a Conclave, a step that the Queen is not known to have discouraged.</p>
+
+<p>Gisela acted within weeks. She declared all the lands north of the Bela the rightful claim of the Crown and sent the army she had been gathering for two years across the river, with Prince Karil among its commanders. The speed and the sheer size of the royal host left no room for anybody to argue. There was no war with the Weadi cities east of the Bela, who had just cheered the end of the Skori and now realised that the next power at their door was hers, nor with Zeeport itself, which was left to its Baron in return for its gratitude. Within a year the Crown held the northern coast from the lands of Mear to the mouth of the Bela, and from this position of strength it could afford to press Zeeport as well as the cities beyond it in whatever matter it pleased. The poet Lileas Sarf wrote of these years that "as soon as the Bykmåli snow melted away, the greens of Meadrath took root".</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Humbert.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Humbert of Altfeeld, who held the bridge of Altfeeld against the Skori in 738PA</i></small>
+</div>
+
+<p>The north was not entirely quiet. In 738PA <a href="Humbert of Altfeeld" class="internal-link">Humbert of Altfeeld</a> held the bridge of Altfeeld against a Skori war band, and in the autumn of the same year Prince Karil was killed in a skirmish with raiders who had landed on the coast near Visdack. He was thirty-four years old. The Queen is said to have read the letter that told her of it twice, and then to have asked for the next one.</p>
+
+<p>In 739PA she created the <a href="Weisch" class="internal-link">Landgraviate of Weisch</a> on the northern coast, named after the Weisch River, and granted it to Reinhard von Borock, a knight of the Crownlands who had served under Karil in the north and had brought the body of the prince home. In the same year she kept the town of <a href="Altfeeld" class="internal-link">Altfeeld</a> out of the new realm and chartered it as a free city. Although nominally not of the same rank as a Duchy, Weisch has acted as an extension of the personal power of the Crown, and as its most loyal subject, ever since.</p>
+
+<h2>The Giselan Reforms</h2>
+
+<p>Gisela instituted a vast array of economic, legal and military reforms during her almost seven decade long reign as monarch. While posterity often focuses on her civil reforms to end the cruellest practices of serfdom, it would be false to paint her as a champion of the common folk, as most of her changes to the status of serfs in Meadrath were economically motivated, ensuring better living conditions as well as an overall healthier, more educated population and workforce. The free tenants of the King's Acres, whom her father had settled on the Trinmo, are said to have been the example she had in mind.</p>
+
+<p>Gisela largely abolished the use of judicial torture in the common courts and limited the crimes that could be punished by death, while she banned trials by ordeal, the Gethric <a href="Candle Oath" class="internal-link">Candle Oath</a> among them. She reformed the judicial system of decentralized courts with judges following different legal codes, making it more efficient and beholden to a central authority at Korsfall, and she created the office of the bailiff to administer the country in the name of the Crown. She also began the work of unifying the legal codes of the realm, a work that was finished soon after her death and can largely be attributed to her efforts. Her initially most dangerous and controversial choice was the removal of special courts for particular social classes, specifically the courts of the Gethric code. In this she pre-empted the Trinicist movements by a few decades and set an example for the other states that disavowed the legal authority of Iztaw within their borders following the Schism.</p>
+
+<h3>The Treaty of Ott and the Royal Granaries</h3>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Giselstatt.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Giselstatt, where Alberic von Lot kept the court of the Queen in Gisvale</i></small>
+</div>
+
+<p>The great trade road from Meadland to Cevolia ran through the Ottian Pass, and the von Buhr of Wargel, who guarded its northern approaches, had long taken a toll at every bridge and ford along the way. In 743PA the Queen concluded a treaty with <a href="Ott" class="internal-link">Ott</a>, negotiated over two winters by Alberic von Lot, that opened the road to the merchants of both realms in return for the protection of the Crown. The tolls of the von Buhr were abolished. The Duke of Wargel was compensated with a yearly payment from the royal treasury for twenty years, which he accepted with as much grace as he could find. The treaty laid the foundation for the close ties between Ott and Meadrath that have lasted ever since.</p>
+
+<p>After the wet years of 748PA and 749PA, in which the harvest failed in much of the Highlands, the Queen ordered royal granaries to be built in the great cities of the realm, first at Korsfall and Giselstatt, later in every city that held a royal charter. They bought grain in good years and sold it at a fixed price in bad ones. The poor of the cities blessed her for it, while the great landowners, the von Buhr once again foremost among them, discovered that a hungry year was no longer the opportunity it had been.</p>
+
+<h3>The College and the Arts</h3>
+
+<p>Her close relationship with and exclusive patronage of the College of Korsfall, including special commissions, exclusive independent grants, powerful advisory positions at court or in the judicial apparatus, as well as legal authority over every occult or arcane practice in the country, is often seen as the reason for the prolonged dominance of Korsfall as an institution of arcane research, teaching and discovery on the world stage. The Collegiate Reforms of 745PA set down the privileges and the duties of the College in a charter of its own. Her direct involvement in the Ichori Choir, created in the same year, is unknown, but it is almost certain that she was at least aware and tolerating of the practice, if not fully supportive.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GishardLakeview.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The Mirrful Academy, founded by Gisela II around 760PA in memory of her uncle Gishard</i></small>
+</div>
+
+<p>In 746PA she made the <a href="Trinwood" class="internal-link">Trinwood</a> a royal forest and placed it under a Trinvogt appointed by the Crown, so that the wood in which her grandfather had vanished became the one stretch of Meadland in which no lord but the Queen might hunt. The Giselan Age was also an age of letters. The play <i>The Silver Tower</i> by Jaques Eluvi was first staged at Jera in 752PA, and around 760PA the Queen founded the Mirrful Academy south of Fulmer, a school of medicine that bears the memory of her uncle Gishard, with whom she had exchanged letters for most of her life.</p>
+
+<h2>The Gethric Schism</h2>
+
+<p>By the 760s the Queen had concentrated so much power in her own hands that she was without a doubt the strongest monarch in Meadi history up to her time. When the High-Bisop of Iztaw ratified the Gethric Pogroms against elves at the Conclave of 763, she actively disavowed them as politically motivated barbarianism by a puppet Bisop under the control of the Vihri Crown, joining a large faction of monarchs, clerics and scholars who were not at all involved in the eastern power struggle between Vihr and the Sultanate. She had been an enemy of Iztaw long before. The end of the clerical courts had cost the Church its law in Meadrath decades earlier, and its bishops had not forgotten it.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GiselaIIold.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Gisela II in her seventies, at the time of the Great Schism</i></small>
+</div>
+
+<p>Following the attempt of the <a href="Order of the Silver Wheel" class="internal-link">Order of the Silver Wheel</a> to forcefully disband the Conclave of Trinfurt in 764PA, the Queen, who was then seventy-six years old, sent the royal army to Trinfurt and joined the Trinicist party. She actively supported local militias against Gethric violence and enacted purges within the Meadi clergy, branding many church officials as traitors to the faith and the crown, exiling or in some cases executing them. Probably not many other rulers, if any, could have survived standing up to the condemnation of Iztaw, but she could. Her harsh stance for Trinicism signalled to neighbouring countries of lesser power and influence that disavowing Iztaw and Vihri dominance over the faith was not only possible but welcome. The Princes and Dukes of the lands of Cevolia followed her example, as did many a count or baron in Ur and Weadland. Coupled with the ongoing military conflict that occupied the nations of Urland and Vihr, this led to the political schism between Trinicists and Gethricists during the second half of the 8th century PA.</p>
+
+<p>Her most important ally among the clergy was Albrecht von Sind, the Archbishop of <a href="Bellhome" class="internal-link">Bellhome</a>. The Trinfurt Articles forbade any bishop to name or confirm worldly lords, a point on which the Queen insisted, and they left the greatest clerical lord of the realm in an awkward position, since Albrecht ruled the Stift of Bellhome as a worldly lord himself. The two came to terms. The bishop renounced his archbishopric and his vote at Iztaw, while the Queen left him his lands, which the Bishops of Bellhome have held as vassals of the Crown ever since.</p>
+
+<h2>The Blijgrat League</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Bljigratoath.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The founders of the Blijgrat League swear their oath at Blijgrat, 770PA</i></small>
+</div>
+
+<p>The Weadi cities east of the Bela had watched the royal army arrive on their border in 737PA and had spent three decades wondering what it would do next. It did nothing. Gisela kept her word at the Bela for more than thirty years, and the cities grew rich on the peace she kept, but nobody could say whether her heirs would keep it as well. In 770PA Schipwig, Hevn and Geldfields swore the Blijgrat Agreement and founded the <a href="Blijgrat" class="internal-link">Blijgrat League</a>, largely out of the shared fear of what would come after her. The Queen, who was eighty-two years old, is said to have been pleased when she heard of it, and to have remarked that the Weadi would now have to argue with each other before they could argue with her.</p>
+
+<h2>Death, Succession and Legacy</h2>
+
+<p>Gisela II died at Korsfall in 772PA, of old age, at eighty-four. She had outlived her mother, her brother, her husband and every lord who had gathered at Dellweid, and she was buried in the city in which she had been born. The crown passed to her daughter Margaret I, who was fifty-eight years old and had waited longer for it than most monarchs rule. Margaret reigned for only seven years, and the war between her twin sons Gildher and Kilean that followed her death showed how much of the peace of the Giselan Age had depended on Gisela alone.</p>
+
+<p>Her reign is remembered as the Giselan Age, the time in which Meadrath grew from a union of quarrelling vassals into one of the premier powers of the Old World. The courts of appeal, the bailiffs, the unified laws, the vassal contracts of the Grand Affirmation and the Landgraviate of Weisch all outlived her, as did the Trinicist church that she had sheltered at Trinfurt. Later monarchs were measured against her as a matter of course, and few of them enjoyed the comparison.</p>
+
+<p>Martin Venar opens the eighth tome of his <i>Historiae Meadiae</i>, which he gives to her alone, with these words: "Every other monarch in these tomes has a chapter. Gisela has a tome, and I confess that it is too short. She came to the throne a girl whom nobody feared and left it an old woman whom nobody could remember not fearing, and in between she taught a kingdom of quarrelling lords that it was a kingdom. She forgave almost everybody, provided they had knelt first." She is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>

@@ -1,14 +1,22 @@
-<p>2026-12-28T2319 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
+<p>2026-12-28T2324 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
+<p>2026-12-28T2324 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
+<p>2026-12-28T2323 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
+<p>2026-12-28T2323 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
+<p>2026-12-28T2323 · <a href="Praum Affair" class="internal-link">Praum Affair</a></p>
+<p>2026-12-28T2322 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
+<p>2026-12-28T2322 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
+<p>2026-12-28T2320 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2026-12-28T2320 · <a href="Ott" class="internal-link">Ott</a></p>
+<p>2026-12-28T2320 · <a href="Wargel" class="internal-link">Wargel</a></p>
+<p>2026-12-28T2320 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2026-12-28T2319 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2211 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
-<p>2026-12-28T2210 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-28T2210 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
 <p>2026-12-28T2209 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-28T2209 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-28T2209 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-28T2209 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
 <p>2026-12-28T2157 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
-<p>2026-12-28T2157 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-28T2157 · <a href="Sanbur" class="internal-link">Sanbur</a></p>
 <p>2026-12-28T2156 · <a href="Weadland" class="internal-link">Weadland</a></p>
 <p>2026-12-28T2156 · <a href="Great Kingdom of Skorland" class="internal-link">Great Kingdom of Skorland</a></p>
@@ -18,9 +26,6 @@
 <p>2026-12-28T2125 · <a href="Cernela nu Bas" class="internal-link">Cernela nu Bas</a></p>
 <p>2026-12-28T2124 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-28T2110 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
-<p>2026-12-28T2109 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
-<p>2026-12-28T2109 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
-<p>2026-12-28T2051 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
 <p>2026-12-28T2043 · <a href="Manymirrors" class="internal-link">Manymirrors</a></p>
 <p>2026-12-28T2039 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-28T2039 · <a href="Jera" class="internal-link">Jera</a></p>
@@ -56,9 +61,7 @@
 <p>2026-12-27T1753 · <a href="Droil" class="internal-link">Droil</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
-<p>2026-12-27T1415 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-27T1415 · <a href="Trinwood" class="internal-link">Trinwood</a></p>
-<p>2026-12-27T1415 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-27T1415 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-27T1415 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>2026-12-27T1415 · <a href="Medlan" class="internal-link">Medlan</a></p>
@@ -122,7 +125,6 @@
 <p>2026-12-18T1601 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
 <p>2026-12-18T1601 · <a href="The Great Schism" class="internal-link">The Great Schism</a></p>
 <p>2026-12-18T1514 · <a href="Zmalig" class="internal-link">Zmalig</a></p>
-<p>2026-12-18T1513 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2026-12-18T1512 · <a href="Roiberg" class="internal-link">Roiberg</a></p>
 <p>2026-12-18T1511 · <a href="Mear" class="internal-link">Mear</a></p>
 <p>2026-12-18T1511 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Jink" class="internal-link">Jink</a></p>
 <p>2026-12-11T1847 · <a href="Sihilixar" class="internal-link">Sihilixar</a></p>
 <p>2026-12-11T1847 · <a href="Vigzil" class="internal-link">Vigzil</a></p>
-<p>2026-12-11T1847 · <a href="Twintail Imperium" class="internal-link">Twintail Imperium</a></p>
-<p>2026-12-11T1847 · <a href="Qarzi" class="internal-link">Qarzi</a></p>
