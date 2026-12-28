@@ -1,3 +1,6 @@
+<p>2026-12-28T2039 · <a href="Meadland" class="internal-link">Meadland</a></p>
+<p>2026-12-28T2039 · <a href="Jera" class="internal-link">Jera</a></p>
+<p>2026-12-28T2039 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-28T2038 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2037 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-28T2037 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
@@ -11,7 +14,6 @@
 <p>2026-12-28T2018 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
 <p>2026-12-28T2018 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-28T2018 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
-<p>2026-12-28T2018 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-28T2018 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-28T2018 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-28T2017 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
@@ -19,7 +21,6 @@
 <p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
 <p>2026-12-27T1914 · <a href="Ballina" class="internal-link">Ballina</a></p>
 <p>2026-12-27T1913 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
-<p>2026-12-27T1901 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-27T1901 · <a href="Diarism" class="internal-link">Diarism</a></p>
 <p>2026-12-27T1900 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-27T1900 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
@@ -44,7 +45,6 @@
 <p>2026-12-27T1752 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-27T1752 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-27T1752 · <a href="Sertova" class="internal-link">Sertova</a></p>
-<p>2026-12-27T1415 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-27T1415 · <a href="Wargel" class="internal-link">Wargel</a></p>
