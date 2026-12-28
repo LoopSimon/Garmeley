@@ -33,47 +33,47 @@
 [[Korsfall]]
 %%
 <div class="wiki-infobox">
-    <h4 class="wiki-header">Kingdom of Meadrath</h4>
-    <div class="wiki-row">
-        <strong>Government</strong>
-        <span>Absolute Monarchy</span>
-    </div>
-    <div class="wiki-row">
-        <strong>Head of State</strong>
-        <span>Queen <a href="Gisela IV" class="internal-link">Gisela IV</a></span>
-    </div>
-    <div class="wiki-row">
-        <strong>Capital</strong>
-        <span><a href="Korsfall" class="internal-link">Korsfall</a></span>
-    </div>
-    <div class="wiki-row">
-        <strong>Heraldic Symbol</strong>
-        <span>Black Dragon on green ground</span>
-    </div>
-    <hr class="wiki-hr">
-    <div class="wiki-row">
-        <strong>Primary Religion</strong>
-        <a href="Trinicism" class="internal-link">Trinicism</a>
-    </div>
-    <div class="wiki-row">
-        <strong>Primary Culture</strong>
-        <span><a href="Meadi" class="internal-link">Meadmer</a> <a href="Human" class="internal-link">Human</a></span>
-    </div>
-    <div class="wiki-row">
-        <strong>Official Language</strong>
-        <span>High Meadi</span>
-    </div>
-    <hr class="wiki-hr">
-    <div class="wiki-row">
-        <strong>Preceded by</strong>
-        <span><a href="Auguri Dominion" class="internal-link">Auguri Dominion</a>,<br>Kingdom of Gisvale,<br>
-        Kingdom of Korsfall</span>
-    </div>
-    <div class="wiki-row">
-        <strong>Formed</strong>
-        Korsfall in 262PA,<br>Gisvale in 273PA,<br>United in 664PA
-    </div>
-    <img src="Meadrath_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <h4 class="wiki-header">Kingdom of Meadrath</h4>
+ <div class="wiki-row">
+ <strong>Government</strong>
+ <span>Absolute Monarchy</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Head of State</strong>
+ <span>Queen <a href="Gisela IV" class="internal-link">Gisela IV</a></span>
+ </div>
+ <div class="wiki-row">
+ <strong>Capital</strong>
+ <span><a href="Korsfall" class="internal-link">Korsfall</a></span>
+ </div>
+ <div class="wiki-row">
+ <strong>Heraldic Symbol</strong>
+ <span>Black Dragon on green ground</span>
+ </div>
+ <hr class="wiki-hr">
+ <div class="wiki-row">
+ <strong>Primary Religion</strong>
+ <a href="Trinicism" class="internal-link">Trinicism</a>
+ </div>
+ <div class="wiki-row">
+ <strong>Primary Culture</strong>
+ <span><a href="Meadi" class="internal-link">Meadmer</a> <a href="Human" class="internal-link">Human</a></span>
+ </div>
+ <div class="wiki-row">
+ <strong>Official Language</strong>
+ <span>High Meadi</span>
+ </div>
+ <hr class="wiki-hr">
+ <div class="wiki-row">
+ <strong>Preceded by</strong>
+ <span><a href="Auguri Dominion" class="internal-link">Auguri Dominion</a>,<br>Kingdom of Gisvale,<br>
+ Kingdom of Korsfall</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Formed</strong>
+ Korsfall in 262PA,<br>Gisvale in 273PA,<br>United in 664PA
+ </div>
+ <img src="Meadrath_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p> Dominated by two mighty Rivers, the Mead in the west and the <a href="Trinmo" class="internal-link">Trinmo</a> to the east, the lands of the meadi are rich and prosperous. Second only to the Gethric Kingdom of <a href="Vihr" class="internal-link">Vihr</a> in the east, Meadrath remains one of the largest human realms in the known world as far as population is concerned, Meadraths largest cities are the Capital <a href="Korsfall" class="internal-link">Korsfall</a>, the population centres of Praum, Bellhome, Jera, Morelle and Wormill as well as its largest port Meadhavn. The Banner of the Kingdom shows the Black Dragon <a href="Dragon" class="internal-link">Heximar</a>, known as the Unlit, that was slain in the Drakeshills, near what is now the town of Drakesfall, by the legendary Hero <a href="Gismar" class="internal-link">Gismar</a>.</p>
@@ -83,8 +83,8 @@
 <p> Most of Meadrath lies in the North-Ilrakhani Plain of <a href="Meadland" class="internal-link">Meadland</a>, with flat terrain crossed by watercourses such as the <a href="Trinmo" class="internal-link">Trinmo</a> and Mead, wetlands and marshy conditions are found close to the <a href="Blijgrat" class="internal-link">Blijgrat border</a> and along the Bloody Coast. It is situated between various Mountain ranges offering natural resources and protection, most notably the <a href="Kortopis" class="internal-link">Kortopis</a> to the south and the Urdfall Peaks to the north-west as well as the Whisperhills and Trinwood elevations. The lands on the left side of the Mead below the Lowsteps are usually referred to as the Westerlands, the region north of the Kortopis is known as the Highlands and the areas north of the Whisperhills as the Drakstal. The Crown's own lands lie around Korsfall in the heart of the country, with the vassal realms ringing them: Dirneux and Morelle along the Mead in the west, Mear and Zmalig on the northern coast, Weisch in the north-east, Risfalt and Wargel in the Highlands, Gisvale on the Bend of the Trinmo, where Trinfurt, Barbridge and Turv are known together as the Bendburgs, Lesmere in the east and the Halfling Freelands in the Lowsteps. Smaller realms hold their lands directly from the Crown as well, the Counties of <a href="Roiberg" class="internal-link">Roiberg</a> and <a href="Lenjolais" class="internal-link">Lenjolais</a> and the Free Cities of <a href="Altfeeld" class="internal-link">Altfeeld</a>, <a href="Ginz" class="internal-link">Ginz</a> and <a href="Sanbur" class="internal-link">Sanbur</a>, and the <a href="Trinwood" class="internal-link">Trinwood</a> is claimed by the Crown, though it is hardly governed. A fuller description of the land can be found here: <a href="Meadland" class="internal-link">Meadland</a> and <a href="Trinmo" class="internal-link">the Trinmo</a>. </p>
 
 <iframe src="https://editor.garmeley.com/v/inara/?region=meadi-empire&amp;view=flat"
-        width="100%" height="480" style="border:0;border-radius:12px;background:#14120f"
-        loading="lazy" allow="fullscreen" title="Meadi Empire (Inara)"></iframe>
+ width="100%" height="480" style="border:0;border-radius:12px;background:#14120f"
+ loading="lazy" allow="fullscreen" title="Meadi Empire (Inara)"></iframe>
 
 <small><i>The Kingdom of Meadrath and its dependencies in the year 927PA</i></small>
 
@@ -93,7 +93,7 @@
 <h3>The Elaxi</h3>
 <p>A notable part of the gnomes of Meadrath descends from the Elaxi, a group of exiles who left the mountains of <a href="Ott" class="internal-link">Ott</a> in the 6th century, long before the Twin Cities opened themselves to the outside world. They had opposed the dogmata of the other schools of the <a href="Muxul" class="internal-link">Muxul</a> and followed their own belief in a true "worldsoul" that inhabits all living and unliving things equally. King <a href="Gunther I" class="internal-link">Gunther I</a> of Korsfall came upon them in 570PA in the wilds of the Darkwater and the southern Highlands, where they were hardly able to survive, and offered them refuge in his realm. Most of their descendants still live in the larger gnomish communities of the Crownlands and of <a href="Risfalt" class="internal-link">Risfalt</a>. They are perhaps the best integrated part of the entire gnomish diaspora, as isolated and walled districts like the gnomish ghetto of <a href="Niedrest" class="internal-link">Niedrest</a> are uncommon among the gnomes of Meadrath.</p>
 <h2>Economy</h2>
-<p>In the early 10th century, Meadrath alongside Blijgrat dominates Ilrakhani trade and manufacturing, merchants in <a href="Korsfall" class="internal-link">Korsfall</a>, Giselstatt and Meadhavn have developed large business organizations such as Whisperhill Shipping or the Gisvale Trade Company.  
+<p>In the early 10th century, Meadrath alongside Blijgrat dominates Ilrakhani trade and manufacturing, merchants in <a href="Korsfall" class="internal-link">Korsfall</a>, Giselstatt and Meadhavn have developed large business organizations such as Whisperhill Shipping or the Gisvale Trade Company.
 The introduction of the high-temperature forge in the mountainous Meadrath has led to mineral mining, although the country is forced to import copper, bronze and tin from Battvia, Vihr and Urland. Mines and glasswork are benefitting greatly from royal tax exemptions since the early 10 century. Silk production, introduced in Jera, Bellhome and Praum in the late 9th century, enabled the Meadi to join a thriving market, but meadi products remain of lesser quality than Cevoli Silk. Wool production is widespread in the country, just like the production of linen and hemp; all major export production. </p>
 
 
@@ -153,7 +153,7 @@ The so called "Meadi Empire" as it is referred to colloquially, describes the va
 <p>Meadi society is ordered into three estates, the Church, the nobility and the commons, who are all represented in the <a href="Royal Congress" class="internal-link">Royal Congress</a>. The second estate, the nobility, counts the learned among its own: the nobles of the quill, the universities and the greater academic establishment, held in the highest regard in these lands, and with them to a degree the wider magical establishment. The crown passes to the eldest child regardless of sex, which has given the realm queens as well as kings, and the great Houses are bound to the royal House by many marriages, with the right of Congenitura keeping their names alive.</p>
 <p>The law of the realm is the work of the Giselan reforms: a royal judiciary with courts of appeal to the Crown, bailiffs to administer the country, no trials by ordeal, the Gethric <a href="Candle Oath" class="internal-link">Candle Oath</a> among them, and little judicial torture, and legal codes that were unified soon after the death of <a href="Gisela II" class="internal-link">Gisela II</a>. Lords of standing call on ministers learned in the law, called <a href="Deacon" class="internal-link">Deacons</a>, usually for a time and from among the nobles of the quill, whose word is sought when a nobleman dies in uncertain circumstances, when a large dispute over trade must be settled or when a contract is to be read. The Trinicist bishops of the realm raise no tithe and live from donations and worldly business. Some of these reforms completed the work of <a href="Tormas I" class="internal-link">Tormas I</a> "the Just" of Korsfall, who had founded the first royal court of appeal and failed to abolish the Candle Oath in the 6th century.</p>
 <h2>Culture</h2>
-<p>The <a href="Meadi" class="internal-link">Meadi</a> are not one culture but a gradient:  In the east, from Korsfall to the Bend of the Trinmo, speech and names have a harder sound and the noble houses are styled "von", while in the west along the Mead they are softer and more courtly and the houses are styled "du". Beyond the Trinwood the Weadi, who style themselves "van", keep their own tongue and customs. Traditions from before Gethricism survive, among them the Green Week, a festival around midsummer, and the old ways are stronger in the west than in the centre or the east. Learning is held in high regard from the College at Korsfall to the university at Jera, and scholars, physicians and mages are respected as they were in the days of the Auguri. A chivalric culture of vows, courtesy and heraldry, which grew up among the knights and nobles of Meadland around the 5th and 6th centuries, still plays a major part in the society of the realm.</p>
+<p>The <a href="Meadi" class="internal-link">Meadi</a> are not one culture but a gradient: In the east, from Korsfall to the Bend of the Trinmo, speech and names have a harder sound and the noble houses are styled "von", while in the west along the Mead they are softer and more courtly and the houses are styled "du". Beyond the Trinwood the Weadi, who style themselves "van", keep their own tongue and customs. Traditions from before Gethricism survive, among them the Green Week, a festival around midsummer, and the old ways are stronger in the west than in the centre or the east. Learning is held in high regard from the College at Korsfall to the university at Jera, and scholars, physicians and mages are respected as they were in the days of the Auguri. A chivalric culture of vows, courtesy and heraldry, which grew up among the knights and nobles of Meadland around the 5th and 6th centuries, still plays a major part in the society of the realm.</p>
 
 <h2>Military</h2>
 <p>Meadrath commands the greatest military and administrative apparatus in western Ilrakhan, a professional army built around heavily armoured knights, a force made for open ground, as the harassment of the Locni highlanders and the longbows of Lissvalley showed in the <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a>. The armies of the Crown are led by the Marshal of the Kingdom, at present Felix von Praum, Duke of Risfalt, and the fleet by the High Mariner, at present Albrecht von Firsberg, Duke of Mear. Such offices are not always tied to a landed title, although there are traditions, and the High Mariner is usually the Duke of Mear. The Noble Order of the Oak, a prestigious order of the Crown founded in the reign of Gisela III, honours those who have served the Kingdom well. The Rector of Korsfall College is a signatory of the <a href="Orenburg Pact" class="internal-link">Orenburg Pact</a>, which forbids the official circles and institutions of higher magic to take part in the destructive business of war, and the Meadi make war with men and steel.</p>
@@ -173,7 +173,7 @@ The so called "Meadi Empire" as it is referred to colloquially, describes the va
 <small><i>Gismar slays the dragon Heximar</i></small>
 </div>
 <p>The History of the meadi after the fall of the <a href="Auguri Dominion" class="internal-link">Auguri Dominion</a> in 260PA is one of two kingdoms.
-The Kingdom of <a href="Gisvale" class="internal-link">Gisvale</a> was formed in 273PA by Ardol I of House of Gismar, a descendant of the legendary hero <a href="Gismar" class="internal-link">Gismar</a> that was said to have slain the Black <a href="Dragon" class="internal-link">Dragon Heximar.</a> The Kings of the Gisvale ruled from Giselstatt along the mighty Trinmo and were known for their close cultural association to northern  Urland, most prominently shown in their worship of the <a href="Turvik Paganism" class="internal-link">Turvik Gods.</a> Even in the days before the Fall of the Auguri, this difference in faith clearly differentiated the people of the Gisvale from their meadi and weadi cousins.</p>
+The Kingdom of <a href="Gisvale" class="internal-link">Gisvale</a> was formed in 273PA by Ardol I of House of Gismar, a descendant of the legendary hero <a href="Gismar" class="internal-link">Gismar</a> that was said to have slain the Black <a href="Dragon" class="internal-link">Dragon Heximar.</a> The Kings of the Gisvale ruled from Giselstatt along the mighty Trinmo and were known for their close cultural association to northern Urland, most prominently shown in their worship of the <a href="Turvik Paganism" class="internal-link">Turvik Gods.</a> Even in the days before the Fall of the Auguri, this difference in faith clearly differentiated the people of the Gisvale from their meadi and weadi cousins.</p>
 <p>Unlike Gisvale, the Realm of Korsfall was very much a direct continuation of the Auguri Dominion. The earliest known record of a "Lord of all Meadi in Korsfall" is the figure of <a href="Torvald I" class="internal-link">Torvald the Tall</a>, an Auguri general that likely took power soon after 260PA and most of this early history of Korsfall describes their repeated conflicts and wars with the Locni, who had taken dominion over many of the larger vales of the Lowsteps and the Arvale Pass in the west and fell upon the Lower and High Meadi from beyond the mountains. The people of Korsfall very much continued the Auguri traditions, such as their reverence for medicae, scholars and mages, but of course no longer practiced religious rites as the Arrival of Gethricism had played a large part in the fall of the Dominion. Torvald would found the House von Weide that would rule Korsfall until 469PA, after which the von Kor Dynasty succeeded the von Weide, whose descendants rule Meadrath to this day.</p>
 
 
@@ -228,7 +228,7 @@ The Kingdom of <a href="Gisvale" class="internal-link">Gisvale</a> was formed in
 <p><a href="Medlan" class="internal-link">Medlan</a>, the home of <a href="Diedrik I" class="internal-link">Diedrik</a>, was a country not unlike Korsfall, Gisvale or Weadland. It was founded in 339PA by <a href="Toskar of Medlan" class="internal-link">Toskar</a>, the warden of Gisvale's Highland march at Wormill, who broke with Gisvale after the death of Gisling I and declared himself Lord of the Highlands, and from Wormill its lords quarrelled with the Kings of Gisvale over the valley of the Trinmo for some two and a half centuries. Its people had never been particularly Auguric and had been very early to convert. Diedrik is painted as an archvillain in many histories, for many reasons, and the victors write history, but he took Gisvale because it was rich and weak, defenceless under a king bound perpetually to his chambers, with greedy and isolated lords resting on their legacy.</p>
 
 <p>At the dusk of the 6th century <a href="Tibor II" class="internal-link">Tibor II</a>, the then King of Gisvale, was betrayed and supplanted by Diedrik of Medlan, the Lord of Wormill, Tibors children would flee first to Weadland but be rejected in fear of war by the Warder of Schipwig and only found refuge at Korsfall Keep.
-The mighty Diedrik would rule as King of Medlan and Gisvale until his death, when his son <a href="Ringil I" class="internal-link">Ringil</a> succeeded him in 622PA. 
+The mighty Diedrik would rule as King of Medlan and Gisvale until his death, when his son <a href="Ringil I" class="internal-link">Ringil</a> succeeded him in 622PA.
 Tibors son, a boy called Giselher, now grown up and with children of his own, had spent the decades since rallying loyalists and allies to his banner and would now, with the Lord of Korsfall at his side, dare to make a bid for the Throne in Giselstatt.
 The following conflict is known to history as <a href="War of Trout and Drake" class="internal-link">The War of Trout and Drake</a> and last for over three decades. At its end the House von Medlan had fallen, Giselstatt opened its gates to the Gismar and the Dragon Banner was raised in supreme victory, but not without its costs. Tens of thousands had died and the vast majority of the rich farmlands and fields of the Gisvale been devastated, Giselher himself as well as his sons had died in battle and only his daughter Liara remained.</p>
 
@@ -240,15 +240,15 @@ On the eve of Fall in 664PA, with Giselstatt in loyalist hands again, <a href="L
 
 <p>Under the rule of <a href="Gildher I" class="internal-link">Gildher I</a>, in 682PA the Crown would break apart the dominions of Diedrik, as they were before his usurpation of Gisvale, in the central Meadi Highlands, creating the Duchies of Risfalt in the west and Wargel in the east instead and granting them to Houses loyal to Korsfall during the war that had refused to aid Ringil during the War. The market town of <a href="Ginz" class="internal-link">Ginz</a> between them, whose burghers had risen against Medlan in 659PA, was chartered as a free city.</p>
 
-<p>Gildher I died in 683PA and was followed by his eldest child, Gisela I, who died in childbirth in the same year after only seven months on the throne, and her child with her. She was succeeded by her younger brother Gildher II, called "the Peaceful", who ruled until 704PA.</p>
+<p>Gildher I died in 683PA and was followed by his eldest child, Gisela I, who died of a sudden illness in the same year after only seven months on the throne. She was succeeded by her fourteen-year-old brother <a href="Gildher II" class="internal-link">Gildher II</a>, called "the Peaceful". The regency fell to the Counts von Tassing, upstart favourites of the late king, until the great vassals met in the Winter Council of 684PA, marched on Korsfall and had them removed and executed. The young king ruled without a regent from then on, though long in the shadow of the lords who had freed him. In 688PA Dirneux went to war with the Kingdom of <a href="Lissean" class="internal-link">Lissean</a> over the county of Wynvale and its iron mines, while the Crown stayed out of the conflict as it did out of the <a href="Hobgoblin Invasion" class="internal-link">Hobgoblin Invasion</a> of Urland. The war ended in 701PA with the creation of the Margraviate of Wynvale under the Dukes of Dirneux. Gildher II ruled until his death in 706PA.</p>
 <h3>Gisela II & the Rise of Trinicism</h3>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gisela.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Gisela II "the Good", Queen of Meadrath</i></small>
 </div>
-<p>In the year 704PA, Gisela of House Kor would be crowned Queen Gisela II of Meadrath, after the death of her father, Gildher II. Her reign lasted for over 68 years and usher in an age of prosperity and progress for the meadi people that would leave the Kingdom as one of the premier powers of the Old World. During her formative years as a young monarch, Gisela succesfully confronted rebellious vassals and was guided by her mother, the late Queen-Mother Margaret of Jera.</p>
+<p>In the year 706PA, Gisela of House Kor would be crowned Queen Gisela II of Meadrath, after the death of her father, Gildher II. Her reign lasted for 66 years and usher in an age of prosperity and progress for the meadi people that would leave the Kingdom as one of the premier powers of the Old World. During her formative years as a young monarch, Gisela succesfully confronted rebellious vassals and was guided by her mother, the late Queen-Mother Margaret of Jera.</p>
 <p>Gisela instigated significant reforms in the meadi legal system, creating a royal judiciary and institutions of appeal to the court directly, while abolishing trials by ordeal and the <a href="Candle Oath" class="internal-link">Candle Oath</a>, to institute her new legal reforms and administer the country more effectively, she established the office of the bailiff.
-Giselas expanded upon the work of her father and grandfather and would further sponsor and expand the  <a href="Korsfall College" class="internal-link">College at Korsfall</a> and earn a reputation as a fair, judicious and scholarly Ruler across Ilrakhan.
+Giselas expanded upon the work of her father and grandfather and would further sponsor and expand the <a href="Korsfall College" class="internal-link">College at Korsfall</a> and earn a reputation as a fair, judicious and scholarly Ruler across Ilrakhan.
 </p>
 
 
@@ -267,13 +267,13 @@ When Knights of the <a href="Order of the Silver Wheel" class="internal-link">Or
 <small><i>The death of Marten, the firstborn son of Kilean, after the Battle of Leis</i></small>
 </div>
 <p>Although the claim was shady and weak, almost entirely dismissed by modern day historians, it was enough for Kilean to assemble a large faction of the country behind himself and declare that if his brother would not cede the throne to him he would take it by force, thus the later dubbed Twins war began in 780PA. The bloody conflict would last for 6 years until the death of Kileans firstborn son Marten following the battle of Leis, while Kileans faction was still belligerent and not broken, Gildher had unilaterally won the war and forced his brother to retreat beyond the Gisvale. If out of love for his twin and sorrow over the death of his nephew or simply to end the catastrophic war where meadi fought meadi, Gildher offered Kilean amicable terms at Leis and Peace was signed. Kilean would renounce his and his descendants claims on the throne of Meadrath in perpetuity and swear to defend Meadrath and her people and acknowledge the King of Meadrath as his superior. In return he would be made the Ruler of the newly established Archduchy of Gisvale and permitted to rule his lands independently. Thus Kilean became the ancestor of the von Kor Cadet House, the von Mart. </p>
-<h3>The Meadi Othiri War & the Fiseux Uprising (824PA - 833PA)</h3> 
+<h3>The Meadi Othiri War & the Fiseux Uprising (824PA - 833PA)</h3>
 
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="SmaragdKnight.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Count Adalbert von Lindfalls, the Smaragd Knight</i></small>
 </div>
-<p>The decade under Queen Margaret II and her younger brother Giselher I von Kor, who succeeded her in 829PA, produced the most ambitious western campaign in Meadraths history and its most humiliating domestic crisis within a single decade. The <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a> of 824-827PA was driven by a strategic calculation that Meadraths absence of any port on the Visian Sea could be resolved by military force through the Arvale Pass and the seizure of Ballina from the <a href="Cimfon" class="internal-link">Maelzad of Cimfon</a>. The campaign opened brilliantly as the professional Meadi army under the operational command of Rivalt du Chian, Castellan of Arkeep, with Prince Giselher, the Queen's younger brother, and Bernard du Jera, Duke of Dirneux, fighting alongside rather than commanding, swept through Skyroar Castle and shattered the Locni coalition at the Battle of Arvale, with Count Adalbert von Lindfalls "the Smaragd Knight" leading the van to considerable personal glory.</p> 
+<p>The decade under Queen Margaret II and her younger brother Giselher I von Kor, who succeeded her in 829PA, produced the most ambitious western campaign in Meadraths history and its most humiliating domestic crisis within a single decade. The <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a> of 824-827PA was driven by a strategic calculation that Meadraths absence of any port on the Visian Sea could be resolved by military force through the Arvale Pass and the seizure of Ballina from the <a href="Cimfon" class="internal-link">Maelzad of Cimfon</a>. The campaign opened brilliantly as the professional Meadi army under the operational command of Rivalt du Chian, Castellan of Arkeep, with Prince Giselher, the Queen's younger brother, and Bernard du Jera, Duke of Dirneux, fighting alongside rather than commanding, swept through Skyroar Castle and shattered the Locni coalition at the Battle of Arvale, with Count Adalbert von Lindfalls "the Smaragd Knight" leading the van to considerable personal glory.</p>
 
 <p> For a year everything suggested the calculation had been correct. Then the Othiri refused to fight in the open, the <a href="Lissvalley" class="internal-link">Lissvalley Federation</a> entered the war with longbowmen that the highland terrain made devastating, and the <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a> held the Cherelais Pass so thoroughly that no flanking movement was ever possible. The Battle of Red Oak, seven miles from Ballina, was among the bloodiest single engagements in recent Ilrakhani history, du Chian was captured, von Lindfalls was killed in a legendary duel with Grand Master Ebonfoil, and Prince Giselher personally led a late charge that broke through the Othiri line before a lowly footmans halberd found him and ended his ability to walk forever. Bernard du Jera brought the army home. The Visian Sea port remained out of reach.</p> <p>The wars domestic consequences proved more damaging than its military outcome. Prince Giselher returned to Korsfall paralyzed from the hips, a prince who, once crowned in 829PA, governed thereafter from a chair through proxies and closed-door audiences, with Bernard du Jera's loyal but politically unsophisticated voice carrying more weight at court than was wise. The Court Mage Gregor von Mur, who had withheld from the campaigns fighting due to the Orenburg Pact and fallen from court favour during the war, rehabilitated himself quietly by standing with the crown during what followed. Archduke Platis du Bregelle of Morelle, who had read a physically broken and increasingly reclusive king, guided by a well meaning man without political instincts, as a target of opportunity moved to seize the throne. The plot, known to history as the Fiseux Uprising after the Count of Fiseux who stood at its head, led to loyal Bernard du Jeras death in the process. A magus among the conspirators channelled his spells through a sword that always seemed to pulse as if alive, and Bernard slew him and took the blade in turn, only to be consumed by the necrotic energies bound within it, which is why the Meadi still say that a matter has turned like a blade turned black when it becomes dire all at once. The Count von Firsberg, a lesser noble of the Crownlands who was visiting the king with his eldest son, took the Count of Fiseux hostage and kept him while the guards of Fiseux killed his son, the two having only nodded to each other in understanding that loyalty to the king came first. The plot ultimately demonstrated that Platis had fundamentally misjudged both the kings mind and the loyalty of the court around him.</p>
 
@@ -293,7 +293,7 @@ When Knights of the <a href="Order of the Silver Wheel" class="internal-link">Or
 <p>The late Queen Gisela III von Kor, had instituted the <a href="Royal Congress" class="internal-link">Royal Congress</a> under the leadership of the Count of Fulmer, now declared High-Chancellor, in the year 898PA.
 While on paper a merely internal body of administration and efficiency, in essence this Congress enforced Meadi influence and power upon its neighbours through soft power and is largely responsible for the extensive centralization of political power in Korsfall and the "Meadi Empire", which refers to the control over Dirneux, Morelle, Mear, Risfalt, Wargel, Weisch, Lesmere, Gisvale, the Halfling Freelands and the chartered realms of <a href="Zmalig" class="internal-link">Zmalig</a> and the Free Cities, which govern themselves under the Crown. Beyond Meadland the same web reaches nominally independent partners such as <a href="Battvia" class="internal-link">Battvia</a>, indebted to the Crown since the Vorellan War, the Free City of <a href="Uhl" class="internal-link">Uhl</a> and <a href="The Ottian Syndicate" class="internal-link">the Ottian Syndicate</a>.</p>
 
-<h3>The Universalists & the Old Guard (883PA - 913PA)</h3> 
+<h3>The Universalists & the Old Guard (883PA - 913PA)</h3>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Odrick.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Odrick von Fulmer, High-Chancellor of Meadrath</i></small>
 </div>
@@ -329,4 +329,5 @@ While on paper a merely internal body of administration and efficiency, in essen
 <p><a href="Liara I and Gunther III" class="internal-link">Liara I of Gismar</a><br>Daughter of Giselher, last Queen of Gisvale, co-ruler of Meadrath from 664PA to 674PA</p>
 <p><a href="Liara I and Gunther III" class="internal-link">Gunther III of Kor</a><br>King of Korsfall from 641PA, husband of Liara I and co-ruler of Meadrath from 664PA to 674PA</p>
 <p><a href="Gildher I" class="internal-link">Gildher I of Kor</a><br>Son of Gunther III and Liara I, first King of Meadrath from 674PA to 683PA</p>
-<p><a href="Gisela II" class="internal-link">Gisela II "the Good" of Kor</a><br>Queen of Meadrath from 704PA to 772PA</p>
+<p><a href="Gildher II" class="internal-link">Gildher II "the Peaceful" of Kor</a><br>Son of Gildher I, King of Meadrath from 683PA to 706PA</p>
+<p><a href="Gisela II" class="internal-link">Gisela II "the Good" of Kor</a><br>Queen of Meadrath from 706PA to 772PA</p>
