@@ -1,3 +1,4 @@
+<p>2026-12-28T2040 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2039 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-28T2039 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-28T2039 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
@@ -26,7 +27,6 @@
 <p>2026-12-27T1900 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
 <p>2026-12-27T1859 · <a href="Visia" class="internal-link">Visia</a></p>
 <p>2026-12-27T1859 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
-<p>2026-12-27T1829 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-27T1828 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>

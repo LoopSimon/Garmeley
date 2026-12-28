@@ -704,7 +704,7 @@
 			<div class="timeline-item" data-date="681PA">Death & Canonisation of Dorian the Kind;<br>Gyedo falls to the Empire of Naigan and is horrifically sacked, the Channeler Szuan dies during the storming of the city.</div>
             <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly created Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>The Castle von Tassing is raised with funds of the Meadi Crown;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network<br>Sokol Venzur is born in Proske in south-central Nyrida</div>
             <div class="timeline-item" data-date="683PA"> Three Crowns Year in Meadrath as  Gildher I of Meadrath and his Marshal Strong Gunnar fall to their deaths in the Trinwood, Gisela I becomes Queen of Meadrath and dies of a sudden illness seven months later, her fourteen-year-old brother Gildher II becomes King of Meadrath under the regency of the Counts von Tassing; <br>End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights</div>
-            <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling;<br>Death of Liara I, the last Queen of Gisvale, at Giselstatt</div>
+            <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling;<br>Death of Liara I, the last Queen of Gisvale, at Giselstatt;<br>Winter Council at Anweide, the great vassals of Meadrath march on Korsfall and overthrow the Counts von Tassing, who are quartered alive</div>
             <div class="timeline-item" data-date="685PA">Rise of Khan Jigallor in Nirydia</div>
             <div class="timeline-item" data-date="686PA">Establishment of the Gaal Empire on Ynkal;<br>The Usily Plot against Zawis III is uncovered, House Terjan is raised to the Vadcy of Opuzna;<br>1st War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="687PA">The first Great Tazamosch of Yokosch leads his people against Pravazik</div>
@@ -731,7 +731,7 @@
             <div class="timeline-item" data-date="709PA">Elven Colony of Almadin is granted formal autonomy, <br>Rise of the Tyrant Salvia in Firocco</div>
             <div class="timeline-item" data-date="710PA">The 4000 Faithful settle Zmalig</div>
             <div class="timeline-item" data-date="711PA">Anak Montener writes the Anak Codex</div>
-            <div class="timeline-item" data-date="712PA">The Elven Sorcerer Leye Ayinfal invades Lissean with a host of elves and is defeated at the Battle of Morfwen Plains, though he evades capture</div>
+            <div class="timeline-item" data-date="712PA">The Elven Sorcerer Leye Ayinfal invades Lissean with a host of elves and is defeated at the Battle of Morfwen Plains, though he evades capture;<br>Gishard the Green declines the Bishopric of Jera</div>
             <div class="timeline-item" data-date="713PA">The last King of Lissean gives up power, Lissvalley Federation forms</div>
             <div class="timeline-item" data-date="714PA">Prince Arno di Battivas great hunts and attempts to steal the holy book of names of the Elfrealm of Rogyn reach their zenith;<br>2nd War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="715PA">The inhabitants of Jurland vanish for reasons unknown;<br>The pirate called the Dead Shark sacks the Grachi port of Durilsk</div>
@@ -741,7 +741,7 @@
             <div class="timeline-item" data-date="719PA">Settlers from Cimfon, Vignasoya and Baeling found the colony of Grynborg near Aisligos;<br>Duke Abelard II von Kran conquers Hasterhall</div>
             <div class="timeline-item" data-date="720PA">Baeling reconquest of Hags Horn, <br>The Conclave of 720 canonises Kifrir the Mirror-Dwarf</div>
              <div class="timeline-item" data-date="724PA">Buzinci Delegation Incident, imperial tax collectors are slaughtered in southern Gorat and the imperial envoys are arrested in Rashice;<br>Ras Vormil I and the High-Bisop commission Radosław of Szievek to compile the laws of Vihr</div>
-            <div class="timeline-item" data-date="730PA">Black powder reaches Ott along the Ziflis Trade<br>The Gorati Mage Sokol Venzur vanishes from the Tower of the Lost in the southern Limsul Peaks</div>
+            <div class="timeline-item" data-date="730PA">Black powder reaches Ott along the Ziflis Trade;<br>Gishard the Green completes Gishards Almanach<br>The Gorati Mage Sokol Venzur vanishes from the Tower of the Lost in the southern Limsul Peaks</div>
             <div class="timeline-item" data-date="731PA">Council of Patwin Tower;<br>Ras Vormil I sends the Kar-Zavr and a procession of mages through Vihr with ministers of Iztaw, until 737PA</div>
             <div class="timeline-item" data-date="733PA">Izrafur theorizes the 4-Axis Model</div>
             <div class="timeline-item" data-date="735PA">Uhl accepts Vihr as her liege as Duke Kaspar I von Kran threatens to lay siege to its Walls, and Ras Vormil I leads the White Fleet into the Bay of Uhl</div>
@@ -763,10 +763,11 @@
             <div class="timeline-item" data-date="752PA">Kareli Hierarchy forms;<br>The play The Silver Tower by Jaques Eluvi is first staged at Jera</div>
             <div class="timeline-item" data-date="753PA">The Hobgoblin Tazdirt writes the Four Sayings</div>
             <div class="timeline-item" data-date="754PA">Grand Ziflis Company is founded by the Sultanate</div>
-            <div class="timeline-item" data-date="757PA">4th War of Baeling Succession breaks out, the Baeling landing on the Malks Strand fails</div>
+            <div class="timeline-item" data-date="756PA">Death of Gishard the Green at Mirrful Lake</div>
+			 <div class="timeline-item" data-date="757PA">4th War of Baeling Succession breaks out, the Baeling landing on the Malks Strand fails</div>
             <div class="timeline-item" data-date="758PA">The Republic of Runsby is formed on the Runsby & Lipley Isles;<br>The Opmani and Buzinci have all but abandoned Zeprian imperial rule</div>
             <div class="timeline-item" data-date="759PA"> Alzheman al Bil founds the Institute for Practical Energies of Almadus</div>
-             <div class="timeline-item" data-date="760PA">Mamus Rolim is born in Tizin-Kol</div>
+             <div class="timeline-item" data-date="760PA">Mamus Rolim is born in Tizin-Kol;<br>Gisela II founds the Mirrful Academy</div>
 			 <div class="timeline-item" data-date="761PA">Plague and strife in the Empire of Naigan, the Imperial City of Kiamar seals itself away for a decade;<br>The 4th War of Baeling Succession ends in a white peace</div>
             <div class="timeline-item" data-date="762PA">2nd Battle of Danipol, <br>1st War of Elbae Aggression ends</div>
              <div class="timeline-item" data-date="763PA">Conclave of 763 under High-Bisop Manral I, Canonisation of Fredric and begin of the Gethric Pogroms;<br>Rivid Tepor publishes "Between Fang and Finger: My Journeys with the Ral"</div>
