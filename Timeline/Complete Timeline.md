@@ -716,15 +716,16 @@
             <div class="timeline-item" data-date="692PA">Ras Zawis III is killed by his own pet Glinsar Petro, <br>The Honoured Assembly elects Miskomir II of House Ralpia as King of Vihr, <br>Gallfever breaks out in Cevolia</div>
             <div class="timeline-item" data-date="693PA">Battle of Foarley</div>
             <div class="timeline-item" data-date="694PA">Battle of Hadley, <br>Siege of Dursan begins</div>
-            <div class="timeline-item" data-date="695PA">Fall of Dursan</div>  
+            <div class="timeline-item" data-date="695PA">Fall of Dursan;<br>Urien refugees are settled on the "King's Acres" in Gisvale</div>  
             <div class="timeline-item" data-date="696PA">Battle of Gobsfall Keep, Kifrir kills Tirbo, <br>Fall of West Urland is complete, <br>Ak-Saray is formed</div>
              <div class="timeline-item" data-date="698PA">Point Meso Bridge is finished at the Elbae-Hainach Border;<br>The Pillars of Myan become a royal institution of the Empire of Naigan</div>
-            <div class="timeline-item" data-date="699PA">Thalkil Twice-born is slain by the Locni Three</div>  
+            <div class="timeline-item" data-date="699PA">Thalkil Twice-born is slain by the Locni Three;<br>Gildher II unites the chanceries of Korsfall and Gisvale and grants Giselstatt the charter of its six fairs</div>  
             <div class="timeline-item" data-date="700PA">Death of Korgaz "the Blade of Noon";<br>The jarls of Briland swear to Sivdil the Tall of Baeling</div>
             <div class="timeline-item" data-date="701PA">Third Zuhuri Holy War begins;<br>The War of 688 ends with the conquest of Wynvale by Dirneux, the Margraviate of Wynvale is created</div>
             <div class="timeline-item" data-date="702PA">Ricter of Gelm is killed attempting to unleash an undeath plague upon the invading Hobgoblins</div>
             <div class="timeline-item" data-date="703PA">Splintering of Urland, Jorwyle of Gelm is crowned King in Gelmsburg by George the Brave and also claims the title of King of Urland, which no one acknowledges;<br>Various nobles in the Eld valley challenge him and Theara of Hornsley is crowned as "Counter" Queen of Eldmar following a brief skirmish</div>
-            <div class="timeline-item" data-date="705PA">With the help of Runsby, drow settle the caverns beneath western Itharia, founding the underland Nation of Kilvea;<br>The Ottian artificer Nink Vinali writes his treatise on the Floor of the world</div>
+             <div class="timeline-item" data-date="704PA">Gildher II founds the Royal Diplomatic Corps of Korsfall</div>
+			 <div class="timeline-item" data-date="705PA">With the help of Runsby, drow settle the caverns beneath western Itharia, founding the underland Nation of Kilvea;<br>The Ottian artificer Nink Vinali writes his treatise on the Floor of the world</div>
             <div class="timeline-item" data-date="706PA">Kaarmina brings the Mothers Word to her people;<br>Death of Gildher II in a hunting accident, his daughter Gisela II becomes Queen of Meadrath</div>
             <div class="timeline-item" data-date="707PA">Prince Arno di Battiva begins the great royal registrars making the goal of universal naming in di Loccas Image into real Battvian policy</div>
             <div class="timeline-item" data-date="709PA">Elven Colony of Almadin is granted formal autonomy, <br>Rise of the Tyrant Salvia in Firocco</div>
