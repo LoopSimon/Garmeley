@@ -1,3 +1,4 @@
+<p>2026-12-28T2038 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2037 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-28T2037 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
 <p>2026-12-28T2019 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
@@ -12,7 +13,6 @@
 <p>2026-12-28T2018 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
 <p>2026-12-28T2018 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-28T2018 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-28T2018 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2018 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
 <p>2026-12-28T2017 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
 <p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
