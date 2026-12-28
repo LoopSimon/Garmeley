@@ -46,6 +46,9 @@
 
 <p>His siblings served the Crown as well. Karl was sent to Giselstatt as royal governor of Gisvale, where he proved to be better liked than his brother. Sabina was married into the House du Jera of <a href="Dirneux" class="internal-link">Dirneux</a>, which renewed the old bond between the archduchy and the House von Kor. Gildher himself was torn between his two realms for as long as he reigned. At Korsfall he was reproached for every month he spent in the valley, whereas the lords of Gisvale complained that they hardly knew what their king looked like.</p>
 
+<p>In 676PA the realm grew without a single blow being struck. Duke Abelard I von Kran of <a href="Lesmere" class="internal-link">Lesmere</a>, whose house had taken the island of Mellruck from the Skori three years earlier, came to Korsfall in search of protection from their revenge and offered his fealty in return. Gildher accepted at once, as the Crown had no fleet worth the name on the eastern coast. The Duke insisted on swearing his oath to the Crown of Meadrath at Korsfall instead of at Giselstatt, because his family had been at odds with the lords of Gisvale for longer than anyone could remember. The king is said to have replied that he understood the Duke very well.</p>
+
+
 <h3>The Partition of 682PA</h3>
 
 <p>The lands of <a href="Medlan" class="internal-link">Medlan</a> had been administered by officers of the Crown ever since the Union. It was an expensive arrangement that satisfied nobody. The war had left the Highlands with ruined villages, broken bridges and roads that were hardly worth the name, and eighteen years later much of it had still not been repaired. The Houses von Praum and von Buhr meanwhile reminded the king at every opportunity that they had yet to be rewarded for turning against <a href="Ringil I" class="internal-link">Ringil "Longarm"</a>.</p>

@@ -700,7 +700,8 @@
 			<div class="timeline-item" data-date="673PA">Lesmere defeats the Skori garrison of Follborg and takes the island of Mellruck</div>
             <div class="timeline-item" data-date="674PA">Death of Gunther III, coronation of Gildher I as first King of Meadrath;<br>The Rodor Tonzuen goes on a killing spree in Rezizer</div>
             <div class="timeline-item" data-date="675PA">Pact of Hanley: Drow and Spurshey are permanently allied on the islands of Runsby and below;<br>Imperator Yoroy III founds the Penitent Ward;<br>The Runeblade Mercenary Company under Sivdil the Tall takes Alsebyn and Sallesand</div>
-            <div class="timeline-item" data-date="677PA">Avero of the Eightfolds finishes “De venenis eorumque remediis”</div>
+            <div class="timeline-item" data-date="676PA">Duke Abelard I von Kran swears fealty to Gildher I at Korsfall, Lesmere becomes a vassal of Meadrath</div>
+			<div class="timeline-item" data-date="677PA">Avero of the Eightfolds finishes “De venenis eorumque remediis”</div>
             <div class="timeline-item" data-date="678PA">Shroomfever breaks out in the Kortopis</div>
             <div class="timeline-item" data-date="679PA">The Battle at Zavix leads to the end of the battivan Conquest of Cevolia & Treaty of Ciravelli</div>
 			<div class="timeline-item" data-date="681PA">Death & Canonisation of Dorian the Kind;<br>Gyedo falls to the Empire of Naigan and is horrifically sacked, the Channeler Szuan dies during the storming of the city.</div>
