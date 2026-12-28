@@ -34,7 +34,7 @@
 
 <h2>Reign</h2>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Torvaldstatue.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="TorvaldStatue.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Torvald I, the first Lord of Korsfall, whose statue Gildher raised at Korsfall</i></small>
 </div>
 
@@ -56,7 +56,7 @@
 
 <h3>The Counts von Tassing</h3>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="vonTassing.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>_Hugo "the Younger" von Tassing_</i></small>
+<small><i>Hugo "the Younger" von Tassing</i></small>
 </div>
 
 <p>In the last two years of his life the melancholy of the king grew into breakdowns that kept him from his duties for weeks at a time. Euger carried on the business of the realm as best he could, but it was another man who had the ear of the king in these months. Count Hugo von Tassing, later known as "the Elder", held a county of lesser standing and had nothing to recommend him except that he agreed with every word Gildher said. This proved to be a surprisingly effective way to success. The Count made himself indispensable and soon called his young son of the same name to court, and both were showered with riches as well as positions.</p>
