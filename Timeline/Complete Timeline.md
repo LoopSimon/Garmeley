@@ -702,13 +702,13 @@
             <div class="timeline-item" data-date="678PA">Shroomfever breaks out in the Kortopis</div>
             <div class="timeline-item" data-date="679PA">The Battle at Zavix leads to the end of the battivan Conquest of Cevolia & Treaty of Ciravelli</div>
 			<div class="timeline-item" data-date="681PA">Death & Canonisation of Dorian the Kind;<br>Gyedo falls to the Empire of Naigan and is horrifically sacked, the Channeler Szuan dies during the storming of the city.</div>
-            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly created Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network<br>Sokol Venzur is born in Proske in south-central Nyrida</div>
-            <div class="timeline-item" data-date="683PA">End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights;<br>Gildher I of Meadrath and his Marshal Strong Gunnar fall to their deaths in the Trinwood, Gisela I becomes Queen of Meadrath and dies in childbirth seven months later, her brother Gildher II becomes King of Meadrath</div>
+            <div class="timeline-item" data-date="682PA">The Meadi Highlands are given to the newly created Dukes of Risfalt & Wargel following the Unification of Meadrath, Ginz is chartered as a free city;<br>The Castle von Tassing is raised with funds of the Meadi Crown;<br>Urgil Cave collapses following the Shroomfever, cutting the Tirbo Clan off from the Mitimgar cave network<br>Sokol Venzur is born in Proske in south-central Nyrida</div>
+            <div class="timeline-item" data-date="683PA"> Three Crowns Year in Meadrath as  Gildher I of Meadrath and his Marshal Strong Gunnar fall to their deaths in the Trinwood, Gisela I becomes Queen of Meadrath and dies of a sudden illness seven months later, her fourteen-year-old brother Gildher II becomes King of Meadrath under the regency of the Counts von Tassing; <br>End of the Vocas a Amurez, <br>Birth of Labella south of the Templi Heights</div>
             <div class="timeline-item" data-date="684PA">Baeling Resurgence, Sivdil the Tall of the Runeblade Mercenary Company claims the Baeling name and founds the Kingdom of Baeling;<br>Death of Liara I, the last Queen of Gisvale, at Giselstatt</div>
             <div class="timeline-item" data-date="685PA">Rise of Khan Jigallor in Nirydia</div>
             <div class="timeline-item" data-date="686PA">Establishment of the Gaal Empire on Ynkal;<br>The Usily Plot against Zawis III is uncovered, House Terjan is raised to the Vadcy of Opuzna;<br>1st War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="687PA">The first Great Tazamosch of Yokosch leads his people against Pravazik</div>
-            <div class="timeline-item" data-date="688PA">Skori Sailors first discover Aisligos</div>
+            <div class="timeline-item" data-date="688PA">Skori Sailors first discover Aisligos;<br>War of 688 breaks out between Dirneux and Lissean over the county of Wynvale</div>
              <div class="timeline-item" data-date="689PA">Tensions between the Paths grow within Riarang, the Empire begins to fully splinter from within</div>
             <div class="timeline-item" data-date="690PA">Hobgoblin Invasion of Urland begins, <br>Fall of Roygviil</div>
             <div class="timeline-item" data-date="691PA">Markur of the Many Eyes & Lyandra of Fairriver are
@@ -721,12 +721,11 @@
              <div class="timeline-item" data-date="698PA">Point Meso Bridge is finished at the Elbae-Hainach Border;<br>The Pillars of Myan become a royal institution of the Empire of Naigan</div>
             <div class="timeline-item" data-date="699PA">Thalkil Twice-born is slain by the Locni Three</div>  
             <div class="timeline-item" data-date="700PA">Death of Korgaz "the Blade of Noon";<br>The jarls of Briland swear to Sivdil the Tall of Baeling</div>
-            <div class="timeline-item" data-date="701PA">Third Zuhuri Holy War begins</div>
+            <div class="timeline-item" data-date="701PA">Third Zuhuri Holy War begins;<br>The War of 688 ends with the conquest of Wynvale by Dirneux, the Margraviate of Wynvale is created</div>
             <div class="timeline-item" data-date="702PA">Ricter of Gelm is killed attempting to unleash an undeath plague upon the invading Hobgoblins</div>
             <div class="timeline-item" data-date="703PA">Splintering of Urland, Jorwyle of Gelm is crowned King in Gelmsburg by George the Brave and also claims the title of King of Urland, which no one acknowledges;<br>Various nobles in the Eld valley challenge him and Theara of Hornsley is crowned as "Counter" Queen of Eldmar following a brief skirmish</div>
-            <div class="timeline-item" data-date="704PA">Rise of Gisela II in Meadrath</div>
             <div class="timeline-item" data-date="705PA">With the help of Runsby, drow settle the caverns beneath western Itharia, founding the underland Nation of Kilvea;<br>The Ottian artificer Nink Vinali writes his treatise on the Floor of the world</div>
-            <div class="timeline-item" data-date="706PA">Kaarmina brings the Mothers Word to her people</div>
+            <div class="timeline-item" data-date="706PA">Kaarmina brings the Mothers Word to her people;<br>Death of Gildher II in a hunting accident, his daughter Gisela II becomes Queen of Meadrath</div>
             <div class="timeline-item" data-date="707PA">Prince Arno di Battiva begins the great royal registrars making the goal of universal naming in di Loccas Image into real Battvian policy</div>
             <div class="timeline-item" data-date="709PA">Elven Colony of Almadin is granted formal autonomy, <br>Rise of the Tyrant Salvia in Firocco</div>
             <div class="timeline-item" data-date="710PA">The 4000 Faithful settle Zmalig</div>
@@ -826,7 +825,7 @@
             <div class="timeline-item" data-date="821PA">Freelands are recognized at Korsfall in the Charter of 821, amid a civil war between pro Meadi and pro Cimfon communities</div>
             <div class="timeline-item" data-date="822PA">Majir raises its first Parabol Domes;<br>Death of Ras Viago VII of Vihr, his brother Vormil II "Axebreaker" becomes Ras</div>
             <div class="timeline-item" data-date="824PA">Meadi-Othiri War Begins;<br> Battle of Skyroar</div>
-            <div class="timeline-item" data-date="825PA">Battle of Arvale</div>
+            <div class="timeline-item" data-date="825PA">Battle of Arvale;<br>Battle of Touwyn</div>
              <div class="timeline-item" data-date="826PA">Battle of Red Oak, Prince Giselher is left crippled;<br>Floating ore carts of deepforged silver run in the Inos Mines</div>
             <div class="timeline-item" data-date="827PA">Meadi-Othiri War Ends</div>
             <div class="timeline-item" data-date="828PA">Brothers War begins in Vihr and Nostroya, and the Vihri fleet under Gri Mezekil zi Brov takes Fidograd</div>
