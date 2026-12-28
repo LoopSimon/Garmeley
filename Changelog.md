@@ -1,3 +1,4 @@
+<p>2026-12-29T0027 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-29T0026 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-28T2324 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2324 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
@@ -9,7 +10,6 @@
 <p>2026-12-28T2320 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2026-12-28T2320 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-28T2320 · <a href="Weisch" class="internal-link">Weisch</a></p>
-<p>2026-12-28T2319 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2211 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-28T2210 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
 <p>2026-12-28T2209 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
