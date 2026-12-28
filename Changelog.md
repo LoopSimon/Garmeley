@@ -1,3 +1,5 @@
+<p>2026-12-28T2126 · <a href="Ravland" class="internal-link">Ravland</a></p>
+<p>2026-12-28T2125 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-28T2125 · <a href="Cernela nu Bas" class="internal-link">Cernela nu Bas</a></p>
 <p>2026-12-28T2125 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2124 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
@@ -45,8 +47,6 @@
 <p>2026-12-27T1753 · <a href="Revelle" class="internal-link">Revelle</a></p>
 <p>2026-12-27T1753 · <a href="Korwyn" class="internal-link">Korwyn</a></p>
 <p>2026-12-27T1753 · <a href="Droil" class="internal-link">Droil</a></p>
-<p>2026-12-27T1752 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
-<p>2026-12-27T1752 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-27T1752 · <a href="Sertova" class="internal-link">Sertova</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
