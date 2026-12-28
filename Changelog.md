@@ -1,10 +1,10 @@
+<p>2026-12-28T2340 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-28T2324 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2324 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
 <p>2026-12-28T2323 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-28T2323 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
 <p>2026-12-28T2323 · <a href="Praum Affair" class="internal-link">Praum Affair</a></p>
 <p>2026-12-28T2322 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
-<p>2026-12-28T2322 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-28T2320 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-28T2320 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2026-12-28T2320 · <a href="Wargel" class="internal-link">Wargel</a></p>
