@@ -1,3 +1,4 @@
+<p>2026-12-28T2051 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
 <p>2026-12-28T2043 · <a href="Manymirrors" class="internal-link">Manymirrors</a></p>
 <p>2026-12-28T2040 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2039 · <a href="Meadland" class="internal-link">Meadland</a></p>
@@ -18,7 +19,6 @@
 <p>2026-12-28T2018 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
 <p>2026-12-28T2018 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-28T2018 · <a href="Giselstatt" class="internal-link">Giselstatt</a></p>
-<p>2026-12-28T2017 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
 <p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
 <p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
 <p>2026-12-27T1914 · <a href="Ballina" class="internal-link">Ballina</a></p>
