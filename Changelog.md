@@ -1,3 +1,7 @@
+<p>2026-12-29T0227 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-29T0227 · <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a></p>
+<p>2026-12-29T0226 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
+<p>2026-12-29T0226 · <a href="Liara von Kor" class="internal-link">Liara von Kor</a></p>
 <p>2026-12-29T0209 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-29T0208 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-29T0208 · <a href="Benedict Dilas" class="internal-link">Benedict Dilas</a></p>
@@ -10,10 +14,7 @@
 <p>2026-12-29T0207 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-29T0206 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-29T0206 · <a href="Weisch" class="internal-link">Weisch</a></p>
-<p>2026-12-29T0205 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
-<p>2026-12-29T0202 · <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a></p>
 <p>2026-12-29T0202 · <a href="Praum Affair" class="internal-link">Praum Affair</a></p>
-<p>2026-12-29T0201 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-29T0028 · <a href="Urien Gryphon" class="internal-link">Urien Gryphon</a></p>
 <p>2026-12-29T0028 · <a href="Treaty of Uhl" class="internal-link">Treaty of Uhl</a></p>
 <p>2026-12-28T2324 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Yl-Lhatsi" class="internal-link">Yl-Lhatsi</a></p>
 <p>2026-12-11T1847 · <a href="Rha-Gis" class="internal-link">Rha-Gis</a></p>
 <p>2026-12-11T1847 · <a href="Paqor" class="internal-link">Paqor</a></p>
-<p>2026-12-11T1847 · <a href="Kareli Hierarchy" class="internal-link">Kareli Hierarchy</a></p>
