@@ -25,6 +25,10 @@
     <div class="wiki-row">
         <strong>Allegiance</strong>
         <span><a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></span>
+ </div>
+ <div class="wiki-row">
+ <strong>Mentor</strong>
+ <span>Irina von Kirl</span>
     </div>
     <hr class="wiki-hr">
 	<img src="Samson.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 

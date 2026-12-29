@@ -49,6 +49,7 @@
 <h2>People of Interest</h2>
 <p>Pater Lucien Cybel, Großmeister of the Iron Tower<br>
 Merten and Fianna, defenders of Trinfurt Cathedral and joint first Großmeisters of the order<br>
+Irina von Kirl, senior member of the order and mentor of the Dilas siblings, descendant of the <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a><br>
 <a href="Samson Dilas" class="internal-link">Samson Dilas</a>, Senior Knight-Errant of the Iron Tower<br>
 <a href="Benedict Dilas" class="internal-link">Benedict Dilas</a>, Knight-Errant of the Iron Tower<br>
 Hildegard von Giswald, Knight-Errant of the Iron Tower<br>

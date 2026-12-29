@@ -1,3 +1,15 @@
+<p>2026-12-29T0209 · <a href="Wargel" class="internal-link">Wargel</a></p>
+<p>2026-12-29T0208 · <a href="Meadland" class="internal-link">Meadland</a></p>
+<p>2026-12-29T0208 · <a href="Benedict Dilas" class="internal-link">Benedict Dilas</a></p>
+<p>2026-12-29T0208 · <a href="Samson Dilas" class="internal-link">Samson Dilas</a></p>
+<p>2026-12-29T0208 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
+<p>2026-12-29T0207 · <a href="Avero" class="internal-link">Avero</a></p>
+<p>2026-12-29T0207 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
+<p>2026-12-29T0207 · <a href="Trinwood" class="internal-link">Trinwood</a></p>
+<p>2026-12-29T0207 · <a href="Lissean" class="internal-link">Lissean</a></p>
+<p>2026-12-29T0207 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
+<p>2026-12-29T0206 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
+<p>2026-12-29T0206 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2026-12-29T0205 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-29T0202 · <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a></p>
 <p>2026-12-29T0202 · <a href="Praum Affair" class="internal-link">Praum Affair</a></p>
@@ -11,13 +23,10 @@
 <p>2026-12-28T2322 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-28T2320 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-28T2320 · <a href="Ott" class="internal-link">Ott</a></p>
-<p>2026-12-28T2320 · <a href="Wargel" class="internal-link">Wargel</a></p>
-<p>2026-12-28T2320 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2026-12-28T2211 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-28T2210 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
 <p>2026-12-28T2209 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-28T2209 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
-<p>2026-12-28T2209 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-28T2209 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
 <p>2026-12-28T2157 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
 <p>2026-12-28T2157 · <a href="Sanbur" class="internal-link">Sanbur</a></p>
@@ -27,10 +36,8 @@
 <p>2026-12-28T2126 · <a href="Ravland" class="internal-link">Ravland</a></p>
 <p>2026-12-28T2125 · <a href="Erlmondy" class="internal-link">Erlmondy</a></p>
 <p>2026-12-28T2125 · <a href="Cernela nu Bas" class="internal-link">Cernela nu Bas</a></p>
-<p>2026-12-28T2124 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-28T2110 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
 <p>2026-12-28T2043 · <a href="Manymirrors" class="internal-link">Manymirrors</a></p>
-<p>2026-12-28T2039 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2026-12-28T2039 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-28T2019 · <a href="Candle Oath" class="internal-link">Candle Oath</a></p>
 <p>2026-12-28T2018 · <a href="Visia" class="internal-link">Visia</a></p>
@@ -40,7 +47,6 @@
 <p>2026-12-28T2018 · <a href="Revelle" class="internal-link">Revelle</a></p>
 <p>2026-12-28T2018 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2026-12-28T2018 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
-<p>2026-12-28T2018 · <a href="Lissean" class="internal-link">Lissean</a></p>
 <p>2026-12-28T2018 · <a href="Iles-Bil" class="internal-link">Iles-Bil</a></p>
 <p>2026-12-28T2018 · <a href="Halfling" class="internal-link">Halfling</a></p>
 <p>2026-12-28T2018 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
@@ -64,7 +70,6 @@
 <p>2026-12-27T1753 · <a href="Droil" class="internal-link">Droil</a></p>
 <p>2026-12-27T1415 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-27T1415 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
-<p>2026-12-27T1415 · <a href="Trinwood" class="internal-link">Trinwood</a></p>
 <p>2026-12-27T1415 · <a href="Ginz" class="internal-link">Ginz</a></p>
 <p>2026-12-27T1415 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>2026-12-27T1415 · <a href="Medlan" class="internal-link">Medlan</a></p>
@@ -100,7 +105,6 @@
 <p>2026-12-23T1544 · <a href="Gnome" class="internal-link">Gnome</a></p>
 <p>2026-12-23T1544 · <a href="Muxul" class="internal-link">Muxul</a></p>
 <p>2026-12-23T1544 · <a href="Ogre" class="internal-link">Ogre</a></p>
-<p>2026-12-23T1542 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
 <p>2026-12-23T1541 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-23T1441 · <a href="Gernot I" class="internal-link">Gernot I</a></p>
 <p>2026-12-23T1440 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
@@ -147,9 +151,6 @@
 <p>2026-12-16T2013 · <a href="Porto Casimiro" class="internal-link">Porto Casimiro</a></p>
 <p>2026-12-16T2012 · <a href="Valenty Sykes" class="internal-link">Valenty Sykes</a></p>
 <p>2026-12-16T2011 · <a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a></p>
-<p>2026-12-16T1403 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
-<p>2026-12-16T1356 · <a href="Samson Dilas" class="internal-link">Samson Dilas</a></p>
-<p>2026-12-16T1355 · <a href="Benedict Dilas" class="internal-link">Benedict Dilas</a></p>
 <p>2026-12-16T1311 · <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a></p>
 <p>2026-12-16T1310 · <a href="Elbae" class="internal-link">Elbae</a></p>
 <p>2026-12-16T1310 · <a href="Ikara" class="internal-link">Ikara</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Rha-Gis" class="internal-link">Rha-Gis</a></p>
 <p>2026-12-11T1847 · <a href="Paqor" class="internal-link">Paqor</a></p>
 <p>2026-12-11T1847 · <a href="Kareli Hierarchy" class="internal-link">Kareli Hierarchy</a></p>
-<p>2026-12-11T1847 · <a href="Majir" class="internal-link">Majir</a></p>

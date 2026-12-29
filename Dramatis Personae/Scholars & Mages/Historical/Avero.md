@@ -43,7 +43,7 @@
     </div>
     <div class="wiki-row">
         <strong>Known Students</strong>
-        <span>Erasmus of Pilg</span>
+        <span><a href="Heroes of the Trinwood" class="internal-link">Erasmus of Pilg</a></span>
     </div>
         <div class="wiki-row">
         <strong>Allegiance</strong>
