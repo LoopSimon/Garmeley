@@ -23,7 +23,7 @@
 <p>In the south the kings of Aaland never gave up their claim to Dellweid, which the von Kran of <a href="Lesmere" class="internal-link">Lesmere</a> had taken in 591PA. The two realms fought over the Weadi Wetlands for a generation, until the defeats at Merl in 625PA and at Guldam in 638PA broke what strength the kingdom had left.</p>
 
 
-<p>The kingdom was never conquered. Around 640PA the House of Snöskägg died out and nobody took the trouble to claim its crown, at a time when the Skori under Haddr the Great were about to proclaim the <a href="Great Kingdom of Skorland" class="internal-link">Great Kingdom of Skorland</a> across the strait. The cities went on as they had before.</p>
+<p>The kingdom was never conquered. Around 640PA the House of Snöskägg died out and nobody took the trouble to claim its crown, at a time when the Skori under Haddr the Great were about to proclaim the <a href="Great Kingdom of Skorland" class="internal-link">Great Kingdom of Skorland</a> across the strait. The cities went on as they had before, although counts and barons of the old nobility soon returned to the larger ones and ruled them together with the burgher councils.</p>
 
 <h2>Legacy</h2>
 
