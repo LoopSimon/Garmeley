@@ -1,9 +1,9 @@
+<p>2026-12-29T0205 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-29T0202 · <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a></p>
 <p>2026-12-29T0202 · <a href="Praum Affair" class="internal-link">Praum Affair</a></p>
 <p>2026-12-29T0201 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
 <p>2026-12-29T0028 · <a href="Urien Gryphon" class="internal-link">Urien Gryphon</a></p>
 <p>2026-12-29T0028 · <a href="Treaty of Uhl" class="internal-link">Treaty of Uhl</a></p>
-<p>2026-12-29T0027 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-28T2324 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-28T2324 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
 <p>2026-12-28T2323 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
