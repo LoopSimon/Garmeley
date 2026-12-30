@@ -20,7 +20,7 @@
 
 <p>In 375PA Korsfall went to war with the Kingdom of Rulais over the inheritance of the Count du Garam. Dagrin rode with Konrad, and in 378PA the prince fell before Garam. Dagrin was not able to save him, a failure he is said to have carried for the rest of his life. After Konrad's death he took command of the war in the prince's place.</p>
 
-<p>In 381PA the lords of Bahr opened the road of the Lind to Korsfall, and Dagrin led the army along it into the Drakeshills. The war was decided at the Feast of Dragons in the Latwater Gorge of the River Lat, near the modern town of Latbrick. Dagrin is said to have slain a mountain of men that day with Ecksgram, among them King Lerran du Argon. Over the field he proclaimed "As brother has slain brother here, we have made a final feast for Dragons", and the battle has borne the name ever since. Rulais did not survive its king, and its lands became the Duchy of <a href="Dirneux" class="internal-link">Dirneux</a> under Thierry du Jera.</p>
+<p>In 381PA the lords of Bahr opened the road of the Lind to Korsfall, and Dagrin led the army along it into the Drakeshills. The war was decided at the Feast of Dragons in the Latwater Gorge of the River Lat, near the modern town of Larbrick. Dagrin is said to have slain a mountain of men that day with Ecksgram, among them King Lerran du Argon. Over the field he proclaimed "As brother has slain brother here, we have made a final feast for Dragons", and the battle has borne the name ever since. Rulais did not survive its king, and its lands became the Duchy of <a href="Dirneux" class="internal-link">Dirneux</a> under Thierry du Jera.</p>
 
 <h2>Regent of Korsfall</h2>
 
