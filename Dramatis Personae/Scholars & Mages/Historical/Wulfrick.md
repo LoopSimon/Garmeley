@@ -42,7 +42,7 @@
     </div>
     <div class="wiki-row">
         <strong>Known Students</strong>
-        <span>Sabina Pila,<br> Ehakar of Ott,<br>Aleph Kalkstein</span>
+        <span>Sabina Pila,<br> Ehakar of Ott,<br><a href="Aleph Kalkstein" class="internal-link">Aleph Kalkstein</a></span>
     </div>
     <hr class="wiki-hr">
     <img src="scholar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
