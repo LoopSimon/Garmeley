@@ -94,7 +94,7 @@
 <p>Gisela I von Kor, 683PA </p>
 <p><a href="Gildher II" class="internal-link">Gildher II "the Peaceful" von Kor</a>, 683PA - 706PA</p>
 <p><a href="Gisela II" class="internal-link">Gisela II "the Good" von Kor</a>, 706PA - 772PA</p>
-<p>Margaret I von Kor, 772PA - 779PA</p>
+<p><a href="Margaret I" class="internal-link">Margaret I von Kor</a>, 772PA - 779PA</p>
 <p>Gildher III von Kor, 779PA - 801PA</p>
 <p>Arngil I "the Judge" von Kor, 801PA - 820PA</p>
 <p>Margaret II von Kor, 820PA - 829PA</p>
@@ -105,7 +105,7 @@
 <p><a href="Gisela IV" class="internal-link">Gisela IV von Kor</a>, 910PA - current</p>
 
 <p><i>Liara I married Gunther III at Korsfall in 646PA. The union of Korsfall and Gisvale was proclaimed on the eve of Fall in 664PA, when the two were crowned together at Giselstatt, and they ruled the united realms together until Gunther died in 674PA and their firstborn son Gildher I, born in 647PA, was crowned King of Meadrath. The crown passes to the eldest child regardless of sex. Margaret II was followed in 829PA by her younger brother Giselher I, who had fought the Meadi Othiri War of 824PA to 827PA as Prince Giselher. Arngil II was married to Antonia von Kran, the daughter of the Duke of <a href="Lesmere" class="internal-link">Lesmere</a>, where he was more beloved than anywhere else in the realm. The <a href="Royal Congress" class="internal-link">Royal Congress</a> was founded under Gisela III in 898PA.</i></p>
-<p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver. Gisela I "the Queen without a Face" died of a sudden illness in 683PA after only seven months on the throne. The year is known as the "Three Crowns Year", since three monarchs ruled the realm in the course of it. Her brother Gildher II "the Peaceful" was crowned at fourteen under the regency of the Counts von Tassing, who were overthrown after the Winter Council of 684PA.He kept the Crown out of every foreign war. His daughter Gisela II "the Good" ruled for sixty-six years, the longest reign of a mortal in ilrakhi human history, and her time on the throne is known as the Giselan Age.</i></p>
+<p><i>Gildher I "Springbringer" was named for the spring that followed the long winter of wars. Arngil I "the Judge" was a strict lawgiver. Gisela I "the Queen without a Face" died of a sudden illness in 683PA after only seven months on the throne. The year is known as the "Three Crowns Year", since three monarchs ruled the realm in the course of it. Her brother Gildher II "the Peaceful" was crowned at fourteen under the regency of the Counts von Tassing, who were overthrown after the Winter Council of 684PA.He kept the Crown out of every foreign war. His daughter Gisela II "the Good" ruled for sixty-six years, the longest reign of a mortal in ilrakhi human history, and her time on the throne is known as the Giselan Age. Her daughter Margaret I broke the Sidgel Rebellion of 775PA, the last great rising of the old Gethric rite in Meadland.</i></p>
 <h3>Rulers of Weadland, from the first Highlord to the Baeling Conquest.</h3>
 <small>296PA - 549PA</small>
 <p><a href="Pieter the Rich" class="internal-link">Pieter "the Rich" van Raal</a>, Highlord, 296PA - 318PA</p>

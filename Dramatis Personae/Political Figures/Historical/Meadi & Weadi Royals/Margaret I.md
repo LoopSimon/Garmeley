@@ -89,8 +89,8 @@
 
 <h3>Lazy Rodrick</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="FasimirsBridge.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Wormill, from which Duke Rodrick rode out against Sidgel and to which he soon returned</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Sidgelduel.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The Candle Oath Duel at Sidgel</i></small>
 </div>
 
 <p>The rebels stood on the lands of the Duchy of <a href="Wargel" class="internal-link">Wargel</a>, and it fell to its Duke, Rodrick von Buhr, to put them down. The Duke was unsure of what to do and took his time to find out. Almost a month passed before he rode out from <a href="Wormill" class="internal-link">Wormill</a>, by which time the Gethrics had assembled behind the walls of Sidgel and prepared themselves well. "Lazy Rodrick", as he has been called ever since, halted before the gates, where he demanded the dispersal of all armed men and the expulsion of every traitorous bishop. He met with neither respect nor an answer. Instead Count Julian challenged him to personal combat in the rite of the <a href="Candle Oath" class="internal-link">Candle Oath</a>.</p>

@@ -16,7 +16,7 @@
  </div>
  <div class="wiki-row">
  <strong>Successor</strong>
- <span>Margaret I</span>
+ <span><a href="Margaret I" class="internal-link">Margaret I</a></span>
  </div>
  <div class="wiki-row">
  <strong>Culture</strong>
@@ -41,7 +41,7 @@
  </div>
  <div class="wiki-row">
  <strong>Issue</strong>
- <span>Margaret Rianna von Kor,<br><a href="Liara von Kor" class="internal-link">Liara von Kor</a></span>
+ <span><a href="Margaret I" class="internal-link">Margaret Rianna von Kor</a>,<br><a href="Liara von Kor" class="internal-link">Liara von Kor</a></span>
  </div>
  <div class="wiki-row">
  <strong>Dynasty</strong>
@@ -259,7 +259,7 @@
 
 <p>In the last years of her life the Queen began to share the burden of government, at least to some extent. Princess Margaret presided over the High Council in her place from the late 760s, received the envoys and travelled the realm in her name, while Gisela, whose hearing had begun to fail before her memory did, confined herself to reading everything that was put before her daughter. The royal seal remained in her own desk. Margaret, a grandmother by then, is said to have asked for it only once.</p>
 
-<p>Gisela II died at Korsfall in 772PA, of old age, at eighty-four. She had outlived her mother, her brother, her husband and every lord who had gathered at Dellweid, and she was buried in the city in which she had been born. Liara did not come to the funeral. A single candle arrived from Rahn without a letter, which Margaret had placed on the tomb, and while some at court took it for forgiveness, those who knew the princess better took it for a reproach. The crown passed to her daughter Margaret I, who was fifty-eight years old and had waited longer for it than most monarchs rule. Margaret reigned for only seven years, and the war between her twin sons Gildher and Kilean that followed her death showed how much of the peace of the Giselan Age had depended on Gisela alone.</p>
+<p>Gisela II died at Korsfall in 772PA, of old age, at eighty-four. She had outlived her mother, her brother, her husband and every lord who had gathered at Dellweid, and she was buried in the city in which she had been born. Liara did not come to the funeral. A single candle arrived from Rahn without a letter, which Margaret had placed on the tomb, and while some at court took it for forgiveness, those who knew the princess better took it for a reproach. The crown passed to her daughter <a href="Margaret I" class="internal-link">Margaret I</a>, whowas fifty-eight years old and had waited longer for it than most monarchs rule. Margaret reigned for only seven years, and the war between her twin sons Gildher and Kilean that followed her death showed how much of the peace of the Giselan Age had depended on Gisela alone.</p>
 
 <p>Her reign is remembered as the Giselan Age, the time in which Meadrath grew from a union of quarrelling vassals into one of the premier powers of the Old World. The courts of appeal, the bailiffs, the unified laws, the vassal contracts of the Grand Affirmation and the Landgraviate of Weisch all outlived her, as did the Trinicist church that she had sheltered at Trinfurt. Later monarchs were measured against her as a matter of course, and few of them enjoyed the comparison.</p>
 
