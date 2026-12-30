@@ -76,7 +76,7 @@
 <small><i>Queen Gisela II of Meadrath in her last years</i></small>
 </div>
 
-<p>Queen Gisela is said to have been pleased with the news, and after her death in 772PA her daughter Margaret I treated the League with the same goodwill. The Council of Cities met at Schipwig, for no better reason than that van Willte had offered to pay for a hall. The Great Hall of Equals was built round, so that no city would have to sit below another. Its floor bears a great rose, and it was finished just in time for the first quarrel over the seats.</p>
+<p>Queen Gisela is said to have been pleased with the news, and after her death in 772PA her daughter <a href="Margaret I" class="internal-link">Margaret I</a> treated the League with the same goodwill. The Council of Cities met at Schipwig, for no better reason than that van Willte had offered to pay for a hall. The Great Hall of Equals was built round, so that no city would have to sit below another. Its floor bears a great rose, and it was finished just in time for the first quarrel over the seats.</p>
 
 <p>The League soon grew, almost entirely by peaceful and diplomatic means, and in 778PA Fostwen became its first new member. As the founders were not prepared to be outvoted by a river town, it was given a lesser seat, as was every city that joined after it. <a href="Sanbur" class="internal-link">Sanbur</a> was invited in the same year, but it refused and received a charter as a free city from Margaret I. Lotsprings joined soon afterwards. Grisden came late and with little enthusiasm. It had been the last seat of the kings and had stayed away from Blijgrat in the hope of becoming one again, and its envoys have complained about their lesser seat ever since they took it.</p>
 
