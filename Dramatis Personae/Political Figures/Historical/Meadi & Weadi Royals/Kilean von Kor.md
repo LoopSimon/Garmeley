@@ -56,7 +56,7 @@
  <span><a href="Meadrath" class="internal-link">Meadrath</a>, <a href="Gisvale" class="internal-link">Gisvale</a></span>
  </div>
  <hr class="wiki-hr">
- <img src="Kilean.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+ <img src="Kileanunmasked.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
 <p>Kilean von Kor (738PA to 804PA) was a Meadi prince, the younger twin brother of King Gildher III of <a href="Meadrath" class="internal-link">Meadrath</a> and the first Archduke of <a href="Gisvale" class="internal-link">Gisvale</a>. As the envoy of the Crown at <a href="Giselstatt" class="internal-link">Giselstatt</a> he became the most popular nobleman of his generation, and in 764PA he saved the city of <a href="Zeeport" class="internal-link">Zeeport</a> from the Skori with a force that nobody had expected to win. After the death of his mother <a href="Margaret I" class="internal-link">Margaret I</a> he claimed the throne for himself and led nearly half of the realm in the <a href="Twins War" class="internal-link">Twins War</a> of 780PA to 786PA, the bloodiest conflict among the Meadi since the <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a>. He lost his firstborn son at Leis, laid down his claim and helped his brother to save the Kingdom that he had nearly broken. The House von Mart, which rules Gisvale to this day, descends from him.</p>
