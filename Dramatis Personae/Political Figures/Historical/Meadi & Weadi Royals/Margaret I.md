@@ -12,7 +12,7 @@
  </div>
  <div class="wiki-row">
  <strong>Successor</strong>
- <span>Gildher III</span>
+<span><a href="Gildher III" class="internal-link">Gildher III</a></span>
  </div>
  <div class="wiki-row">
  <strong>Culture</strong>

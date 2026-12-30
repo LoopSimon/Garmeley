@@ -1,4 +1,4 @@
-%% [[Meadrath]] [[Weisch]] [[Gisela II]] [[Margaret I]] [[Twins War]] [[Kilean von Kor]] [[Trinicism]] [[Order of the Iron Tower]] [[The Great Schism]] %%
+%% [[Meadrath]] [[Weisch]] [[Gisela II]] [[Margaret I]] [[Twins War]] [[Kilean von Kor]]  [[The Great Schism]] %%
 
 <div class="wiki-infobox">
  <h4 class="wiki-header">Fredrick Seeber</h4>
@@ -29,7 +29,7 @@
  </div>
  <div class="wiki-row">
  <strong>Known Pupils</strong>
- <span>Gildher III,<br><a href="Kilean von Kor" class="internal-link">Kilean von Kor</a></span>
+ <span><a href="Gildher III" class="internal-link">Gildher III</a>,<br><a href="Kilean von Kor" class="internal-link">Kilean von Kor</a></span>
  </div>
  <div class="wiki-row">
  <strong>Religion</strong>

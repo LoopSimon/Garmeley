@@ -95,7 +95,7 @@
 <p><a href="Gildher II" class="internal-link">Gildher II "the Peaceful" von Kor</a>, 683PA - 706PA</p>
 <p><a href="Gisela II" class="internal-link">Gisela II "the Good" von Kor</a>, 706PA - 772PA</p>
 <p><a href="Margaret I" class="internal-link">Margaret I von Kor</a>, 772PA - 779PA</p>
-<p>Gildher III von Kor, 779PA - 801PA</p>
+<p><a href="Gildher III" class="internal-link">Gildher III "the Prudent" von Kor</a>, 779PA - 801PA</p>
 <p>Arngil I "the Judge" von Kor, 801PA - 820PA</p>
 <p>Margaret II von Kor, 820PA - 829PA</p>
 <p>Giselher I von Kor, 829PA - 841PA</p>
