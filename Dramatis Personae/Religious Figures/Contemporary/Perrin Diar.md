@@ -1,5 +1,6 @@
 %%
 [[Diarism]]
+[[Ballina]]
 [[Lissvalley]]
 [[Meadi]]
 [[Jera]]
@@ -28,11 +29,11 @@
     </div>
     <div class="wiki-row">
         <strong>Allegiance</strong>
-        <span>Diarist Movement</a>
+        <span>Diarist Movement</span>
     </div>
     <hr class="wiki-hr">
 	<img src="Diar.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
 </div>
-<p>Perrin Diar, born Perrin Ulrink, is a meadi theologian and leader of the reformist Diarist Movement. Following his infamous address at Jera, where he pontificated at the University about the nature of divinity and worship, the religious movement based on his teachings was born and he soon adopted the nickname Diar, in the old locni tongue meaning "servant of truth", wich in turn would become the origin for his movement being called "Diarism".</p>
-<p>In 912PA, Diar was almost killed after being ambushed by a a group of armed assassins, reportedly knights on horseback, in the village of Rubak, southern Cimfon. The assailants called him a "Stain on the Creators Visage", and attempted to imprison and later burn alive. While Diar was able to be secured and brought into safety by his followers, this spelled a turning point in the reactions to his previously largely fringe movement. He had accrued a massive following in various feudal dominions on both sides of the Ardfall Pass and many had come to hate him for plenty of reasons, not the least the more progressive views he had on the relationship between lord and serf as well as once ties to earthly wealth. It was this that led Treffyn Effel, the Lord of the great City of Ballina, to invite him and offer his protection and guardianship in the same year. Today Diar still stays as a guest in the Halls of Castle Ballina and the city has become the unofficial centre of the religious movement he founded.</p>
+<p>Perrin Diar, born Perrin Ulrink, is a meadi theologian and leader of the reformist Diarist Movement. Following his infamous address at Jera, where he pontificated at the University about the nature of divinity and worship, the religious movement based on his teachings was born and he soon adopted the nickname Diar, in the old locni tongue meaning "servant of truth", which in turn would become the origin for his movement being called "Diarism".</p>
+<p>In 912PA, Diar was almost killed after being ambushed by a group of armed assassins, reportedly knights on horseback, in the village of Rubak, southern Cimfon. The assailants called him a "Stain on the Creator's Visage", and attempted to imprison him and later burn him alive. While Diar was able to be secured and brought into safety by his followers, this spelled a turning point in the reactions to his previously largely fringe movement. He had accrued a massive following in various feudal dominions on both sides of the Arvale Pass and many had come to hate him for plenty of reasons, not the least the more progressive views he had on the relationship between lord and serf as well as one's ties to earthly wealth. It was this that led Treffyn Effel, the Kyan of the great City of <a href="Ballina" class="internal-link">Ballina</a>, to invite him and offer his protection and guardianship in the same year. Today Diar still stays as a guest in the Halls of Castle Ballina and the city has become the unofficial centre of the religious movement he founded.</p>
