@@ -1,4 +1,4 @@
-%% REWORK: revisit this page once the Twins War (780PA to 786PA) has been written in the next tome, above all the section The Twins War and Death. %%
+
 %% [[Gisela II]] [[Meadrath]] [[The Great Schism]] [[Gethricism]] [[Gethric Pogroms]] [[Heroes of the Trinwood]] %%
 
 <div class="wiki-infobox">
@@ -45,7 +45,7 @@
 
 </div>
 
-<p>Liara von Kor (717PA to 783PA), called "the Candle Princess", was a princess of <a href="Meadrath" class="internal-link">Meadrath</a> and the younger daughter of Queen <a href="Gisela II" class="internal-link">Gisela II</a> and Count Alberic von Lot. She was known for her deep Gethric faith, turned down every marriage and office that was offered to her and broke with her mother over the <a href="The Great Schism" class="internal-link">Great Schism</a> of 764PA. The last nineteen years of her life she spent in a small house at Rahn, where she died in 783PA while nursing the wounded of the Twins War. Her story is deeply tied to the religious history of Meadland and the Gethric Faith as a whole during the later 8th century.</p>
+<p>Liara von Kor (717PA to 783PA), called "the Candle Princess", was a princess of <a href="Meadrath" class="internal-link">Meadrath</a> and the younger daughter of Queen <a href="Gisela II" class="internal-link">Gisela II</a> and Count Alberic von Lot. She was known for her deep Gethric faith, turned down every marriage and office that was offered to her and broke with her mother over the <a href="The Great Schism" class="internal-link">Great Schism</a> of 764PA. The last nineteen years of her life she spent in a small house at Rahn, where she died in 783PA while nursing the wounded of the <a href="Twins War" class="internal-link">Twins War</a>. Her story is deeply tied to the religious history of Meadland and the Gethric Faith as a whole during the later 8th century.</p>
 
 <h2>Early Life</h2>
 
