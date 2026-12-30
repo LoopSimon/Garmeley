@@ -30,6 +30,10 @@
  <strong>Mentor</strong>
  <span>Irina von Kirl</span>
     </div>
+    <div class="wiki-row">
+        <strong>Relics</strong>
+        <span><a href="Plate of Muxul" class="internal-link">Plate of Muxul</a></span>
+    </div>
     <hr class="wiki-hr">
 	<img src="Samson.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;"> 
 
