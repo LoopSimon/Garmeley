@@ -27,7 +27,7 @@
         <span><a href="Margaret I" class="internal-link">Margaret I</a>,<br><a href="Kilean von Kor" class="internal-link">Kilean von Kor</a>,<br>the House von Mart,<br>Irina von Kirl</span>
     </div>
     <hr class="wiki-hr">
-    <img src="Kilean.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+    <img src="MuxulPlate.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 
 </div>
 <p>The Plate of Muxul is an enchanted suit of plate armour that was made by the gnomes of <a href="Ott" class="internal-link">Ott</a> and named after the temple of the <a href="Muxul" class="internal-link">Muxul</a>, in whose halls <a href="Artificery" class="internal-link">artificers</a> worked on it. Its steel is covered with hundreds of layers of warding spells, each of them laid upon the last, which protect its bearer against blades and hostile magic alike. The armour also grants great physical strength to whoever wears it, so that its considerable weight is felt by everyone except the person inside. The wards close every dent and scratch within a night, for which reason it has looked as good as new for almost two centuries.</p>
