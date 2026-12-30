@@ -87,7 +87,7 @@
 
 <p>For three weeks his campfires could be seen from the walls of the capital. The young Queen Alina, who did not earn the name of the Joyous for nothing, responded by giving a ball. The windows of the Keep were lit until the morning and the music is said to have carried as far as the outposts of the besiegers, while the King, as was later admitted, spent the evening in the cellars counting sacks of flour. Kilean's captains urged him to bring up the trebuchets. He refused to throw stones at the city in which he had been born, since he was certain that it would open its gates to him of its own accord. It did not. By midsummer Landgraf Ulrich von Borock came down from the north with the levies of Weisch and several paid companies, which had been hired on the credit of the Blijgrat League, and Kilean had to retreat to <a href="Wormill" class="internal-link">Wormill</a>. He never came as close to the throne again.</p>
 
-<h2>The Long War, 782PA to 785PA</h2>
+<h2>The Long War, 782PA to 786PA</h2>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Drakenhelms1.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>A crossbowman of the paid companies, which came to carry much of the fighting</i></small>
@@ -133,7 +133,7 @@
 
 <p>In the west the war came to a head in the spring of 783PA at Roussan, where the Mead leaves the lands of Dirneux. Archduke Immanuel wanted the town as a gate to the Westerlands and threw everything that he had against its only bridge. The battle lasted for three days in pouring rain. Thierry du Jera, the heir of Dirneux, fell on the first evening and Margrave Olivier, who had taken over the command from him, on the second. The third day belongs to Jaques du Rux, a knight of the same house of Ruxeres that had given the realm the paladin Berdoc (see <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a>). He held the bridge with a fiery sword that hissed in the rain, for which he is remembered as Burning Jaques, and is said to have slain thirty knights singlehandedly. The number appears in the songs of both sides, although those of Morelle count them by name.</p>
 
-<p>Among the dead of the last day was Laurent du Bregelle, the only son of Archduke Immanuel, who was thrown from the bridge and drowned in his armour. Guy du Benez, the Count of <a href="Roiberg" class="internal-link">Roiberg</a>, dived after him and carried the body home. He never forgave the Archduke for having ordered the third assault, which his house was to remember in 832PA. Roussan was held, but nobody could call it a victory. The losses were catastrophic for Dirneux as well as for Morelle, and in some of the great families of the Mead there was no grown man left to inherit. The war in the west slowed down considerably afterwards. The two archdukes continued to burn each other's vineyards, yet neither of them was able to send an army across the border again.</p>
+<p>Among the dead of the last day was Laurent du Bregelle, the only son of Archduke Immanuel, who was thrown from the bridge and drowned in his armour. Guy du Benez, the Count of <a href="Roiberg" class="internal-link">Roiberg</a>, dived after him and carried the body home. He never forgave the Archduke for having ordered the third assault, which his house was to remember in 832PA. Roussan was held, but nobody could call it a victory. The losses were catastrophic for Dirneux as well as for Morelle, and in some of the great families of the Mead there was no grown man left to inherit. The war in the west slowed down considerably afterwards. The two archdukes continued to burn each other's vineyards, yet for more than two years neither of them was able to send an army across the border.</p>
 
 <h3>The Truce of Rahn</h3>
 
@@ -152,6 +152,14 @@
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="FasimirsBridge.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Wormill Keep, which opened its gates to Gildher III in 785PA</i></small>
 </div>
+
+<h3>Fiseux</h3>
+
+<p>In the west Archduke Gaston du Jera had needed more than two years to raise another army, and he did not intend to die before he had avenged his son Thierry. In January 786PA, when no sensible person was on the road, he led seven thousand men through the snow of Lenjolais, whose Count wished them a pleasant journey, and appeared before Fiseux on the eastern border of <a href="Morelle" class="internal-link">Morelle</a>. The town had no more than a palisade and a garrison of a few hundred. Its lord had fallen at Laselle, and it was commanded by his widow, the Countess Odile. The cellars of Fiseux had been full of empty barrels ever since the vineyards were burned. She had them rolled into the gaps and the streets during the night, stacked three high and filled with water from the river. By the morning the frost had turned them into a wall.</p>
+
+<p>The knights of Dirneux charged it twice and the foot tried it four times. Count Armand du Venjin was killed on top of it with the banner of Jera in his hand, and Jaques du Rux is said to have melted a gap with his fiery sword, only to find that it was wide enough for one man and that he was the one. Around noon Bertin von Schrak arrived with the last horsemen of Morelle and charged into the crowd that was stuck before the barrels, as he himself had once been stuck between the poles of Laselle. Archduke Gaston had his horse killed beneath him and was carried from the field on the back of Burning Jaques. Nearly three thousand of his men stayed behind in the snow.</p>
+
+<p>The cold of the following night was such that nobody had the strength to go on. The survivors of both sides gathered around the same fires, for which the people of Fiseux gave their doors and in the end their barrels, and in the morning those of Dirneux went home without anyone lifting a hand to stop them. It was the last great battle in the west. The two archdukes had by then lost their heirs, their harvests and most of their knights to each other, and the border between them ran exactly where it had run in 780PA. In Fiseux they were nevertheless proud to have beaten an army of the King, a memory that was to do the town no good in 832PA.</p>
 
 <h2>The Fall of Trinfurt</h2>
 
