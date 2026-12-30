@@ -803,7 +803,7 @@
             <div class="timeline-item" data-date="786PA">Battle of Fiseux, Dirneux is beaten back by Morelle;<br>Trinfurt falls to the army of Kilean von Kor, Battle of Leis, the largest in Meadi history up to that point, and death of his son Marten;<br>Treaty of Leis ends the Twins War, the Archduchy of Gisvale is created for Kilean von Kor;<br>Death of Ras Orian I of Vihr, Miskomir IV becomes Ras</div>
             <div class="timeline-item" data-date="787PA">Morfeld resurfaces after death, taking possession of Falia Venwick</div>
             <div class="timeline-item" data-date="788PA">The Night of Zolrai on the Fazaar Isles: Glarraq becomes Elabar and founds the Path of the Second Moon</div>
-            <div class="timeline-item" data-date="789PA">Battle of Ankros</div>
+            <div class="timeline-item" data-date="789PA">The Eastgate of Korsfall is renamed the Martensgate;<br>Battle of Ankros</div>
             <div class="timeline-item" data-date="790PA">Conquest of Hainach and 2nd War of Elbae Aggression ends</div>
               <div class="timeline-item" data-date="791PA">Remillion is gone from the Trifflands, the Council of Triff takes over and administers his domain</div>
             <div class="timeline-item" data-date="792PA">Battvian Civil War breaks out;<br>Battle of Gialo;<br>Battle of Fiarco;<br>Battle of Minea ends the Fifth Zuhuri Holy War</div>
@@ -815,7 +815,7 @@
             <div class="timeline-item" data-date="798PA">Founding of the Yadu Khaganate by heirs of the Jigallor</div>
 			<div class="timeline-item" data-date="799PA">Cult of Vibattu gains notoriety in Turpador;<br>Battle of Bereggio</div>
             <div class="timeline-item" data-date="800PA">Paper Cities unite as the Battvian Civil War ends in peace;<br>King Gildher III ends the unrest in Zeeport with the Zeeport Agreement</div>
-            <div class="timeline-item" data-date="801PA">The Heroes of Narav slay the dark Beast Selator in southern Nostroya;<br>6th War of Baeling Succession breaks out</div>
+            <div class="timeline-item" data-date="801PA">Death of Gildher III, his son Arngil I becomes King of Meadrath;<br>The Heroes of Narav slay the dark Beast Selator in southern Nostroya;<br>6th War of Baeling Succession breaks out</div>
             <div class="timeline-item" data-date="802PA">House Tryn is raised to the Vadcy of Levazci after the House zi Kerv dies out;<br>Founding of the Gökol Khaganate by heirs of the Jigallor;<br>Ottar II of Baeling occupies Tversby, the Knights of the Trident take the trident of Saint Melmer to sea</div>
             <div class="timeline-item" data-date="803PA">Invention of the Ottian Gun</div>
             <div class="timeline-item" data-date="804PA">Death of Kilean von Kor, the first Archduke of Gisvale, his son Gisrol I succeeds him;<br>Riot of 804 in Vilgao;<br>Ras Miskomir IV founds the Royal Medicae Academy at Zavlech</div>
