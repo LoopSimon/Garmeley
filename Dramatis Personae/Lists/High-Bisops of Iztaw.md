@@ -157,7 +157,7 @@
 <p>55. Nevzor IV, 725PA - 729PA</p>
 <p>56. Vratislav III, 729PA - 741PA</p>
 
-*Refused to recognise the canonisation of <a href="Yahrwick" class="internal-link">Yahrwick</a> by the Bishop of Korsfall in 737PA.*
+*Refused the petition of the Bishop of Korsfall to canonise <a href="Yahrwick" class="internal-link">Yahrwick</a> in 737PA.*
 
 <p>57. Morzin III, 741PA - 746PA</p>
 <p>58. Bogdal II, 746PA - 752PA</p>
