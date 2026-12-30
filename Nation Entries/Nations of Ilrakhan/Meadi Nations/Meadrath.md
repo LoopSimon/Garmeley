@@ -265,7 +265,9 @@ When Knights of the <a href="Order of the Silver Wheel" class="internal-link">Or
 
 
 <h3>The Twins War & The Treaty of Leis</h3>
-<p>Following the Death of Queen Margaret I, the daughter of Gisela II in 779PA, her two twin sons, Gildher and Kilean both put forward claims to the Meadi Throne. While Gildher was the older of the two, Kilean had been a successful commandant of armies, well connected within Meadi Nobility and as a knight cut a popular and dashing figure with the peasantry. Days before the coronation of Gildher, the twins elderly midwife was presented by Kileans supporters and testified that it was Kilean after all who had been delivered first and he was the rightful heir to the Throne.</p>
+<p>Gisela was followed in 772PA by her daughter <a href="Margaret I" class="internal-link">Margaret I</a>, a stern queen who ruled for only seven years. In 775PA she crushed the Sidgel Rebellion, a rising of Highland clergy and nobles in the name of Iztaw, and had its leaders executed at Korsfall, which secured the dominance of the Trinicist church in the realm. She also opened the Kirpin Pass through the Kortopis to the trade with Cevolia.</p>
+
+<p>Following the death of Queen Margaret I in 779PA,her two twin sons, Gildher and Kilean both put forward claims to the Meadi Throne. While Gildher was the older of the two, Kilean had been a successful commandant of armies, well connected within Meadi Nobility and as a knight cut a popular and dashing figure with the peasantry. Days before the coronation of Gildher, the twins elderly midwife was presented by Kileans supporters and testified that it was Kilean after all who had been delivered first and he was the rightful heir to the Throne.</p>
 
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="deathatleis.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
