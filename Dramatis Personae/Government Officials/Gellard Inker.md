@@ -103,7 +103,7 @@
 
 <h3>Kleefurt</h3>
 
-<p>Kleefurt is a small barony on the Lind, just on the Crownlands side of the border with <a href="Lenjolais" class="internal-link">Lenjolais</a>. It consists of a ford, five villages and a slope full of walnut trees and vines. As the road from Jera to Korsfall crosses the river there, it has always been considerably richer than it looks. The von Klee had held it since the days of the Kings of <a href="Korsfall" class="internal-link">Korsfall</a>. In 846PA the last of them, Baron Ortulf, died at a great age and without an heir.</p>
+<p>Kleefurt is a small barony on the Lind, just on the Crownlands side of the border with <a href="Lenjolais" class="internal-link">Lenjolais</a>. It consists of a ford, five villages and a slope full of walnut trees and vines. As the road from Jera to Korsfall crosses the river there, it has always been considerably richer than it looks. On the hill above the ford stands Kleeschau, the old fortress of the barons. The von Klee had held it since the days of the Kings of <a href="Korsfall" class="internal-link">Korsfall</a>. In 846PA the last of them, Baron Ortulf, died at a great age and without an heir.</p>
 
 <p>The Countess of Lenjolais, Solène du Bahr, had been waiting for this. She was able to show that her ancestors had once granted the ford to the von Klee, and she had long held that the barony was a fief of her county and would return to her with the death of the old man. The Crown held that Kleefurt had been its own since 381PA. Such cases were usually settled by a marriage or by a generation of correspondence. The King settled it over breakfast and, against the advice of his mother, gave Kleefurt to his Drost.</p>
 
@@ -121,14 +121,18 @@
 
 <p>Countess Solène, for her part, turned the Inquiry against its author. If everybody had to prove his title, she declared, she would gladly begin with Kleefurt. Her suit came before the Korsfall Court in 849PA, and it was heard by judges whom the Drost paid, over a barony that belonged to the Drost, in the name of a King whom the Drost advised. The <a href="Codex Meadiae" class="internal-link">Codex Meadiae</a> opens with the sentence that no one may be the judge of his own cause. Her advocate read it out at the beginning of every session, eleven times in all. She lost, and the whole realm understood that she had won.</p>
 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="LutharvonFulmer.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Count Luthar von Fulmer</i></small>
+</div>
+
 <p>Only one of the great lords had received the commissioners with open arms. When they came to Fulmer, Count Luthar von Fulmer had all of his charters laid out for them, in order, with an index. He praised the undertaking and asked whether he might be of use to it. Inker, who had been waiting all his life for somebody who understood an index, made him a commissioner on the spot and soon afterwards his right hand in the council.</p>
 
 <h3>The Closed Harbours</h3>
 
 <p>In 849PA the plague known as the Dance of Husks reached the great ports in the south of Ilrakhan by sea. Nobody knew what caused it. Inker did not know it either, but he had the reports of the harbour masters put side by side and noticed that it always arrived with a ship and never earlier than a fortnight after it. He ordered that vessels from the south were to lie at anchor for thirty days before anyone was allowed ashore. In 854PA, as the sickness raged in Garmeley and Ur, he closed Meadhavn, Dirdale and Dellweid altogether. Those who tried to land in spite of it were sent back under fire.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Meadhavn_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of Meadhavn</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="danceofhuskinmeadland.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The plague in Meadhavn</i></small>
 </div>
 
 <p>The measure ruined half of the merchants of <a href="Mear" class="internal-link">Mear</a> at a time when they were lending the Crown the money for its war. The Weadi cities protested, called it the superstition of a priest and introduced the same rule within a year. Crews of the royal navy, who had won the Battle of the Bay, lay at anchor within sight of their own houses, and one of the songs that they made up about the Drost during these summers is still sung in Meadhavn, though not in front of children. The Dance of Husks killed far fewer people in Meadland than in any other country between Ur and Cevolia. The physicians attributed this to the northern air. It was only in the following century that somebody compared the dates.</p>
@@ -140,10 +144,6 @@
 <p>What he did have was power, and he had stopped noticing it. He addressed dukes in the way he had once addressed their children. He finished their sentences. To Archduke Bernard du Jera the Younger, who had come to complain about the requisitions, he replied without looking up that the request had been refused, before the Archduke had made it.</p>
 
 <h2>The Baeling Match</h2>
-
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Baeling_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of the Kingdom of Baeling</i></small>
-</div>
 
 <p>By 855PA it was plain to him that the war could not be won in the field. The siege of Uhl had failed because the Kisras Miskomir had been able to land at Jallbreg on the Hagshorn, and Jallbreg belonged to the crown of <a href="Baeling" class="internal-link">Baeling</a>. As long as this door stood open, Vihr would always come back. King Erik IV had squandered his treasury in the wars of Grachy. He needed money and a friend, and his eldest son, the later Sivdil II, had no wife. The King of Meadrath had a daughter of sixteen. To Inker it must have looked like the last line of a long calculation.</p>
 
@@ -157,8 +157,8 @@
 
 <p>Count Luthar von Fulmer waited until all of them had finished. He then raised the question whether one had to look so far afield. In <a href="Wargel" class="internal-link">Wargel</a> the young Burkhard von Buhr had just succeeded his father. His duchy had grown rich, for since the harbours were closed all of the trade with the south went over the Ottian Pass, and at Wormill the hammers never stood still. It was a prosperity that the Drost himself had created, and it may be that von Fulmer was the only one in the room who appreciated this. A marriage to the Duke would cost nothing, would offend nobody and bind to the Crown one of those great houses that the Inquiry had estranged from it. Above all, the Princess had nothing against it. She had met the Duke in the summer of 856PA when she pulled him out of a bog, and she was of the opinion that a man who could laugh about that would do.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Wargel_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of the Duchy of Wargel</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="youngvonBuhr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Burkhard von Buhr, Duke of Wargel</i></small>
 </div>
 
 <p>The King went out onto the jetty with Inker and told him no. No one else was present, but the guards saw that the two of them stood there for a long time and that it was the King who wept.</p>
@@ -171,10 +171,6 @@
 
 <h2>Trial and Death</h2>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Korsfall_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The Golden Tree of Korsfall</i></small>
-</div>
-
 <p>He was arrested in his office on a morning in late autumn. The officer allowed him to finish the page. For three months he was kept in his own three rooms, where he was permitted books and denied paper, and he is said to have written on the wall behind the stove. During this time he sent the King nine messages through his guards. They were passed on, and none of them was answered.</p>
 
 <p>The trial took place before the High Council in the winter. He was accused of treason against the Crown for having offered a part of the realm to a foreign king in the name of his own. Inker conducted his defence himself. He asked the court to read to him the passage of the <a href="Codex Meadiae" class="internal-link">Codex Meadiae</a> that says what treason is. There was none, as everybody knew who had taken part in the trial of Platis du Bregelle, and it took the realm another sixty years to write it. He was asked whether the King had been aware of his letters to Alsebyn. One of them, he answered. The court sent to Fort Kranig for an explanation and received the reply that His Majesty was unwell. Countess Solène du Bahr rose before the verdict and withdrew, since the accused held a barony to which she laid claim, and no one ought to be the judge of his own cause. She was the only one of the eleven who did not vote against him, and he bowed to her as she left.</p>
@@ -185,11 +181,11 @@
 
 <h2>The Barons of Kleefurt</h2>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lenjolais_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of the County of Lenjolais</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Inkerskeep.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Kleeschau, fortress of the von Klee and later of the Inkers</i></small>
 </div>
 
-<p>His son Janusch had been sent to Kleefurt at the age of twenty-one in order to look after the new estate. He arrived there with three carts of furniture, a letter of instruction of forty pages and no idea of agriculture. The peasants had been prepared to hate him. Within a year he had read the instructions, put them away and asked the old steward of the von Klee to begin at the beginning. He learned to prune vines and to graft walnuts, had the ford paved, and married Marthe, the daughter of the miller at the crossing. For ten years he invited his father to come and see it. The Drost always answered that he would come in the summer.</p>
+<p>His son Janusch had been sent to Kleefurt at the age of twenty-one in order to look after the new estate. He moved into Kleeschau with three carts of furniture, a letter of instruction of forty pages and no idea of agriculture. The peasants had been prepared to hate him. Within a year he had read the instructions, put them away and asked the old steward of the von Klee to begin at the beginning. He learned to prune vines and to graft walnuts, had the ford paved, and married Marthe, the daughter of the miller at the crossing. For ten years he invited his father to come and see it. The Drost always answered that he would come in the summer.</p>
 
 <p>After the arrest everyone expected Kleefurt to be confiscated, and the Countess of Lenjolais had her stewards ready at the border. Instead a rider from Fort Kranig appeared nine days after the execution and handed Janusch a charter in which the King confirmed him as the second Baron, for himself and all of his descendants for all time. No reason was given. In the opinion of most it was the bad conscience of Arngil II that had dictated it. There is another version, which was told at the tables of the great houses for decades. According to this the letters to Alsebyn had passed through Kleefurt because the roads of the Crown were being watched, and the copy that von Fulmer laid before the Duke had been made there. Janusch never replied to the rumour. When he was asked about it as an old man by his own granddaughter he said that his father had taught him to argue for both sides, and went out to look after his trees.</p>
 

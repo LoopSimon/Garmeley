@@ -99,11 +99,11 @@
 
 <h3>The Bill from Uhl</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Uhl_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of the city of Uhl</i></small>
-</div>
-
 <p>Antonia's youngest brother was called Lennart. He was sixteen years old and followed the Prince everywhere. In the spring of 837PA he took a boat out along the coast below Fort Kranig, together with two fishermen and a barrel of brandy on which nobody had paid any duty. A Vihri customs ship stopped them on water that both sides considered to be their own. Lennart gave a false name in order to spare his family the embarrassment, and he was put into the cells at Uhl as a common smuggler, where he died of a fever before anyone had found out who he was. Three weeks later a clerk of the Vihri harbour office sent the body to Dellweid. A bill for the coffin was enclosed.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GiselherI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Giselher I "the Seated"</i></small>
+</div>
 
 <p>Arngil was twenty. He rode to Korsfall without changing his horse more often than he had to, laid the bill on the table in front of his father and demanded that the army march on Uhl. With him he carried a petition that Inker had drawn up overnight, eleven pages on the law of the sea, the state of the Vihri garrison and the cost of a campaign. <a href="Giselher I" class="internal-link">Giselher</a> read it from the first page to the last. He asked who had written it, since he would like to employ the man. Then he said that he was sorry about the boy, that he would write to Zavlech, and that anyone who wished for a war ought to be made to sit down for a year and then be asked again. The Prince replied that this was easily demanded of others by a man who had no other choice. It was some months before the two spoke again.</p>
 
@@ -115,15 +115,15 @@
 
 <p>On the evening before the coronation his mother came to him with a request. Red Oak had taken her brother and the legs of her husband on the same afternoon, and she wanted his oath that he would never ride into a battle. He gave it lightly, as he would have promised her anything on that evening, and only the two of them, his wife and his confessor knew about it. He kept it to the letter. In later years, when soldiers were dying in his war by the thousands while songs were sung about a King who loved the sea too much to leave it, he was urged more than once to explain himself. He answered that it was nobody's business, and he forbade Antonia to do it for him.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GiselherI.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Giselher I "the Seated"</i></small>
-</div>
-
 <p>He had not forgotten the advice of his father either. In the first winter of his reign he had the old chair brought from the Lake Hall to his study, sent everybody away and announced that he would sit in it for a year. The clerks of the Royal Antechamber, who recorded everything, also recorded this. The King lasted one afternoon. He rang for his boots shortly before supper, and the chair was carried back on the following morning.</p>
 
 <h3>A King Whom Everybody Liked</h3>
 
 <p>As a ruler Arngil was generous, cheerful and rarely present. He remembered the names of stable boys and forgot those of envoys. He could settle a quarrel between two old enemies in a single evening by making both of them drink, yet he had never in his life read an account to the end. Petitioners left him with the feeling of having been understood as never before, and noticed only on the way home that nothing had been decided. The Crown nevertheless functioned well enough, because in every room from which the King had just escaped somebody remained seated and did the work.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Kranig.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Fort Kranig</i></small>
+</div>
 
 <p>The court soon learned to live by the seasons. The King spent the summers at Korsfall if it could not be avoided. With the first frost he left for Fort Kranig, where he skated on the flooded moor, went out with the peat cutters and held court in a hall that smelled of smoke as well as of wet dogs. He did not return before the roads had dried. It was the Kranmer who first called him the Winter King, and with them it was a term of affection. At Korsfall one could hear the same name with a different meaning, for a king of whom nothing was seen as long as it was cold.</p>
 
@@ -131,11 +131,11 @@
 
 <small><i>see <a href="Gellard Inker" class="internal-link">Gellard Inker</a></i></small>
 
+<p>Among those who had come to the capital with him was his old tutor. Inker began as the King's private secretary, and since he knew better than anyone when Arngil was listening, when he merely looked as if he were and how long the difference could be used, all roads to the King soon led through his antechamber. In the winter of 842PA, a little over a year after the coronation, Arngil parted from his father's last Drost, Count Anselm von Mussling. He thanked the Count so warmly for his services and made him a present of so fine a horse that von Mussling had reached the stairs before he understood that he had been dismissed. Inker was given the office on the same day. No commoner had been the first of the king's servants since Thomas Euger under <a href="Gildher I" class="internal-link">Gildher I</a>.</p>
+
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gellard.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Gellard Inker, Drost of Meadrath</i></small>
 </div>
-
-<p>Among those who had come to the capital with him was his old tutor. Inker began as the King's private secretary, and since he knew better than anyone when Arngil was listening, when he merely looked as if he were and how long the difference could be used, all roads to the King soon led through his antechamber. In the winter of 842PA, a little over a year after the coronation, Arngil parted from his father's last Drost, Count Anselm von Mussling. He thanked the Count so warmly for his services and made him a present of so fine a horse that von Mussling had reached the stairs before he understood that he had been dismissed. Inker was given the office on the same day. No commoner had been the first of the king's servants since Thomas Euger under <a href="Gildher I" class="internal-link">Gildher I</a>.</p>
 
 <p>He was good at it. In the following years he built the royal grain stores along the roads to the east and filled a war chest from which not a single coin was stolen, an achievement that contemporaries considered less credible than most miracles. Had it been left at that, he might have been forgiven his birth. But in 846PA the King granted him the barony of Kleefurt on the Lind, to which the Countess of Lenjolais had an old claim, and two years later royal commissioners appeared at the gates of every lord in the realm and wished to see by what title he held his land. The Inquiry into the Fiefs was the work of the Drost, though the King had signed it. The great houses never forgave it to the one and pretended for the sake of peace that they had forgotten it of the other.</p>
 
@@ -209,8 +209,8 @@
 
 <p>The King decided for his daughter, and he told his old teacher so in person. It was the first time that he had ever refused him anything of importance. Inker could not leave it at that. He continued to write to Alsebyn, and in the end he offered the island of Mellruck as a dowry, which was not his to give and belonged to the family of the Queen. In the autumn von Fulmer laid the letter before the Duke of Lesmere. Within a week the Drost had lost his office together with the last friends he had, and he was confined to his own rooms at Korsfall. Around three months later, in the winter of 856PA, he was tried for treason against the Crown and beheaded. The order bore the signature of the King, who had remained at Fort Kranig. To the questions of the court he had answered only that he was unwell, and he had not told it that he had known about the first of the letters. The proceedings are described in the article on <a href="Gellard Inker" class="internal-link">Gellard Inker</a>.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Wargel_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of the Duchy of Wargel</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="youngvonBuhr.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Burkhard von Buhr, Duke of Wargel</i></small>
 </div>
 
 <p>Mathilda was married at Fort Kranig in the spring of 857PA and went to Wormill soon after. It was by all accounts a happy marriage. Her father danced on a bandaged foot until the musicians were tired, and later in the night he was found alone on the jetty.</p>

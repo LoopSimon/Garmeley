@@ -39,6 +39,7 @@
  Count Adalbert von Lindfalls †<br>
  Margrave Fabien du Gareux †<br>
  Count Corentin du Cousix<br>
+ Therry du Rux<br>
  Sir Ludolf von Praum †<br>
  Count Gregor von Mur (advisory)<br>
  <br>
@@ -128,8 +129,8 @@
 
 <h3>The Federation Joins the War</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Lissvalley_2_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The Othiri Bloom of the Lissvalley Federation</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="FederationArcher.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>An archer of the Lissvalley Federation</i></small>
 </div>
 
 <p>The <a href="Lissvalley" class="internal-link">Lissvalley Federation</a> had watched the invasion with growing discomfort. Its Lysarch, Filip of Gatt, was a former clerk of the river tolls who had been elected because nobody could think of anything to hold against him. He had spent the first year of the war calculating, and after the Battle of Arvale he presented the results to the assembly at Rinci. If Meadrath took Ballina, he explained, it would hold the river, and whoever held the river would sooner or later also want the sea. The Federation declared war in the late summer of 825PA. It had no knights worth mentioning, but it possessed some four thousand longbowmen from the villages along the Liss, against whom plate armour and discipline offered the least protection in broken terrain.</p>
@@ -162,13 +163,21 @@
 
 <p>The field belonged to Meadrath, along with ninety dead horses and forty dead knights. The Archduke, an honest man, reported it as a victory because the enemy had fled. Du Chian rode down to the meadow on the following day, counted the paces between the trees and the horses, then asked for a private conversation with the Prince. What he said is recorded in his memoir. He had advised to hold Skyroar and to offer peace. He was told that Ballina was only four days away.</p>
 
-<h3>The Causeway</h3>
+<h3>Pawtyr Forest</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Ballina_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The arms of Ballina</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Knightsinwoods.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Meadi knights cross Pawtyr Forest</i></small>
 </div>
 
-<p>South-east of the Sweetwater Lake the road crosses a wide marsh on an old causeway of logs and stone. In May of 826PA it was barred by the lowland levies of Cimfon under Herz Gwilym of Ledfyr, the richest and most careful lord of the Maelzad, who had joined the war late and at every opportunity pointed out what it was costing him. Adalbert von Lindfalls had waited long enough for a proper fight. He sent his horse to the rear, waded through the marsh with four hundred volunteers by night and stood in the rear of the barricades at sunrise, black with mud up to the plume. Prince Giselher took the causeway from the front in the same hour.</p>
+<p>In May of 826PA the main body of the army advanced towards the Sweetwater Lake, where the road was barred. In order to come down behind the enemy, a battalion of three hundred knights was sent through Pawtyr Forest under the command of Therry du Rux, a knight of the house of Ruxeres. The Locni do not enter Pawtyr. They hold that its roots wake at night and that its trees speak ill omens to those who are of weaker will. The guides who had been hired in the last village returned the money at the edge of the forest, and du Rux, who did not believe in trees, rode on without them.</p>
+
+<p>On the map the crossing was a matter of two days. It took them six. In the mornings horses were found with roots grown around their fetlocks, and the tents no longer stood in the order in which they had been pitched. On the second night the first of the sentries walked off between the trunks because somebody had called him by his name. Others followed, some of them with their boots in their hands. Du Rux had his men tied to one another by their belts, forbade them to answer and made them sing until they were hoarse, yet there were a few who listened all the same. Nobody ever saw an enemy.</p>
+
+<p>Nearly a third of the battalion had been lost when it came out on the far side, and the fighting for which it had been sent was already over. Many of those who had been spared were changed forever. To anyone who asked what had happened within they answered with a pale stare and a numb face. Du Chian writes that he questioned eleven of them and then gave it up, as he had begun to be afraid that one of them would tell him. Du Rux himself delivered a report that consisted of the numbers of the men and the horses. He returned to Ruxeres after the war, where he had every tree within sight of his windows cut down.</p>
+
+<h3>The Causeway</h3>
+
+<p>South-east of the Sweetwater Lake the road crosses a wide marsh on an old causeway of logs and stone. It was barred by the lowland levies of Cimfon under Herz Gwilym of Ledfyr, the richest and most careful lord of the Maelzad, who had joined the war late and at every opportunity pointed out what it was costing him. Adalbert von Lindfalls had waited long enough for a proper fight. He sent his horse to the rear, waded through the marsh with four hundred volunteers by night and stood in the rear of the barricades at sunrise, black with mud up to the plume. Prince Giselher took the causeway from the front in the same hour. Of du Rux, who should have closed the road behind the enemy, there was still no sign.</p>
 
 <p>It was the last victory of Meadrath in this war, and much was made of it at Korsfall, where nobody asked how long the causeway had been. Herz Gwilym, however, had withdrawn with nearly all of his men the moment he saw the plume behind him, and he regarded this as a considerable success. Mael Sidgwyn regarded it differently. The two did not speak for the following six weeks, during which Gwilym sat at Ledfyr with four thousand men and waited for an apology. In Ballina Count Brychan Effel had the suburbs before the eastern gate torn down, starting with his own summer house, and distributed the timber among the people whose roofs it had been.</p>
 
@@ -176,11 +185,11 @@
 
 <h3>The Field</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Cimfon_3_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The Hawk of Cimfon</i></small>
-</div>
-
 <p>The decisive engagement of the war was fought in July of 826PA in open fields seven miles east of Ballina. It takes its name from a solitary old oak on a low rise beside the road, beneath which the lords of the lake had once sat in judgement. The tree turns red only in October, a fact that has never been able to hold back a poet. The army that du Chian led there was no more than nine thousand strong, for the rest were dead, sick or guarding a road of which every mile had to be watched.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="EbonfoilsCharge.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Lord Fionnor the Ebonfoil</i></small>
+</div>
 
 <p>Mael Sidgwyn had assembled everything that remained to Cimfon: the surviving nobility with its levies, the townsfolk of Ballina under Count Brychan and the full strength of the Knights of the Green Tree. Beside them stood the longbowmen of the Federation under Filip of Gatt, who was wearing a breastplate for the first time in his life and had put it on the wrong way round. It was the largest force that the coalition would ever field, some thirteen thousand men, and Sidgwyn knew that it was his last chance to end the campaign before Meadrath could bring up fresh troops. Ascar of Irin held the ground in front of the oak with the men of the south, Colette Arnoult had her archers in the hedges to the right of him, while Dasci with the rest of the bows stood on the left behind a sunken lane.</p>
 
@@ -188,29 +197,25 @@
 
 <h3>The Hawk and the Plume</h3>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="EbonfoilsCharge.webp" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Lord Fionnor the Ebonfoil</i></small>
-</div>
-
 <p>In the centre the Smaragd Knight had led three charges up the rise by the early afternoon. Sir Ludolf von Praum fell in the second with his face towards the enemy, having told the Highlanders that it was at least warm. In the third the line of Irin bent back as far as the oak, and Mael Sidgwyn, who had been ordered by his physicians to watch from a chair, came down with his household to close the gap. He was seventy-two years old. In the chaos of the melee the Count von Lindfalls cut him down with his own hand, and for a moment it seemed as if the war had been decided under the tree.</p>
 
 <p>Lord Fionnor did not let it stand. He rode straight for von Lindfalls and engaged him before the eyes of both armies, which drew back from the two men without anyone having given the order. The duel between the black armour and the Smaragd Knight has been retold ever since, and its details were in dispute on the very same evening. In Cimfon it lasted for three strokes, in Korsfall for an hour. It is agreed that every blow of the Count struck true and that none of them went through. When his sword arm gave out he is said to have asked the Ebonfoil whether the thing was at least heavy. Fionnor answered that it was, then killed him.</p>
 
 <h3>The Last Charge</h3>
 
-<p>The longbowmen in the hedges had meanwhile been doing what longbowmen do to armoured cavalry in a long engagement, and the knights of Meadrath were melting away. Late in the day, with du Chian lost and the brother of his wife dead beneath the oak, Prince Giselher put on his armour and rode along the reserve. Archduke Bernard begged him to stay. The Prince led the last three hundred knights up the rise in the kind of desperate royal gesture that occasionally saves a deteriorating battle, and it very nearly worked. The charge broke through the first line and drove on towards the centre of the coalition, until a Locni footman, who is not named in any account, drove a halberd into him from below.</p>
+<p>The longbowmen in the hedges had meanwhile been doing what longbowmen do to armoured cavalry in a long engagement, and the knights of Meadrath were melting away. Late in the day, with du Chian lost and the brother of his wife dead beneath the oak, Prince Giselher put on his armour and rode along the reserve. Archduke Bernard begged him to stay. The Prince led the last three hundred knights up the rise, among them the survivors of Pawtyr, who did not join in the battle cry, in the kind of desperate royal gesture that occasionally saves a deteriorating battle, and it very nearly worked. The charge broke through the first line and drove on towards the centre of the coalition, until a Locni footman, who is not named in any account, drove a halberd into him from below.</p>
 
 <p>The man was never found, although eleven villages in the south of Cimfon each claim him as their own. The Prince was carried out of the press by Olmeric du Gritin, who had lost his helmet and three fingers' breadth of his scalp, and laid upon the kitchen table of a nearby farm. There Agathe Weller, a barber-surgeon from Ruxeres who had not slept for two days, sent the royal physicians out into the yard and saved his life. She told him on the same night that he would not walk again, since nobody else had been willing to.</p>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Red Oak.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The field of Red Oak</i></small>
+</div>
 
 <p>Meadrath sounded the retreat. At this moment Herz Gwilym appeared on the northern edge of the field with his four thousand men, perfectly rested. He maintained until his death that it was he who had decided the Battle of Red Oak. Close to four thousand lay dead on either side, which makes it one of the bloodiest single engagements in the recent history of Ilrakhan.</p>
 
 <h2>Retreat and Peace</h2>
 
 <h3>The Night of the Lanterns</h3>
-
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Dirneux_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>The Crowned Hare of Dirneux</i></small>
-</div>
 
 <p>Archduke Bernard took command of what was left. He possessed none of du Chian's brilliance, but he had a clear idea of what he owed to the men who were still alive. At nightfall he ordered every fire and every lantern of the camp to be lit, left two trumpeters behind to blow the hours, and marched the whole army over the causeway in the dark with the wagon of the Prince at its head. It was the only stratagem of his long career. His eldest son Jaques held the eastern end with sixty men until the last cart had crossed and then had the logs torn up behind him.</p>
 
