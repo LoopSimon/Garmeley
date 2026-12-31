@@ -12,7 +12,7 @@
  </div>
  <div class="wiki-row">
  <strong>Successor</strong>
- <span>Giselher I</span>
+ <span><a href="Giselher I" class="internal-link">Giselher I</a></span>
  </div>
  <div class="wiki-row">
  <strong>Culture</strong>
@@ -133,7 +133,7 @@
 
 <h2>Death, Succession and Legacy</h2>
 
-<p>Margaret II was fifty-three years old. She was laid to rest beside her brothers after a short ceremony, and Giselher I was crowned before the end of the year in the chair that he would not leave for the rest of his life. Antoine du Jera went back to Jera, where he lived in seclusion and declined every invitation on account of a cold. The new King forbade the court to speak of the matter in his presence. He never spoke against her, and the only portrait of the Queen that is known to have been painted from life hung in his study until his death. It shows her on the throne in red and blue, with her prayer beads in one hand, looking at something outside of the picture.</p>
+<p>Margaret II was fifty-three years old. She was laid to rest beside her brothers after a short ceremony, and <a href="Giselher I" class="internal-link">Giselher I</a> was crowned before the end of the year in the chair that he would not leave for the rest of his life. Antoine du Jera went back to Jera, where he lived in seclusion and declined every invitation on account of a cold. The new King forbade the court to speak of the matter in his presence. He never spoke against her, and the only portrait of the Queen that is known to have been painted from life hung in his study until his death. It shows her on the throne in red and blue, with her prayer beads in one hand, looking at something outside of the picture.</p>
 
 <p>Historians have not been kind to her reign, which began with a success that led to a disaster and ended with a locked door, although the Charter of 821 has outlasted all of it and the Freelands are bound to the Crown by the protection that she promised them to this day. In Korsfall mothers used to threaten disobedient children with the Queen of the Eagle Wing. The custom is frowned upon, not least by those who have served in the Palace. She is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 
