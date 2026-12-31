@@ -67,7 +67,7 @@
 
 <h2>Accession</h2>
 
-<p>Gisela II died in 772PA after sixty-six years on the throne, and Margaret was crowned in the Moonlight Palace at the age of fifty-eight. She changed very little. The councillors of her mother kept their offices, the <a href="Blijgrat" class="internal-link">Blijgrat League</a> was assured of the same goodwill as before and the unified code of law, on which the royal judges had been working for decades, was completed and proclaimed in the first years of the new reign. Margaret refused to have her own name put to it, since in her view the work was done and only the ink had been missing.</p>
+<p>Gisela II died in 772PA after sixty-six years on the throne, and Margaret was crowned in the Moonlight Palace at the age of fifty-eight. She changed very little. The councillors of her mother kept their offices, the <a href="Blijgrat" class="internal-link">Blijgrat League</a> was assured of the same goodwill as before and the unified code of law, on which the royal judges had been working for decades, was completed and proclaimed in the first years of the new reign. Margaret refused to have her own name put to it, since in her view the work was done and only the ink had been missing. A generation later it was absorbed into the <a href="Codex Meadiae" class="internal-link">Codex Meadiae</a>.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="LiaravonKor.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Princess Liara von Kor, "the Candle Princess", whom the Queen never forgave</i></small>
