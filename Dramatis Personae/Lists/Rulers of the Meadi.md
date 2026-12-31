@@ -99,7 +99,7 @@
 <p><a href="Arngil I" class="internal-link">Arngil I "the Judge" von Kor</a>, 801PA - 820PA</p>
 <p><a href="Margaret II" class="internal-link">Margaret II</a> von Kor, 820PA - 829PA</p>
 <p><a href="Giselher I" class="internal-link">Giselher I "the Seated" von Kor</a>, 829PA - 841PA</p>
-<p>Arngil II von Kor, 841PA - 858PA</p>
+<p><a href="Arngil II" class="internal-link">Arngil II "the Winter King" von Kor</a>, 841PA - 858PA</p>
 <p>Gilmar I von Kor, 858PA - 883PA</p>
 <p>Gisela III "the Kind" von Kor, 883PA - 910PA</p>
 <p><a href="Gisela IV" class="internal-link">Gisela IV von Kor</a>, 910PA - current</p>

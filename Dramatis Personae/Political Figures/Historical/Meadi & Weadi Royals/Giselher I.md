@@ -16,7 +16,7 @@
  </div>
  <div class="wiki-row">
  <strong>Successor</strong>
- <span>Arngil II</span>
+ <span><a href="Arngil II" class="internal-link">Arngil II</a></span>
  </div>
  <div class="wiki-row">
  <strong>Culture</strong>
@@ -45,7 +45,7 @@
  </div>
  <div class="wiki-row">
  <strong>Issue</strong>
- <span>Arngil II,<br>Klara von Kor</span>
+ <span><a href="Arngil II" class="internal-link">Arngil II</a>,<br>Klara von Kor</span>
  </div>
  <div class="wiki-row">
  <strong>Dynasty</strong>
@@ -67,11 +67,13 @@
 
 <p>He was quick, handsome and easily bored. What he loved above everything else were horses, and those who saw him ride as a young man still spoke of it when he had long been unable to do so. At the age of fifteen he jumped over the market fountain of Larbrick in order to win a bet, and then once more in the other direction, as one of the bystanders claimed not to have been looking.</p>
 
-<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="SmaragdKnight.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Count Adalbert von Lindfalls, the Smaragd Knight</i></small>
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Argilmother.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Rosalind von Lindfalls, Queen-Consort of Meadrath</i></small>
 </div>
 
 <p>Around 816PA he married Rosalind von Lindfalls, the sister of his closest friend, Count Adalbert, whom the songs would later know as the Smaragd Knight. Giselher used to say that he had ridden to Lindfalls to look at a horse and had forgotten to buy it. The marriage was a love match, which among the von Kor counted as a stroke of luck rather than as a plan. Their son, named after the reigning king, was born around 817PA, and a daughter called Klara followed about five years later.</p>
+
+<p>Rosalind was about nineteen at the time, dark-haired, blue-eyed and sparing with words, and people who met the couple for the first time wondered how the two of them had come to terms. She had grown up at the toll table of Lindfalls, where her father liked to have her sit beside him, since she could tell from the way a carter held his reins whether there was really vinegar in his barrels. She had also seen through the business with the horse. It was lame, she informed her husband after the wedding, and the stable hands had been told to keep him talking.</p>
 
 <p>In the meantime the throne had come closer without anyone wishing for it. Prince Korman, the only child of <a href="Arngil I" class="internal-link">Arngil I</a>, died in the winter of 815PA. Siegesmar was killed on a hunt in the spring of 819PA, Prince Torvald followed in the autumn, and in 820PA the King himself was found dead at his desk. When his childless aunt was crowned as Margaret II, Giselher was twenty-three years old and the heir of Meadrath.</p>
 
@@ -81,9 +83,15 @@
 
 <h3>Red Oak</h3>
 
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="SmaragdKnight.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Count Adalbert von Lindfalls, the Smaragd Knight</i></small>
+</div>
+
 <p>In 824PA the Prince crossed the pass with the royal army, whose actual command lay in the hands of <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a>, the Castellan of Arkeep. The <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a> began with two victories in which he distinguished himself, went on for nearly two years without any that were worth the name, and was decided in the summer of 826PA at Red Oak, only seven miles from the harbour for which it had been started. Late in the day, with Adalbert dead on the field and du Chian lost somewhere in the press, Giselher put on his armour and led what was left of the knights of Meadrath into the Othiri line. The charge came closer to success than it had any right to. Then a Locni footman drove a halberd into him from below. Giselher remembered the man quite clearly. He had been older than one would expect, the Prince used to say, and he had looked frightened.</p>
 
-<p>Archduke Bernard brought him home on a wagon. He never walked again and had no feeling below the hips, although his mind was untouched, a circumstance that he had to point out more often than he would have liked. Margaret sat beside his bed for most of the following winter. He bore her no grudge for the war, as he knew very well who had wanted it.</p>
+<p>He was carried out of the press by a young knight named Olmeric du Gritin, and the barber-surgeon Agathe Weller of Ruxeres saved his life on a kitchen table. Archduke Bernard brought him home on a wagon. He never walked again and had no feeling below the hips, although his mind was untouched, a circumstance that he had to point out more often than he would have liked. Margaret sat beside his bed for most of the following winter. He bore her no grudge for the war, as he knew very well who had wanted it.</p>
+
+<p>Rosalind did not say anything about it at all. She had buried her brother at Lindfalls, and since she did not want her son to grow up beside a sickbed she had sent him to Dellweid, a decision that she came to regret more than any other. Then she sat down next to her husband, who refused to speak to anybody, and read to him from the toll books of her father. There is no duller reading in Meadland. On the ninth evening Giselher could no longer bear it and corrected her arithmetic. From that moment on, she used to say, he was on the mend.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Chian.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Rivalt du Chian, Castellan of Arkeep</i></small>
@@ -103,7 +111,7 @@
 
 <p>He was crowned before the end of the year. The ceremony demands that the monarch stands while the great vassals kneel before him, a difficulty that occupied the High Council for eleven days, until it was agreed that the vassals would kneel one step lower. The chair had been made by a wheelwright of the Kor quarter, who had never built a piece of furniture before and delivered something halfway between a throne and a handcart. Giselher would not hear of another. He disliked being carried, and in the following years nearly every staircase of the Moonlight Palace was given a ramp, at which visitors who do not know the reason still wonder today.</p>
 
-<p>For the first two years of his reign the realm saw very little of him. The King received in private if he received at all, and he let his orders be delivered by others. In the High Council it was Archduke Bernard du Jera who spoke for him, a brave man and loyal to a fault, whose political instincts were those of an honest person. People at Korsfall used to say that whoever wished to know the thoughts of the King had to ask the Archduke of Dirneux, and that whoever wished to know the thoughts of the Archduke merely had to look at him. When the Dominion of Ballina was revived in 830PA under the protection of the very two realms that had beaten Meadrath at Red Oak, everybody waited for a protest. None came. It was grief that kept the King behind his doors, but from the outside grief is easily taken for weakness, and there were those who preferred to take it for that.</p>
+<p>For the first two years of his reign the realm saw very little of him. The King received in private if he received at all, and he let his orders be delivered by others. A good many of the decrees of these years are written in the hand of the Queen, who had never been asked to do it and never mentioned it to anyone. In the High Council it was Archduke Bernard du Jera who spoke for him, a brave man and loyal to a fault, whose political instincts were those of an honest person. People at Korsfall used to say that whoever wished to know the thoughts of the King had to ask the Archduke of Dirneux, and that whoever wished to know the thoughts of the Archduke merely had to look at him. When the Dominion of Ballina was revived in 830PA under the protection of the very two realms that had beaten Meadrath at Red Oak, everybody waited for a protest. None came. It was grief that kept the King behind his doors, but from the outside grief is easily taken for weakness, and there were those who preferred to take it for that.</p>
 
 <p>The byname came from the west. In Morelle they called him "the Seated", and they did not mean it kindly. When it was reported to him, he is said to have remarked that every king was seated, and that he had merely been spared the trouble of getting up.</p>
 
@@ -113,7 +121,10 @@
 
 <p>He was not listening alone. Red Oak had taken the brother of Queen Rosalind and crippled her husband on the same day, and since then she had not left it to others to judge whom he could trust. She sat in on his audiences by the window with a piece of embroidery that never appeared to make any progress, while she watched the faces of the visitors. Whenever she laid down her needle, the King knew that he was being lied to. After the doors had closed the two of them compared what he had heard with what she had seen, and it seldom took them long to arrive at the truth.</p>
 
+<p>The court considered her cold. She did not dance, she forgot no name, and she could remain silent for so long that experienced diplomats began to tell her things merely in order to end it. Few people ever heard her laugh, although the servants who carried the lamps past the royal chambers in the evening reported that behind the door hardly anything else could be heard. Of the embroidery nobody took any notice. When one of her ladies finally asked what it was going to be, the Queen replied that it was a tree.</p>
+
 <h2>The Fiseux Uprising</h2>
+
 <small><i>see <a href="Fiseux Uprising" class="internal-link">The Fiseux Uprising</a></i></small>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Platis.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
@@ -148,9 +159,9 @@
 
 <h2>Later Years</h2>
 
-<p>The King who came out of the Lake Hall was not the one who had gone in. He took to holding open audiences again as his uncle Arngil had done, drove through the city on market days and could be spoken to by anyone who was able to keep up with him. Rosalind never missed one of them again. In 835PA he completed the hospital that Margaret had ordered in the first weeks of her reign and that the council had afterwards quietly forgotten. It has no stairs, and its first wards were reserved for the crippled of Red Oak, of whom there were more than the realm had cared to count.</p>
+<p>The King who came out of the Lake Hall was not the one who had gone in. He took to holding open audiences again as his uncle Arngil had done, drove through the city on market days and could be spoken to by anyone who was able to keep up with him. Rosalind never missed one of them again. In 835PA he completed the hospital that Margaret had ordered in the first weeks of her reign and that the council had afterwards quietly forgotten. It has no stairs, and its first wards were reserved for the crippled of Red Oak, of whom there were more than the realm had cared to count. The Queen took charge of it herself. She went there twice in every week, knew the men by their names as well as by their injuries, and dismissed a physician who had referred to one of them as a case. When the treasury wished to know how long the Crown intended to pay for all this, she invited the treasurer to come along and put the question to the wards.</p>
 
-<p>With his son he was less fortunate. Prince Arngil had married Antonia von Kran, the daughter of the Duke of <a href="Lesmere" class="internal-link">Lesmere</a>, and had brought home from there a dislike of Vihr that grew with every year. More than once he urged his father to take the Bay of <a href="Uhl" class="internal-link">Uhl</a> from the Vihri by force. Giselher recognised every one of the arguments, since most of them had been his own. He answered that anyone who wished for a war ought to be made to sit down for a year and then be asked again. As long as he lived the armies of Meadrath stayed at home. The Prince is said to have remarked that this was easily demanded of others by a man who had no other choice, and it was some months before the two spoke again.</p>
+<p>With his son he was less fortunate. Prince Arngil had married Antonia von Kran, the daughter of the Duke of <a href="Lesmere" class="internal-link">Lesmere</a>, and had brought home from there a dislike of Vihr that grew with every year. More than once he urged his father to take the Bay of <a href="Uhl" class="internal-link">Uhl</a> from the Vihri by force. Giselher recognised every one of the arguments, since most of them had been his own. He answered that anyone who wished for a war ought to be made to sit down for a year and then be asked again. As long as he lived the armies of Meadrath stayed at home. The Prince is said to have remarked that this was easily demanded of others by a man who had no other choice, and it was some months before the two spoke again. The letters with which they finally made peace resemble each other to such a degree that historians have long suspected Rosalind of having written both.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Mear_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>The arms of the Duchy of Mear</i></small>
@@ -162,8 +173,8 @@
 
 <p>Giselher I had survived a halberd, an uprising and the care of the royal physicians. In the autumn of 841PA he choked at the dinner table on a piece of apple. He was about forty-four years old. The Queen, who sat beside him, reported that he had been laughing at the time and that she was glad of it, though nobody present could later remember what the joke had been.</p>
 
-<p>So simple an end satisfied no one. There was talk of poison, of Morelle, and for a while also of Vihr. Von Munspoet, who for professional reasons did not believe in accidents, had the rest of the apple examined, then the cook, the gardener and finally the tree. The file of the Royal Antechamber on the matter comprises two hundred and twelve pages and comes to the conclusion that it had been an apple. The tree was one of those that Margaret II had had planted in the Palace gardens during the first summer of her reign. At the request of Rosalind it was left standing. To "mind the apple" is what the Meadi say to a person who believes that the worst is behind him.</p>
+<p>So simple an end satisfied no one. There was talk of poison, of Morelle, and for a while also of Vihr. Von Munspoet, who for professional reasons did not believe in accidents, had the rest of the apple examined, then the cook, the gardener and finally the tree. The file of the Royal Antechamber on the matter comprises two hundred and twelve pages and comes to the conclusion that it had been an apple. The tree was one of those that Margaret II had had planted in the Palace gardens during the first summer of her reign. At the request of Rosalind it was left standing, and for the rest of her life she ate one of its apples every autumn on the day of his death. To "mind the apple" is what the Meadi say to a person who believes that the worst is behind him.</p>
 
-<p>He was followed by his son, who was crowned as Arngil II. The King was buried in Korsfall, whereas his chair was brought back to the Lake Hall, where it stands by the window to this day. It is dusted every morning and nobody sits in it. The byname that had been invented to mock him is carved on his tomb at his own request. He left the realm at peace and the Crown stronger than he had found it, as with the fall of Morelle there was no longer any vassal who could have hoped to stand against the throne alone. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
+<p>He was followed by his son, who was crowned as <a href="Arngil II" class="internal-link">Arngil II</a>. The King was buried in Korsfall, whereas his chair was brought back to the Lake Hall, where it stands by the window to this day. It is dusted every morning and nobody sits in it. Rosalind survived him by five years. She kept her place by the window of the audience hall until her own death in 846PA and was buried beside him. The byname that had been invented to mock him is carved on his tomb at his own request. He left the realm at peace and the Crown stronger than he had found it, as with the fall of Morelle there was no longer any vassal who could have hoped to stand against the throne alone. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 
 <p>Martin Venar closes the tenth tome of his <i>Historiae Meadiae</i> with him: "We Meadi like our kings on horseback. We cast them in bronze that way, and I have counted seventeen such statues between the Mead and the Trinmo, eleven of which show men who should have stayed at home. Giselher too was a king on horseback for one afternoon, and it cost us an army. Afterwards he sat down, and he was the first in a long time to hear what was being said in the room."</p>

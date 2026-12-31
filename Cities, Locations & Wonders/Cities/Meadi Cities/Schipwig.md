@@ -66,7 +66,7 @@
 
 <p>Cornelis van Willte, a banker and shipowner of the city, had promoted the idea of a union for twenty years before the Agreement was sworn in 770PA. He became the first Stadtholder of the League, and by offering to pay for a hall he ensured that its council would meet outside his front door. It is generally regarded as the best investment in the history of the city.</p>
 
-<p>Schipwig lent money to both sides of the <a href="Twins War" class="internal-link">Twins War</a>, and most of it was repaid. Its ships fought in the Battle of the Bay in 851PA, and its merchants were among the founders of the Unie in 861PA. In 909PA the Council of Cities met in the Hall for an ordinary session and voted Stadtholder Willem van Barnevelt out of office before noon. The vote had been arranged by van de Spiegel, who was elected in his place. Since then the Stadtholder of the League has not had far to walk.</p>
+<p>Schipwig lent money to both sides of the <a href="Twins War" class="internal-link">Twins War</a>, and most of it was repaid. From 830PA the later King <a href="Arngil II" class="internal-link">Arngil II</a> of Meadrath finished his education here at the Floris School, and the friends he had made paid for it with their fleets. The ships of Schipwig fought in the Battle of the Bay in 851PA, and its merchants were among the founders of the Unie in 861PA. In 909PA the Council of Cities met in the Hall for an ordinary session and voted Stadtholder Willem van Barnevelt out of office before noon. The vote had been arranged by van de Spiegel, who was elected in his place. Since then the Stadtholder of the League has not had far to walk.</p>
 
 <h2>People of Interest</h2>
 
