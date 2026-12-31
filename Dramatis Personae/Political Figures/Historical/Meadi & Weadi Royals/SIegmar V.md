@@ -28,7 +28,7 @@
 
 <h2>Final Years</h2>
 
-<p>The Tragedy of Rogsee broke the king. His health declined rapidly in the following years, as he withdrew from the business of rule into grief and devotion. The daily government of the realm passed to the High Council, and in practice above all to Gernot von Kor, who held Korsfall Keep, its garrison and the royal treasury. Siegmar spent his last strength on an abbey on the shore of Lake Rog in memory of his sons, endowing it with lands and silver of his own. Rogsee Abbey was consecrated in 469PA, only weeks before his death.</p>
+<p>The Tragedy of Rogsee broke the king. His health declined rapidly in the following years, as he withdrew from the business of rule into grief and devotion. His sister Isaut, the Queen of <a href="Weadland" class="internal-link">Weadland</a>, had died in childbed only two years before his sons, and there was nobody left of the family he had grown up with. The daily government of the realm passed to the High Council, and in practice above all to Gernot von Kor, who held Korsfall Keep, its garrison and the royal treasury. Siegmar spent his last strength on an abbey on the shore of Lake Rog in memory of his sons, endowing it with lands and silver of his own. Rogsee Abbey was consecrated in 469PA, only weeks before his death.</p>
 
 <h2>Death, Succession and Legacy</h2>
 

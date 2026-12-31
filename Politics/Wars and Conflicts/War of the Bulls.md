@@ -43,7 +43,7 @@
 
 <h2>Background</h2>
 
-<p>The van Raal had ruled Weadland since Pieter the Rich became Highlord in 296PA, and as kings since his grandson Joost was crowned at Schipwig around 340PA. In 467PA King Floris II van Raal died, the last of the main line. His father Coenrad had had two younger brothers, Dirak and Wouter, who had both died before him, so the crown fell to the two cadet houses they had founded, the House van Dir and the House van Wout.</p>
+<p>The van Raal had ruled Weadland since Pieter the Rich became Highlord in 296PA, and as kings since his grandson Joost was crowned at Schipwig around 340PA. In 467PA King Floris II van Raal died, the last of the main line. His father Coenrad had had two younger brothers, Dirak and Wouter, who had both died before him, so the crown fell to the two cadet houses they had founded, the House van Dir and the House van Wout. The only other man of the blood still living was Pieter, a grandson of <a href="Floris I" class="internal-link">Floris I</a>, whom the Hillmoot had passed over as an infant in 419PA. A few of the lords rode out to his monastery to offer him the crown, yet he refused to break his vows for it.</p>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Zoete.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Zoete van Dir, Queen of Weadland</i></small>  
 </div>
@@ -51,7 +51,7 @@
 
 <h2>The Claimants</h2>
 
-<p>By the order of birth, Coenrad, Dirak and then Wouter, most expected the crown to pass to Dirak's eldest child, his daughter Zoete van Dir, rather than to Gerrit van Wout, the eldest heir of Blue Wouter. Many of the feudal lords of the realm, its barons and counts among them, were less comfortable with a woman ruling as queen in her own right, as Weadland had never had a female monarch. The wealth of the van Wout weighed in their favour as well, and the realm split between the two claimants.</p>
+<p>By the order of birth, Coenrad, Dirak and then Wouter, most expected the crown to pass to Dirak's eldest child, his daughter Zoete van Dir, rather than to Gerrit van Wout, the eldest heir of Blue Wouter. Many of the feudal lords of the realm, its barons and counts among them, were less comfortable with a woman ruling as queen in her own right, as Weadland had never had a female monarch. The wealth of the van Wout weighed in their favour as well, while Gerrit could count on the House van Rigond through his wife Truida, the sister of Albrecht van Rigond. Zoete had the support of the van Laak and the van Olm, the houses into which she and her younger sister Femke had married. In this way the realm split between the two claimants.</p>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Laakburg.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>The Siege of Laakburg</i></small>  
 </div>

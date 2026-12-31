@@ -6,7 +6,7 @@
 
 <h2>Early Life and Claim</h2>
 
-<p>Zoete was born around 440PA, the eldest child of Dirak van Raal, the second son of his house and the founder of the House van Dir. When her cousin King Floris II died in 467PA as the last of the main line of the van Raal, the crown fell to the descendants of his father's two younger brothers. By the order of their birth, Coenrad, Dirak and then Wouter, Zoete stood before Gerrit van Wout, the heir of Blue Wouter, and most of the realm expected her to succeed.</p>
+<p>Zoete was born around 440PA, the eldest child of Dirak van Raal, the second son of his house and the founder of the House van Dir. Her mother Maëlle was the heiress of the last Low Meadi lords of Diralais, who had fled to Weadland by sea when <a href="Tintarol" class="internal-link">Tintarol</a> conquered their land in 357PA. Dirak took the name of the lost land of Dir for his own branch of the family, although neither he nor any of his descendants ever set foot in it. When her cousin King Floris II died in 467PA as the last of the main line of the van Raal, the crown fell to the descendants of his father's two younger brothers. By the order of their birth, Coenrad, Dirak and then Wouter, Zoete stood before Gerrit van Wout, the heir of Blue Wouter, and most of the realm expected her to succeed.</p>
 
 <p>Weadland had never had a female monarch and many of the barons and counts of the realm were not comfortable with a woman ruling as queen in her own right. Others saw their own advantage in the immense wealth of the van Wout at Hevn. The realm grew divided and the claim of Zoete led straight into a war of brothers.</p>
 

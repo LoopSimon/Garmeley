@@ -58,7 +58,7 @@
 
 
 
-<p>The first great battle was fought at Igden Fields, where the Counts van Olm and van Laak stood against Ragnvald with the lords who had answered the summons in time. The king himself was still on the march with his late-gathered knights and men-at-arms. Both counts fell and their host was broken before Floris reached the field, a delay for which the Weadi named him Floris the Late. Van Olm and van Laak are said to have fought bravely, but Igden Fields was a massacre, the Baeling host surrounded the Weadi army by noon and took many members of the assembled Weadi nobility captive in the aftermath of the battle.</p>
+<p>The first great battle was fought at Igden Fields, where the Counts van Olm and van Laak stood against Ragnvald with the lords who had answered the summons in time. The king himself was still on the march with his late-gathered knights and men-at-arms. Both counts fell and their host was broken before Floris reached the field, a delay for which the Weadi named him Floris the Late. Van Olm and van Laak are said to have fought bravely, but Igden Fields was a massacre, the Baeling host surrounded the Weadi army by noon and took many members of the assembled Weadi nobility captive in the aftermath of the battle. Gerrit van Wout, the uncle of the king, was killed as well, and with him ended the House van Wout of <a href="Hevn" class="internal-link">Hevn</a>.</p>
 
 <h3>Black Wido</h3>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="FlorisIII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
