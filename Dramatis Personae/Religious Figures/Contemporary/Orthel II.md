@@ -66,6 +66,10 @@
 <h2>Early Life</h2>  
 <p>Orthel was born Janek zi Wogrov in 861PA at Wogrov, the castle town of House Wogrov in the Oathhills, a younger son of a cadet line of the house. He is a cousin of Zeslav, the present Var, and of the late Gras Maroza, and so a kinsman of the Kisras <a href="Waśko Ralpia" class="internal-link">Waśko</a> and of the Kis <a href="Jakub Ralpia" class="internal-link">Jakub</a>. As a younger son of the most devout Vadcy of the realm, he was given to the Church as a boy, made the Uwazna to Iztaw and was ordained there.</p>  
 <h2>Minister and Healer</h2>  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="WhiteBook.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>A modern version of the White Book</i></small>
+</div>
+
 <p>As a Minister in his twenties and early thirties, Orthel practised in the clerical courts, where he made his name as a lawyer of the canon and of the Institutiones of the <a href="White Book" class="internal-link">White Book</a>. In the same years he won a reputation of another kind, for his cleansing blessings. He was known as a great healer of curses and banes, and the afflicted of the Oathhills and the Tryd country were brought to him from far away. Those who knew him then speak of a man of real divine gift, and it is the side of him that is least remembered today.</p>  
 <p>He was later called to <a href="Zavlech" class="internal-link">Zavlech</a> as its Vicar, where he served the faithful of the capital and came to know the court, the councillors of the crown and the Var of the <a href="Honoured Assembly" class="internal-link">Honoured Assembly</a> at close quarters.</p>  
 <h2>Archbishop of Vihr</h2>  
@@ -78,10 +82,18 @@
 <h3>The Bull of the Righteous Fire</h3>  
 <p>In 925PA the Church of Iztaw issued the Bull of the Righteous Fire, which proclaimed the use of firearms in the cause of the Candleflame just and right. The Bull was pressed for by the Archbishop of Ur and by the merchants of the <a href="Trazlov Consortium" class="internal-link">Trazlov Consortium</a>, who carry much of the powder of <a href="Xer-Kol" class="internal-link">Xer-Kol</a>, and Orthel signed it only after a year of delay. <a href="The Alchemists Guild" class="internal-link">The Alchemists Guild</a> had hoped for the opposite, a holy ban, since it fears that black powder will hasten the breaking of the monopoly it has long held. Many were surprised by the decision of Iztaw, but it has caused no great fallout within the politics of the clergy.</p>  
 <h3>The Garmish War</h3>  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="ralpia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Prince Jakub of Ralpia, the kinsman of Orthel whose cause the Church favours</i></small>
+</div>
+
 <p>In the <a href="Garmish Succession Crisis" class="internal-link">Garmish Succession Crisis</a> Orthel has given his blessing to the knights who march to <a href="Garmeley" class="internal-link">Garmeley</a> in support of the northern, Gethric side, and he condemned the treatment of the Gethric clergy at <a href="Sunminster" class="internal-link">Sunminster</a> after the sack of 924PA, when its Bishop was taken hostage and its cathedral looted. He has said nothing against Vormil III, who has refused to support the war, but the Church in effect favours the north, and through it the cause of the Kis Jakub, his kinsman.</p>  
 <h3>Court and Crown</h3>  
 <p>As High-Bisop Orthel is both the spiritual leader of the Ras and formally his subject, and he sits in the Honoured Assembly or sends the Archbishop of Vihr in his place. He is widely held to be too afraid of Vormil III to oppose him in the open. His dealings with his young kinsman Waśko are polite and cold. He has spoken several times of the virtue of the common man, by which he means those not of noble blood who rise high in the service of the realm, but he has warned in the same breath of pride, and pointed to the tales of the Pandecta of the White Book, such as Insimir's Doubt, as examples of pride and self-love. These sermons have at times been read as aimed at the Sekretar <a href="Tadeuz Pilsud" class="internal-link">Tadeuz Pilsud</a>, the only man not of noble blood in the Assembly, although both men are far too clever to say anything of the kind in the open.</p>  
 <h3>Faith and Learning</h3>  
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="di pora.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Viccolo di Pora, whose teachings Orthel answered with letters from the pulpit</i></small>
+</div>
+
 <p>Orthel has met the challenges of <a href="Viccolo di Pora" class="internal-link">Viccolo di Pora</a>, the Luminists and <a href="Diarism" class="internal-link">Diarism</a> with letters from the pulpit rather than with pyres, to the resentment of the hardliners of the Church, who think him too soft on heresy. In his years as High-Bisop he has not been known for miracles. The healer of his youth has become a man of the pen rather than of the flame.</p>  
 <h2>Character</h2>  
 <p>Orthel is a careful administrator and a lawyer of the canon rather than a firebrand. He has survived the factions of the Church and the court by never being caught on the wrong side of any question, and by letting others speak first. Those who think little of him call him afraid. Others suspect that the fear is a mask, and that the man who was raised among the stubborn hill folk of Rovgi, and who knows the law of the Church better than anyone living, is a good deal more resolute than he lets the court believe.</p>  

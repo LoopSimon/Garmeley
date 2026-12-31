@@ -75,6 +75,10 @@
 <h3>The White Fleet and the Dead Shark</h3>   
 <p>Vormil spent the money on the sea. He built the White Fleet in the yards of Trazlov and gave it a harbour at Sniezo, on the western shore of the Iron Claw facing Trazlov Bay. Its first task was the Dead Shark, a Bykmåli captain, most likely of <a href="Juelfluk" class="internal-link">Juelfluk</a>, who had gathered a ragtag fleet and held the island of Iffelin. For nearly forty years she had terrorised the islands between the Malksbay, Trazlov Bay and the White Bay, and in 715PA she had infamously sacked the Grachi port of Durilsk. The White Fleet hunted her down and broke her fleet.</p>   
 <h3>The Speculum Regni</h3>   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Radoslaw.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Radosław of Szievek, the Bishop who compiled the Speculum Regni</i></small>
+</div>
+
 <p>In 724PA Vormil and the High-Bisop jointly commissioned <a href="Radosław of Szievek" class="internal-link">Radosław of Szievek</a>, the Bishop of Szievek, to compile the laws of the realm, so that the crown, the Church and the lords would at last have their laws written down side by side. Radosław convened congregations in every Vadcy at which the lords declared their own custom, and in 741PA, a year before the king's death, he completed the <a href="Speculum Regni" class="internal-link">Speculum Regni</a>, the Mirror of the Realm.</p>   
 <h3>The Procession of the Kar-Zavr</h3>
 <p>Nearly two centuries after the <a href="Wermian Accords" class="internal-link">Wermian Accords</a>, the mages of Vihr were still mistrusted by the common folk and by much of the clergy. Between 731 and 737PA Vormil ordered his Kar-Zavr to assemble a great procession of the most talented mages of the realm and to travel the lands of Vihr, accompanied by ministers from <a href="Iztaw" class="internal-link">Iztaw</a>, offering the services of the arcane to any community that needed them. The procession greatly improved the opinion of the common folk of the mages, and the opinion of many mages of the crown and the Church, in a world still shaped by the Accords, and it is often considered a stroke of genius on the part of the Ras, which kept the Church and the arcane in Vihr from drifting further apart.</p>   
@@ -83,6 +87,10 @@
 <h2>The Crowns</h2>   
 <p>Vormil had two new crowns forged beside the crowns that the kings of Vihr already had. The first was the Crown of Ralpia, made to honour the wishes of his father, which Vormil himself never wore. The second was the Saltcrown, which he wore so often aboard his ships that it took its name from the sea, and in which he is shown in his portrait.</p>   
 <h2>Death and Succession</h2>   
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Owlbear.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>An owlbear, the beast that killed Vormil in the royal woods</i></small>
+</div>
+
 <p>In 742PA, at the age of sixty-four, Vormil was hunting in the royal woods when his party came upon an <a href="Owlbear" class="internal-link">owlbear</a>. The old king fell to the beast, but as it collapsed over him he drove his spear into its gut, and the hunters found them dead together.</p>   
 <p>He was succeeded by his son Jerziv I, who reigned for only three years. In 745PA a figure known as the Child of Winds gathered the Hyllmen around Borna, a town near the Grachhyll in <a href="Szievek" class="internal-link">Szievek</a>, slaughtered the Gri of Borna and crowned himself Ras of the Hyll. Jerziv besieged the town and was killed there by a chance crossbow bolt, and the crown passed to his brother, Jasper IV.</p>   
 <h2>Legacy</h2>   
