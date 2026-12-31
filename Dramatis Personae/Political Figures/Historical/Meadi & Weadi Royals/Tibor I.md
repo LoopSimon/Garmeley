@@ -6,7 +6,7 @@
 
 <h2>Early Life</h2>
 
-<p>Tibor was born in 426PA, a prince of the House of Gismar. He showed a magical inclination from a young age, and the stories of his strange gifts began long before he came to the throne, although later historians have infamously taken much liberty in altering contemporary sources on Tibor. In 444PA, at the age of merely eighteen, he fought Sir Gustav the Glib in single combat in what is theorized to have been a dispute over fidelity. Gustav broke Tibor's shield and took his sword from him, seemingly victorious, only for Tibor to then strike with his bare left hand, which had grown into a red and terrifying weapon of its own, driving it through Gustav's chestplate, mail and torso in a single motion, as retold by Bishop Albrich I of Giselstatt in what has survived of his memoirs.</p>
+<p>Tibor was born in 426PA, the younger son of King <a href="Ardol V" class="internal-link">Ardol V</a> "the Blessed" and Kunigunde Albwasser.He showed a magical inclination from a young age, and the stories of his strange gifts began long before he came to the throne, although later historians have infamously taken much liberty in altering contemporary sources on Tibor. In 444PA, at the age of merely eighteen, he fought Sir Gustav the Glib in single combat in what is theorized to have been a dispute over fidelity. Gustav broke Tibor's shield and took his sword from him, seemingly victorious, only for Tibor to then strike with his bare left hand, which had grown into a red and terrifying weapon of its own, driving it through Gustav's chestplate, mail and torso in a single motion, as retold by Bishop Albrich I of Giselstatt in what has survived of his memoirs.</p>
 
 <p>The duel likely gave him his byname, Strongarm, and it made him a figure of great controversy from that day on. The clergy in particular condemned him, and his name was spoken in the churches of Gisvale as often in warning as in praise.</p>
 
@@ -18,7 +18,7 @@
 
 <h2>Reign</h2>
 
-<p>Tibor succeeded Gisling III as King of Gisvale in 460PA, at the age of thirty-four. In 467PA he fought a short war with Medlan, which he ended at the Battle of Olmentree. There he bested Hadmar II, Lord of Medlan, in personal combat and kept him as a hostage. Tibor also took from him his famous Lupine Cloak, made from the heads of two great white direwolves, and wore it himself from then on.</p>
+<p>Tibor succeeded his elder brother Gisling III as King of Gisvale in 460PA, at the age of thirty-four. In 467PA he fought a short war with Medlan, which he ended at the Battle of Olmentree. There he bested Hadmar II, Lord of Medlan, in personal combat and kept him as a hostage. Tibor also took from him his famous Lupine Cloak, made from the heads of two great white direwolves, and wore it himself from then on.</p>
 
 <p>In 471PA Tibor swore himself to the cause of <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a> in the <a href="War of the Bulls" class="internal-link">War of the Bulls</a>, the war of succession in Weadland, when her son Gjisbrecht was betrothed to his youngest daughter Sabina. He marched north along the Ostor and relieved Zoete at Laakburg, which had been under siege for four months. He then led her armies himself, first against Albrecht van Rigond at the Battle of Sorfeld and finally against Gerrit van Wout at Grisden Fields in 472PA. Gerrit fell, and Zoete was confirmed as Queen of Weadland.</p>
 
