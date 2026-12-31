@@ -37,7 +37,7 @@
 
 <h2>Gisbane Fields</h2>
 
-<p>Diedrik died in 622PA and Giselher believed that his hour had come. Karl IV honoured the promise of his father to the letter. He gave the prince the use of his household knights and leave to gather volunteers, but he called up none of his vassals. It has often been suspected that the king expected to be rid of either Medlan or his guest and could have lived with both outcomes.</p>
+<p>Diedrik died in 622PA and Giselher believed that his hour had come. Karl IV honoured the promise of his father to the letter. He had a reason of his own to do so, as his queen was Sieglinde von Trist, whom he had married around 608PA. She was a granddaughter of Count Matthias, and her father Egil had died holding the door for Giselher and his sisters on their flight. He gave the prince the use of his household knights and leave to gather volunteers, but he called up none of his vassals. It has often been suspected that the king expected to be rid of either Medlan or his guest and could have lived with both outcomes.</p>
 
 <p>Giselher did not mind the size of his host. He meant to win the kingdom with his name, and he sent heralds ahead of him to announce that the son of Tibor had come home. Lords and commoners were to flock to his banner as they did in the stories. None of them came. Nobody knew him, hardly anyone alive had respected his father, and many remembered Diedrik with esteem. <a href="Ringil I" class="internal-link">Ringil I "Longarm"</a>, the new king, met him in person before Giselstatt and broke his host in an afternoon. The knights of the House von Trist held the road long enough for the prince to escape. The field has been called Gisbane Fields ever since.</p>
 
@@ -61,7 +61,7 @@
 <small><i>Ringil I "Longarm" with the Blade of Woe</i></small>
 </div>
 
-<p>In 641PA the chance for a decisive battle seemed to have come at last. A large army of Medlan under Ringil himself stood on the southern slopes of the <a href="Trinwood" class="internal-link">Trinwood</a> near Nuckheim. The battle hung in the balance for much of the day until Giselher, by now about fifty-seven years old, led a charge against the banner of the king. He came close enough to cross swords with him. Ringil wounded him with the Blade of Woe, the banner of the Gismar fell into the mud, and the loyalists who saw it go down believed that their prince was dead. Their lines broke.</p>
+<p>In 641PA the chance for a decisive battle seemed to have come at last. A large army of Medlan under Ringil himself stood on the southern slopes of the <a href="Trinwood" class="internal-link">Trinwood</a> near Nuckheim. The battle hung in the balance for much of the day until Giselher, by now about fifty-seven years old, led a charge against the banner of the king. He came close enough to cross swords with him. Ringil wounded him with the Blade of Woe, the banner of the Gismar fell into the mud, and the loyalists who saw it go downbelieved that their prince was dead, soon after their lines broke. Egil von Kor, the younger brother of his friend Gunther, had joined the charge and was killed not far from him..</p>
 
 <p>He was still alive when his sons carried him off the field. The wound was not a deep one, but it would not close, and none of the healers in the camp could stop the bleeding. Giselher died before morning. His soldiers brought him back to Korsfall, where King Karl IV died in the same year.</p>
 

@@ -28,7 +28,7 @@
 <small><i>Ringil I "Longarm", King of Medlan and Gisvale</i></small>
 </div>
 
-<p>The stalemate broke in 641PA at Nuckheim, on the southern edge of the <a href="Trinwood" class="internal-link">Trinwood</a>. Ringil had come out with his whole field army at last, and Giselher staked everything on one battle. Late in the day he rode against the king himself. He was wounded by the Blade of Woe, the enchanted sword of Ringil, and his banner was trampled into the mud. The sight of it did what the pikes of Medlan had not managed all day. The loyalists fled, and the prince bled to death in the following night. King Karl IV died a few months afterwards.</p>
+<p>The stalemate broke in 641PA at Nuckheim, on the southern edge of the <a href="Trinwood" class="internal-link">Trinwood</a>. Ringil had come out with his whole field army at last, and Giselher staked everything on one battle. Late in the day he rode against the king himself. He was wounded by the Blade of Woe, the enchanted sword of Ringil, and his banner was trampled into the mud. The sight of it did what the pikes of Medlan had not managed all day. The loyalists fled, and the prince bled to death in the following night. Egil von Kor, the younger son of the king of Korsfall, had ridden at his side and was found among the dead. King Karl IV died a few months afterwards.</p>
 
 <h2>The War of the Brothers, 641PA to 655PA</h2>
 
@@ -80,7 +80,7 @@
 
 <p>Liara and Gunther were crowned together at Giselstatt on the eve of Fall and proclaimed the union of their kingdoms. Those who had laid down their arms were pardoned. Lotta von Medlan was married into the House von Praum, whose dukes trace their line back to her. <a href="Gildher I" class="internal-link">Gildher I</a>, the son of the two monarchs, divided the lands of Medlan in 682PA between the von Praum and the von Buhr as the duchies of <a href="Risfalt" class="internal-link">Risfalt</a> and <a href="Wargel" class="internal-link">Wargel</a>. The von Breyer kept their hill at Wormill as Lords of the Wall.</p>
 
-<p>Nobody ever counted the dead. The tax rolls of Gisvale list about a third fewer hearths in 670PA than those of Diedrik had done, and some villages of the southern Trinmo were never settled again. The hired companies had to be paid off or driven out one by one. In the valley old people used to date events by whether they had happened before or after "the Fish", while in the rest of Meadland the war survives mostly in songs, in the name of Sir Nicholas and in the saying "as hungry as a Breyer".</p>
+<p>Nobody ever counted the dead. The tax rolls of Gisvale list about a third fewer hearths in 670PA than those of Diedrik had done, and some villages of the southern Trinmo were never settled again. The hired companies had to be paid off or driven out one by one. Many bridges had been destroyed as well, and the white stone for some of the new ones was taken from the ruins of Sal Keep west of Giselstatt, the abandoned fortress of the extinct Counts von Sal. In the valley old people used to date events by whether they had happened before or after "the Fish", while in the rest of Meadland the war survives mostly in songs, in the name of Sir Nicholas and in the saying "as hungry as a Breyer".</p>
 
 <h2>Legacy</h2>
 

@@ -52,7 +52,7 @@
 
 <h2>The Later Reign</h2>
 
-<p>After the death of Lucien the king gave the office of Drost to Baron Dietrich von Sickung. The baron came from no great house, but he had made a name for himself by keeping royal law and judgement in his lands. He had also defeated various raiding parties from the <a href="Baeling Conquest of Weadland" class="internal-link">Baeling-ruled lands of the Weadi</a>, which had grown aggressive outside the orders of their Warders. His seat, Sickung Keep, still stands today in the north of Huners Fields.</p>
+<p>After the death of Lucien the king gave the office of Drost to Baron Dietrich von Sickung. The baron came from no great house, but he had made a name for himself by keeping royal law and judgement in his lands. He had also defeated various raiding parties from the <a href="Baeling Conquest of Weadland" class="internal-link">Baeling-ruled lands of the Weadi</a>, which had grown aggressive outside the orders of their Warders. His seat, Sickung Keep, still stands today in the north of Huners Fields. Around 587PA his daughter Luitgard married Gunther, the younger son of the king, whom nobody expected to reign at the time.</p>
 
 <p>The appointment was typical of Gunther, who became known for refusing to favour any of the great houses or individual vassals, this notably included the families of his own father and wife. Many historians count it as his best quality as a ruler.</p>
 
