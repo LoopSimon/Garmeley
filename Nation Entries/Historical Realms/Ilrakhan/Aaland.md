@@ -6,7 +6,7 @@
 <small><i>Arvid Snöskägg, Warder of Schipwig and first King of Aaland</i></small>
 </div>
 
-<p>The Kingdom of Aaland was a short-lived realm on the coast of <a href="Weadland" class="internal-link">Weadland</a>, founded around 600PA as a union of the five greatest cities of the region, a decade after the fall of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a>. It broke down almost as soon as it had been proclaimed. For most of its existence it was no more than a small kingdom around Hevn and Schipwig, the latter of which was its capital in name. Its crown belonged to the House of Snöskägg.</p>
+<p>The Kingdom of Aaland was a short-lived realm on the coast of <a href="Weadland" class="internal-link">Weadland</a>, founded around 600PA as a union of the five greatest cities of the region, a decade after the fall of the <a href="Baeling Empire" class="internal-link">Baeling Empire</a>. It broke down almost as soon as it had been proclaimed. For most of its existence it was no more than a small kingdom around <a href="Hevn" class="internal-link">Hevn</a> and <a href="Schipwig" class="internal-link">Schipwig</a>, the latter of which was its capital in name. Its crown belonged to the House of Snöskägg.</p>
 
 <h2>Foundation</h2>
 

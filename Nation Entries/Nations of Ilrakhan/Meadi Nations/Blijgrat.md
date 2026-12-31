@@ -86,7 +86,7 @@
 
 <h3>The League since the Charter of 891PA</h3>
 
-<p>The Treaty of Lotsprings, a direct consequence of the Charter of 891PA, was signed in the city of Lotsprings on the 16th of May 900PA by Queen Gisela III of Meadrath, Stadtholder Willem van Barnevelt, Hendrik Fagel for the G.U.V. and Count Heinrich van Redling for the K.G.W., and also by Baron Mattias van Zee of Zeeport, who had helped to arrange it as a semi neutral party. It divided the western trade and the new world between the League and the Crown, with Jurland and the lands south of it falling to the League and the G.U.V., and it bound the two to defend each other's company holdings.</p>
+<p>The Treaty of Lotsprings, a direct consequence of the Charter of 891PA, was signed in the city of Lotsprings on the 16th of May 900PA by Queen Gisela III of Meadrath, Stadtholder Willem van Barnevelt, Hendrik Fagel for the G.U.V. and Count Heinrich von Rendling for the K.G.W., and also by Baron Mattias van Zee of Zeeport, who had helped to arrange it as a semi neutral party. It divided the western trade and the new world between the League and the Crown, with Jurland and the lands south of it falling to the League and the G.U.V., and it bound the two to defend each other's company holdings.</p>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Spiegel.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Jan van de Spiegel, Stadtholder of the League since 909PA</i></small>
 </div>

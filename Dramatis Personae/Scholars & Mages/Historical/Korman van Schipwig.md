@@ -10,7 +10,7 @@
     <h4 class="wiki-header">Korman van Schipwig</h4>
     <div class="wiki-row">
         <strong>Occupation</strong>
-        <span>Proffessor at Hevn Academy, <br>Rector at Reanport University</span>
+        <span>Professor at <a href="Hevn" class="internal-link">Hevn Academy</a>, <br>Rector at Reanport University</span>
     </div>
     <div class="wiki-row">
         <strong>Culture</strong>
@@ -18,7 +18,7 @@
     </div>
     <div class="wiki-row">
         <strong>Born</strong>
-        <span>841PA, Schipwig</span>
+        <span>841PA, <a href="Schipwig" class="internal-link">Schipwig</a></span>
 	    </div>
     <div class="wiki-row">
         <strong>Died</strong>

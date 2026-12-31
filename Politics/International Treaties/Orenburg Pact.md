@@ -21,7 +21,7 @@
         The First Mage of Karajal<br>
         The Kar-Zavr of Vihr<br>
         The First Seat of Szievek University<br>
-	    The Rector of Hevn Academy<br>
+	    The Rector of <a href="Hevn" class="internal-link">Hevn Academy</a><br>
         The Archmage of Ciravelli Tower<br>
         The Archmage of Greenstone Tower<br>
         The Archmage of Patwin Tower<br>

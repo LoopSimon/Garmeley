@@ -35,7 +35,7 @@
  <img src="AlephKalkstein.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
-<p>Aleph Kalkstein was a Meadi wizard, a scholar of the 7th and early 8th century PA. He was a student of <a href="Wulfrick" class="internal-link">Wulfrick the Elder</a> and later became Rector of <a href="Korsfall College" class="internal-link">Korsfall College</a>. He was not of noble birth and only took his name from the place he came from, as the lords of Kalkstein, west of <a href="Korsfall" class="internal-link">Korsfall</a>, were then and are sill the von Pirz. He is primarily associated with storms and lightning, although he rigorously studied the whole School of Evocation, on which he wrote various treatises.</p>
+<p>Aleph Kalkstein was a Meadi wizard, a scholar of the 7th and early 8th century PA. He was a student of <a href="Wulfrick" class="internal-link">Wulfrick the Elder</a> and later became Rector of <a href="Korsfall College" class="internal-link">Korsfall College</a>. He was not of noble birth and only took his name from the place he came from, as the lords of Kalkstein, west of <a href="Korsfall" class="internal-link">Korsfall</a>, were then and are still the von Pirz. He is primarily associated with storms and lightning, although he rigorously studied the whole School of Evocation, on which he wrote various treatises.</p>
 
 <h2>Work</h2>
 

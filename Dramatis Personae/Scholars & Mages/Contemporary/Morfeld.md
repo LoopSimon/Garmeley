@@ -20,7 +20,7 @@
     </div>
     <div class="wiki-row">
         <strong>Born</strong>
-        <span>622, Hevn</span>
+        <span>622PA, <a href="Hevn" class="internal-link">Hevn</a></span>
 	    </div>
     <div class="wiki-row">
         <strong>Died</strong>

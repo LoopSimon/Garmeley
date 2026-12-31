@@ -16,7 +16,7 @@
  </div>
  <div class="wiki-row">
  <strong>Successor</strong>
- <span>Margaret II</span>
+ <span><a href="Margaret II" class="internal-link">Margaret II</a></span>
  </div>
  <div class="wiki-row">
  <strong>Culture</strong>
@@ -127,19 +127,21 @@
 
 <h2>The Later Years</h2>
 
-<p>The King returned to his hearings within the month. His verdicts were as careful as before, and they became longer. The Queen spent more and more of her time at Landig Keep, where he rode out to visit her almost every week, as Ebenquell is not far from the city. His youngest brother Siegesmar had already been killed by a fall from his horse during a hunt in 812PA. He left behind his widow Klara Idelaux of Larbrick and several children, the eldest of whom was the later King Giselher I. Arngil had all of them brought to Korsfall and saw to their education himself, and it was Margaret who saw to everything else.</p>
+<p>The King returned to his hearings within the month. His verdicts were as careful as before, and they became longer. The Queen spent more and more of her time at Landig Keep, where he rode out to visit her almost every week, as Ebenquell is not far from the city.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Tivia.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 <small><i>Tivia of Kespel</i></small>
 </div>
 
-<p>The question of the Lowsteps divided him from the brother who was left to him. The valleys had been at odds since the death of <a href="Tivia of Kespel" class="internal-link">Tivia of Kespel</a> in 808PA, and in 816PA the quarrel between those who leaned towards Meadrath and those who leaned towards <a href="Cimfon" class="internal-link">Cimfon</a> turned into open war. Prince Torvald, a soldier by inclination who had been waiting for a war for most of his life, urged the King to send an army. Arngil refused. The valleys owed him no oath and had not asked him for a judgement, and he held that a court which rides into a foreign country at the head of six thousand men has ceased to be one. He made his brother Warden of the western border instead, with his seat at <a href="Roiberg" class="internal-link">Roiberg</a> and strict orders to stay on his own side of it. Torvald obeyed, to his lasting regret. He drilled the riders of the county, wrote a furious letter to Korsfall every month and died there of a fever in 819PA, unmarried and without children. Two years later the men whom he had trained rode into the hills after all.</p>
+<p>The question of the Lowsteps divided him from the elder of his two brothers. The valleys had been at odds since the death of <a href="Tivia of Kespel" class="internal-link">Tivia of Kespel</a> in 808PA, and in 816PA the quarrel between those who leaned towards Meadrath and those who leaned towards <a href="Cimfon" class="internal-link">Cimfon</a> turned into open war. Prince Torvald, a soldier by inclination who had been waiting for a war for most of his life, urged the King to send an army. Arngil refused. The valleys owed him no oath and had not asked him for a judgement, and he held that a court which rides into a foreign country at the head of six thousand men has ceased to be one. He made his brother Warden of the western border instead, with his seat at <a href="Roiberg" class="internal-link">Roiberg</a> and strict orders to stay on his own side of it. Torvald obeyed, to his lasting regret. He drilled the riders of the county, wrote a furious letter to Korsfall every month and was not to see the end of the war. In its last year, under a new Queen, the men whom he had trained rode into the hills after all.</p>
+
+<p>In 819PA the King lost both of his brothers. Siegesmar, the youngest, was killed in the spring by a fall from his horse during a hunt. He left behind his widow Klara Idelaux of Larbrick and several children, of whom the eldest was the later King Giselher I, already a grown man, while the youngest, Gunther, still lay in the cradle. Torvald died of a fever at Roiberg in the autumn, unmarried and without children. Arngil had the family of Siegesmar brought to Korsfall and saw to the education of the younger children himself, and it was his sister Margaret who saw to everything else.</p>
 
 <h2>Death, Succession and Legacy</h2>
 
 <p>Arngil had slept little since the death of his son, and he worked more than any physician could approve of. In 820PA he suffered a stroke at his desk in the night, over the papers of a lawsuit between two villages about a common pasture. The clerk who found him in the morning thought at first that he was reading. He was forty-six years old. The verdict lay in front of him, complete except for the signature. It is said that his sister signed it before she did anything else as Queen, and that both villages were content with it, which is rare.</p>
 
-<p>He was succeeded by this sister, who was crowned as Margaret II. Elsbeth von Landig outlived her husband and withdrew to Landig Keep for good. At his own request the tomb of the King bears neither his deeds nor his titles. It gives his name, his years and the opening sentence of the Codex, and next to it lies a small stone with a carved Trinweiß on which there is no inscription at all. Visitors often take it for an ornament.</p>
+<p>He was succeeded by this sister, who was crowned as <a href="Margaret II" class="internal-link">Margaret II</a>. Elsbeth von Landig outlived her husband and withdrew to Landig Keep for good. At his own request the tomb of the King bears neither his deeds nor his titles. It gives his name, his years and the opening sentence of the Codex, and next to it lies a small stone with a carved Trinweiß on which there is no inscription at all. Visitors often take it for an ornament.</p>
 
 <p>The realm that he left behind was peaceful, solvent and better governed than most of its neighbours, and it did not miss him very loudly. His fame grew with the distance. The Codex has been the foundation of Meadi law ever since, and advocates who would not have lasted a quarter of an hour before him like to swear by his name. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 

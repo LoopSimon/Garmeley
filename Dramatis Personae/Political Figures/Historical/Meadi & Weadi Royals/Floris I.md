@@ -22,7 +22,7 @@
 
 
 
-<p>Floris knew that one victory would not keep the coasts safe. Across the realm he had fortified burgs raised on the hills that rise out of the wetlands, as well as on the great dikes along the rivers and the shore. Each was set within a day's march of the next, so that the people of the land could flee to them as soon as sails were seen, and every burg had a garrison drawn from the farms around it, while the fortifications together were paid for by the so called "burg-silver", a tax that every hill-lord owed to the crown for the land he held. Many of the towns of later Weadland like the modern day Metropolis of Hevn grew up around these burgs, and the burg-silver remained one of the few dues that the crown could still demand of its barons in the kingdom's last years, when <a href="Floris III" class="internal-link">Floris III</a> spent much of it on the Sea Silver that bought peace from the Baeling.</p>
+<p>Floris knew that one victory would not keep the coasts safe. Across the realm he had fortified burgs raised on the hills that rise out of the wetlands, as well as on the great dikes along the rivers and the shore. Each was set within a day's march of the next, so that the people of the land could flee to them as soon as sails were seen, and every burg had a garrison drawn from the farms around it, while the fortifications together were paid for by the so called "burg-silver", a tax that every hill-lord owed to the crown for the land he held. Many of the towns of later Weadland like the modern day Metropolis of <a href="Hevn" class="internal-link">Hevn</a> grew up around these burgs, and the burg-silver remained one of the few dues that the crown could still demand of its barons in the kingdom's last years, when <a href="Floris III" class="internal-link">Floris III</a> spent much of it on the Sea Silver that bought peace from the Baeling.</p>
 
 <h2>Law and Learning</h2>
 
@@ -36,7 +36,7 @@
 
 <h2>Death, Succession and Legacy</h2>
 
-<p>Floris died at Schipwig in 404PA, at about fifty-four years of age in the late evening hours of a summer day, collapsing on the floors of his chambers. The Hillmoot chose his son Joost II as his successor, and for once the council of the hill-lords did not hesitate.</p>
+<p>Floris died at <a href="Schipwig" class="internal-link">Schipwig</a> in 404PA, at about fifty-four years of age in the late evening hours of a summer day, collapsing on the floors of his chambers. The Hillmoot chose his son Joost II as his successor, and for once the council of the hill-lords did not hesitate.</p>
 
 <p>Soon after his death the clergy of Weadland began a movement to have him sanctified. Accounts of his wonders were gathered and sent south to the <a href="Church of Iztaw" class="internal-link">Church of Iztaw</a>, where the High-Bisop Lubomir I called the Conclave of 410PA, the first to canonise saints. The Conclave raised <a href="Melmer" class="internal-link">Melmer of Uhl</a> and <a href="Tronos" class="internal-link">Tronos of the Veil</a>, yet it passed over Floris. The decision was a political one, since Iztaw was unwilling to bestow the honour of sainthood upon a worldly monarch, fearing that every crown of the faith would soon demand a saint of its own. The cause of Floris was raised again in later years, though it never came close to success, and he remains without sainthood to this day, even if many in the old lands of Weadland still pray at the places where he fought.</p>
 

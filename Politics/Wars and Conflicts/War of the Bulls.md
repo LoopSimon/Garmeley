@@ -47,7 +47,7 @@
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Zoete.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Zoete van Dir, Queen of Weadland</i></small>  
 </div>
-<p>Wouter van Raal was known as Blue Wouter, for he had taken a blue bull as his insignia in place of the red bull of his house. In his lifetime he amassed immense wealth and lands, and he became the richest man in Weadland. He greatly expanded the Blue Keep, his fortress at Hevn, and in the eyes of many Hevn became the second city of the kingdom, if not its unofficial first. Wouter is said to have had a throne of pure gold made for himself in the Blue Keep, and even while he lived it was said that the King sits on stone, while Blue Wouter sits on gold. "Sitting in the blue" became a popular idiom in Weadland for being in a comfortable position.</p>
+<p>Wouter van Raal was known as Blue Wouter, for he had taken a blue bull as his insignia in place of the red bull of his house. In his lifetime he amassed immense wealth and lands, and he became the richest man in Weadland. He greatly expanded the Blue Keep,his fortress at <a href="Hevn" class="internal-link">Hevn</a>, and in the eyes of many Hevn became the second city of the kingdom, if not its unofficial first. Wouter is said to have had a throne of pure gold made for himself in the Blue Keep, and even while he lived it was said that the King sits on stone, while Blue Wouter sits on gold. "Sitting in the blue" became a popular idiom in Weadland for being in a comfortable position.</p>
 
 <h2>The Claimants</h2>
 
@@ -60,7 +60,7 @@
 
 <p>The early years of the war went against Zoete. After her defeat at the Battle of Aisfurt, at a ford of the Ais River around a day's ride east of modern Aisteep, her supporters were largely confined to their castles, while the van Wout held the field. By the end Zoete herself was under siege at Laakburg, a fortress on the Ostor River near the mouth of the Ais, where she was held for four months.</p>
 
-<p>In 471PA Zoete gained an ally in Tibor I "Strongarm", King of Gisvale, who swore to her cause when her son Gjisbrecht was betrothed to his daughter Sabina. Tibor marched north along the Ostor and relieved Laakburg, which broke the tide of the war. He then led the armies of the van Dir himself, first against Albrecht van Rigond at the Battle of Sorfeld near Schipwig, and later against Gerrit van Wout in the final battle at Grisden Fields, north of Schipwig, in 472PA.</p>
+<p>In 471PA Zoete gained an ally in Tibor I "Strongarm", King of Gisvale, who swore to her cause when her son Gjisbrecht was betrothed to his daughter Sabina. Tibor marched north along the Ostor and relieved Laakburg, which broke the tide of the war. He then led the armies of the van Dir himself, first against Albrecht van Rigond at the Battle of Sorfeld near <a href="Schipwig" class="internal-link">Schipwig</a>, and later against Gerrit van Wout in the final battle at Grisden Fields, north of Schipwig, in 472PA.</p>
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="BlueBullsDemise.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">  
 <small><i>Death of Gerrit van Wout at Grisden Fields</i></small>  
 </div>

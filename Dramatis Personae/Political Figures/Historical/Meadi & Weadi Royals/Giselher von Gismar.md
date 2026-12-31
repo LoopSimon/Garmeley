@@ -33,7 +33,7 @@
 <small><i>Arvid Snöskägg, who turned Giselher away for a second time</i></small>
 </div>
 
-<p>Giselher also looked for help elsewhere. Around 612PA he travelled to Schipwig, where the Warder who had once refused him shelter now sat as King of <a href="Aaland" class="internal-link">Aaland</a>. Through his great-great-grandfather <a href="Floris III" class="internal-link">Floris III</a> the prince descended from the last Kings of <a href="Weadland" class="internal-link">Weadland</a>, and he hoped that this would count for something on the coast. Arvid Snöskägg received him kindly and gave him nothing. The old king had little power of his own over his quarrelling cities. A campaign abroad with even a doubtful outcome would have meant certain doom for his position at home. Giselher is said to have remarked on his return that he now knew the gate of Schipwig well enough to draw it.</p>
+<p>Giselher also looked for help elsewhere. Around 612PA he travelled to <a href="Schipwig" class="internal-link">Schipwig</a>, where the Warder who had once refused him shelter now sat as King of <a href="Aaland" class="internal-link">Aaland</a>. Through his great-great-grandfather <a href="Floris III" class="internal-link">Floris III</a> the prince descended from the last Kings of <a href="Weadland" class="internal-link">Weadland</a>, and he hoped that this would count for something on the coast. Arvid Snöskägg received him kindly and gave him nothing. The old king had little power of his own over his quarrelling cities. A campaign abroad with even a doubtful outcome would have meant certain doom for his position at home. Giselher is said to have remarked on his return that he now knew the gate of Schipwig well enough to draw it.</p>
 
 <h2>Gisbane Fields</h2>
 
