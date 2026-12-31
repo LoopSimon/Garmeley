@@ -28,7 +28,7 @@
  </div>
  <div class="wiki-row">
  <strong>Cause of Death</strong>
- <span>fever, according to the Crown,<br>53 years of age</span>
+ <span>fever or suicide<br>53 years of age</span>
  </div>
  <hr class="wiki-hr">
  <div class="wiki-row">
@@ -75,7 +75,7 @@
 
 <h3>The Children of Siegesmar</h3>
 
-<p>In the spring of 819PA her youngest brother Siegesmar was killed by a fall from his horse during a hunt. The King had his widow Klara Idelaux and her children brought to Korsfall. Giselher, the eldest, was already a grown man, while the youngest, Gunther, had been born that very winter and still lay in the cradle. Arngil saw to their education and Margaret to everything else. The little boy learned to walk in her apartments, and he was the only person at court who was allowed to interrupt her. She had long since stopped speaking of children of her own. Nobody who saw the two of them together had to ask what he was to her.</p>
+<p>In the spring of 819PA her youngest brother Siegesmar was killed by a fall from his horse during a hunt. The King had his widow Klara Idelaux and her children brought to Korsfall. Giselher, the eldest, was already a grown man, while the youngest, Gunther, had been born that very winter and still lay in the cradle. Arngil saw to their education and Margaret to everything else. The little boy learned to walk in her apartments, and he was the only person at court who was allowed to interrupt her. She had long since stopped speaking of children of her own and nobody who saw the two of them together had to ask what he was to her.</p>
 
 <p>Torvald died of a fever at Roiberg in the autumn of the same year, and in 820PA Arngil was found dead at his desk. In little more than a year Margaret had lost all three of her brothers. She was forty-four years old and had become Queen of Meadrath, for which nobody had ever thought of preparing her.</p>
 
@@ -109,7 +109,7 @@
 
 <p>The declaration of war of 824PA bears the signature of the Queen. It is one of the few documents of her reign of which the exact hour is known, since she signed it at four in the morning along with some sixty others. Whether she had read it has been disputed ever since. The war began brilliantly under the command of <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a> and then bogged down in the highlands of <a href="Cimfon" class="internal-link">Cimfon</a> for almost two years. In the summer of 826PA it was decided at Red Oak, where Prince Giselher led the last charge in person and was struck down by the halberd of a footman. Archduke Bernard brought the army home, and with it the heir to the throne, who would never walk again.</p>
 
-<p>Margaret rode out to meet the wagon. She sat at his bed for most of the following winter, read to him, quarrelled with his physicians and slept in a chair. The people who had feared for her found her patient, calm and entirely clear. Giselher later said that he had never been better looked after. He bore her no grudge. The peace of 827PA was negotiated by her advisors, who gave up Skyroar and everything else that had been won beyond the Arvale, and they brought it to her for her signature. She is said to have asked for the list of the dead first, and to have read that one to the end.</p>
+<p>Margaret rode out to meet the wagon with her retinue and the queen sat at his bed for most of the following winter, read to him, quarrelled with his physicians and slept in a chair. The people who had feared for her found her patient, calm and entirely clear. Giselher later said that he had never been better looked after, the Prince bore her no grudge. The peace of 827PA was negotiated by her advisors, who gave up Skyroar and everything else that had been won beyond the Arvale, and they brought it to her for her signature. She is said to have asked for the list of the dead first, and to have read that one to the end.</p>
 
 <h2>The Last Years</h2>
 
