@@ -1,4 +1,13 @@
-<p>2026-12-31T2022 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-31T2046 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
+<p>2026-12-31T2045 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-31T2045 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
+<p>2026-12-31T2044 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
+<p>2026-12-31T2043 · <a href="Ballina" class="internal-link">Ballina</a></p>
+<p>2026-12-31T2043 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
+<p>2026-12-31T2042 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
+<p>2026-12-31T2042 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
+<p>2026-12-31T2042 · <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a></p>
+<p>2026-12-31T2039 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-31T2021 · <a href="Fiseux Uprising" class="internal-link">Fiseux Uprising</a></p>
 <p>2026-12-31T2021 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
 <p>2026-12-31T2021 · <a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></p>
@@ -13,7 +22,6 @@
 <p>2026-12-31T2018 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
 <p>2026-12-31T2017 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2026-12-31T2017 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-31T2014 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
 <p>2026-12-31T2014 · <a href="Giselher I" class="internal-link">Giselher I</a></p>
 <p>2026-12-31T2014 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
 <p>2026-12-31T1914 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
@@ -21,7 +29,6 @@
 <p>2026-12-31T1914 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
 <p>2026-12-31T1914 · <a href="War of the Bulls" class="internal-link">War of the Bulls</a></p>
 <p>2026-12-31T1914 · <a href="Twins War" class="internal-link">Twins War</a></p>
-<p>2026-12-31T1914 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
 <p>2026-12-31T1914 · <a href="Brothers War" class="internal-link">Brothers War</a></p>
 <p>2026-12-31T1914 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-31T1914 · <a href="Orenburg Pact" class="internal-link">Orenburg Pact</a></p>
@@ -41,13 +48,9 @@
 <p>2026-12-31T1914 · <a href="Levazci" class="internal-link">Levazci</a></p>
 <p>2026-12-31T1914 · <a href="Breza" class="internal-link">Breza</a></p>
 <p>2026-12-31T1914 · <a href="Levangr" class="internal-link">Levangr</a></p>
-<p>2026-12-31T1914 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
-<p>2026-12-31T1914 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
-<p>2026-12-31T1914 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-31T1914 · <a href="Morelle" class="internal-link">Morelle</a></p>
 <p>2026-12-31T1914 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-31T1914 · <a href="Freelands" class="internal-link">Freelands</a></p>
-<p>2026-12-31T1914 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2026-12-31T1914 · <a href="Blijgrat" class="internal-link">Blijgrat</a></p>
 <p>2026-12-31T1914 · <a href="Weadland" class="internal-link">Weadland</a></p>
 <p>2026-12-31T1914 · <a href="Medlan" class="internal-link">Medlan</a></p>
@@ -98,7 +101,6 @@
 <p>2026-12-31T1914 · <a href="Gismar" class="internal-link">Gismar</a></p>
 <p>2026-12-31T1914 · <a href="Pieter van Dielen" class="internal-link">Pieter van Dielen</a></p>
 <p>2026-12-31T1914 · <a href="Jurim Eykszoon" class="internal-link">Jurim Eykszoon</a></p>
-<p>2026-12-31T1914 · <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a></p>
 <p>2026-12-31T1914 · <a href="Rezvyr zi Sribo" class="internal-link">Rezvyr zi Sribo</a></p>
 <p>2026-12-31T1914 · <a href="Seneschal" class="internal-link">Seneschal</a></p>
 <p>2026-12-31T1914 · <a href="Vihri" class="internal-link">Vihri</a></p>
@@ -184,7 +186,6 @@
 <p>2026-12-28T2018 · <a href="Iles-Bil" class="internal-link">Iles-Bil</a></p>
 <p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
 <p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
-<p>2026-12-27T1914 · <a href="Ballina" class="internal-link">Ballina</a></p>
 <p>2026-12-27T1828 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
@@ -203,7 +204,6 @@
 <p>2026-12-27T1415 · <a href="Roa" class="internal-link">Roa</a></p>
 <p>2026-12-27T1415 · <a href="Wormill" class="internal-link">Wormill</a></p>
 <p>2026-12-27T1415 · <a href="City of Husks" class="internal-link">City of Husks</a></p>
-<p>2026-12-23T2241 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
 <p>2026-12-23T2239 · <a href="Alberich II" class="internal-link">Alberich II</a></p>
 <p>2026-12-23T2024 · <a href="Rulers of Urland" class="internal-link">Rulers of Urland</a></p>
 <p>2026-12-23T1818 · <a href="The Silver Tower" class="internal-link">The Silver Tower</a></p>

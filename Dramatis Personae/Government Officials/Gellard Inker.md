@@ -1,4 +1,4 @@
-%% [[Arngil II]] [[Meadrath]] [[War of Horn and Fang]] [[Lenjolais]] ]] [[Baeling]] [[Trinicism]] [[Codex Meadiae]] %%
+%% [[Arngil II]] [[Meadrath]] [[War of Horn and Fang]] [[Lenjolais]] [[Baeling]] [[Trinicism]] [[Codex Meadiae]] %%
 
 <div class="wiki-infobox">
  <h4 class="wiki-header">Gellard Inker</h4>
