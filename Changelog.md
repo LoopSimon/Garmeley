@@ -1,3 +1,9 @@
+<p>2026-12-31T0201 · <a href="Cevoli" class="internal-link">Cevoli</a></p>
+<p>2026-12-31T0200 · <a href="Ogre" class="internal-link">Ogre</a></p>
+<p>2026-12-31T0200 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
+<p>2026-12-31T0159 · <a href="Ogul-Vosko" class="internal-link">Ogul-Vosko</a></p>
+<p>2026-12-31T0159 · <a href="Ott" class="internal-link">Ott</a></p>
+<p>2026-12-31T0159 · <a href="Kortopis" class="internal-link">Kortopis</a></p>
 <p>2026-12-31T0157 · <a href="Speculum Regni" class="internal-link">Speculum Regni</a></p>
 <p>2026-12-31T0151 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
 <p>2026-12-31T0151 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
@@ -35,7 +41,6 @@
 <p>2026-12-31T0012 · <a href="Geldfield Unie van Vrijhandel" class="internal-link">Geldfield Unie van Vrijhandel</a></p>
 <p>2026-12-30T2338 · <a href="Plate of Muxul" class="internal-link">Plate of Muxul</a></p>
 <p>2026-12-30T2316 · <a href="Visia" class="internal-link">Visia</a></p>
-<p>2026-12-30T2316 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-30T2316 · <a href="Sertova" class="internal-link">Sertova</a></p>
 <p>2026-12-30T2316 · <a href="Diarism" class="internal-link">Diarism</a></p>
 <p>2026-12-30T2316 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
@@ -45,7 +50,6 @@
 <p>2026-12-30T2316 · <a href="Perrin Diar" class="internal-link">Perrin Diar</a></p>
 <p>2026-12-30T2316 · <a href="Liara von Kor" class="internal-link">Liara von Kor</a></p>
 <p>2026-12-30T2126 · <a href="Trinmo" class="internal-link">Trinmo</a></p>
-<p>2026-12-30T2126 · <a href="Kortopis" class="internal-link">Kortopis</a></p>
 <p>2026-12-30T2126 · <a href="Muxul" class="internal-link">Muxul</a></p>
 <p>2026-12-30T2126 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
 <p>2026-12-30T2126 · <a href="Yahrwick" class="internal-link">Yahrwick</a></p>
@@ -95,7 +99,6 @@
 <p>2026-12-29T0028 · <a href="Urien Gryphon" class="internal-link">Urien Gryphon</a></p>
 <p>2026-12-29T0028 · <a href="Treaty of Uhl" class="internal-link">Treaty of Uhl</a></p>
 <p>2026-12-28T2324 · <a href="Gishard the Green" class="internal-link">Gishard the Green</a></p>
-<p>2026-12-28T2320 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2026-12-28T2210 · <a href="Gildher II" class="internal-link">Gildher II</a></p>
 <p>2026-12-28T2209 · <a href="Aerlan" class="internal-link">Aerlan</a></p>
 <p>2026-12-28T2156 · <a href="Great Kingdom of Skorland" class="internal-link">Great Kingdom of Skorland</a></p>
@@ -150,7 +153,6 @@
 <p>2026-12-23T1655 · <a href="Ardol III" class="internal-link">Ardol III</a></p>
 <p>2026-12-23T1545 · <a href="Munsmahl" class="internal-link">Munsmahl</a></p>
 <p>2026-12-23T1544 · <a href="Gnome" class="internal-link">Gnome</a></p>
-<p>2026-12-23T1544 · <a href="Ogre" class="internal-link">Ogre</a></p>
 <p>2026-12-23T1541 · <a href="Ysolde du Bahr" class="internal-link">Ysolde du Bahr</a></p>
 <p>2026-12-23T1441 · <a href="Gernot I" class="internal-link">Gernot I</a></p>
 <p>2026-12-23T1439 · <a href="Karl II" class="internal-link">Karl II</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
 <p>2026-12-11T1847 · <a href="Wars of Qahori Subjugation" class="internal-link">Wars of Qahori Subjugation</a></p>
 <p>2026-12-11T1847 · <a href="Hobgoblin Invasion" class="internal-link">Hobgoblin Invasion</a></p>
-<p>2026-12-11T1847 · <a href="Great Quarrel" class="internal-link">Great Quarrel</a></p>
-<p>2026-12-11T1847 · <a href="Brothers War" class="internal-link">Brothers War</a></p>

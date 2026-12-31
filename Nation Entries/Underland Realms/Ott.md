@@ -62,7 +62,7 @@
 <p>The Twin Cities of Ott, often simply called Ott or the Twin Cities, are a realm of <a href="Gnome" class="internal-link">gnomes</a> and Kortopi <a href="Dwarf" class="internal-link">dwarves</a> in the <a href="Kortopis" class="internal-link">Kortopi Mountains</a>, governed as an elective monarchy under a Highlord. Ott is the only large settlement of gnomes in the known world and is renowned across the continent as the centre of Prosum, the gnomish study of <a href="Artificery" class="internal-link">Artificery</a>, whose graduates carry Ottian craft into the courts and cities of Ilrakhan through the roads of the mysterious and influential <a href="The Ottian Syndicate" class="internal-link">Syndicate</a> . Since the 8th century Ott has also been the home of the Nabat, the school that first developed <a href="Black Powder" class="internal-link">black powder</a> in the west and turned the powerful substance into a weapon slowly permeating the battlefields of Inara.</p>  
 
 <h2>Geography</h2>  
-<p>Ott lies within the Kortopi Mountains between <a href="Meadland" class="internal-link">Meadland</a> to the north and <a href="Cevolia" class="internal-link">Cevolia</a> to the south, close to the Pass of Ott, one of the primary commercial routes between the two regions. The realm consists of two cities, known to outsiders as First Ott and Second Ott and within gnomish culture as Run and Zat respectively. The northern approaches to the pass are guarded by the Meadi Duchy of <a href="Wargel" class="internal-link">Wargel</a>, while its southern end is dominated by the Battvian city of Vorella. In 743PA Queen <a href="Gisela II" class="internal-link">Gisela II</a> of <a href="Meadrath" class="internal-link">Meadrath</a> concluded a treaty with Ott that opened the northern road to the merchants of both realms in return for the protection of the Crown, and it ended the tolls that the Dukes of Wargel had long taken along the way.</p>  
+<p>Ott lies within the Kortopi Mountains between <a href="Meadland" class="internal-link">Meadland</a> to the north and <a href="Cevolia" class="internal-link">Cevolia</a> to the south, close to the Pass of Ott, one of the primary commercial routes between the two regions. The realm consists of two cities, known to outsiders as First Ott and Second Ott and within gnomish culture as Run and Zat respectively, which stand on either side of the pass among many smaller gnomish communities of the surrounding mountains. The pass goes both over and under the mountain, as the gnomes have dug tunnels beneath its highest stretches, and it is the most stable and most travelled road across the northern Kortopis. Its southern stretch runs dangerously close to the ogres of the Parsa Valley, which is why the gnomes built the Great Wall of Garx along it, with the tower of Garx Spire at its southern end above the valley. The northern approaches to the pass are guarded by the Meadi Duchy of <a href="Wargel" class="internal-link">Wargel</a>, while its southern end is dominated by the Battvian city of Vorella. In 743PA Queen <a href="Gisela II" class="internal-link">Gisela II</a> of <a href="Meadrath" class="internal-link">Meadrath</a> concluded a treaty with Ott that opened the northern road to the merchants of both realms in return for the protection of the Crown, and it ended the tolls that the Dukes of Wargel had long taken along the way.</p>  
 
 <h2>History</h2>  
 <p>The Twin Kingdoms of Ott emerged in 670PA, uniting the two cities that give the realm its name and its heraldic symbol of two towers. The late 7th century produced the physicist and planar theorist <a href="Larkomas" class="internal-link">Larkomas Mi Terix</a>, whose work laid the foundation of modern planar theory, and in 769PA the Ottian Syndicate published the Ottian Codex, the grading manual for artefacts that is now in use across most of the subcontinent.</p>  
@@ -72,25 +72,11 @@
 <h2>Politics</h2>  
 <p>Ott is ruled by a Highlord elected from within the realm, currently Tashmimut Zuma, and governed through the Twin Kingdoms Council. The Ottian Syndicate functions as a more or less official branch of the Ottian government and ties the realm closely to the Kingdom of <a href="Meadrath" class="internal-link">Meadrath</a>, whose commercial and scholarly interests it serves in many of the northern courts. Ott maintains a long relationship of partnership and rivalry with Xer-Kol, and the Paper City of <a href="Albesan" class="internal-link">Albesan</a> has entered into treaties with the Twin City in an effort to ease relations in the years after the Vorellan Wars.</p>  
 
-<h2>People of Interest</h2>  
-
-Tashmimut Zuma  
- Highlord of Ott  
-   
-Garmogol Ilwik  
- Annod of the Ottian Syndicate,  
- former Minister for Foreign Relations of the Twin Kingdoms Council  
-   
-Halex Is  
- Commandor of the Copperheads  
-
-<h3>Historic</h3>  
-
-Larkomas Mi Terix  
- Physicist and Planar Theorist  
-   
-Muglig Ruv  
- Scholar of the Nabat  
-   
-Charatov Podlim  
- Artificer, creator of the first single core Automaton  
+<h2>People of Interest</h2>
+<p>Tashmimut Zuma<br>Highlord of Ott</p>
+<p><a href="Garmogol Ilwik" class="internal-link">Garmogol Ilwik</a><br>Annod of the Ottian Syndicate, former Minister for Foreign Relations of the Twin Kingdoms Council</p>
+<p>Halex Is<br>Commandor of the Copperheads</p>
+<h3>Historic</h3>
+<p><a href="Larkomas" class="internal-link">Larkomas Mi Terix</a><br>Physicist and Planar Theorist</p>
+<p><a href="Muglig Ruv" class="internal-link">Muglig Ruv</a><br>Scholar of the Nabat</p>
+<p>Charatov Podlim<br>Artificer, creator of the first single core Automaton</p>
