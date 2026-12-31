@@ -95,11 +95,11 @@
 
 <h3>The Return of the Mandate</h3>
 
-<p>The revised Codex was proclaimed in the autumn of 917PA. It now had eight tomes instead of six and separated the Crown from the person who wears it, which is generally regarded as the most important sentence that Krumbrunn ever wrote. On the evening before the Mandate was to expire he asked for an audience and laid the page on the table of the Queen. She pointed out that he had another day. He replied that he knew of nothing he needed it for, and that he would rather not be a man who had waited to be asked. It is kept at Korsfall Keep behind glass. Nobody has been given another one since.</p>
+<p>The revised Codex was proclaimed in the autumn of 917PA. It now had eight tomes instead of six and separated the Crown from the person who wears it, which is generally regarded as the most important sentence that Krumbrunn ever wrote. On the evening before the Mandate was to expire he asked for an audience and laid the page on the table of the Queen. She pointed out that he had another day. He replied that he knew of nothing he needed it for, and that he would rather not be a man who had waited to be asked. It is kept at Korsfall Keep behind glass. Nobody has been given another one since nor does it seem likely to happen again.</p>
 
 <h2>Baron of Krumbrunn</h2>
 
-<p>In the following year the Queen raised him to the nobility and created a barony for him, which consists of his native village, two others and a mill. He had twice declined a county. The new Baron established a school in his father's house and appears there once a year to be corrected by the children, who have been told to look for mistakes in one of his judgements. He continues to serve as Royal Deacon and lives in three rooms near the Korsfall Court, most of which are occupied by paper.</p>
+<p>In the following year the Queen raised him to the nobility and created a barony for him, which consists of his native village, two others and a mill. The new Baron established a school in his father's house and appears there once a year to be corrected by the children, who have been told to look for mistakes in one of his judgements. He continues to serve as Royal Deacon and lives in three rooms near the Korsfall Court, most of which are occupied by paper.</p>
 
 <h2>Writings</h2>
 
