@@ -35,7 +35,9 @@
 <p>By all reason the war should have ended there. That it did not was the doing of the new king of Korsfall, <a href="Liara I and Gunther III" class="internal-link">Gunther III</a>, who swore to see it through and in 646PA married <a href="Liara I and Gunther III" class="internal-link">Liara</a>, the only daughter of the fallen prince. The three sons of Giselher shared the command in the field between them. They were brave men, though none of them had their father's gift for winning over his enemies. The lords of the valley kept their gates shut and waited.</p>
 
 <p>Ardol, the eldest, was lost in 648PA. He had planned to surprise a camp of the enemy beyond the Alb by a night march, when the river, swollen by days of rain in the mountains, rose within an hour. The prince was swept away in his armour together with some two hundred riders. His brothers took a year to gather a new army.</p>
-
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Gismar_Flag.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The Arms of the von Gismar of Gisvale</i></small>
+</div>
 <p>Help came from the Highlands instead. Around 650PA the hostage Ecbert von Praum fell to his death on the stairs of his tower at <a href="Wormill" class="internal-link">Wormill</a>. No threat now held his family back, and the riders of the von Praum began to attack the supply trains of their liege. The von Buhr, who had a distant claim to Medlan and a good sense for the wind, changed sides once it was clear from where it blew. With the western Highlands lost, the road to Wormill lay open.</p>
 
 <p>The loyalists reached the city in 655PA with the largest army they had raised since the beginning of the war. In the first assault Gishelm was struck down before the Highland gate. His brother Karel turned back to recover his body and was killed over it. The attack faltered, and for some hours the last hope of the Gismar seemed to lie in the ditch of Wormill with its last two princes.</p>
