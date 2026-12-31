@@ -45,7 +45,7 @@
  </div>
  <div class="wiki-row">
  <strong>Issue</strong>
- <span>Gildrick von Kor,<br>Arngil I,<br>Torvald von Kor,<br>Margaret II,<br>Siegesmar von Kor</span>
+ <span>Gildrick von Kor,<br>Arngil I,<br>Torvald von Kor,<br><a href="Margaret II" class="internal-link">Margaret II</a>,<br>Siegesmar von Kor</span>
  </div>
  <div class="wiki-row">
  <strong>Dynasty</strong>
@@ -159,7 +159,7 @@
 
 <p>The journey had cost him what strength he had left, and he never recovered from it. He spent the following months at the Moonlight Palace in a bed that had been moved to the window, from where he could see Lake Rog, and went through the business of the realm with Arngil every morning. Alina read to him in the evenings. He died in the autumn of 801PA at the age of sixty-three. The last account that he signed was that of his own funeral, from which he had struck out a third of the candles. The Queen put them back in. She asked Kilean to walk behind the coffin before all the dukes of the realm, and it rained for the entire way.</p>
 
-<p>He was succeeded by his eldest son, crowned as <a href="Arngil I" class="internal-link">Arngil I</a>. Prince Torvald died without children during the reign of his brother. Princess Margaret, who was married to Antoine du Jera, later ruled as Margaret II, and the crown passed after her to Giselher, the firstborn son of Prince Siegesmar, from whom all later monarchs of Meadrath descend. Arngil inherited a full treasury, a realm at peace and a shelf of notebooks in which his father had written down everything that he considered worth knowing. He is said to have been the only king of his house who was ever given instructions.</p>
+<p>He was succeeded by his eldest son, crowned as <a href="Arngil I" class="internal-link">Arngil I</a>. Prince Torvald died without children during the reign of his brother. Princess Margaret, who was married to Antoine du Jera, later ruled as <a href="Margaret II" class="internal-link">Margaret II</a>, and the crown passed after her to Giselher, the firstborn son of Prince Siegesmar, from whom all later monarchs of Meadrath descend. Arngil inherited a full treasury, a realm at peace and a shelf of notebooks in which his father had written down everything that he considered worth knowing. He is said to have been the only king of his house who was ever given instructions.</p>
 
 <p>Gildher III is chiefly remembered for the war, which he would have regarded as an unfortunate use of six years. For a long time the chroniclers had little else to say about him, as a reign in which mills are rebuilt offers few subjects for a painter. In Korsfall the name of the Prudent had lost its sting long before his death. The guilds put it on his tomb, and in the mining towns of the Drakeshills they still drink to him on the day of the Hill Charter, the first round being always entered in a ledger and never paid.</p>
 
