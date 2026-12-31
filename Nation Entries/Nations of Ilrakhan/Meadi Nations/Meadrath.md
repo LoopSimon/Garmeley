@@ -1,4 +1,4 @@
-and the High Mariner is usually the Duke of Mear.%%
+%%
 [[Trinicism]]
 [[Gisvale]]
 [[Freelands]]
