@@ -12,7 +12,7 @@
 
 <h2>The War of the Bulls</h2>
 
-<p>The war went badly for Zoete for most of its course. After her defeat at the Battle of Aisfurt her supporters were largely shut up in their castles, while she herself was besieged for four months at Laakburg on the Ostor, the castle of Count Joris van Laak whom she had married around 458PA. Her husband did not live to see the end of the siege, and the county passed to his brother.In 471PA she won over Tibor I of Gisvale by betrothing her son Gjisbrecht to his daughter Sabina. The infamous Tibor relieved Laakburg and led her armies to victory at Sorfeld and finally at Grisden Fields in 472PA, where Gerrit van Wout fell. His son Hubrecht was taken captive and swore allegiance to Zoete, who was confirmed as the sole and true sovereign of Weadland.</p>
+<p>The war went badly for Zoete for most of its course. After her defeat at the Battle of Aisfurt her supporters were largely shut up in their castles, while she herself was besieged for four months at Laakburg on the Ostor, the castle of Count Joris van Laak whom she had married around 458PA. Her husband did not live to see the end of the siege, and the county passed to his brother. In 471PA she won over Tibor I of Gisvale by betrothing her son Gjisbrecht to his daughter Sabina. The infamous Tibor relieved Laakburg and led her armies to victory at Sorfeld and finally at Grisden Fields in 472PA, where Gerrit van Wout fell. His son Hubrecht was taken captive and swore allegiance to Zoete, who was confirmed as the sole and true sovereign of Weadland.</p>
 
 <h2>Reign</h2>
 

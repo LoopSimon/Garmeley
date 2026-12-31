@@ -18,13 +18,13 @@
 
 <p>King <a href="Tibor I" class="internal-link">Tibor I</a> died in 475PA, consumed by the curse later known as the Red Bane, which had left one of his arms the colour of blood. Marlina sat with him as he died and at his deathbed she swore a Gethric oath to wear white for the rest of her days, white against the red of the curse that had taken him. The Queen would keep the vow to the end of her life and her white garbs gave her the name by which she is remembered to this day. Her people saw in it a sign of mourning as well as purity, while her enemies called it a show of piety and meekness.</p>
 
-<p>What she had seen of her father's end more than likely shaped her reign and convictions.The new Queen had watched a gift turn into a sickness and she never again took lightly the words of those who claimed to see what was to come, giving great credence to prophecy and omen.</p>
+<p>What she had seen of her father's end more than likely shaped her reign and convictions. The new Queen had watched a gift turn into a sickness and she never again took lightly the words of those who claimed to see what was to come, giving great credence to prophecy and omen.</p>
 
 <h2>The Prophecy</h2>
 
 <p>Around 476PA in the first year of her reign, the envious and scorned Redemor told the queen that her fruits would poison one in three and break the crown forever. Whether he spoke in prophecy or in spite, Marlina believed him and never took a husband nor mothered any children. Redemor left Giselstatt soon afterwards and never returned, leaving for the lands of Ur, where he served as advisor to several counts in the lands of Ares and he died in 487PA as one of an expedition sent to slay the witch Agatha of the Green Blade.</p>
 
-<p>The prophecy was remembered long after both of them were dead. When <a href="Tibor II" class="internal-link">Tibor II</a>lost the throne to <a href="Diedrik I" class="internal-link">Diedrik</a> of <a href="Medlan" class="internal-link">Medlan</a> in 589PA, and again when the crown of Gisvale was joined to that of Korsfall in 664PA, many in the valley recalled the warning of Redemor and wondered whether the queen had been wise or merely frightened.</p>
+<p>The prophecy was remembered long after both of them were dead. When <a href="Tibor II" class="internal-link">Tibor II</a> lost the throne to <a href="Diedrik I" class="internal-link">Diedrik</a> of <a href="Medlan" class="internal-link">Medlan</a> in 589PA, and again when the crown of Gisvale was joined to that of Korsfall in 664PA, many in the valley recalled the warning of Redemor and wondered whether the queen had been wise or merely frightened.</p>
 
 <h2>Reign & Achievements</h2>
 

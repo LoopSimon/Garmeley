@@ -63,7 +63,7 @@
 
 <p>In 493PA Karl I demanded that the Brethren surrender their mines, their mints and the sword. Most of the order yielded before the royal host, but the most die-hard and radical of the brothers withdrew to Winschaft Castle, their seat in the <a href="Drakeshills" class="internal-link">Drakeshills</a>, under their Master Ottokar von Suld, and refused to strike their banners.</p>
 
-<p>The siege lasted nearly three months. Winschaft was strong and well stocked with the order's silver, but the Crown could bring ever more men against it, while the defenders had no army coming to relieve them. The du Jera did not march. The castle fell late in the summer of 493PA, worn down far more by numbers and time than by any single assault. Among the dead of the royal host was Prince Siegmar von Kor, the younger son of Karl I, about nineteen years of age, whom his father had named in honour of the old dynasty.Ecksgram was not found within its walls, and the histories record only that an unknown brother carried it away before the end.</p>
+<p>The siege lasted nearly three months. Winschaft was strong and well stocked with the order's silver, but the Crown could bring ever more men against it, while the defenders had no army coming to relieve them. The du Jera did not march. The castle fell late in the summer of 493PA, worn down far more by numbers and time than by any single assault. Among the dead of the royal host was Prince Siegmar von Kor, the younger son of Karl I, about nineteen years of age, whom his father had named in honour of the old dynasty. Ecksgram was not found within its walls, and the histories record only that an unknown brother carried it away before the end.</p>
 
 <h2>Trials and Aftermath</h2>
 
