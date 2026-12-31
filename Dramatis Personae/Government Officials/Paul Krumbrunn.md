@@ -91,7 +91,7 @@
 
 <p>The Mandate did not leave him with clean hands, and to his credit he has never claimed otherwise. In 915PA Count Armand du Mirleux had a part of the records of his court burned in order to conceal that his judges had been selling verdicts. Krumbrunn had him arrested and held him at Korsfall for seven months without a charge, a hearing or a date. The Count was over sixty and not in good health. Other lords who had been slow with their records became remarkably quick. Krumbrunn admitted later that this had been the purpose of it. After his release du Mirleux insisted on a proper trial, at which he was acquitted of the greater part of the accusations for want of evidence, most of it having been burned.</p>
 
-<p>The new Tome of the Courts forbids the detention of any person without a charge for longer than nine days. Krumbrunn wrote the chapter himself and added a note to it, which is printed in every edition. It states that the last person to have been held in this way was a Count of Mirleux, that the last official to have done so was the author of this sentence, and that he had been wrong.</p>
+<p>The new Tome of the Courts forbids the detention of any person without a charge for longer than nine days. Krumbrunn wrote the chapter himself and added a note to it, which is printed in every edition. It states that the last person to have been held in this way was a Count of Mirleux, that the last official to have done so was the author of this sentence and that he had been wrong for doing so.</p>
 
 <h3>The Return of the Mandate</h3>
 
