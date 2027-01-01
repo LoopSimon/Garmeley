@@ -1,3 +1,4 @@
+<p>2027-01-01T1500 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
 <p>2027-01-01T1450 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1450 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1449 · <a href="Raxor" class="internal-link">Raxor</a></p>
@@ -8,7 +9,6 @@
 <p>2027-01-01T1448 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2027-01-01T1448 · <a href="Giselher I" class="internal-link">Giselher I</a></p>
 <p>2027-01-01T1448 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
-<p>2027-01-01T1448 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
 <p>2027-01-01T1422 · <a href="The Veilcurse" class="internal-link">The Veilcurse</a></p>
 <p>2027-01-01T1422 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
 <p>2027-01-01T1422 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
