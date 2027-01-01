@@ -1,3 +1,5 @@
+<p>2027-01-01T1421 · <a href="Kortopis" class="internal-link">Kortopis</a></p>
+<p>2027-01-01T1420 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1420 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
 <p>2027-01-01T1420 · <a href="Hannah Verick" class="internal-link">Hannah Verick</a></p>
 <p>2027-01-01T1419 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
@@ -114,11 +116,9 @@
 <p>2026-12-31T1914 · <a href="Meadhavn" class="internal-link">Meadhavn</a></p>
 <p>2026-12-31T1914 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-31T0213 · <a href="Ogul-Vosko" class="internal-link">Ogul-Vosko</a></p>
-<p>2026-12-31T0212 · <a href="Kortopis" class="internal-link">Kortopis</a></p>
 <p>2026-12-31T0201 · <a href="Cevoli" class="internal-link">Cevoli</a></p>
 <p>2026-12-31T0200 · <a href="Ogre" class="internal-link">Ogre</a></p>
 <p>2026-12-31T0200 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
-<p>2026-12-31T0159 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2026-12-31T0157 · <a href="Speculum Regni" class="internal-link">Speculum Regni</a></p>
 <p>2026-12-31T0150 · <a href="Deacon" class="internal-link">Deacon</a></p>
 <p>2026-12-31T0150 · <a href="Margaret I" class="internal-link">Margaret I</a></p>
