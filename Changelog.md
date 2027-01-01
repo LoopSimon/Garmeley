@@ -1,3 +1,6 @@
+<p>2027-01-01T1421 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
+<p>2027-01-01T1421 · <a href="Scions of Markur" class="internal-link">Scions of Markur</a></p>
+<p>2027-01-01T1421 · <a href="Jeledo" class="internal-link">Jeledo</a></p>
 <p>2027-01-01T1421 · <a href="Kortopis" class="internal-link">Kortopis</a></p>
 <p>2027-01-01T1420 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1420 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
@@ -118,7 +121,6 @@
 <p>2026-12-31T0213 · <a href="Ogul-Vosko" class="internal-link">Ogul-Vosko</a></p>
 <p>2026-12-31T0201 · <a href="Cevoli" class="internal-link">Cevoli</a></p>
 <p>2026-12-31T0200 · <a href="Ogre" class="internal-link">Ogre</a></p>
-<p>2026-12-31T0200 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2026-12-31T0157 · <a href="Speculum Regni" class="internal-link">Speculum Regni</a></p>
 <p>2026-12-31T0150 · <a href="Deacon" class="internal-link">Deacon</a></p>
 <p>2026-12-31T0150 · <a href="Margaret I" class="internal-link">Margaret I</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Fjorisjom Saga" class="internal-link">Fjorisjom Saga</a></p>
 <p>2026-12-11T1847 · <a href="Nyrkalbinism" class="internal-link">Nyrkalbinism</a></p>
 <p>2026-12-11T1847 · <a href="Javalim" class="internal-link">Javalim</a></p>
-<p>2026-12-11T1847 · <a href="Ilonism" class="internal-link">Ilonism</a></p>
-<p>2026-12-11T1847 · <a href="White Book" class="internal-link">White Book</a></p>
