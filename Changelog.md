@@ -1,7 +1,10 @@
+<p>2027-01-01T1420 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
+<p>2027-01-01T1420 · <a href="Hannah Verick" class="internal-link">Hannah Verick</a></p>
+<p>2027-01-01T1419 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
+<p>2027-01-01T1417 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
+<p>2027-01-01T1416 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1413 · <a href="Yoresong Crisis" class="internal-link">Yoresong Crisis</a></p>
-<p>2027-01-01T1335 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1334 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
-<p>2027-01-01T1334 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2027-01-01T1334 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2027-01-01T1334 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
 <p>2027-01-01T1334 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
@@ -24,13 +27,11 @@
 <p>2026-12-31T2042 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
 <p>2026-12-31T2042 · <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a></p>
 <p>2026-12-31T2021 · <a href="Fiseux Uprising" class="internal-link">Fiseux Uprising</a></p>
-<p>2026-12-31T2021 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
 <p>2026-12-31T2021 · <a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></p>
 <p>2026-12-31T2021 · <a href="Schipwig" class="internal-link">Schipwig</a></p>
 <p>2026-12-31T2021 · <a href="Mear" class="internal-link">Mear</a></p>
 <p>2026-12-31T2020 · <a href="Codex Meadiae" class="internal-link">Codex Meadiae</a></p>
 <p>2026-12-31T2020 · <a href="Paul Krumbrunn" class="internal-link">Paul Krumbrunn</a></p>
-<p>2026-12-31T2019 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
 <p>2026-12-31T2019 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
 <p>2026-12-31T2019 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-31T1914 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
@@ -71,7 +72,6 @@
 <p>2026-12-31T1914 · <a href="Orthel II" class="internal-link">Orthel II</a></p>
 <p>2026-12-31T1914 · <a href="Jan van Swarn" class="internal-link">Jan van Swarn</a></p>
 <p>2026-12-31T1914 · <a href="Morfeld" class="internal-link">Morfeld</a></p>
-<p>2026-12-31T1914 · <a href="Hannah Verick" class="internal-link">Hannah Verick</a></p>
 <p>2026-12-31T1914 · <a href="Vormil I" class="internal-link">Vormil I</a></p>
 <p>2026-12-31T1914 · <a href="Katerina I" class="internal-link">Katerina I</a></p>
 <p>2026-12-31T1914 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
