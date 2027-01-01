@@ -1,3 +1,8 @@
+<p>2027-01-01T1627 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
+<p>2027-01-01T1627 · <a href="League of the Gryphon" class="internal-link">League of the Gryphon</a></p>
+<p>2027-01-01T1627 · <a href="Kabernos" class="internal-link">Kabernos</a></p>
+<p>2027-01-01T1626 · <a href="Gelmsburg" class="internal-link">Gelmsburg</a></p>
+<p>2027-01-01T1625 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2027-01-01T1625 · <a href="Hevn" class="internal-link">Hevn</a></p>
 <p>2027-01-01T1624 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
 <p>2027-01-01T1623 · <a href="Weisch" class="internal-link">Weisch</a></p>
@@ -35,7 +40,6 @@
 <p>2027-01-01T1334 · <a href="Jera" class="internal-link">Jera</a></p>
 <p>2026-12-31T2318 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-31T2318 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
-<p>2026-12-31T2307 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-31T2307 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
 <p>2026-12-31T2305 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
 <p>2026-12-31T2304 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
@@ -156,7 +160,6 @@
 <p>2026-12-30T2126 · <a href="Heroes of the Trinwood" class="internal-link">Heroes of the Trinwood</a></p>
 <p>2026-12-30T2126 · <a href="Uhl" class="internal-link">Uhl</a></p>
 <p>2026-12-30T2126 · <a href="Ak-Saray" class="internal-link">Ak-Saray</a></p>
-<p>2026-12-30T2126 · <a href="Gelmsburg" class="internal-link">Gelmsburg</a></p>
 <p>2026-12-30T2126 · <a href="Free Jarldoms" class="internal-link">Free Jarldoms</a></p>
 <p>2026-12-30T2126 · <a href="Zmalig" class="internal-link">Zmalig</a></p>
 <p>2026-12-30T2126 · <a href="Sanbur" class="internal-link">Sanbur</a></p>
@@ -395,6 +398,3 @@
 <p>2026-12-11T1847 · <a href="Forrvegur" class="internal-link">Forrvegur</a></p>
 <p>2026-12-11T1847 · <a href="Aeld Faith" class="internal-link">Aeld Faith</a></p>
 <p>2026-12-11T1847 · <a href="Lotung" class="internal-link">Lotung</a></p>
-<p>2026-12-11T1847 · <a href="Ingele" class="internal-link">Ingele</a></p>
-<p>2026-12-11T1847 · <a href="Asza" class="internal-link">Asza</a></p>
-<p>2026-12-11T1847 · <a href="Ferrki" class="internal-link">Ferrki</a></p>
