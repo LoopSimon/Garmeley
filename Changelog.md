@@ -1,3 +1,5 @@
+<p>2027-01-01T1629 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
+<p>2027-01-01T1628 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1628 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2027-01-01T1627 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
 <p>2027-01-01T1627 · <a href="League of the Gryphon" class="internal-link">League of the Gryphon</a></p>
@@ -18,8 +20,6 @@
 <p>2027-01-01T1619 · <a href="Gisela III" class="internal-link">Gisela III</a></p>
 <p>2027-01-01T1619 · <a href="Conquest of Turv" class="internal-link">Conquest of Turv</a></p>
 <p>2027-01-01T1618 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
-<p>2027-01-01T1517 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
-<p>2027-01-01T1450 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1450 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1449 · <a href="Raxor" class="internal-link">Raxor</a></p>
 <p>2027-01-01T1449 · <a href="Meadland" class="internal-link">Meadland</a></p>

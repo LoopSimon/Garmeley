@@ -13,9 +13,8 @@
     <strong>Signatories:</strong>
 	<hr class=wiki-hr>
     <div class="wiki-row" style="display: block;">
-        Queen Gisela III of <a href="Meadrath" class="internal-link">Meadrath</a><br>
-        Stadtholder Willem van Barnevelt of <a href="Blijgrat" class="internal-link">Blijgrat</a><br>
-        <a href="Gethricism" class="internal-link">Gethricism</a><br>
+         Queen <a href="Gisela III" class="internal-link">Gisela III</a> of <a href="Meadrath" class="internal-link">Meadrath</a><br>
+ Stadtholder Willem van Barnevelt of <a href="Blijgrat" class="internal-link">Blijgrat</a><br>
         Hendrik Fagel, Kamerspreker of the <a href="Geldfield Unie van Vrijhandel" class="internal-link">G.U.V.</a><br>
         Count Heinrich von Rendling, Syndic of the <a href="Gesellschaft für Westmeadischen Handel" class="internal-link">K.G.W</a><br>
  Baron Mattias van Zee of <a href="Zeeport" class="internal-link">Zeeport</a><br>
