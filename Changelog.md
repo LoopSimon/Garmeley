@@ -1,3 +1,5 @@
+<p>2027-01-01T1727 · <a href="Yellow Eyed Man" class="internal-link">Yellow Eyed Man</a></p>
+<p>2027-01-01T1643 · <a href="Schipwig" class="internal-link">Schipwig</a></p>
 <p>2027-01-01T1629 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
 <p>2027-01-01T1628 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1628 · <a href="Ur" class="internal-link">Ur</a></p>
@@ -53,7 +55,6 @@
 <p>2026-12-31T2042 · <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a></p>
 <p>2026-12-31T2021 · <a href="Fiseux Uprising" class="internal-link">Fiseux Uprising</a></p>
 <p>2026-12-31T2021 · <a href="Muriel von Gloss" class="internal-link">Muriel von Gloss</a></p>
-<p>2026-12-31T2021 · <a href="Schipwig" class="internal-link">Schipwig</a></p>
 <p>2026-12-31T2021 · <a href="Mear" class="internal-link">Mear</a></p>
 <p>2026-12-31T2020 · <a href="Codex Meadiae" class="internal-link">Codex Meadiae</a></p>
 <p>2026-12-31T2020 · <a href="Paul Krumbrunn" class="internal-link">Paul Krumbrunn</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Merana" class="internal-link">Merana</a></p>
 <p>2026-12-11T1847 · <a href="Forrvegur" class="internal-link">Forrvegur</a></p>
 <p>2026-12-11T1847 · <a href="Aeld Faith" class="internal-link">Aeld Faith</a></p>
-<p>2026-12-11T1847 · <a href="Lotung" class="internal-link">Lotung</a></p>

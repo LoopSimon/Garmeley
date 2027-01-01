@@ -7,7 +7,7 @@
     <h4 class="wiki-header">The Yellow Eyed Man</h4>
     <div class="wiki-row">
         <strong>Culture</strong>
-        <span>unknown <a href="Human" class="internal-link">Human</a></span>
+        <span>unknown <a href="Human" class="internal-link">Human (?)</a></span>
     </div>
     <div class="wiki-row">
         <strong>Born</strong>
