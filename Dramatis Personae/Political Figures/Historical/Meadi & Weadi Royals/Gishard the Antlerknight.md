@@ -1,0 +1,106 @@
+%% [[Gilmar I]] [[Meadrath]] [[Hevn]] [[Yoresong Crisis]] [[Thorsten I]] [[Seneschal]] [[Meadi]] %%
+
+<div class="wiki-infobox">
+ <h4 class="wiki-header">Gishard von Kor</h4>
+ <div class="wiki-row">
+ <strong>Epithet</strong>
+ <span>the Antlerknight</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Occupation</strong>
+ <span>Prince of <a href="Meadrath" class="internal-link">Meadrath</a>,<br>commander of the household cavalry</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Culture</strong>
+ <span><a href="Meadi" class="internal-link">Rhilmer</a> <a href="Human" class="internal-link">Human</a></span>
+ </div>
+ <div class="wiki-row">
+ <strong>Born</strong>
+ <span>January 863PA, <a href="Korsfall" class="internal-link">Korsfall</a></span>
+ </div>
+ <hr class="wiki-hr">
+ <div class="wiki-row">
+ <strong>Parents</strong>
+ <span><a href="Gilmar I" class="internal-link">Gilmar I</a>,<br>Kunigunde von Inberg</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Siblings</strong>
+ <span>Gisela III,<br>Arngil von Kor</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Spouse</strong>
+ <span>Elisabeth van Hevn (from 884PA)</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Dynasty</strong>
+ <span>von Kor</span>
+ </div>
+ <div class="wiki-row">
+ <strong>Allegiance</strong>
+ <span><a href="Meadrath" class="internal-link">Meadrath</a></span>
+ </div>
+ <hr class="wiki-hr">
+ <img src="Gishard.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+</div>
+
+<p>Gishard von Kor, called the Antlerknight, was a prince of <a href="Meadrath" class="internal-link">Meadrath</a> and the most celebrated knight of his generation. The son of King <a href="Gilmar I" class="internal-link">Gilmar I</a> and the brother of Queen Gisela III, he won his byname at the age of sixteen, when he unhorsed his father before the eyes of the entire realm, and his fame three years later in the Huners War against Mortimer vom Aal, called the Leech. In 884PA he married Elisabeth van Hevn, the Pearl of Hevn. He is not to be confused with his kinsman <a href="Gishard the Green" class="internal-link">Gishard the Green</a>, which has happened to more than one student of medicine.</p>
+
+<h2>Early Life</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Kunigunde.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Queen Kunigunde von Inberg</i></small>
+</div>
+
+<p>Gishard was born at <a href="Korsfall" class="internal-link">Korsfall</a> in January of 863PA, in the same week in which his father stormed Fort Dilwatch in the <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a> and received the name of Dragonblood. The bells that were rung for the one event were later claimed for the other, and the matter has never been cleared up. His sister Gisela was eleven months older. His mother Kunigunde, who was governing the realm in the absence of the King, took both children with her to the council, where Gishard is said to have slept through the better part of the war under the table.</p>
+
+<p>He knew his father from songs. When a stranger with a beard appeared in the hall in December of 866PA, the boy asked him politely where his father was. From then on he was seldom seen anywhere but in the practice yard. He was taught by the former sergeant Ditmar Kolb, who did not hold with flourishes, and later by the King, who did not hold with praise. Gishard had his father's strength, his eye, and the same inability to give up, but none of his silence. He talked while he fought, he apologised to horses, and he knew every song about the Smaragd Knight by heart, including those that his father had forbidden at table because of their length.</p>
+
+<p>With Gisela he shared a schoolroom and most secrets. She wrote his letters while he carried her over puddles, and the two of them developed a language of knocks on the wall between their rooms which they are supposed to have used across council tables later on. It was put to him more than once, usually by gentlemen with something to gain from it, that he would make the better king. He is not known to have been tempted. He had seen how much his sister had to read.</p>
+
+<h2>The Antlerknight</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GilmarI.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Gilmar I "Dragonblood"</i></small>
+</div>
+
+<p>The Lists of Lake Rog, which the King had founded in 869PA, were the great event of his childhood. Knights could challenge Dragonblood there on the last morning before breakfast, and for ten years nobody had beaten him. In the spring of 879PA a young rider with a plain shield presented himself to the heralds as Sir Anders of Nowhere. He had borrowed the armour from Kolb, who had told him that it was a stupid idea and had then tightened the straps for him. On the third pass he lifted the King out of the saddle. There was no cheering at first, since nobody knew whether it was permitted. Then Gilmar, lying on his back in the wet grass, began to laugh.</p>
+
+<p>The sacred Stagshelm of the House von Weide, the first rulers of Korsfall, had been lost in the same lake in 451PA. In its memory the King had a helmet with golden antlers forged for the victor. It is heavy, catches on every branch and is of no practical advantage whatsoever. Gishard wore it for the rest of his career. He argued that a man who can be seen from everywhere had better behave himself.</p>
+
+<h2>The Summer of 880PA</h2>
+
+<p>When his father called the knighthood of the realm to arms against the horrors of the <a href="Yoresong Crisis" class="internal-link">Yoresong Crisis</a>, Gishard was seventeen, and he was ordered to stay at home. He pleaded for three days. The captain of the guard had been instructed in writing to hold on to the bridle of his horse. The Prince stood on the southern gate for an entire morning while the host rode out, and greeted every one of those whom he knew from Lake Rog by name.</p>
+
+<p>Two out of three of them did not come back, his grandfather and his uncle among them. He went out to meet the survivors and helped to carry the litters for the last miles, among them that of his father, who had lost his left hand and did not want to be carried. Neither of them ever spoke about the order. At the Lists of the following spring, where every knight has to make a vow, Gishard swore that he would be the first to ride in and the last to ride out, wherever he was sent. He asked Hanno of Rahn, a miller's son who had been knighted for his part at Meadoi, to tell him what it had been like. He listened to him until the next morning, and the two remained friends from then on.</p>
+
+<h2>The Huners War</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="HunersWar.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>The charge before Gresel, 882PA</i></small>
+</div>
+
+<p>He did not have to wait long. In the autumn of 881PA Mortimer vom Aal, a robber baron who was known as the Leech, had gathered some two thousand unpaid mercenaries and other troublemakers in the Huners Fields, and in the following spring he took the castle of Gresel, where he had the Count von Gresel killed. The King was beside himself with rage. Before the assembled court he gave the command to his son, in words that have been famous ever since: "Take with you steel and horse, Prince Gishard. Bring down this leech upon my lands and end his feast, so that all may see what befalls men who break the King's Peace!"</p>
+
+<p>Gishard was nineteen. He took six hundred horsemen, among them Hanno and nearly all of the sixty-one who had been knighted after Meadoi, and did at first nothing that would have been worth a song. For seven weeks he rode from village to village, had the wells guarded, escorted the grain carts and hanged nobody. The Leech lived on what he could squeeze out of the peasants, and from now on there was somebody standing beside them. By August his men were hungry enough to offer battle. He drew them up before the castle and had the stubble set on fire, because horses will not go through smoke.</p>
+
+<p>The Prince had thought about this as well. He dismounted, tied a wet cloth over the eyes of his horse, got back into the saddle and rode into the fire at a walk. The golden antlers were all that could be seen of him. When the first rank saw them coming out on the other side, it followed at a gallop. The line of the mercenaries broke at the first attempt. Gishard was the last to leave the field, as he had promised, since he was still looking for a groom who had gone missing. Forty-three of his people had fallen, and he knew all of their names. The Leech was pulled out of the fish pond of the castle and later hanged at Korsfall.</p>
+
+<p>He had the stolen cattle driven back until every cow had been claimed, carried the old Count to his grave together with his sons, and paid those of the mercenaries who had only ever wanted their wages. In the Huners Fields he has been loved like hardly any other von Kor since. A cow that comes home by itself is still called a Gishard there. The King gave him the household cavalry and told him that this would do, which was understood at court as an outburst of emotion.</p>
+
+<h2>The Pearl of Hevn</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="ElisabethvanHevn.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Elisabeth van Hevn, the Pearl of Hevn</i></small>
+</div>
+
+<p>He had met Elisabeth van Hevn, the daughter of Count Coenrad van Hevn, at the Lists of 883PA. She was the only person on the stands who had put money on his opponent. She lost, sent for him and demanded to know how he had done that with the lance. He explained it to her for three hours. She interrupted him twice, and both times she was right. They were married at Korsfall in the early summer of 884PA, in the presence of six hundred guests and of a Fort Dilwatch made of sugar. The council of <a href="Hevn" class="internal-link">Hevn</a> had it confirmed beforehand that the groom was not going to inherit anything, and Gishard signed this with a relief that the envoys found almost insulting.</p>
+
+<h2>At the Side of the Queen</h2>
+
+<div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="GiselaIII.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
+<small><i>Gisela III "the Kind"</i></small>
+</div>
+
+<p>In the spring of 885PA his father rode at Lake Rog for the last time, half blind and ill. Gishard missed him on purpose. The King told him in front of everybody that a knight did not lie, and he had to do it again. When Gilmar died in the late summer, it was Gishard who was the first to kneel before his sister. He did so before the herald had finished his sentence, with the helmet under his arm, and as the great vassals had been watching him in order to see what he was going to do, they knelt as well. Gisela is reported to have knocked twice on the arm of the throne.</p>
+
+<p>Gisela III ruled for twenty-five years, and the gentlest of all Meadi courts had the most famous sword of the realm standing beside it. To what extent the one was possible because of the other is a question that her admirers do not like to hear. Martin Venar answers it in the <i>Historiae Meadiae</i>: "She never threatened anybody in her life. She did not have to. Her brother stood behind her with those ridiculous antlers on his head and smiled at the ambassadors, and all of them knew about the fire."</p>
