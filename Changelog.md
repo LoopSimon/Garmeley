@@ -1,9 +1,11 @@
-<p>2027-01-01T1500 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
+<p>2027-01-01T1517 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
+<p>2027-01-01T1517 · <a href="Weisch" class="internal-link">Weisch</a></p>
+<p>2027-01-01T1517 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
+<p>2027-01-01T1517 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
 <p>2027-01-01T1450 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1450 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1449 · <a href="Raxor" class="internal-link">Raxor</a></p>
 <p>2027-01-01T1449 · <a href="Hevn" class="internal-link">Hevn</a></p>
-<p>2027-01-01T1449 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2027-01-01T1449 · <a href="Meadland" class="internal-link">Meadland</a></p>
 <p>2027-01-01T1448 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2027-01-01T1448 · <a href="Meadi" class="internal-link">Meadi</a></p>
@@ -29,7 +31,6 @@
 <p>2026-12-31T2318 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
 <p>2026-12-31T2307 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-31T2307 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
-<p>2026-12-31T2306 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2026-12-31T2306 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-31T2305 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
 <p>2026-12-31T2304 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
@@ -195,7 +196,6 @@
 <p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
 <p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
 <p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
-<p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
 <p>2026-12-27T1811 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
 <p>2026-12-27T1809 · <a href="Martella" class="internal-link">Martella</a></p>
 <p>2026-12-27T1809 · <a href="Barzin" class="internal-link">Barzin</a></p>
