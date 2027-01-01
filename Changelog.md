@@ -1,3 +1,4 @@
+<p>2027-01-01T1628 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2027-01-01T1627 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
 <p>2027-01-01T1627 · <a href="League of the Gryphon" class="internal-link">League of the Gryphon</a></p>
 <p>2027-01-01T1627 · <a href="Kabernos" class="internal-link">Kabernos</a></p>
@@ -266,7 +267,6 @@
 <p>2026-12-16T1307 · <a href="Apurif" class="internal-link">Apurif</a></p>
 <p>2026-12-16T1307 · <a href="First War of Elbae Aggression" class="internal-link">First War of Elbae Aggression</a></p>
 <p>2026-12-16T1307 · <a href="Rakh" class="internal-link">Rakh</a></p>
-<p>2026-12-16T1307 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2026-12-16T1307 · <a href="Hainach" class="internal-link">Hainach</a></p>
 <p>2026-12-16T1307 · <a href="Second War of Elbae Aggression" class="internal-link">Second War of Elbae Aggression</a></p>
 <p>2026-12-16T1306 · <a href="Third War of Elbae Aggression" class="internal-link">Third War of Elbae Aggression</a></p>
