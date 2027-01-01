@@ -1,15 +1,23 @@
-<p>2026-12-31T2142 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
-<p>2026-12-31T2133 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
-<p>2026-12-31T2123 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
-<p>2026-12-31T2115 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
+<p>2026-12-31T2318 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
+<p>2026-12-31T2318 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
+<p>2026-12-31T2307 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
+<p>2026-12-31T2307 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
+<p>2026-12-31T2307 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
+<p>2026-12-31T2306 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
+<p>2026-12-31T2306 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2026-12-31T2306 · <a href="Giselher I" class="internal-link">Giselher I</a></p>
+<p>2026-12-31T2305 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
+<p>2026-12-31T2304 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
+<p>2026-12-31T2304 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
+<p>2026-12-31T2304 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
+<p>2026-12-31T2303 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
+<p>2026-12-31T2303 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
+<p>2026-12-31T2303 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
 <p>2026-12-31T2111 · <a href="Hevn" class="internal-link">Hevn</a></p>
-<p>2026-12-31T2045 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2026-12-31T2045 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
-<p>2026-12-31T2044 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-31T2043 · <a href="Ballina" class="internal-link">Ballina</a></p>
 <p>2026-12-31T2043 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-31T2042 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
-<p>2026-12-31T2042 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
 <p>2026-12-31T2042 · <a href="Rivalt du Chian" class="internal-link">Rivalt du Chian</a></p>
 <p>2026-12-31T2021 · <a href="Fiseux Uprising" class="internal-link">Fiseux Uprising</a></p>
 <p>2026-12-31T2021 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
@@ -21,10 +29,6 @@
 <p>2026-12-31T2019 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
 <p>2026-12-31T2019 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
 <p>2026-12-31T2019 · <a href="Wargel" class="internal-link">Wargel</a></p>
-<p>2026-12-31T2019 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
-<p>2026-12-31T2017 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
-<p>2026-12-31T2017 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2026-12-31T2014 · <a href="Giselher I" class="internal-link">Giselher I</a></p>
 <p>2026-12-31T1914 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
 <p>2026-12-31T1914 · <a href="Willow Affair" class="internal-link">Willow Affair</a></p>
 <p>2026-12-31T1914 · <a href="War of Trout and Drake" class="internal-link">War of Trout and Drake</a></p>
@@ -34,7 +38,6 @@
 <p>2026-12-31T1914 · <a href="Baeling Conquest of Weadland" class="internal-link">Baeling Conquest of Weadland</a></p>
 <p>2026-12-31T1914 · <a href="Orenburg Pact" class="internal-link">Orenburg Pact</a></p>
 <p>2026-12-31T1914 · <a href="Royal Judges of Vihr" class="internal-link">Royal Judges of Vihr</a></p>
-<p>2026-12-31T1914 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2026-12-31T1914 · <a href="Honoured Assembly" class="internal-link">Honoured Assembly</a></p>
 <p>2026-12-31T1914 · <a href="Nightleaf" class="internal-link">Nightleaf</a></p>
 <p>2026-12-31T1914 · <a href="Trazlov Consortium" class="internal-link">Trazlov Consortium</a></p>
@@ -50,7 +53,6 @@
 <p>2026-12-31T1914 · <a href="Breza" class="internal-link">Breza</a></p>
 <p>2026-12-31T1914 · <a href="Levangr" class="internal-link">Levangr</a></p>
 <p>2026-12-31T1914 · <a href="Morelle" class="internal-link">Morelle</a></p>
-<p>2026-12-31T1914 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-31T1914 · <a href="Freelands" class="internal-link">Freelands</a></p>
 <p>2026-12-31T1914 · <a href="Blijgrat" class="internal-link">Blijgrat</a></p>
 <p>2026-12-31T1914 · <a href="Weadland" class="internal-link">Weadland</a></p>
@@ -76,7 +78,6 @@
 <p>2026-12-31T1914 · <a href="Tibor II" class="internal-link">Tibor II</a></p>
 <p>2026-12-31T1914 · <a href="Tibor I" class="internal-link">Tibor I</a></p>
 <p>2026-12-31T1914 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
-<p>2026-12-31T1914 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
 <p>2026-12-31T1914 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
 <p>2026-12-31T1914 · <a href="SIegmar V" class="internal-link">SIegmar V</a></p>
 <p>2026-12-31T1914 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Ilonism" class="internal-link">Ilonism</a></p>
 <p>2026-12-11T1847 · <a href="White Book" class="internal-link">White Book</a></p>
 <p>2026-12-11T1847 · <a href="Yelena" class="internal-link">Yelena</a></p>
-<p>2026-12-11T1847 · <a href="Volboris" class="internal-link">Volboris</a></p>

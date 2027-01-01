@@ -100,8 +100,8 @@
 <p><a href="Margaret II" class="internal-link">Margaret II</a> von Kor, 820PA - 829PA</p>
 <p><a href="Giselher I" class="internal-link">Giselher I "the Seated" von Kor</a>, 829PA - 841PA</p>
 <p><a href="Arngil II" class="internal-link">Arngil II "the Winter King" von Kor</a>, 841PA - 858PA</p>
-<p>Gilmar I von Kor, 858PA - 883PA</p>
-<p>Gisela III "the Kind" von Kor, 883PA - 910PA</p>
+<p><a href="Gilmar I" class="internal-link">Gilmar I "Dragonblood" von Kor</a>, 858PA - 885PA</p>
+<p>Gisela III "the Kind" von Kor, 885PA - 910PA</p>
 <p><a href="Gisela IV" class="internal-link">Gisela IV von Kor</a>, 910PA - current</p>
 
 <p><i>Liara I married Gunther III at Korsfall in 646PA. The union of Korsfall and Gisvale was proclaimed on the eve of Fall in 664PA, when the two were crowned together at Giselstatt, and they ruled the united realms together until Gunther died in 674PA and their firstborn son Gildher I, born in 647PA, was crowned King of Meadrath. The crown passes to the eldest child regardless of sex. Margaret II was followed in 829PA by her nephew Giselher I, the son of her late brother Prince Siegesmar, who had fought the Meadi Othiri War of 824PA to 827PA as Prince Giselher. His younger brother Tormas received the County of Duron in 833PA and founded the House von Duron, a younger branch of the von Kor that exists to this day. Arngil II was married to Antonia von Kran, the daughter of the Duke of <a href="Lesmere" class="internal-link">Lesmere</a>, where he was more beloved than anywhere else in the realm. The <a href="Royal Congress" class="internal-link">Royal Congress</a> was founded under Gisela III in 898PA.</i></p>

@@ -16,7 +16,7 @@
  </div>
  <div class="wiki-row">
  <strong>Successor</strong>
- <span>Gilmar I</span>
+ <span><a href="Gilmar I" class="internal-link">Gilmar I</a></span>
  </div>
  <div class="wiki-row">
  <strong>Culture</strong>
@@ -41,7 +41,7 @@
  </div>
  <div class="wiki-row">
  <strong>Spouse</strong>
- <span>Antonia von Kran (from c. 835PA)</span>
+ <span>Antonia von Kran (from 834PA)</span>
  </div>
  <div class="wiki-row">
  <strong>Issue</strong>
@@ -59,7 +59,7 @@
  <img src="ArgilIII.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
 </div>
 
-<p>Arngil II von Kor (c. 817PA to 858PA), known as the Winter King, was King of <a href="Meadrath" class="internal-link">Meadrath</a> from the death of his father <a href="Giselher I" class="internal-link">Giselher I</a> in 841PA until his own. He spent the better part of his youth in <a href="Lesmere" class="internal-link">Lesmere</a> as well as in the cities of the Weadi, married the daughter of the Duke of Lesmere, and brought back from the coast a hatred of <a href="Vihr" class="internal-link">Vihr</a> that decided the course of his reign. In 851PA he began the <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a> over the city of <a href="Uhl" class="internal-link">Uhl</a>, which he directed for seven years from Fort Kranig without ever setting foot on a battlefield, and which outlived him by another eight. The affairs of the realm he left in the meantime to a small number of advisors, above all to his favourite, the Drost <a href="Gellard Inker" class="internal-link">Gellard Inker</a>, whom he raised from nothing and whose death warrant bears his name. While few of those who knew Arngil had a bad word to say about him as a person, hardly any of them claimed that he had been a good king.</p>
+<p>Arngil II von Kor (c. 817PA to 858PA), known as the Winter King, was King of <a href="Meadrath" class="internal-link">Meadrath</a> from the death of his father <a href="Giselher I" class="internal-link">Giselher I</a> in 841PA until his own. He spent the better part of his youth in <a href="Lesmere" class="internal-link">Lesmere</a> as well as in the cities of the Weadi, married the daughter of the Duke of Lesmere, and brought back from the coast a hatred of <a href="Vihr" class="internal-link">Vihr</a> that decided the course of his reign. In 851PA he began the <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a> over the city of <a href="Uhl" class="internal-link">Uhl</a>, which he directed for seven years from Fort Kranig without ever setting foot on a battlefield, and which outlived him by another eight. The affairs of the realm he left in the meantime to a small number of advisors, above all to his favourite, the Drost <a href="Gellard Inker" class="internal-link">Gellard Inker</a>, whom he raised from nothing and whose death warrant bears his name. Hardly any of those who knew Arngil had a bad word to say about him as a person, and hardly any of them claimed that he had been a good king.</p>
 
 <h2>Early Life</h2>
 
@@ -95,7 +95,7 @@
 
 <h2>The Heir in Lesmere</h2>
 
-<p>Around 835PA the Prince married Antonia von Kran, the daughter of the Duke, with whom he had shared a schoolroom since he was nine. She was quick-tempered, practical and about the only person who was never charmed by him, a quality that he valued highly. In the same year her family completed a new castle port on the island of Mellruck and named it Princes Watch in his honour. The couple kept a household at Fort Kranig, the old seat of the von Kran on the coast, where their son Gilmar was born in 837PA and their daughter Mathilda about two years after him.</p>
+<p>In the autumn of 834PA, at the age of seventeen, the Prince married Antonia von Kran, the daughter of the Duke, with whom he had shared a schoolroom since he was nine. She was quick-tempered, practical and about the only person who was never charmed by him, a quality that he valued highly. In the following year her family completed a new castle port on the island of Mellruck and named it Princes Watch in his honour. The couple kept a household at Fort Kranig, the old seat of the von Kran on the coast, where their son Gilmar was born in 835PA and their daughter Mathilda about four years after him.</p>
 
 <h3>The Bill from Uhl</h3>
 
@@ -221,6 +221,6 @@
 
 <p>In the autumn of 858PA news arrived of a great victory. The Kisras of Vihr had been killed before Orsfurt, and his army was in retreat. The King wanted to know how many had fallen on the Meadi side, and nobody in the room was willing to tell him. By then the gout had reached his heart, as the physicians of the time put it. He died a few days later at Fort Kranig, at the age of about forty-one, with the window open. The Kranmer rowed him along the coast to Dellweid in a boat with black oars, and the ships of six Weadi cities followed it although none had been ordered to do so. He was then brought to Korsfall and buried beside his father.</p>
 
-<p>His son Gilmar I was twenty-one years old and inherited a war that he had not asked for. It went on for another eight years under the guidance of Count Warder von Inberg, until the <a href="Treaty of Uhl" class="internal-link">Treaty of Uhl</a> declared the city free and left both crowns with nothing. When the study at Fort Kranig was cleared, the clerks found the framed bill for a coffin and the report of von Munspoet, which had been read so often that it came apart at the folds. On the opposite wall hung the maple of his mother, from which Antonia had unpicked one leaf on the day of his death. In a drawer lay a pardon for Gellard Inker. It was signed, sealed and dated to the week before the execution. It had never been sent. Whether the King had hesitated for too long, had thought better of it or had simply forgotten to call for a messenger is a question to which each of his biographers has found a different answer. In <a href="Lesmere" class="internal-link">Lesmere</a> he is loved to this day, and on the first night of frost a lamp is still put into the window of the tower. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
+<p>His son <a href="Gilmar I" class="internal-link">Gilmar I</a> was twenty-three years old and inherited a war that he had so far only been allowed to watch. It went on for another eight years and made a warrior king of him, until the <a href="Treaty of Uhl" class="internal-link">Treaty of Uhl</a> declared the city free and left both crowns with nothing. When the study at Fort Kranig was cleared, the clerks found the framed bill for a coffin and the report of von Munspoet, which had been read so often that it came apart at the folds. On the opposite wall hung the maple of his mother, from which Antonia had unpicked one leaf on the day of his death. In a drawer lay a pardon for Gellard Inker. It was signed, sealed and dated to the week before the execution. It had never been sent. Whether the King had hesitated for too long, had thought better of it or had simply forgotten to call for a messenger is a question to which each of his biographers has found a different answer. In <a href="Lesmere" class="internal-link">Lesmere</a> he is loved to this day, and on the first night of frost a lamp is still put into the window of the tower. He is recorded in the <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a>.</p>
 
 <p>Martin Venar opens the eleventh tome of his <i>Historiae Meadiae</i> with the following lines: "I have searched for years for somebody who disliked him, and I had to go as far as Vihr. He was kind to his servants, faithful to his wife and loyal to his friends, he wept easily and forgave quickly. He also has more dead Meadi to answer for than any king before him. My students always want to know how the two go together. I tell them that he never saw it, and that this was the only thing for which he was truly to blame."</p>

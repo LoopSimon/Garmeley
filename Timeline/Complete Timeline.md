@@ -875,7 +875,7 @@
 	         <div class="timeline-item" data-date="860PA">Tensions between the Risen Reef and niryd Sea traders begin escalating;<br>The Keyzal Workshop unveils the first Osmiumthrower, the grey years of Currentbending begin;<br>Juelfluk builds Norgud Point to guard its northern coast</div>
 	        <div class="timeline-item" data-date="861PA">Geldfield Unie van Vrijhandel is formed in Blijgrat;<br> Muriel of Gloss defeats Viagoris in a magical duel</div>
             <div class="timeline-item" data-date="862PA">Granite Crusade begins</div>
-            <div class="timeline-item" data-date="863PA">Droil is granted nominal autonomy under the Crown of Tintarol to appease Independence movements</div>
+            <div class="timeline-item" data-date="863PA">Gilmar I of Meadrath storms Fort Dilwatch over the frozen sea and becomes known as Dragonblood;<br>Droil is granted nominal autonomy under the Crown of Tintarol to appease Independence movements</div>
             <div class="timeline-item" data-date="864PA">Qarzi diplomats successfully establish an embassy on the risen reef</div>
             <div class="timeline-item" data-date="865PA">Battle of Gadly Bridge Andre of Trydlew kills Muriel von Gloss</div>
             <div class="timeline-item" data-date="866PA"> 2nd Battle of Tears;<br>Death of Quick Idrov at Ibozka;<br> Treaty of Uhl ends the War of Horn & Fang</div>
@@ -895,9 +895,9 @@
             <div class="timeline-item" data-date="880PA">New Fryd is founded in the New World on the north-eastern tip of Peadyr, at the Ruins of New Rav;<br>Archduke Gisrol II builds Castle von Mart in Giselstatt;<br>Sredit Incident: Jates loses control over the City</div>
             <div class="timeline-item" data-date="881PA">"Astral Space" by Carassa al-Kael, is published in elven, gnomish and meadi simultaneously;<br>Firocco Rebellion overthrows the Tyrant Vulgia and the Firocco Republic is declared</div>
              <div class="timeline-item" data-date="882PA">Kur Pharabal becomes the 9th Karnak of Gaal;<br>Lady Eleanor Grig leads a Spurshey expedition through the Spring Sea and discovers Grigs Landing and the Loreli Islands;<br>Mamus Rolim is assassinated, the Crisis of the Untouched ends</div>
-            <div class="timeline-item" data-date="883PA">2nd War of the Gryphon Begins;<br> Battle at Garlin;<br>Gisela III the Kind becomes Queen of Meadrath</div>
+            <div class="timeline-item" data-date="883PA">2nd War of the Gryphon Begins;<br>Battle at Garlin</div>
              <div class="timeline-item" data-date="884PA">The Great Hanshi's Divine Edict outlaws the Pillars of Myan and founds the School of Chorol;<br>Abelard von Fulmer publishes the first of his "Tomes of the Blind"</div>
-            <div class="timeline-item" data-date="885PA">Bruša gains Independence from Dišela in the Emancipation, after five Duždi of Dišela are assassinated within a single year in the Bleeding of the Shark;<br>The House von Borock of Weisch dies out, Gisela III grants the Landgraviate to the von der Rend</div>
+            <div class="timeline-item" data-date="885PA">Death of King Gilmar I von Kor, Gisela III the Kind becomes Queen of Meadrath;<br>Bruša gains Independence from Dišela in the Emancipation, after five Duždi of Dišela are assassinated within a single year in the Bleeding of the Shark;<br>The House von Borock of Weisch dies out, Gisela III grants the Landgraviate to the von der Rend</div>
 			 <div class="timeline-item" data-date="886PA">The Gryphon League takes Merbridge;<br>Magda Bazena Nib becomes Chair of the Council of Tizin-Kol</div>
             <div class="timeline-item" data-date="887PA">Mikael Bivaldi slays the Troll of Tirbridge;<br> Battle of the Lost Crowns;<br>Gnomish Artificer Charatov Podlim unveils the first single core Automaton;<br>Håkan V becomes King of Baeling</div>
             <div class="timeline-item" data-date="888PA">Treaty of Nzhun;<br> Battle of Merbridge;<br> Zurgush of Ak-Saray ends the League's momentum with plague magic, the coalition falls apart;<br>End of the 2nd War of the Gryphon</div>
