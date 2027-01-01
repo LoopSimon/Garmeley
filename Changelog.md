@@ -1,3 +1,4 @@
+<p>2027-01-01T1413 · <a href="Yoresong Crisis" class="internal-link">Yoresong Crisis</a></p>
 <p>2027-01-01T1335 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1334 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2027-01-01T1334 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
@@ -397,4 +398,3 @@
 <p>2026-12-11T1847 · <a href="Javalim" class="internal-link">Javalim</a></p>
 <p>2026-12-11T1847 · <a href="Ilonism" class="internal-link">Ilonism</a></p>
 <p>2026-12-11T1847 · <a href="White Book" class="internal-link">White Book</a></p>
-<p>2026-12-11T1847 · <a href="Yelena" class="internal-link">Yelena</a></p>
