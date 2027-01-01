@@ -1,3 +1,10 @@
+<p>2027-01-01T1625 · <a href="Hevn" class="internal-link">Hevn</a></p>
+<p>2027-01-01T1624 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
+<p>2027-01-01T1623 · <a href="Weisch" class="internal-link">Weisch</a></p>
+<p>2027-01-01T1623 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
+<p>2027-01-01T1622 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
+<p>2027-01-01T1622 · <a href="Odrick von Fulmer" class="internal-link">Odrick von Fulmer</a></p>
+<p>2027-01-01T1622 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2027-01-01T1621 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
 <p>2027-01-01T1621 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2027-01-01T1620 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
@@ -6,14 +13,10 @@
 <p>2027-01-01T1619 · <a href="Conquest of Turv" class="internal-link">Conquest of Turv</a></p>
 <p>2027-01-01T1618 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
 <p>2027-01-01T1517 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
-<p>2027-01-01T1517 · <a href="Weisch" class="internal-link">Weisch</a></p>
-<p>2027-01-01T1517 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
 <p>2027-01-01T1450 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1450 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1449 · <a href="Raxor" class="internal-link">Raxor</a></p>
-<p>2027-01-01T1449 · <a href="Hevn" class="internal-link">Hevn</a></p>
 <p>2027-01-01T1449 · <a href="Meadland" class="internal-link">Meadland</a></p>
-<p>2027-01-01T1448 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2027-01-01T1448 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2027-01-01T1448 · <a href="Giselher I" class="internal-link">Giselher I</a></p>
 <p>2027-01-01T1422 · <a href="The Veilcurse" class="internal-link">The Veilcurse</a></p>
@@ -49,7 +52,6 @@
 <p>2026-12-31T2021 · <a href="Mear" class="internal-link">Mear</a></p>
 <p>2026-12-31T2020 · <a href="Codex Meadiae" class="internal-link">Codex Meadiae</a></p>
 <p>2026-12-31T2020 · <a href="Paul Krumbrunn" class="internal-link">Paul Krumbrunn</a></p>
-<p>2026-12-31T2019 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
 <p>2026-12-31T2019 · <a href="Wargel" class="internal-link">Wargel</a></p>
 <p>2026-12-31T1914 · <a href="Trinicism" class="internal-link">Trinicism</a></p>
 <p>2026-12-31T1914 · <a href="Willow Affair" class="internal-link">Willow Affair</a></p>
@@ -128,7 +130,6 @@
 <p>2026-12-31T1914 · <a href="Wytlands" class="internal-link">Wytlands</a></p>
 <p>2026-12-31T1914 · <a href="Fairriver" class="internal-link">Fairriver</a></p>
 <p>2026-12-31T1914 · <a href="Meadhavn" class="internal-link">Meadhavn</a></p>
-<p>2026-12-31T1914 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2026-12-31T0213 · <a href="Ogul-Vosko" class="internal-link">Ogul-Vosko</a></p>
 <p>2026-12-31T0201 · <a href="Cevoli" class="internal-link">Cevoli</a></p>
 <p>2026-12-31T0200 · <a href="Ogre" class="internal-link">Ogre</a></p>
@@ -136,7 +137,6 @@
 <p>2026-12-31T0150 · <a href="Deacon" class="internal-link">Deacon</a></p>
 <p>2026-12-31T0150 · <a href="Margaret I" class="internal-link">Margaret I</a></p>
 <p>2026-12-31T0150 · <a href="Gisela II" class="internal-link">Gisela II</a></p>
-<p>2026-12-31T0147 · <a href="Odrick von Fulmer" class="internal-link">Odrick von Fulmer</a></p>
 <p>2026-12-31T0101 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>2026-12-31T0101 · <a href="Pavo of Alban" class="internal-link">Pavo of Alban</a></p>
 <p>2026-12-31T0015 · <a href="Talnod-Swarn Gradient" class="internal-link">Talnod-Swarn Gradient</a></p>
