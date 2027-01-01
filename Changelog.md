@@ -1,3 +1,5 @@
+<p>2027-01-01T1422 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
+<p>2027-01-01T1422 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2027-01-01T1421 · <a href="Othirdon" class="internal-link">Othirdon</a></p>
 <p>2027-01-01T1421 · <a href="Scions of Markur" class="internal-link">Scions of Markur</a></p>
 <p>2027-01-01T1421 · <a href="Jeledo" class="internal-link">Jeledo</a></p>
@@ -128,7 +130,6 @@
 <p>2026-12-31T0147 · <a href="Odrick von Fulmer" class="internal-link">Odrick von Fulmer</a></p>
 <p>2026-12-31T0103 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2026-12-31T0102 · <a href="Meadland" class="internal-link">Meadland</a></p>
-<p>2026-12-31T0101 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
 <p>2026-12-31T0101 · <a href="Bellhome" class="internal-link">Bellhome</a></p>
 <p>2026-12-31T0101 · <a href="Pavo of Alban" class="internal-link">Pavo of Alban</a></p>
 <p>2026-12-31T0015 · <a href="Talnod-Swarn Gradient" class="internal-link">Talnod-Swarn Gradient</a></p>
@@ -190,7 +191,6 @@
 <p>2026-12-28T2018 · <a href="Iles-Bil" class="internal-link">Iles-Bil</a></p>
 <p>2026-12-27T1926 · <a href="Jaime di Dilin" class="internal-link">Jaime di Dilin</a></p>
 <p>2026-12-27T1924 · <a href="Eleanor Grig" class="internal-link">Eleanor Grig</a></p>
-<p>2026-12-27T1828 · <a href="Rogyn" class="internal-link">Rogyn</a></p>
 <p>2026-12-27T1812 · <a href="Baeling Empire" class="internal-link">Baeling Empire</a></p>
 <p>2026-12-27T1811 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
 <p>2026-12-27T1811 · <a href="Pastelliora" class="internal-link">Pastelliora</a></p>
