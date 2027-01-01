@@ -1,7 +1,13 @@
+<p>2027-01-01T1621 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
+<p>2027-01-01T1621 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
+<p>2027-01-01T1620 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
+<p>2027-01-01T1620 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
+<p>2027-01-01T1619 · <a href="Gisela III" class="internal-link">Gisela III</a></p>
+<p>2027-01-01T1619 · <a href="Conquest of Turv" class="internal-link">Conquest of Turv</a></p>
+<p>2027-01-01T1618 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
 <p>2027-01-01T1517 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
 <p>2027-01-01T1517 · <a href="Weisch" class="internal-link">Weisch</a></p>
 <p>2027-01-01T1517 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
-<p>2027-01-01T1517 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
 <p>2027-01-01T1450 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1450 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1449 · <a href="Raxor" class="internal-link">Raxor</a></p>
@@ -10,7 +16,6 @@
 <p>2027-01-01T1448 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2027-01-01T1448 · <a href="Meadi" class="internal-link">Meadi</a></p>
 <p>2027-01-01T1448 · <a href="Giselher I" class="internal-link">Giselher I</a></p>
-<p>2027-01-01T1448 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
 <p>2027-01-01T1422 · <a href="The Veilcurse" class="internal-link">The Veilcurse</a></p>
 <p>2027-01-01T1422 · <a href="Order of the Iron Tower" class="internal-link">Order of the Iron Tower</a></p>
 <p>2027-01-01T1422 · <a href="Risfalt" class="internal-link">Risfalt</a></p>
@@ -25,13 +30,10 @@
 <p>2027-01-01T1417 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2027-01-01T1413 · <a href="Yoresong Crisis" class="internal-link">Yoresong Crisis</a></p>
 <p>2027-01-01T1334 · <a href="Jera" class="internal-link">Jera</a></p>
-<p>2027-01-01T1334 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
-<p>2027-01-01T1334 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
 <p>2026-12-31T2318 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-31T2318 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
 <p>2026-12-31T2307 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2026-12-31T2307 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
-<p>2026-12-31T2306 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
 <p>2026-12-31T2305 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
 <p>2026-12-31T2304 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
 <p>2026-12-31T2304 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
@@ -396,5 +398,3 @@
 <p>2026-12-11T1847 · <a href="Ingele" class="internal-link">Ingele</a></p>
 <p>2026-12-11T1847 · <a href="Asza" class="internal-link">Asza</a></p>
 <p>2026-12-11T1847 · <a href="Ferrki" class="internal-link">Ferrki</a></p>
-<p>2026-12-11T1847 · <a href="Lagsum" class="internal-link">Lagsum</a></p>
-<p>2026-12-11T1847 · <a href="Panrity" class="internal-link">Panrity</a></p>
