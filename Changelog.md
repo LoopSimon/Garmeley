@@ -1,6 +1,6 @@
+<p>2027-01-02T1512 · <a href="Renard du Jera" class="internal-link">Renard du Jera</a></p>
 <p>2027-01-02T1510 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
 <p>2027-01-02T1509 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
-<p>2027-01-02T1509 · <a href="Renard du Jera" class="internal-link">Renard du Jera</a></p>
 <p>2027-01-02T1500 · <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a></p>
 <p>2027-01-02T1445 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
 <p>2027-01-02T1444 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
