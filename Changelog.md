@@ -1,3 +1,6 @@
+<p>2027-01-02T1510 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
+<p>2027-01-02T1509 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
+<p>2027-01-02T1509 · <a href="Renard du Jera" class="internal-link">Renard du Jera</a></p>
 <p>2027-01-02T1500 · <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a></p>
 <p>2027-01-02T1445 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
 <p>2027-01-02T1444 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
@@ -11,10 +14,8 @@
 <p>2027-01-02T1441 · <a href="Triarog" class="internal-link">Triarog</a></p>
 <p>2027-01-02T1441 · <a href="Faarhovn" class="internal-link">Faarhovn</a></p>
 <p>2027-01-02T1441 · <a href="Dueren" class="internal-link">Dueren</a></p>
-<p>2027-01-02T1441 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2027-01-02T1440 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
 <p>2027-01-02T1439 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
-<p>2027-01-02T1437 · <a href="Renard du Jera" class="internal-link">Renard du Jera</a></p>
 <p>2027-01-02T1348 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
 <p>2027-01-01T1727 · <a href="Yellow Eyed Man" class="internal-link">Yellow Eyed Man</a></p>
 <p>2027-01-01T1643 · <a href="Schipwig" class="internal-link">Schipwig</a></p>
@@ -180,7 +181,6 @@
 <p>2026-12-30T2126 · <a href="Galiatar Inkfingers" class="internal-link">Galiatar Inkfingers</a></p>
 <p>2026-12-30T2126 · <a href="Tivia of Kespel" class="internal-link">Tivia of Kespel</a></p>
 <p>2026-12-30T2126 · <a href="Kilean von Kor" class="internal-link">Kilean von Kor</a></p>
-<p>2026-12-30T2126 · <a href="Gildher I" class="internal-link">Gildher I</a></p>
 <p>2026-12-30T2126 · <a href="High-Bisops of Iztaw" class="internal-link">High-Bisops of Iztaw</a></p>
 <p>2026-12-30T2126 · <a href="Samson Dilas" class="internal-link">Samson Dilas</a></p>
 <p>2026-12-30T2126 · <a href="Fredrick Seeber" class="internal-link">Fredrick Seeber</a></p>
