@@ -45,7 +45,7 @@
  </div>
  <div class="wiki-row">
  <strong>Issue</strong>
- <span>Guillaume Tormas von Kor,<br><a href="Gisela IV" class="internal-link">Gisela IV</a>,<br>Renard Jeskir du Jera,<br>Gilmar Philippe von Kor</span>
+ <span>Guillaume Tormas von Kor,<br><a href="Gisela IV" class="internal-link">Gisela IV</a>,<br>by <a href="Renard du Jera" class="internal-link">Renard Jeskir</a> in 899PA and by <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a> in 902PA
  </div>
  <div class="wiki-row">
  <strong>Dynasty</strong>

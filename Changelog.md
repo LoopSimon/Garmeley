@@ -1,6 +1,20 @@
-<p>2027-01-02T1353 · <a href="Gisela III" class="internal-link">Gisela III</a></p>
+<p>2027-01-02T1444 · <a href="Situation in the Paper Cities" class="internal-link">Situation in the Paper Cities</a></p>
+<p>2027-01-02T1443 · <a href="Battvia" class="internal-link">Battvia</a></p>
+<p>2027-01-02T1443 · <a href="Gisela III" class="internal-link">Gisela III</a></p>
+<p>2027-01-02T1443 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
+<p>2027-01-02T1442 · <a href="Jera" class="internal-link">Jera</a></p>
+<p>2027-01-02T1442 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
+<p>2027-01-02T1442 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
+<p>2027-01-02T1441 · <a href="Triarog" class="internal-link">Triarog</a></p>
+<p>2027-01-02T1441 · <a href="Faarhovn" class="internal-link">Faarhovn</a></p>
+<p>2027-01-02T1441 · <a href="Dueren" class="internal-link">Dueren</a></p>
+<p>2027-01-02T1441 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
+<p>2027-01-02T1440 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
+<p>2027-01-02T1439 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
+<p>2027-01-02T1437 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
+<p>2027-01-02T1437 · <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a></p>
+<p>2027-01-02T1437 · <a href="Renard du Jera" class="internal-link">Renard du Jera</a></p>
 <p>2027-01-02T1348 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
-<p>2027-01-01T2050 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2027-01-01T1727 · <a href="Yellow Eyed Man" class="internal-link">Yellow Eyed Man</a></p>
 <p>2027-01-01T1643 · <a href="Schipwig" class="internal-link">Schipwig</a></p>
 <p>2027-01-01T1629 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
@@ -13,16 +27,12 @@
 <p>2027-01-01T1625 · <a href="Hevn" class="internal-link">Hevn</a></p>
 <p>2027-01-01T1624 · <a href="Lenjolais" class="internal-link">Lenjolais</a></p>
 <p>2027-01-01T1623 · <a href="Weisch" class="internal-link">Weisch</a></p>
-<p>2027-01-01T1623 · <a href="Meadrath" class="internal-link">Meadrath</a></p>
 <p>2027-01-01T1622 · <a href="Korsfall" class="internal-link">Korsfall</a></p>
 <p>2027-01-01T1622 · <a href="Odrick von Fulmer" class="internal-link">Odrick von Fulmer</a></p>
 <p>2027-01-01T1622 · <a href="Royal Congress" class="internal-link">Royal Congress</a></p>
-<p>2027-01-01T1621 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
 <p>2027-01-01T1621 · <a href="Rulers of the Meadi" class="internal-link">Rulers of the Meadi</a></p>
-<p>2027-01-01T1620 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
 <p>2027-01-01T1620 · <a href="Gilmar I" class="internal-link">Gilmar I</a></p>
 <p>2027-01-01T1619 · <a href="Conquest of Turv" class="internal-link">Conquest of Turv</a></p>
-<p>2027-01-01T1618 · <a href="Gishard the Antlerknight" class="internal-link">Gishard the Antlerknight</a></p>
 <p>2027-01-01T1450 · <a href="Ott" class="internal-link">Ott</a></p>
 <p>2027-01-01T1449 · <a href="Raxor" class="internal-link">Raxor</a></p>
 <p>2027-01-01T1449 · <a href="Meadland" class="internal-link">Meadland</a></p>
@@ -39,10 +49,7 @@
 <p>2027-01-01T1420 · <a href="Abelard von Fulmer" class="internal-link">Abelard von Fulmer</a></p>
 <p>2027-01-01T1420 · <a href="Hannah Verick" class="internal-link">Hannah Verick</a></p>
 <p>2027-01-01T1419 · <a href="Korsfall College" class="internal-link">Korsfall College</a></p>
-<p>2027-01-01T1417 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2027-01-01T1413 · <a href="Yoresong Crisis" class="internal-link">Yoresong Crisis</a></p>
-<p>2027-01-01T1334 · <a href="Jera" class="internal-link">Jera</a></p>
-<p>2026-12-31T2318 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
 <p>2026-12-31T2318 · <a href="Knights of the Green Tree" class="internal-link">Knights of the Green Tree</a></p>
 <p>2026-12-31T2307 · <a href="Lesmere" class="internal-link">Lesmere</a></p>
 <p>2026-12-31T2305 · <a href="Thorsten I" class="internal-link">Thorsten I</a></p>
@@ -348,7 +355,6 @@
 <p>2026-12-12T1310 · <a href="Leygrid Theory" class="internal-link">Leygrid Theory</a></p>
 <p>2026-12-12T0040 · <a href="Red Mill War" class="internal-link">Red Mill War</a></p>
 <p>2026-12-11T2139 · <a href="Vorellan War" class="internal-link">Vorellan War</a></p>
-<p>2026-12-11T2139 · <a href="Battvia" class="internal-link">Battvia</a></p>
 <p>2026-12-11T1957 · <a href="Narzoi Slavetrade" class="internal-link">Narzoi Slavetrade</a></p>
 <p>2026-12-11T1956 · <a href="The Discovery of Sirenna" class="internal-link">The Discovery of Sirenna</a></p>
 <p>2026-12-11T1956 · <a href="Orc" class="internal-link">Orc</a></p>
@@ -392,9 +398,3 @@
 <p>2026-12-11T1847 · <a href="Yaalwe" class="internal-link">Yaalwe</a></p>
 <p>2026-12-11T1847 · <a href="Vunru" class="internal-link">Vunru</a></p>
 <p>2026-12-11T1847 · <a href="Usdrott" class="internal-link">Usdrott</a></p>
-<p>2026-12-11T1847 · <a href="Rynbrekka" class="internal-link">Rynbrekka</a></p>
-<p>2026-12-11T1847 · <a href="Otso" class="internal-link">Otso</a></p>
-<p>2026-12-11T1847 · <a href="Nyllena" class="internal-link">Nyllena</a></p>
-<p>2026-12-11T1847 · <a href="Merana" class="internal-link">Merana</a></p>
-<p>2026-12-11T1847 · <a href="Lotung" class="internal-link">Lotung</a></p>
-<p>2026-12-11T1847 · <a href="Lagsum" class="internal-link">Lagsum</a></p>

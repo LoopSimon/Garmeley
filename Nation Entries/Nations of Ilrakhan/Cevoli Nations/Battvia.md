@@ -61,9 +61,8 @@
         loading="lazy" allow="fullscreen" title="battvia (Inara)"></iframe><small><i>Map of the Cevoli Heartland</i></small>
 
 <h2>People of Interest</h2>
-
 Canto, first of his Name of House di Battvia
-	Prince of Battvia
+	Prince of Battvia, father of Lady Caterina, the wife of <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a> of Meadrath
 
 Sandra, first of her Name of House di Vorel
 	Contessa of Vorella
