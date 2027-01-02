@@ -1,3 +1,4 @@
+<p>2027-01-02T1328 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
 <p>2027-01-01T2118 · <a href="Gisela III" class="internal-link">Gisela III</a></p>
 <p>2027-01-01T2050 · <a href="Gisvale" class="internal-link">Gisvale</a></p>
 <p>2027-01-01T1727 · <a href="Yellow Eyed Man" class="internal-link">Yellow Eyed Man</a></p>
@@ -48,7 +49,6 @@
 <p>2026-12-31T2304 · <a href="Gellard Inker" class="internal-link">Gellard Inker</a></p>
 <p>2026-12-31T2304 · <a href="War of Horn and Fang" class="internal-link">War of Horn and Fang</a></p>
 <p>2026-12-31T2303 · <a href="Meadi Othiri War" class="internal-link">Meadi Othiri War</a></p>
-<p>2026-12-31T2303 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
 <p>2026-12-31T2043 · <a href="Ballina" class="internal-link">Ballina</a></p>
 <p>2026-12-31T2043 · <a href="Lissvalley" class="internal-link">Lissvalley</a></p>
 <p>2026-12-31T2042 · <a href="Cimfon" class="internal-link">Cimfon</a></p>
@@ -101,19 +101,19 @@
 <p>2026-12-31T1914 · <a href="Katerina I" class="internal-link">Katerina I</a></p>
 <p>2026-12-31T1914 · <a href="Zoete van Dir" class="internal-link">Zoete van Dir</a></p>
 <p>2026-12-31T1914 · <a href="Wartas II" class="internal-link">Wartas II</a></p>
+<p>2026-12-31T1914 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-31T1914 · <a href="Toskar of Medlan" class="internal-link">Toskar of Medlan</a></p>
 <p>2026-12-31T1914 · <a href="Torvald I" class="internal-link">Torvald I</a></p>
-<p>2026-12-31T1914 · <a href="Tormas I" class="internal-link">Tormas I</a></p>
 <p>2026-12-31T1914 · <a href="Tibor II" class="internal-link">Tibor II</a></p>
 <p>2026-12-31T1914 · <a href="Tibor I" class="internal-link">Tibor I</a></p>
 <p>2026-12-31T1914 · <a href="Thorsten II" class="internal-link">Thorsten II</a></p>
 <p>2026-12-31T1914 · <a href="Siegmund I" class="internal-link">Siegmund I</a></p>
-<p>2026-12-31T1914 · <a href="SIegmar V" class="internal-link">SIegmar V</a></p>
 <p>2026-12-31T1914 · <a href="Siegmar IV" class="internal-link">Siegmar IV</a></p>
+<p>2026-12-31T1914 · <a href="SIegmar V" class="internal-link">SIegmar V</a></p>
 <p>2026-12-31T1914 · <a href="Siegmar III" class="internal-link">Siegmar III</a></p>
 <p>2026-12-31T1914 · <a href="Pieter the Rich" class="internal-link">Pieter the Rich</a></p>
-<p>2026-12-31T1914 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
 <p>2026-12-31T1914 · <a href="Margaret II" class="internal-link">Margaret II</a></p>
+<p>2026-12-31T1914 · <a href="Marlina I" class="internal-link">Marlina I</a></p>
 <p>2026-12-31T1914 · <a href="Liara I and Gunther III" class="internal-link">Liara I and Gunther III</a></p>
 <p>2026-12-31T1914 · <a href="Gunther I" class="internal-link">Gunther I</a></p>
 <p>2026-12-31T1914 · <a href="Giselher von Gismar" class="internal-link">Giselher von Gismar</a></p>
@@ -124,8 +124,8 @@
 <p>2026-12-31T1914 · <a href="Floris I" class="internal-link">Floris I</a></p>
 <p>2026-12-31T1914 · <a href="Jan van de Spiegel" class="internal-link">Jan van de Spiegel</a></p>
 <p>2026-12-31T1914 · <a href="Arngil I" class="internal-link">Arngil I</a></p>
-<p>2026-12-31T1914 · <a href="Ardol V" class="internal-link">Ardol V</a></p>
 <p>2026-12-31T1914 · <a href="Ardol III" class="internal-link">Ardol III</a></p>
+<p>2026-12-31T1914 · <a href="Ardol V" class="internal-link">Ardol V</a></p>
 <p>2026-12-31T1914 · <a href="Dagrin Longhand" class="internal-link">Dagrin Longhand</a></p>
 <p>2026-12-31T1914 · <a href="Gismar" class="internal-link">Gismar</a></p>
 <p>2026-12-31T1914 · <a href="Pieter van Dielen" class="internal-link">Pieter van Dielen</a></p>
@@ -333,8 +333,8 @@
 <p>2026-12-12T1310 · <a href="Ulrike Metzen" class="internal-link">Ulrike Metzen</a></p>
 <p>2026-12-12T1310 · <a href="The Sun" class="internal-link">The Sun</a></p>
 <p>2026-12-12T1310 · <a href="Typol" class="internal-link">Typol</a></p>
-<p>2026-12-12T1310 · <a href="The Tis" class="internal-link">The Tis</a></p>
 <p>2026-12-12T1310 · <a href="Outer Womb" class="internal-link">Outer Womb</a></p>
+<p>2026-12-12T1310 · <a href="The Tis" class="internal-link">The Tis</a></p>
 <p>2026-12-12T1310 · <a href="Cyric Belt" class="internal-link">Cyric Belt</a></p>
 <p>2026-12-12T1310 · <a href="Aunas Ring" class="internal-link">Aunas Ring</a></p>
 <p>2026-12-12T1310 · <a href="Severil" class="internal-link">Severil</a></p>
@@ -366,13 +366,13 @@
 <p>2026-12-11T1847 · <a href="Standoff at Dimrods Shrine" class="internal-link">Standoff at Dimrods Shrine</a></p>
 <p>2026-12-11T1847 · <a href="Mossbrook Affair" class="internal-link">Mossbrook Affair</a></p>
 <p>2026-12-11T1847 · <a href="Ganoa Valley" class="internal-link">Ganoa Valley</a></p>
-<p>2026-12-11T1847 · <a href="Wasteland of Rakh" class="internal-link">Wasteland of Rakh</a></p>
 <p>2026-12-11T1847 · <a href="Nostroya" class="internal-link">Nostroya</a></p>
+<p>2026-12-11T1847 · <a href="Wasteland of Rakh" class="internal-link">Wasteland of Rakh</a></p>
 <p>2026-12-11T1847 · <a href="The New World" class="internal-link">The New World</a></p>
 <p>2026-12-11T1847 · <a href="Zuhurism" class="internal-link">Zuhurism</a></p>
 <p>2026-12-11T1847 · <a href="Yari" class="internal-link">Yari</a></p>
-<p>2026-12-11T1847 · <a href="Zalo" class="internal-link">Zalo</a></p>
 <p>2026-12-11T1847 · <a href="Vomentesh" class="internal-link">Vomentesh</a></p>
+<p>2026-12-11T1847 · <a href="Zalo" class="internal-link">Zalo</a></p>
 <p>2026-12-11T1847 · <a href="Tizinpoc" class="internal-link">Tizinpoc</a></p>
 <p>2026-12-11T1847 · <a href="Telecor" class="internal-link">Telecor</a></p>
 <p>2026-12-11T1847 · <a href="Qezinas" class="internal-link">Qezinas</a></p>
@@ -383,9 +383,9 @@
 <p>2026-12-11T1847 · <a href="Nictor" class="internal-link">Nictor</a></p>
 <p>2026-12-11T1847 · <a href="Jiletez" class="internal-link">Jiletez</a></p>
 <p>2026-12-11T1847 · <a href="Ihisa" class="internal-link">Ihisa</a></p>
+<p>2026-12-11T1847 · <a href="Arishi" class="internal-link">Arishi</a></p>
 <p>2026-12-11T1847 · <a href="Gianor" class="internal-link">Gianor</a></p>
 <p>2026-12-11T1847 · <a href="Caunet" class="internal-link">Caunet</a></p>
-<p>2026-12-11T1847 · <a href="Arishi" class="internal-link">Arishi</a></p>
 <p>2026-12-11T1847 · <a href="Aleac" class="internal-link">Aleac</a></p>
 <p>2026-12-11T1847 · <a href="Bigronism" class="internal-link">Bigronism</a></p>
 <p>2026-12-11T1847 · <a href="Sochor" class="internal-link">Sochor</a></p>
