@@ -1,3 +1,4 @@
+<p>2027-01-02T1500 · <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a></p>
 <p>2027-01-02T1445 · <a href="Gisela IV" class="internal-link">Gisela IV</a></p>
 <p>2027-01-02T1444 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-02T1444 · <a href="Situation in the Paper Cities" class="internal-link">Situation in the Paper Cities</a></p>
@@ -13,7 +14,6 @@
 <p>2027-01-02T1441 · <a href="Dirneux" class="internal-link">Dirneux</a></p>
 <p>2027-01-02T1440 · <a href="Jean du Jera" class="internal-link">Jean du Jera</a></p>
 <p>2027-01-02T1439 · <a href="Wynvale" class="internal-link">Wynvale</a></p>
-<p>2027-01-02T1437 · <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a></p>
 <p>2027-01-02T1437 · <a href="Renard du Jera" class="internal-link">Renard du Jera</a></p>
 <p>2027-01-02T1348 · <a href="Arngil II" class="internal-link">Arngil II</a></p>
 <p>2027-01-01T1727 · <a href="Yellow Eyed Man" class="internal-link">Yellow Eyed Man</a></p>
