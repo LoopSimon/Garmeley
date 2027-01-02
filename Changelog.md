@@ -1,3 +1,4 @@
+<p>2027-01-02T1444 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-02T1444 · <a href="Situation in the Paper Cities" class="internal-link">Situation in the Paper Cities</a></p>
 <p>2027-01-02T1443 · <a href="Battvia" class="internal-link">Battvia</a></p>
 <p>2027-01-02T1443 · <a href="Gisela III" class="internal-link">Gisela III</a></p>
@@ -18,7 +19,6 @@
 <p>2027-01-01T1727 · <a href="Yellow Eyed Man" class="internal-link">Yellow Eyed Man</a></p>
 <p>2027-01-01T1643 · <a href="Schipwig" class="internal-link">Schipwig</a></p>
 <p>2027-01-01T1629 · <a href="Treaty of Lotsprings" class="internal-link">Treaty of Lotsprings</a></p>
-<p>2027-01-01T1628 · <a href="Complete Timeline" class="internal-link">Complete Timeline</a></p>
 <p>2027-01-01T1628 · <a href="Ur" class="internal-link">Ur</a></p>
 <p>2027-01-01T1627 · <a href="Wars of the Gryphon" class="internal-link">Wars of the Gryphon</a></p>
 <p>2027-01-01T1627 · <a href="League of the Gryphon" class="internal-link">League of the Gryphon</a></p>
