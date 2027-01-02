@@ -74,7 +74,7 @@
 <small><i>see <a href="Jean du Jera" class="internal-link">Jean du Jera</a></i></small>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Jera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Jean du Jera, head of the regency council</i></small>
+<small><i>Archduke Jean du Jera, head of the regency council and Father of Gisela IV</i></small>
 </div>
 
 <p>Gisela III died in the autumn of 910PA. Her daughter was crowned within the month, and a regency council was formed to govern in her name, headed by her father. The conflict between von Fulmer, who wished to gather the power of the realm at <a href="Korsfall" class="internal-link">Korsfall</a>, and the Archduke, who spoke for the old guard of the great houses, had dominated the last decade of the late Queen's reign, and it was now decided within a few weeks. Count von Fulmer was banished from court in all but name. His followers, the so called Fulmerites, were removed from their offices one after the other, among them Count Heinrich von Rendling, the first Syndic of the <a href="Gesellschaft für Westmeadischen Handel" class="internal-link">Gesellschaft für Westmeadischen Handel</a>, whose place went to Count Otto von Mird. In return for their support the duchies had a number of their old liberties restored to them.</p>
@@ -112,7 +112,7 @@
 <small><i>see <a href="Vorellan War" class="internal-link">Vorellan War</a></i></small>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="Karl.png" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Sir Karl, called the Dancer</i></small>
+<small><i>Sir Karl, called the Dancer, Hero of the Vorellan War</i></small>
 </div>
 
 <p>The war in Battvia had been going on since the year of her coronation. Von Fulmer had negotiated an alliance with Prince Rigaro III, but for a long time it did not extend beyond words. It was only after the Battle of Cefran in 916PA had shown the world what black powder could do, and after the Prince had lost his northern army at Mina Rock, that Duke Felix von Praum, the Marshal of the Kingdom, led the armies of the Crown south through the Pass of <a href="Ott" class="internal-link">Ott</a>. Hundreds of knights rode with him, among them Sir Karl, called the Dancer. They came too late to spare Battvia its ruin and early enough to win the war. Vorella was subjugated, and in 919PA there was peace.</p>
@@ -128,7 +128,7 @@
 <p>The Prince-Consort holds no office and has never asked for one. He is fond of horses, drainage and the breeding of pears, administers his county by letter and leaves the room when the conversation turns to politics, which has made him the most popular Prince-Consort in living memory. Observers disagree on whether the marriage has become a happy one. They have been seen laughing together on two occasions. The couple has two sons, Gildrick, born in 920PA, and Karel, born in 923PA, and since the elder of them came into the world the realm has had a settled succession again.</p>
 
 <div class="wiki-infobox" style="overflow: hidden; display: flex; flex-direction: column;"> <img src="RenardduJera.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block; flex-grow: 1;">
-<small><i>Renard Jeskir du Jera, brother of the Queen</i></small>
+<small><i>Prince Renard Jeskir du Jera, brother of the Queen and Heir to Dirneux</i></small>
 </div>
 
 <p>Of her two living brothers she remains closest to <a href="Renard du Jera" class="internal-link">Renard Jeskir du Jera</a>, born in 899PA, the heir to the Archduchy of Dirneux, for by the ancient custom of the great houses Gisela, though the eldest living child, will not inherit the title of du Jera. The siblings are said to be friends, but they see each other rarely, he at Jera or abroad on the errands of his father, as presently at Ott, and she at Korsfall. The youngest brother, Prince <a href="Gilmar Philippe" class="internal-link">Gilmar Philippe</a>, was born in 902PA and bears the name of von Kor like the Queen herself. Known as Golden Philippe, he lives at Korsfall with Caterina of Battvia, whom he married in the late autumn of 919PA. He was the heir to the throne until the birth of Prince Gildrick and would be the obvious regent for his small nephews, a circumstance that has not escaped what is left of the old guard. On her mother's side her relatives include the Counts von Duron, a younger branch of the House von Kor, whose present head Gernot serves her as <a href="Seneschal" class="internal-link">Seneschal</a>, and the Countess of Turv, Fiara Margaret von Hard, who is her cousin.</p>
